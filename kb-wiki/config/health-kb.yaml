@@ -1,0 +1,51 @@
+# ============================================================================
+# 家庭健康知识库 运行配置
+# ============================================================================
+# 修改后无需重启，下次运行脚本自动生效；删除某项即恢复默认。
+
+paths:
+  wiki_root: "wiki"
+  imports: "wiki/05-resources/imports"
+  templates: "wiki/05-resources/templates"
+  meta: "wiki/04-meta"
+  cache_dir: ".cache"
+
+lint:
+  # 记录页必填字段（01-family 下页面）
+  record_required_fields: ["title", "member", "source", "created", "status"]
+  # 全库必填 frontmatter
+  required_fields: ["title", "tags", "created", "updated", "status", "type"]
+  # 每页最少标签数 / 最少链接数
+  min_tags: 2
+  min_links: 2
+  # 碎片页判定（字符数）
+  fragment_chars: 200
+  # 过期页判定（天）
+  stale_days: 180
+  # 索引积压
+  inbox_limit: 10
+
+medical:
+  # 数值三件套校验：记录页表格必须含 单位 与 参考区间 列
+  enforce_unit_and_range: true
+  # 敏感字段脱敏长度（仅保留末 N 位）
+  mask_keep_tail: 4
+  # 高危关键词 —— 命中页面必须带就医警示块
+  emergency_keywords:
+    - 胸痛
+    - 呼吸困难
+    - 意识改变
+    - 大出血
+    - 抽搐
+    - 自杀
+  # 禁止 AI 输出的处方性措辞（命中即视为越界）
+  forbidden_phrases:
+    - 建议停药
+    - 建议加量
+    - 每天服用
+    - 自行用药
+    - 你患有
+
+tags:
+  registry: "wiki/04-meta/kb-tags-guide.md"
+  dimensions: ["kind", "health", "member", "year", "meta"]

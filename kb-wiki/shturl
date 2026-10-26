@@ -1,0 +1,21 @@
+================================================================================
+家庭健康知识库 操作时序日志（仅追加，禁止删除/篡改）
+格式：## {操作标题} {YYYY-MM-DD} (CST)  后接缩进明细
+================================================================================
+
+## 初始化：参照 llm-wiki-dcs/kb-wiki 五分架构创建家庭健康知识库 2026-10-26 (CST)
+  - 根路径: ~/Documents/gitlab/llm-wiki-health/kb-wiki
+  - 架构: 01-family(成员域) / 02-clinical(临床域) / 03-foundation(底座) / 04-meta(元信息) / 05-resources(资源)
+  - 顶层契约: AGENTS.md 移植自 DCS 库并做健康域改造（新增 §1.1 三条红线、§4.8 记录页规范、§4.9 段落溯源）
+  - 临床域: screening/cardiometabolic/endocrine/digestive/respiratory/musculoskeletal/neuro-mental/medication/ent-ophthalmic-dental/women-child（10 域）
+  - 模板: 11 个（topic/concept/entity/overview/comparison/rule/glossary/member-profile/lab-record/exam-record/medication/visit-record）
+  - 脚本: kb_lint.py(健康检查) / build_index.py(索引重建) / kb_search.py(检索)
+  - 配置: config/health-kb.yaml（数值三件套强制、脱敏保留末4位、禁用处方措辞清单）
+  - 初始成员: self（骨架就绪，待投喂体检报告）
+
+## 首次校验通过 2026-10-26 (CST)
+  - kb_lint: 59 页 / error 0 / warn 0
+  - build_index: 生成 04-meta/_auto-inventory.md
+  - kb_search: "血脂四项怎么读" 命中 lipid-panel（32 分）
+  - 实内容页 10 个（topic 4 / rule 3 / glossary 2 / member-profile 1）+ 索引 48 + 模板 13
+  - lint 排除区: 05-resources/templates（占位符）, 05-resources/imports（人类原始素材）

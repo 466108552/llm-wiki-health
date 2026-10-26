@@ -1,0 +1,25 @@
+# macOS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+.cache/
+
+# Obsidian 工作区状态
+.obsidian/workspace.json
+
+# 隐私：个人健康原始素材默认不入库（按需自行放行）
+# 取消下面注释即可彻底忽略原始报告；默认保留以便跨设备同步
+# wiki/05-resources/imports/**/*.pdf
+# wiki/05-resources/imports/**/*.jpg
+# wiki/05-resources/imports/**/*.png
+
+# 私有记忆与运行时状态
+.workbuddy/memory/
+.workbuddy/automations/
+
+# 临时文件
+tmp/
