@@ -17,11 +17,11 @@ llm-wiki-health/
     ├── config/health-kb.yaml
     ├── scripts/           ← kb_lint / build_index / kb_search
     └── wiki/
-        ├── 01-family/     成员域（self 六层：档案/慢病/用药/体检/化验/就诊）
+        ├── 01-family/     成员域（self / spouse 六层：档案/慢病/用药/体检/化验/就诊）
         ├── 02-clinical/   临床域（10 域：筛查/心血管代谢/内分泌/消化/呼吸/骨骼肌肉/神经心理/用药/眼耳鼻喉口腔/妇幼）
         ├── 03-foundation/ 底座（glossary/rules/concepts/comparisons/topics/standards）
         ├── 04-meta/       元信息（知识地图/关系/标签/查询/自动清单）
-        └── 05-resources/  imports（人类投喂区，只写不删）+ templates（13 个模板）
+        └── 05-resources/  imports（人类投喂区，只写不删）+ templates（12 个模板）
 ```
 
 ## 五分钟上手

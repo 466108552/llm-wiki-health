@@ -27,11 +27,24 @@ confidence: high
 | `kind:rule` | 03-foundation 规则 | `templates/rule.md` |
 | `kind:comparison` | 对比页 | `templates/comparison.md` |
 | `kind:profile` | 成员档案 | `templates/member-profile.md` |
+| `kind:condition` | 成员慢病/确诊疾病跟踪页 | `templates/member-profile.md`（借用，待专用模板） |
 | `kind:lab` | 化验记录 | `templates/lab-record.md` |
 | `kind:exam` | 体检记录 | `templates/exam-record.md` |
 | `kind:medication` | 用药记录 | `templates/medication.md` |
 | `kind:visit` | 就诊记录 | `templates/visit-record.md` |
+| `kind:plan` | 治疗/随访执行计划页（时间线 + 待办 + 待定事项） | —（无模板，结构见 `conditions/breast-cancer-care-plan.md`） |
 | `kind:meta` | 元信息说明页 | — |
+
+## 1bis. 检查类型维度 `test:`（2026-10-26 新增）
+
+同一层 `labs/` 下同时存放化验与病理，两者**读法完全不同**（化验看数值+参考区间，病理看限定词+判定阈值），因此用一个维度区分：
+
+| 标签 | 用于 | 读法要点 |
+|------|------|---------|
+| `test:pathology` | 病理报告（含免疫组化） | 必须先确认「哪块组织、哪种成分」；判定阈值不等于参考区间 |
+| `test:lab` | 血液/尿/分泌物等常规化验 | 三件套：数值 + 单位 + 参考区间（R3） |
+
+> 未标 `test:` 的记录页按 `test:lab` 处理（历史页面不回填）。
 
 ## 2. 领域维度 `health:`
 
@@ -64,6 +77,8 @@ confidence: high
 
 `year:YYYY` — 仅用于体检/化验/就诊等**带日期的一次性记录页**，避免用于知识页。
 
+> 该维度为**生成型**：`kb_lint.py` 按 `year:\d{4}` 模式直接放行，新增年份无需登记（如 `year:2026`）。
+
 ## 5. 元信息维度 `meta:`
 
 | 标签 | 用途 |
@@ -73,6 +88,7 @@ confidence: high
 | `meta:map` | 知识地图 |
 | `meta:relationship` | 关系总览 |
 | `meta:tag` | 标签规范 |
+| `meta:glossary` | 术语条目页（薄词典） |
 | `meta:query` | 查询模板/归档 |
 
 ## 6. 通用标签（兼容 Obsidian）

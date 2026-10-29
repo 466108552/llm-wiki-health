@@ -19,6 +19,7 @@ confidence: high
 
 | 页面 | 状态 | 说明 |
 |------|------|------|
+| [[wiki/02-clinical/digestive/topics/hepatitis-b-serology\|乙肝两对半判读]] | 🟢 新增 | 五项含义 + 竞争法「越高越阴」陷阱 + 孤立 HBsAg 处理 |
 | 胃镜与肠镜 | ⬜ 待建 | — |
 | 幽门螺杆菌检测 | ⬜ 待建 | — |
 | 脂肪肝分级 | ⬜ 待建 | — |

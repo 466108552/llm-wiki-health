@@ -19,9 +19,9 @@ confidence: high
 
 | 页面 | 状态 | 说明 |
 |------|------|------|
+| [[wiki/02-clinical/endocrine/topics/thyroid-function\|甲状腺功能判读（TSH/FT3/FT4/抗体）]] | ✅ 已建 | 含 C-TIRADS 分级 + 参考区间跨院差异陷阱 |
 | 空腹血糖与 OGTT | ⬜ 待建 | — |
-| 糖化血红蛋白 HbA1c | ⬜ 待建 | — |
-| 甲状腺功能三项/五项 | ⬜ 待建 | — |
+| 糖化血红蛋白 HbA1c | ⬜ 待建（术语页已有 [[wiki/03-foundation/glossary/labs/hba1c\|hba1c]]） | — |
 | 尿酸与痛风 | ⬜ 待建 | — |
 | 维生素 D | ⬜ 待建 | — |
 
@@ -33,6 +33,6 @@ confidence: high
 
 ## 关联
 
-- 成员记录 → [[wiki/01-family/self/labs/_index|self 化验记录]]
+- 成员记录 → [[wiki/01-family/spouse/labs/_index|spouse 化验记录]] · [[wiki/01-family/self/labs/_index|self 化验记录]]
 - 术语 → [[wiki/03-foundation/glossary/general/_index|通用术语]] · [[wiki/03-foundation/glossary/labs/_index|化验术语]]
 - 规则 → [[wiki/03-foundation/rules/general/abnormal-result-escalation|异常结果升级规则]]

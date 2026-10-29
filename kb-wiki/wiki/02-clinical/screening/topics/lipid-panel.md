@@ -94,4 +94,4 @@ graph LR
 
 ## 参考资料
 
-- 《中国成人血脂异常防治指南（2016 年修订版）》— 待登记到 [[wiki/03-foundation/standards/_index|标准出处]]
+- 《中国成人血脂异常防治指南（2016 年修订版）》— 已登记至 [[wiki/03-foundation/standards/_index|标准出处]]（🟡 该表已标注需核验是否被 2023 版取代）

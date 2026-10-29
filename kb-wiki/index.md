@@ -24,8 +24,14 @@ confidence: high
 | 成员 | 档案 | 慢病 | 用药 | 体检 | 化验 | 就诊 |
 |------|------|------|------|------|------|------|
 | **self**（本人） | [[wiki/01-family/self/profile/self-profile\|📋 档案]] | [[wiki/01-family/self/conditions/\|慢病]] | [[wiki/01-family/self/medications/\|用药]] | [[wiki/01-family/self/exams/\|体检]] | [[wiki/01-family/self/labs/\|化验]] | [[wiki/01-family/self/visits/\|就诊]] |
+| **spouse**（配偶） | [[wiki/01-family/spouse/profile/spouse-profile\|📋 档案]] | [[wiki/01-family/spouse/conditions/breast-cancer\|🩹 乳腺癌治疗中]] · [[wiki/01-family/spouse/conditions/hashimoto-thyroiditis\|桥本]] | [[wiki/01-family/spouse/medications/\|💊 优甲乐 + 托瑞米芬]] | [[wiki/01-family/spouse/exams/2026-09-26-annual-checkup\|🩺 2026]] | [[wiki/01-family/spouse/labs/_index\|🧪 6 份]] | [[wiki/01-family/spouse/visits/_index\|🏥 4 次]] |
 
-> 新增成员：复制 `01-family/self/` 结构，目录名用英文小写 ID（`spouse` `child-1` `father` `mother`），禁止真实姓名。
+> 🔴 **治疗中**：spouse 乳腺癌术后（**pT1mic N0 M0 / IA 期**；中级别 DCIS 14mm + <1mm 微小浸润，切缘全阴，前哨 0/6）。
+> **方案已定：放疗 + 内分泌治疗 5 年（枸橼酸托瑞米芬 60mg 1 片 qd）**，未列入化疗与抗 HER2。
+> **下一步动作看这里 → [[wiki/01-family/spouse/conditions/breast-cancer-care-plan|治疗与随访计划]]**（待落实：放疗科门诊定排期、**11 月下旬续方**、乙肝复核、妇科超声基线）。
+> 随访日历（最早节点 2027-01，**含新增的妇科超声**）：[[wiki/02-clinical/women-child/topics/breast-cancer-followup|术后随访]]。
+
+> 新增成员：复制 `01-family/self/` 结构，目录名用英文小写 ID（`spouse` `child-1` `father` `mother`），禁止真实姓名。流程见 [[wiki/01-family/_index|成员域索引]]。
 
 ---
 
@@ -37,13 +43,13 @@ confidence: high
 | **screening** | [[wiki/02-clinical/screening/topics/\|筛查与检验指标]] | 血常规、肝肾功能、血脂、尿常规 |
 | **cardiometabolic** | [[wiki/02-clinical/cardiometabolic/topics/\|心血管与代谢]] | 血压、血管、肥胖 |
 | **endocrine** | [[wiki/02-clinical/endocrine/topics/\|内分泌]] | 血糖/HbA1c、甲状腺、尿酸 |
-| **digestive** | [[wiki/02-clinical/digestive/topics/\|消化]] | 胃肠镜、HP、脂肪肝 |
+| **digestive** | [[wiki/02-clinical/digestive/topics/\|消化]] | 胃肠镜、HP、脂肪肝、**乙肝两对半** |
 | **respiratory** | [[wiki/02-clinical/respiratory/topics/\|呼吸与感染]] | 肺功能、结节、呼吸道感染 |
 | **musculoskeletal** | [[wiki/02-clinical/musculoskeletal/topics/\|骨骼肌肉]] | 骨密度、脊柱、关节、维生素 D |
 | **neuro-mental** | [[wiki/02-clinical/neuro-mental/topics/\|神经与心理]] | 头痛、睡眠、情绪量表 |
 | **medication** | [[wiki/02-clinical/medication/topics/\|用药与相互作用]] | 长期用药、相互作用 |
 | **ent-ophthalmic-dental** | [[wiki/02-clinical/ent-ophthalmic-dental/topics/\|眼耳鼻喉口腔]] | 视力、听力、牙周 |
-| **women-child** | [[wiki/02-clinical/women-child/topics/\|妇幼与儿童]] | 孕产、生长发育、疫苗 |
+| **women-child** | [[wiki/02-clinical/women-child/topics/\|妇幼与儿童]] | 孕产、生长发育、疫苗、**乳腺癌分期与术后随访** |
 
 ---
 
@@ -71,7 +77,7 @@ confidence: high
 
 - [[wiki/05-resources/imports/|原始素材]]（人类只写不删，AI 只读）
   - `inbox/` · `checkup-reports/` · `lab-reports/` · `prescriptions/` · `articles/` · `notes/`
-- [[wiki/05-resources/templates/|页面模板]]（11 个）
+- [[wiki/05-resources/templates/|页面模板]]（12 个）
 
 ---
 

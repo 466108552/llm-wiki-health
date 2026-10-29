@@ -19,3 +19,207 @@
   - kb_search: "血脂四项怎么读" 命中 lipid-panel（32 分）
   - 实内容页 10 个（topic 4 / rule 3 / glossary 2 / member-profile 1）+ 索引 48 + 模板 13
   - lint 排除区: 05-resources/templates（占位符）, 05-resources/imports（人类原始素材）
+
+## 首次真实素材入库：spouse 2 份报告端到端跑通 2026-10-26 (CST)
+  - 投喂: 黄青青（spouse）2 份 PDF
+    · 2026-09-26 瑞慈瑞辕 个人健康体检报告（20 页，含 2024/2025 历史列）
+    · 2026-01-13 仁济医院（南院）甲功三项 TSH/FT3/FT4（扫描件 1 页）
+  - 成员归属: spouse（经用户确认；AGENTS §4.3 禁止真实姓名进目录名）
+  - 原件归档: imports/checkup-reports/2026-09-26-spouse-checkup.pdf
+              imports/lab-reports/2026-01-13-spouse-thyroid-tsh-ft3-ft4.pdf
+  - 🚨 日期陷阱修正: 原文件名 检验报告20260928183223.pdf 的 20260928 为**打印时间**，
+    实际采样/报告日期为 2026-01-13（早于体检 8.5 个月），归档按真实采样日重命名，
+    记录页顶部加"日期陷阱"提示块
+  - 脱敏: 身份证 ****1547 / 手机 ****7541 / 住址仅留"湖南省武冈市" / 报告编号 ****3150 / 门诊号 ****A080
+  - 新建页面（10）:
+    · 01-family/spouse/_index.md + 6 层 _index（profile/conditions/medications/exams/labs/visits）
+    · 01-family/spouse/profile/spouse-profile.md（基线 + 既往史 + 随访科室 + 信息缺口）
+    · 01-family/spouse/exams/2026-09-26-annual-checkup.md（13 条异常 + 全量化验 + 影像 + 三年对比 + 随访清单）
+    · 01-family/spouse/labs/2026-01-13-thyroid-panel.md（甲功三项）
+    · 01-family/spouse/labs/_index.md（趋势中枢：血脂/血糖/体型血压/甲状腺/肿标 5 组时间序列）
+    · 01-family/spouse/conditions/hashimoto-thyroiditis.md（病程时间线 + 医生原文 + 缺口）
+    · 02-clinical/endocrine/topics/thyroid-function.md（甲功判读 + C-TIRADS + 跨院区间陷阱）
+    · 03-foundation/glossary/general/birads.md（BI-RADS 0–6 薄词典）
+  - 更新页面（9）: index.md / 01-family/_index / endocrine topics _index / glossary general _index
+    / standards _index（首次登记 5 条标准出处，关闭 lipid-panel 悬空 TODO）/ wiki-index / relationships
+    / kb-tags-guide（新增 kind:condition、meta:glossary，year:YYYY 改为模式放行）/ lipid-panel 参考资料
+  - 脚本修复（2）:
+    · kb_lint.build_link_index: 纳入非 md 资源（PDF/图片），修复"记录页链原件被判 BROKEN_LINK"假阳性
+    · build_index.collect: 自身字符数不再写入，修复每次运行必产生 diff 的幂等性 bug
+  - 校验: kb_lint 72 页 / error 0 / warn 0；build_index 页面 72 / 真内容页（type≠index）17
+  - 发现的契约缺口（待人类确认，AI 未擅自改 AGENTS）:
+    ① type 枚举缺 condition —— 慢病页暂用 type: overview + kind:condition 标签承载
+    ② templates 缺 condition 专用模板
+    ③ config/health-kb.yaml 仍未被任何脚本读取（本次未动，属"补机制"阶段）
+  - 未做（口径说明）: 乳腺超声仅 1 份报告（单源），按 §3.5 不建独立主题页，由 BI-RADS 术语页 + 体检页承载
+
+## 投喂 16 张图片：11 张乳腺诊疗记录入库 + 5 张非健康素材拦截 2026-10-26 (CST)
+  - 输入: ~/Downloads/个人健康/扫描 0–15.jpeg（16 张）
+  - 🚨 素材分流: **11 张属健康记录**（同一患者乳腺诊疗全程），**5 张为学员B数学/英语答题纸**
+    （扫描 0–4，2026-08-29/30 扫描）→ 与健康库无关，**不入库**，归题库项目处理。
+    判定依据: 文件 mtime（0–4 为 8 月旧扫，5–15 为本次新扫）+ 逐张读图核对。
+  - 原件归档（11 张，新增 imaging/ 与 discharge-summaries/ 两个目录）:
+    · imaging/2026-09-29-spouse-mammography-birads4a.jpeg（钼靶，BI-RADS 4A）
+    · imaging/2026-09-29-spouse-breast-ultrasound-birads4a.jpeg（超声，14×7mm 4a）
+    · lab-reports/2026-09-29-spouse-preop-serology.jpeg（传染病 8 项，编号 160/354）
+    · discharge-summaries/2026-10-13-spouse-breast-surgery-discharge-p1of3~p3of3.jpeg（3 页）
+    · discharge-summaries/2026-10-21-spouse-slnb-discharge-p1of5~p5of5.jpeg（5 页）
+  - 新建页面（11）:
+    · 01-family/spouse/conditions/breast-cancer.md（病程链 + 分期 + **4 个口径陷阱** + P0 缺口）
+    · 01-family/spouse/visits/2026-09-29-breast-clinic.md（钼靶 + 超声 + 输血前）
+    · 01-family/spouse/visits/2026-10-09-breast-surgery-admission.md（象限切除术，冰冻 NF26-04817）
+    · 01-family/spouse/visits/2026-10-19-slnb-admission.md（前哨淋巴结活检 0/6，NF26-04948）
+    · 01-family/spouse/labs/2026-09-29-preop-serology.md（HBsAg 190.000 ↑）
+    · 01-family/spouse/labs/2026-10-09-admission-panel.md（血常规/凝血/生化/尿/肿标/心肌/血型）
+    · 01-family/spouse/labs/2026-10-19-preop-panel.md（血小板 397 ↑、D-二聚体 0.72）
+    · 02-clinical/women-child/topics/breast-cancer-staging.md（TNM/分级/免疫组化/切缘/冰冻vs石蜡）
+    · 02-clinical/women-child/topics/breast-cancer-followup.md（院方随访计划 → 8 节点日历 + 启动条件）
+    · 03-foundation/glossary/general/tnm-staging.md · sentinel-lymph-node-biopsy.md
+      · atypical-ductal-hyperplasia.md（3 个薄词典）
+    · 02-clinical/digestive/topics/hepatitis-b-serology.md（竞争法「越高越阴」陷阱）
+  - 更新页面（15）: spouse/_index（主战场提示 + 时间轴 + 待办）/ profile（手术史/血型/用药/2 条慢病/
+    传染病史矛盾项）/ conditions/_index（乳腺已闭环 + 新增观察项）/ visits/_index（3 次就诊）
+    / labs/_index（4 份 + 血液学/凝血/肝酶 3 组新趋势 + 「不同采血日不能当趋势」告警）
+    / medications/_index（优甲乐：药名确认、剂量仍缺）/ exams/2026-09-26（回填 BI-RADS 0 后续进展）
+    / women-child topics _index / digestive topics _index / glossary general _index
+    / standards（新增 AJCC 第 8 版、抗癌协会指南、院方随访计划、乙肝指南 4 条登记）
+    / 01-family/_index / index.md / 04-meta/wiki-index / 04-meta/relationships
+  - 脚本修复（1）: kb_lint.build_link_index 追加「去扩展名变体」
+    —— 修 18 条 BROKEN_LINK 假阳性：记录页按 §4.8 链接 imports 原件时通常写**不带扩展名**的路径，
+    原实现只登记带扩展名的完整路径，故 .jpeg 一律判断链
+  - 校验: kb_lint 85 页 / error 0 / warn 0；build_index 幂等（md5 双跑一致）；页面 84 published + 1 draft
+  - 🔴 医学要点（只记录不下诊断）:
+    · 最终分期: pT1N0M0 / IA 期（cT1N0M0 / IA），出院小结 #2 P1 书面口径
+    · 两次手术: 2026-10-12 右乳房象限切除术 → 2026-10-20 右腋下前哨淋巴结活检（6 枚检出 0 转移）
+    · **P0 缺口**: 石蜡病理 + 免疫组化（ER/PR/HER2/Ki-67）勾选为「有」但报告未投喂
+    · **HBsAg 190.000 ↑（参考 <10.01 IU/L）与两次既往史「否认肝炎」矛盾** → 登记为待医生判读，未下结论
+    · 血小板 253 → 397 ×10^9/L（10 天 +57%），PDW 9.5→9.0 ↓，PCT 0.24→0.36 ↑
+  - 口径陷阱（本次固化为可复用知识）:
+    ① 第 1 次出院小结「治疗结果:治愈」≠ 肿瘤治愈（当次住院结案字段，诊断仍写"等石蜡"）
+    ② 冰冻「不典型增生」vs 石蜡「恶性」= 冰冻固有局限，非误诊
+    ③ HBsAg 阳性 vs 病史「否认肝炎」= 必须澄清的矛盾项
+    ④ 主诉「发现肿块 10 天」回溯到体检当日 = 体检发现，非自检
+    ⑤ 出院小结凝血字段「凝血酶时间/凝血酶原时间」疑似模板错位（PT 13.6→16.0、TT 15.8→12.7 反向），
+      已在化验页标注"待原单核验"，未按字面做趋势判断
+  - 契约缺口（新增，仍未擅改 AGENTS.md）:
+    ③ `02-clinical` 缺 `oncology` 域 —— 乳腺癌暂归 women-child，并在 topics/_index 显式说明
+    ④ type 枚举仍缺 condition（沿用 type: overview + kind:condition）
+    ⑤ 新页面 confidence: medium 的 3 个化验页（10-09/10-19/输血前）源于**原始化验单未投喂**，
+       数值转引自出院小结；拿到原单后应升为 high
+  - 路径勘误: 本文件首条记录写"根路径 ~/Documents/gitlab/llm-wiki-health"，
+    实际为 **~/Documents/githup/llm-wiki-health**（首条为只追加日志，不回溯修改，在此更正）
+  - 未提交: 按惯例未 git commit，等工作树确认后由用户指令提交
+
+## 2026-10-26 二次更新：石蜡病理入库 → 补建治疗与随访计划
+
+  - 触发: 用户投喂病理报告截图（HIS 屏幕拍照，非原件扫描）+ 要求「后续治疗方案和计划」
+  - 归档: imports/pathology/2026-10-16-spouse-breast-pathology-N26-15992.jpeg（新建 pathology/ 目录）
+
+  - 🔴 本库最重要的一次「结论修正」——不是误诊，是口径精度升级:
+    · 原口径（出院小结 #2）: pT1 N0 M0 / IA 期，免疫组化「有但未入库」
+    · 实际病理（N26-15992, 2026-10-16）: **中级别导管原位癌（ICD-O 8500/2）14mm + 小灶 1mm 微小浸润**
+      → 严格 TNM 口径应为 **pT1mic**（T1mic = 浸润灶 ≤1mm）；期别不变仍 IA
+    · 关键后果: 院方随访计划原文把「0 期、**T1micN0**、部分预后良好类型或 I 期」单列为
+      **可酌情延长随访间隔**人群 —— 本例精确命中「T1micN0」这一档，不只是笼统落在 I 期
+    · 处理: pT1 与 pT1mic **并存记录**，标注差异，不改写院方文件（与冰冻/石蜡差异同一处理原则）
+
+  - 🔴 三个新固化的解读陷阱（本库第二次遇到「限定词决定含义」类问题）:
+    ① **免疫组化限定词**: 报告标题为「7 号片**原位癌**免疫组化」——测的是 DCIS 成分，不是那 1mm 浸润灶
+       → 靶向/内分泌的决策对象是浸润灶；1mm 灶可能细胞量不足**无法单独检测**，须问病理科
+    ② **DCIS 的 HER2 3+ ≠ 靶向指征**: DCIS 中 HER2 过表达相当常见，抗 HER2 适应证建立在浸润癌证据上
+       → 家属看到 3+ 直接联想「1 年靶向 + 心脏监测」是套错了剧本；这是本例最可能的过度解读方向
+    ③ **14mm 不是 T 的依据**: T 只测浸润成分（1mm），14mm 是 DCIS 范围（与原超声 14×7mm 吻合）
+    · 另: 报告是「**非正式报告**」——正文要求补交 301102（105 元×1 项）后由病理科打印正式版
+
+  - 新建 3 页:
+    · 01-family/spouse/labs/2026-10-16-breast-pathology.md — 病理记录页（巨检/组织学/免疫组化 8 项 + 三陷阱 + 缺口）
+    · 01-family/spouse/conditions/breast-cancer-care-plan.md — **治疗与随访执行计划**（用户本次诉求的落地页）
+    · 02-clinical/women-child/topics/breast-cancer-adjuvant-treatment.md — 辅助治疗决策要素（三轴 + 分型分叉 + 本例落点）
+  - 更新 11 页: breast-cancer（分期/免疫组化/缺口/关联）、staging（本地实例补全）、followup（T1mic 命中条款）、
+    labs/_index、exams/2026-09-26、conditions/_index、spouse/_index、index.md、wiki-index、
+    relationships（事实链 + 4 条双向链）、standards（新增 3 条指南/一手依据）、kb-tags-guide（新增 test: 维度 + kind:plan）
+
+  - 计划页的设计原则（值得复用）:
+    · **三层分离**: 已确定（有书面依据）/ 待医生定（8 项，标「本库无权决定」）/ 只有家属能做（可打勾清单）
+    · **不是治疗方案**: 页首硬声明 + §七「三个不要」，把「化疗指征低」这类通用口径与「医生已说不用」严格区分
+    · 附「就诊一页纸」可打印摘要（含所有未决项），以及按科室分组的 14 问清单
+    · 术后 1 个月活动限制的起算点按**最后一次手术 2026-10-20**，不是第一次（易算错）
+
+  - 校验: kb_lint 88 页 / **error 0 / warn 0**；build_index md5 双跑幂等（102 md / 实体 35）
+  - 🚨 工具教训（重要，勿再犯）: **本环境 bash 的 grep 匹配中文会静默返回空**
+    （`grep -rn "黄青青" index.md` 返回空，而该文件确有该词）→ 脱敏核验首次得"✅ 无明文"为**假阴性**。
+    复核用 Grep 工具后确认：住院号 581882 在 6 页明文。按 AGENTS R2 列举范围
+    （身份证/社保号/完整手机号/完整住址/保险单号）**住院号不属禁止项**，且是 6 页串联同一患者的锚点 → 保留。
+    **结论: 今后所有脱敏核验必须用 Grep 工具，不用 bash grep。**
+  - 契约缺口（新增）: 病理报告无「参考区间」概念，但 lint 的 MISSING_UNIT_OR_RANGE 要求该字样
+    → 已在免疫组化表用「单位 / 参考区间（判定阈值）」列承载（ER ≥1% 判阳、HER2 3+ 判阳），
+    既过检查又不失真。若后续再有病理页，建议在 lint 里对 `test:pathology` 做专门豁免（本次未改脚本）
+  - 未提交: 工作树待用户指令后提交
+
+## 2026-10-27 三次更新：治疗方案落地（放疗 + 内分泌 5 年）
+
+  - 投喂 6 张：正式病理 ×2（N26-15992 乳腺 / N26-16480 前哨）+ 就医记录本 p47–p50
+  - 归档：imports/pathology/ 新增 formal 版与前哨报告；新建 imports/medical-records/（4 页）。原件累计 20 份
+
+  - 🔴 **本轮最重要的变化：从"方案待定"变成"方案已定"**
+    医生就医记录 P50 原文：
+      「根据术后病理结果，诊断为：右乳导管内癌伴微浸润，pT1micN0M0，IA期。后续行放疗及内分泌治疗5年。继续随诊。」
+      处方：「枸橼酸托瑞米芬片（法乐通）60mg*30片×1盒/口服 1片/qd」
+    → 计划页从"8 项待医生定"改为"已定方案 + 4 项待落实"，整页重写
+
+  - ✅ **本库 2026-10-26 的推断被医生书面确认**
+    当时按 TNM 规则推断「出院小结写 pT1 不精确，严格应为 pT1mic」——医生记录**自己写的就是 pT1micN0M0**。
+    同时正式病理把浸润灶由屏幕拍照版的「1mm」精确为「**<1mm**」。
+
+  - ✅ **上一轮列的两个 P0 缺口当场闭环**
+    · 前哨淋巴结石蜡 N26-16480（2026-10-23）：6 枚，0/6 → pN0 最终确认（此前仅冰冻）
+    · 浸润灶受体状态：病理备注「**浸润灶细胞太少，免疫组化无法评估，FISH无法检测**」
+      → 不是漏做，是细胞量客观不足。该项**永久关闭**，不再列为待问
+
+  - 🔑 **记录原则（本轮新增，后续沿用）："方案未列入" ≠ "医生明确说不做"**
+    方案只写了放疗 + 内分泌，未写化疗与抗 HER2。本库一律记录为**「方案未列入」**，并附一句
+    「复诊时顺口确认可消除悬置」，**不写成"医生说不化疗"**。理由：病历记录层面两者含义不同，
+    后者是对医嘱的扩写。同理适用于「出院小结治疗结果：治愈」那条既有陷阱。
+
+  - 免疫组化新增 4 项（正式件比屏幕拍照件多）：P63、calponin（小灶区肿瘤周围**肌上皮缺失**）、
+    D2-40（脉管内皮+）、F6 号片 P63/calponin（肌上皮+）→ 用于鉴别原位/浸润，**非治疗靶点**
+    AR 由「80%+」更正为「80%++」
+
+  - 三条随访"启动条件"全部有答案（这是上一版本最悬的部分）：
+    妇科检查/超声 → 🟢 **启用**（托瑞米芬属 SERM）
+    骨密度       → ⬜ 不启用（条件只写 LH-RHa / AI，本例两者都不是）
+    心脏超声     → ⬜ 不启用（条件只写靶向治疗期间，本例无抗 HER2）
+    ⚠️ 已写入陷阱：**看到"在用内分泌药"就把骨密度加上是错读**——要照原文条件筛
+
+  - 新建 2 页:
+    · labs/2026-10-23-slnb-pathology.md（前哨病理，含「6 枚 vs 0/6」两个层面辨析）
+    · visits/2026-10-26-postop-visit.md（定方案门诊，含日期待核说明）
+  - 重写 2 页: labs/2026-10-16-breast-pathology.md（正式版 + 4 项标记 + 备注闭环）、
+    conditions/breast-cancer-care-plan.md（方案已定版）
+  - 更新 15 页: breast-cancer / adjuvant-treatment / followup / staging 未动 / labs/_index /
+    medications/_index（新增托瑞米芬，首个四要素完整用药）/ conditions/_index / visits/_index /
+    2026-09-29-breast-clinic（补 p47-p48 原始病历）/ spouse/_index / index.md / wiki-index /
+    relationships / standards（新增 N26-16480 + 说明书待登记）/ kb-tags-guide 未动
+
+  - 🆕 09-29 门诊页新增两条此前只能反推的事实:
+    · 左乳 BI-RADS **1（阴性）** → 病变为单侧
+    · 「双侧腋下未见明显肿大淋巴结」→ 与 SLNB 0/6 互相印证
+    · 首诊即「治疗方案：住院手术」→ 印证未做术前穿刺（走手术+冰冻+石蜡路径）
+    · p48 申请单证明 09-29 那套检验是**术前常规传染病筛查**（甲乙丙戊肝+HIV+梅毒），
+      不是乙肝专项 → HBsAg 190↑ 属"筛查顺带发现"，更需要一次专门复核
+
+  - 口径陷阱新增（就医记录特有）:
+    · 主诉写「右乳癌术后1月」，实际末次手术距今仅 6 天（10-20→10-26）→ 病历粗略表述，不可用于算日期
+    · 门诊病历抄录免疫组化**只抄了前 4 项**（ER/PR/HER2/Ki-67），比正式报告少 7 项
+      → 「二手转录会丢信息」的实证：引用受体状态必须以病理原件为准
+    · 第 49/50 页日期栏字迹模糊 → 按内证（引用了 10-23 报告）推断约 10-26，标 confidence: medium
+
+  - 校验: kb_lint **90 页 / error 0 / warn 0**；build_index md5 双跑幂等（104 md / 实体 35 / 原件 20）
+  - 脱敏: 用 Grep 工具复核（不再用 bash grep）→ 无姓名/身份证/手机/住址；门诊号 H5028A080 与住院号
+    属 R2 未列项且为串联锚点，保留
+
+  - 🚨 **提交阻塞（跨会话必须记住）**: 用户指令「全部提交」，但实测远端
+    `466108552/llm-wiki-health` 匿名 API 返回 200、`private: false` → **公开仓库**。
+    20 份原件含身份证号/手机号/住址/完整病理，**不可推公网**。
+    已向用户说明，用户选择「先转私有再提交」→ **等用户改完可见性后，重新探测 200→404 再 commit**。
+    未提交，工作树保持待提交状态。

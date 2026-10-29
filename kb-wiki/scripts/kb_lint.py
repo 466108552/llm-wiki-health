@@ -148,6 +148,19 @@ def build_link_index(pages: list[Page]) -> set[str]:
     for f in KB_ROOT.glob("*.md"):
         targets.add(f.name)
         targets.add(f.stem)
+    # 非 md 资源（PDF / 图片 / 附件）：AGENTS §4.8 要求记录页链接 imports/ 原件，
+    # 只索引 md 会把合法的原件链接误判为 BROKEN_LINK。
+    # 链接通常写「不带扩展名」的路径（Obsidian 会自动解析），因此同时登记去扩展名变体。
+    for f in KB_ROOT.rglob("*"):
+        if not f.is_file() or f.suffix.lower() == ".md":
+            continue
+        if any(part.startswith(".") for part in f.relative_to(KB_ROOT).parts):
+            continue  # 跳过 .git / .obsidian / .workbuddy 等
+        rel = f.relative_to(KB_ROOT).as_posix()
+        targets.add(rel)
+        targets.add(f.stem)
+        if f.suffix:
+            targets.add(rel[: -len(f.suffix)])
     return targets
 
 
@@ -192,7 +205,8 @@ def check(pages: list[Page], only: set[str] | None) -> list[dict]:
                 add("MISSING_UNIT_OR_RANGE", p, "记录页缺「单位」或「参考区间」列", "error")
 
         for tag in p.tags:
-            if tag in registered:
+            # year:YYYY 是生成型维度（AGENTS §4.5），按模式放行，无需逐个登记年份
+            if tag in registered or re.fullmatch(r"year:\d{4}", tag):
                 continue
             add("UNREGISTERED_TAG", p, f"未注册标签 {tag}", "warn")
 

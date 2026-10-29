@@ -36,6 +36,8 @@ def collect():
         if TEMPLATES in md.parents or IMPORTS_ROOT in md.parents:
             continue
         text = md.read_text(encoding="utf-8", errors="ignore")
+        # 本文件自身写入后会变长，字符数无法稳定 → 不记录，避免每次运行都产生 diff（幂等性）
+        is_self = md.resolve() == OUT.resolve()
         rows.append({
             "rel": md.relative_to(KB_ROOT).as_posix(),
             "title": fm_field(text, "title") or md.stem,
@@ -43,7 +45,7 @@ def collect():
             "status": fm_field(text, "status") or "unknown",
             "member": fm_field(text, "member") or "-",
             "domain": fm_field(text, "domain") or "-",
-            "chars": len(text),
+            "chars": "（本页）" if is_self else len(text),
         })
     return rows
 
