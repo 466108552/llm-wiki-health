@@ -3,7 +3,7 @@ title: "spouse 乳腺癌后续治疗与随访计划（执行版）"
 aliases: [后续治疗方案, 治疗计划, 随访计划, 复查安排, 下一步怎么办, care plan, 放疗内分泌方案]
 tags: ["kind:plan", "health:women-child", "member:spouse"]
 created: 2026-10-26
-updated: 2026-10-27
+updated: 2026-10-29
 source: "主诊医生就医记录（imports/medical-records/2026-10-26-spouse-treatment-plan-p50）治疗方案与处方原文 + 病理 N26-15992 / N26-16480 + 出院小结 #1/#2 医嘱 + 院方随访计划（出院小结 #2 P4）"
 status: published
 type: overview
@@ -60,7 +60,7 @@ next_review: "2026-11"
 | 项目 | 记录事实 | 正确读法 | 错误读法 |
 |------|---------|---------|---------|
 | 化疗 | 方案只写「放疗 + 内分泌治疗 5 年」，**未列化疗** | 「医生这次没开化疗」 | ❌「医生明确说不用化疗」——**"没写"与"明确说不做"在记录上不同等** |
-| 抗 HER2 治疗 | **未列入** | 与「DCIS 的 HER2 3+ 不构成靶向指征」一致（见 [[wiki/01-family/spouse/labs/2026-10-16-breast-pathology\|病理页 §五]]） | ❌「HER2 3+ 却没用靶向，是不是漏了」 |
+| 抗 HER2 治疗 | **未列入** | 与「DCIS 的 HER2 3+ 不构成靶向指征」一致（见 [[wiki/01-family/spouse/labs/2026-10-16-breast-pathology\|病理页 §五]] 与 [[wiki/04-meta/queries/why-no-anti-her2-dcis\|靶向证据链归档]]） | ❌「HER2 3+ 却没用靶向，是不是漏了」 |
 
 > 💡 这两项**实际结果很可能就是"不需要"**，但作为记录，本库只写"方案未列入"。**复诊时顺口确认一句**，这个悬置就彻底消除了。
 

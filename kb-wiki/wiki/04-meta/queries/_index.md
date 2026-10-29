@@ -3,7 +3,7 @@ title: "查询模板与归档"
 aliases: [queries]
 tags: [kind:index, meta:query]
 created: 2026-10-26
-updated: 2026-10-26
+updated: 2026-10-29
 status: published
 type: index
 domain: general
@@ -53,4 +53,4 @@ status: published
 
 | 日期 | 问题 | 页面 |
 |------|------|------|
-| — | 尚无归档（首次够量后自动生成） | — |
+| 2026-10-29 | 「为什么医生没有开靶向药：HER2 3+」 | [[wiki/04-meta/queries/why-no-anti-her2-dcis\|为什么 HER2 3+ 却没有开靶向药]] |

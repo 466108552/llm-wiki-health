@@ -1,8 +1,8 @@
 ---
 title: "全库页面清单（自动生成）"
 tags: ["kind:index", "meta:map"]
-created: 2026-10-27
-updated: 2026-10-27
+created: 2026-10-29
+updated: 2026-10-29
 status: published
 type: index
 domain: "general"
@@ -12,8 +12,8 @@ confidence: high
 
 # 📋 全库页面清单（自动生成）
 
-> 由 `scripts/build_index.py` 生成于 2026-10-27，请勿手工编辑。
-> 页面 **90** 个 · 类型分布：{'index': 55, 'topic': 9, 'lab-record': 6, 'glossary': 6, 'overview': 4, 'visit-record': 4, 'rule': 3, 'member-profile': 2, 'exam-record': 1}
+> 由 `scripts/build_index.py` 生成于 2026-10-29，请勿手工编辑。
+> 页面 **91** 个 · 类型分布：{'index': 55, 'topic': 9, 'lab-record': 6, 'glossary': 6, 'overview': 5, 'visit-record': 4, 'rule': 3, 'member-profile': 2, 'exam-record': 1}
 
 ## `wiki/01-family` （1）
 
@@ -75,7 +75,7 @@ confidence: high
 | 页面 | title | type | status | member | 字符 |
 |------|-------|------|--------|--------|------|
 | [[wiki/01-family/spouse/conditions/_index\|_index.md]] | spouse 慢病索引 | index | published | spouse | 3090 |
-| [[wiki/01-family/spouse/conditions/breast-cancer-care-plan\|breast-cancer-care-plan.md]] | spouse 乳腺癌后续治疗与随访计划（执行版） | overview | published | spouse | 7843 |
+| [[wiki/01-family/spouse/conditions/breast-cancer-care-plan\|breast-cancer-care-plan.md]] | spouse 乳腺癌后续治疗与随访计划（执行版） | overview | published | spouse | 7901 |
 | [[wiki/01-family/spouse/conditions/breast-cancer\|breast-cancer.md]] | 右乳腺癌（spouse） | overview | published | spouse | 12351 |
 | [[wiki/01-family/spouse/conditions/hashimoto-thyroiditis\|hashimoto-thyroiditis.md]] | 桥本甲状腺炎（spouse） | overview | published | spouse | 3166 |
 
@@ -93,7 +93,7 @@ confidence: high
 | [[wiki/01-family/spouse/labs/2026-01-13-thyroid-panel\|2026-01-13-thyroid-panel.md]] | 2026-01-13 甲功三项（TSH/FT3/FT4）化验记录 | lab-record | published | spouse | 2957 |
 | [[wiki/01-family/spouse/labs/2026-09-29-preop-serology\|2026-09-29-preop-serology.md]] | 2026-09-29 spouse 输血前 / 传染病筛查 | lab-record | published | spouse | 3764 |
 | [[wiki/01-family/spouse/labs/2026-10-09-admission-panel\|2026-10-09-admission-panel.md]] | 2026-10-09 spouse 入院化验全套 | lab-record | published | spouse | 5969 |
-| [[wiki/01-family/spouse/labs/2026-10-16-breast-pathology\|2026-10-16-breast-pathology.md]] | 2026-10-16 石蜡病理 + 免疫组化（右乳，N26-15992） | lab-record | published | spouse | 7271 |
+| [[wiki/01-family/spouse/labs/2026-10-16-breast-pathology\|2026-10-16-breast-pathology.md]] | 2026-10-16 石蜡病理 + 免疫组化（右乳，N26-15992） | lab-record | published | spouse | 8126 |
 | [[wiki/01-family/spouse/labs/2026-10-19-preop-panel\|2026-10-19-preop-panel.md]] | 2026-10-19 spouse 术前化验（凝血 / 生化 / 血常规） | lab-record | published | spouse | 5025 |
 | [[wiki/01-family/spouse/labs/2026-10-23-slnb-pathology\|2026-10-23-slnb-pathology.md]] | 2026-10-23 前哨淋巴结石蜡病理（右腋下，N26-16480） | lab-record | published | spouse | 3960 |
 | [[wiki/01-family/spouse/labs/_index\|_index.md]] | spouse 化验索引与指标趋势 | index | published | spouse | 7589 |
@@ -262,7 +262,7 @@ confidence: high
 | 页面 | title | type | status | member | 字符 |
 |------|-------|------|--------|--------|------|
 | [[wiki/02-clinical/women-child/topics/_index\|_index.md]] | 妇幼与儿童 — 主题索引 | index | published | family | 1290 |
-| [[wiki/02-clinical/women-child/topics/breast-cancer-adjuvant-treatment\|breast-cancer-adjuvant-treatment.md]] | 早期乳腺癌术后辅助治疗决策要素（保乳术后 / pT1N0M0 情境） | topic | published | family | 11542 |
+| [[wiki/02-clinical/women-child/topics/breast-cancer-adjuvant-treatment\|breast-cancer-adjuvant-treatment.md]] | 早期乳腺癌术后辅助治疗决策要素（保乳术后 / pT1N0M0 情境） | topic | published | family | 15477 |
 | [[wiki/02-clinical/women-child/topics/breast-cancer-followup\|breast-cancer-followup.md]] | 乳腺癌术后随访（院方随访计划判读与日历） | topic | published | family | 5403 |
 | [[wiki/02-clinical/women-child/topics/breast-cancer-staging\|breast-cancer-staging.md]] | 乳腺癌分期与病理判读（TNM / 分级 / 免疫组化 / 切缘） | topic | published | family | 5738 |
 
@@ -333,7 +333,7 @@ confidence: high
 
 | 页面 | title | type | status | member | 字符 |
 |------|-------|------|--------|--------|------|
-| [[wiki/03-foundation/standards/_index\|_index.md]] | 标准与阈值出处索引 — standards | index | published | family | 3442 |
+| [[wiki/03-foundation/standards/_index\|_index.md]] | 标准与阈值出处索引 — standards | index | published | family | 4022 |
 
 ## `wiki/03-foundation/topics` （3）
 
@@ -353,11 +353,12 @@ confidence: high
 | [[wiki/04-meta/relationships\|relationships.md]] | 关联关系总览 | index | published | family | 6395 |
 | [[wiki/04-meta/wiki-index\|wiki-index.md]] | 知识地图 | index | published | family | 4847 |
 
-## `wiki/04-meta/queries` （1）
+## `wiki/04-meta/queries` （2）
 
 | 页面 | title | type | status | member | 字符 |
 |------|-------|------|--------|--------|------|
-| [[wiki/04-meta/queries/_index\|_index.md]] | 查询模板与归档 | index | published | family | 1198 |
+| [[wiki/04-meta/queries/_index\|_index.md]] | 查询模板与归档 | index | published | family | 1279 |
+| [[wiki/04-meta/queries/why-no-anti-her2-dcis\|why-no-anti-her2-dcis.md]] | 为什么 HER2 3+ 却没有开靶向药（DCIS 伴微小浸润） | overview | published | spouse | 3332 |
 
 ## `wiki/05-resources` （1）
 

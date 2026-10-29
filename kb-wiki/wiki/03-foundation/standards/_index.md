@@ -5,7 +5,7 @@ tags:
   - "kind:index"
   - "health:general"
 created: 2026-10-26
-updated: 2026-10-26
+updated: 2026-10-29
 status: published
 type: index
 domain: "general"
@@ -35,6 +35,8 @@ confidence: high
 | 12 | 国妇婴（奉贤）病理科报告 N26-15992 | 2026-10-16 | 本例组织学类型、切缘、免疫组化的**一手依据** | 🟢 **本地一手，最高优先** | 同上 |
 | 13 | 国妇婴（奉贤）病理科报告 N26-16480 | 2026-10-23 | 前哨淋巴结 **pN0 的一手依据**（6 枚，0/6） | 🟢 本地一手 | [[wiki/01-family/spouse/labs/2026-10-23-slnb-pathology\|前哨病理页]] |
 | 14 | 枸橼酸托瑞米芬（法乐通）药品说明书 | **版本待登记** | 用法用量、不良反应与监测项 | 🟡 **待补**（本库**未逐条核对说明书原文**，仅按通用 SERM 知识标注监测方向） | [[wiki/01-family/spouse/conditions/breast-cancer-care-plan\|计划页 §三]] |
+| 15 | **NRG/NSABP B-43 Ⅲ期试验**（放疗 ± 曲妥珠单抗治疗 HER2 阳性 DCIS） | **J Clin Oncol 2021**（DOI 10.1200/JCO.20.02824，PMID 33739848；ASCO 2020 口头报告） | 回答「HER2 阳性 DCIS 加靶向有没有证据」→ **阴性**（IBTR HR 0.81，P=0.26；浸润性复发 HR 1.11） | 🟢 **已核原文摘要**；注意其为「2 剂短程曲妥珠」方案，不外推 1 年疗程 | [[wiki/02-clinical/women-child/topics/breast-cancer-adjuvant-treatment\|辅助治疗 §3.3.1]] · [[wiki/04-meta/queries/why-no-anti-her2-dcis\|靶向问答归档]] |
+| 16 | DCIS 中 HER2 评估的临床意义（综述） | Breast Cancer Res 2024（DOI 10.1186/s13058-024-01875-w，PMID 39192322） | DCIS 的 HER2 过表达流行率、与分级的关系、**是否应常规检测** | 🟡 综述类；用于"常见但不可治疗"的表述，**不作个体预测** | 同上 |
 
 ## 二、优先级规则（强制）
 
