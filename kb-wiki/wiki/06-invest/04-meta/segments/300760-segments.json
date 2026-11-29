@@ -1,0 +1,178 @@
+{
+  "code": "300760",
+  "name": "300760",
+  "date": "2026-06-30",
+  "confidence": "medium",
+  "confidence_note": "东财 F10 转述年报/半年报「分部报告」，非一手 PDF；分部划分口径可能逐年调整，跨年比较须核年报原文",
+  "by_product": [
+    {
+      "code": "300760",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "体外诊断类产品",
+      "revenue_yi": 68.65,
+      "revenue_ratio_pct": 38.68,
+      "cost_yi": 26.73,
+      "gross_margin_pct": 61.06,
+      "note": ""
+    },
+    {
+      "code": "300760",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "生命信息与支持类产品",
+      "revenue_yi": 48.11,
+      "revenue_ratio_pct": 27.11,
+      "cost_yi": 19.78,
+      "gross_margin_pct": 58.88,
+      "note": ""
+    },
+    {
+      "code": "300760",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "新兴业务类产品",
+      "revenue_yi": 31.1,
+      "revenue_ratio_pct": 17.53,
+      "cost_yi": 10.88,
+      "gross_margin_pct": 65.03,
+      "note": ""
+    },
+    {
+      "code": "300760",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "医学影像类产品",
+      "revenue_yi": 28.36,
+      "revenue_ratio_pct": 15.98,
+      "cost_yi": 11.59,
+      "gross_margin_pct": 59.12,
+      "note": ""
+    },
+    {
+      "code": "300760",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "其他(补充)",
+      "revenue_yi": 1.26,
+      "revenue_ratio_pct": 0.71,
+      "cost_yi": 0.53,
+      "gross_margin_pct": 58.15,
+      "note": ""
+    }
+  ],
+  "by_region": [
+    {
+      "code": "300760",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "境内",
+      "revenue_yi": 82.76,
+      "revenue_ratio_pct": 46.63,
+      "cost_yi": null,
+      "gross_margin_pct": null,
+      "note": ""
+    },
+    {
+      "code": "300760",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "其他",
+      "revenue_yi": 24.67,
+      "revenue_ratio_pct": 13.9,
+      "cost_yi": null,
+      "gross_margin_pct": null,
+      "note": ""
+    },
+    {
+      "code": "300760",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "亚太",
+      "revenue_yi": 20.52,
+      "revenue_ratio_pct": 11.56,
+      "cost_yi": null,
+      "gross_margin_pct": null,
+      "note": ""
+    },
+    {
+      "code": "300760",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "欧洲",
+      "revenue_yi": 19.71,
+      "revenue_ratio_pct": 11.11,
+      "cost_yi": null,
+      "gross_margin_pct": null,
+      "note": ""
+    },
+    {
+      "code": "300760",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "拉丁美洲",
+      "revenue_yi": 16.62,
+      "revenue_ratio_pct": 9.36,
+      "cost_yi": null,
+      "gross_margin_pct": null,
+      "note": ""
+    },
+    {
+      "code": "300760",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "北美",
+      "revenue_yi": 13.19,
+      "revenue_ratio_pct": 7.43,
+      "cost_yi": null,
+      "gross_margin_pct": null,
+      "note": ""
+    }
+  ],
+  "by_industry": [],
+  "overseas_revenue_ratio_pct": null,
+  "domestic_revenue_ratio_pct": 46.63,
+  "blended_gross_margin_pct": 60.83,
+  "industry_gross_margin_pct": null,
+  "margin_gap_pct": null,
+  "margin_gap_ok": null,
+  "checks": [
+    {
+      "dim": "按产品",
+      "ratio_sum_pct": 100.01,
+      "ok": true
+    },
+    {
+      "dim": "按地区",
+      "ratio_sum_pct": 99.99,
+      "ok": true
+    }
+  ],
+  "history_dates": [
+    "2026-06-30",
+    "2025-12-31",
+    "2025-06-30",
+    "2024-12-31",
+    "2024-06-30",
+    "2023-12-31",
+    "2023-06-30",
+    "2022-12-31",
+    "2022-06-30",
+    "2021-12-31",
+    "2021-06-30",
+    "2020-12-31",
+    "2020-06-30",
+    "2019-12-31",
+    "2019-06-30",
+    "2018-12-31",
+    "2018-03-31",
+    "2017-12-31",
+    "2016-12-31",
+    "2015-12-31"
+  ],
+  "caveats": [
+    "分部毛利率为公司披露口径，含分摊假设；不可与同业分部直接横比",
+    "「智能硬件」等合并口径可能跨年调整（如 AI 眼镜并入口径变化），趋势判断须回年报原文",
+    "占比合计与加权毛利率两项校验见 checks / margin_gap_pct，不通过则本摘要不可用于结论"
+  ]
+}

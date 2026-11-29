@@ -1,0 +1,308 @@
+{
+  "code": "300620",
+  "name": "光库科技",
+  "date": "2026-11-27",
+  "built_at": "2026-11-29T18:52:57+08:00",
+  "units": "价格 元CNY / 量 手 / 幅度 %",
+  "inputs": {
+    "daily": "04-meta/quotes/300620-daily.csv",
+    "ma": "04-meta/ma/300620-ma.json",
+    "index": "04-meta/indexes/000300-daily.csv",
+    "index_method": "local-csv"
+  },
+  "thresholds": {
+    "ma_spread_pct": 3.0,
+    "vol_ok_up": 0.9,
+    "vol_shrink": 0.8,
+    "vol_flat": [
+      0.8,
+      1.2
+    ],
+    "index_flat_pct": 3.0,
+    "cross_recent_bars": 60,
+    "lookback": 20,
+    "声明": "阈值为本库自建（原文只给定性字），改这里须同步 market-stage §二"
+  },
+  "facts": {
+    "close": 201.05,
+    "lines": {
+      "ma5": 173.282,
+      "ma12": 174.38,
+      "ma72": 250.1593,
+      "ma20": 178.612,
+      "ma60": 238.9162
+    },
+    "slopes_5d": {
+      "ma5": 5.64,
+      "ma12": -2.69,
+      "ma72": -2.83,
+      "ma20": -8.4,
+      "ma60": -4.11
+    },
+    "alignment": "空头排列",
+    "cross": {
+      "ma5_ma12": {
+        "type": "死叉",
+        "date": "2026-11-18",
+        "bars_ago": 7
+      },
+      "ma12_ma72": {
+        "type": "死叉",
+        "date": "2026-09-03",
+        "bars_ago": 55
+      }
+    },
+    "structure": {
+      "high_20d": 222.57,
+      "low_20d": 144.5,
+      "high_prev_20d": 276.49,
+      "low_prev_20d": 201.99,
+      "new_high": false,
+      "new_low": true,
+      "basis": "日内最高/最低价（非收盘价），前复权"
+    },
+    "vol_ma5_over_ma20": 1.14,
+    "index_sync": {
+      "index": "沪深300",
+      "secid": "1.000300",
+      "as_of": "2026-11-27",
+      "window": {
+        "from": "2026-10-30",
+        "to": "2026-11-27",
+        "bars": 20
+      },
+      "pct_20d": 1.95,
+      "pct_1d": 4.17,
+      "method": "local-csv",
+      "source": "04-meta/indexes/000300-daily.csv",
+      "notes": [],
+      "stock_pct_20d": -2.67,
+      "excess_20d": -4.62
+    },
+    "index_notes": []
+  },
+  "evaluation": [
+    {
+      "priority": 1,
+      "stage": "上涨格局",
+      "checks": [
+        {
+          "label": "三线方向皆多（原文口径）",
+          "passed": false,
+          "detail": "MA5 +5.64% / MA12 -2.69% / MA72 -2.83%",
+          "kind": "判据"
+        },
+        {
+          "label": "三线多头排列",
+          "passed": false,
+          "detail": "MA5 173.28 / MA12 174.38 / MA72 250.16",
+          "kind": "加强"
+        },
+        {
+          "label": "结构：创20日新高或回撤未破前低",
+          "passed": false,
+          "detail": "20日高 222.57 / 前高 276.49（未创新高）；20日低 144.5 / 前低 201.99（已破前低）",
+          "kind": "判据"
+        },
+        {
+          "label": "量能 ≥ 0.9",
+          "passed": true,
+          "detail": "MA5量/MA20量 = 1.14x",
+          "kind": "判据"
+        },
+        {
+          "label": "指数同步（指数向上或个股强于指数）",
+          "passed": true,
+          "detail": "沪深300 近20日 +1.95%（2026-10-30→2026-11-27）；个股同期 -2.67% / 超额 -4.62%",
+          "kind": "判据"
+        },
+        {
+          "label": "价格相对三线位置（价站上≠线向上）",
+          "passed": false,
+          "detail": "收盘 201.05 vs MA5 173.28 / MA12 174.38 / MA72 250.16（价站上≠线向上）",
+          "kind": "记录"
+        }
+      ],
+      "passed_all": false,
+      "failed": [
+        "三线方向皆多（原文口径）",
+        "结构：创20日新高或回撤未破前低"
+      ],
+      "unconfirmed": []
+    },
+    {
+      "priority": 2,
+      "stage": "下跌格局",
+      "checks": [
+        {
+          "label": "三线方向皆空",
+          "passed": false,
+          "detail": "MA5 +5.64% / MA12 -2.69% / MA72 -2.83%",
+          "kind": "判据"
+        },
+        {
+          "label": "三线空头排列",
+          "passed": true,
+          "detail": "MA5 173.28 / MA12 174.38 / MA72 250.16",
+          "kind": "加强"
+        },
+        {
+          "label": "结构：创20日新低或反弹未过前高",
+          "passed": true,
+          "detail": "20日低 144.5 / 前低 201.99（创新低）；20日高 222.57 / 前高 276.49（未过前高）",
+          "kind": "判据"
+        },
+        {
+          "label": "量能（放量下跌更确认）",
+          "passed": null,
+          "detail": "MA5量/MA20量 = 1.14x（该项不参与否决）",
+          "kind": "记录"
+        },
+        {
+          "label": "指数同步（指数向下或个股弱于指数）",
+          "passed": true,
+          "detail": "沪深300 近20日 +1.95%（2026-10-30→2026-11-27）；个股同期 -2.67% / 超额 -4.62%",
+          "kind": "判据"
+        }
+      ],
+      "passed_all": false,
+      "failed": [
+        "三线方向皆空"
+      ],
+      "unconfirmed": []
+    },
+    {
+      "priority": 3,
+      "stage": "震荡反弹",
+      "checks": [
+        {
+          "label": "三线未成多头（MA5 < MA12）且中期已转多或短期转强",
+          "passed": true,
+          "detail": "MA5 173.28 vs MA12 174.38；MA12×MA72 最近 死叉 @ 2026-09-03（55 根前）；MA5 斜率 +5.64%",
+          "kind": "判据"
+        },
+        {
+          "label": "MA20 斜率转正（辅助）",
+          "passed": false,
+          "detail": "MA20 斜率 -8.40%",
+          "kind": "判据"
+        },
+        {
+          "label": "自 20 日低点回升但未创 20 日新高",
+          "passed": true,
+          "detail": "收盘 201.05 vs 20日低 144.5；20日高 222.57 vs 前高 276.49",
+          "kind": "判据"
+        },
+        {
+          "label": "量能未极端缩量（0.8–1.5）",
+          "passed": true,
+          "detail": "MA5量/MA20量 = 1.14x",
+          "kind": "判据"
+        },
+        {
+          "label": "指数止跌（近20日 > -3.0%）",
+          "passed": true,
+          "detail": "沪深300 近20日 +1.95%（2026-10-30→2026-11-27）；个股同期 -2.67% / 超额 -4.62%",
+          "kind": "判据"
+        }
+      ],
+      "passed_all": false,
+      "failed": [
+        "MA20 斜率转正（辅助）"
+      ],
+      "unconfirmed": []
+    },
+    {
+      "priority": 4,
+      "stage": "震荡洗盘",
+      "checks": [
+        {
+          "label": "三线交织（两两差距 < 3.0%）",
+          "passed": false,
+          "detail": "|MA5−MA12|/MA12 = 0.63%；|MA12−MA72|/MA72 = 30.29%",
+          "kind": "判据"
+        },
+        {
+          "label": "MA20/60 缠绕（< 3.0%）",
+          "passed": false,
+          "detail": "|MA20−MA60|/MA60 = 25.24%",
+          "kind": "加强"
+        },
+        {
+          "label": "结构：不创新高也不创新低（振幅收敛）",
+          "passed": false,
+          "detail": "20日高 222.57 vs 前高 276.49；20日低 144.5 vs 前低 201.99",
+          "kind": "判据"
+        },
+        {
+          "label": "量能 < 0.8（明显缩量）",
+          "passed": false,
+          "detail": "MA5量/MA20量 = 1.14x",
+          "kind": "判据"
+        },
+        {
+          "label": "指数横盘",
+          "passed": true,
+          "detail": "沪深300 近20日 +1.95%（2026-10-30→2026-11-27）；个股同期 -2.67% / 超额 -4.62%",
+          "kind": "判据"
+        }
+      ],
+      "passed_all": false,
+      "failed": [
+        "三线交织（两两差距 < 3.0%）",
+        "结构：不创新高也不创新低（振幅收敛）",
+        "量能 < 0.8（明显缩量）"
+      ],
+      "unconfirmed": []
+    },
+    {
+      "priority": 5,
+      "stage": "震荡整理",
+      "checks": [
+        {
+          "label": "三线交织（间距不限）或轻微空头",
+          "passed": true,
+          "detail": "排列 空头排列；间距 0.63% / 30.29%",
+          "kind": "判据"
+        },
+        {
+          "label": "区间震荡（高低点无收敛，不判）",
+          "passed": null,
+          "detail": "定性项，本库不做量化（记录不否决）",
+          "kind": "记录"
+        },
+        {
+          "label": "量能 0.8–1.2（平稳）",
+          "passed": true,
+          "detail": "MA5量/MA20量 = 1.14x",
+          "kind": "判据"
+        },
+        {
+          "label": "指数横盘",
+          "passed": true,
+          "detail": "沪深300 近20日 +1.95%（2026-10-30→2026-11-27）；个股同期 -2.67% / 超额 -4.62%",
+          "kind": "判据"
+        }
+      ],
+      "passed_all": true,
+      "failed": [],
+      "unconfirmed": []
+    }
+  ],
+  "candidate": "震荡整理",
+  "hit_priority": 5,
+  "unconfirmed": [],
+  "conflict": null,
+  "gates": {
+    "nature": "阶段候选，非判定（R6.2：判定权在人）",
+    "entry_window": "不生成（R6.3）",
+    "usage": "仅用于判断九法规则的一级前提「上涨格局/下跌」是否成立；不构成买卖信号"
+  },
+  "caveats": [
+    "原文只示范了『上涨多头格局』一种（SRC-20261129-QK-002），其余 4 类阈值为本库自建",
+    "均线组与辅助组方向矛盾时，一律输出『阶段未定』，不挑对自己有利的那组",
+    "指数同步按个股交易日对齐后自算（04-meta/indexes）；指数末根与个股末根不一致时拒绝比对",
+    "指数缺数据时该项标『未确认』而非『不满足』——不把「没数据」当成「指数不支持」，避免错杀阶段"
+  ],
+  "out_file": "04-meta/market-stage/300620-stage.json"
+}

@@ -1,0 +1,128 @@
+{
+ "code": "600309",
+ "name": "万华化学",
+ "cashflow_pattern": "经营 +209.20 亿为正、投资 -134.75 亿净流出 → 内生现金覆盖投资，结构健康",
+ "profit_bridge": {
+  "gross_margin_pct": 16.4814,
+  "gross_margin_delta_pct_point": 3.04,
+  "finance_expense_yi": 18.21,
+  "finance_expense_yoy_pct": 21.62,
+  "finance_expense_delta_yi": 3.24,
+  "interest_expense_yi": 22.71,
+  "interest_expense_yoy_pct": -4.18,
+  "interest_income_yi": 7.42,
+  "interest_income_yoy_pct": -4.4,
+  "np_yi": 156.58,
+  "np_yoy_pct": 70.99,
+  "implied_np_yoy_if_fe_flat_pct": 74.5,
+  "note": "毛利端改善但财务费用暴增 → 利润被利息吃掉。若财务费用与去年持平（少花 3.24 亿），净利增幅粗算约 +74.5%（假设其他项不变，非精确预测）"
+ },
+ "as_of": "2026-09-30",
+ "latest": {
+  "report_type": "2026年 三季报",
+  "revenue_yi": 1858.67,
+  "revenue_yoy_pct": 28.872,
+  "np_yi": 156.58,
+  "np_yoy_pct": 70.99,
+  "deduct_np_yi": 153.22,
+  "deduct_np_yoy_pct": null,
+  "gross_margin_pct": 16.4814,
+  "ocf_yi": 209.2,
+  "icf_yi": -134.75,
+  "fcf_yi": 110.67,
+  "inventory_yi": 335.28,
+  "contract_liab_yi": 70.02,
+  "lease_liab_yi": 99.95,
+  "interest_debt_yi": 1241.54,
+  "interest_debt_with_lease_yi": 1341.49,
+  "net_debt_yi": 777.16,
+  "fx_and_fee_yi": 2.92,
+  "debt_ratio_pct": 63.38
+ },
+ "order_vs_inventory": {
+  "contract_liab_yoy_pct": 6.51,
+  "inventory_yoy_pct": 34.24,
+  "inventory_delta_vs_yearstart_yi": 75.14,
+  "contract_liab_delta_vs_yearstart_yi": 12.79,
+  "contract_liab_single_q_delta_yi": 2.35,
+  "inventory_over_contract_liab": 4.79,
+  "inventory_over_contract_liab_yearstart": 4.55,
+  "verdict": "备货快于订单（存货较年初 +75.14 亿，合同负债仅 +12.79 亿，订单仅覆盖备货的 17.0%）；存货/合同负债 由 4.55 升至 4.79；最近一季合同负债单季 +2.35 亿"
+ },
+ "single_quarter_trend": {
+  "quarters": [
+   "2025Q4",
+   "2026Q1",
+   "2026Q2",
+   "2026Q3"
+  ],
+  "revenue_yi": [
+   590.09,
+   540.52,
+   652.64,
+   665.51
+  ],
+  "revenue_yoy_pct": [
+   71.21,
+   25.5,
+   36.44,
+   24.8
+  ],
+  "np_yoy_pct": [
+   73.73,
+   20.62,
+   108.68,
+   84.38
+  ],
+  "deduct_np_yi": [
+   30.43,
+   35.94,
+   60.82,
+   56.46
+  ],
+  "deduct_yoy_pct": [
+   25.18,
+   18.2,
+   89.84,
+   97.67
+  ],
+  "gross_margin_pct": [
+   14.03,
+   14.73,
+   19.04,
+   15.4
+  ],
+  "ocf_yi": [
+   160.84,
+   68.57,
+   49.27,
+   91.36
+  ],
+  "note": "近 4 季毛利率 14.03% → 15.40%（上行）；基期 2025Q4 属季节性低毛利季（Q4 集中结算降价返利），跨 Q4 比较会得出假趋势，趋势应以同季对比为准"
+ },
+ "caveats": [
+  "单季由累计差分得出（Q2=H1-Q1 等），若某期缺报则该季整季不出行，不补齐",
+  "单季同比基期为亏损时按 |基期| 作分母，与东财官方 DJD 口径一致",
+  "单季毛利率 = (本期累计毛利额 − 上期累计毛利额) / 单季营收，毛利额由 累计营收×累计毛利率 反算，为近似值",
+  "汇兑及其他 = 财务费用 − 利息费用 + 利息收入（残差），含手续费净额，非纯汇兑损益；接口 EXCHANGE_INCOME 字段实测恒为 None（三只 0/12 期有值，已废弃）",
+  "存货结构（原材料/在产品/库存商品/发出商品）接口不提供，只能读年报附注，本脚本无此数据",
+  "所有数值为财务报表口径，未经审计口径调整（年报审计、季报未审）"
+ ],
+ "cross_check": {
+  "status": "ok",
+  "compared_fields": 57,
+  "diff_count": 0,
+  "diffs": [],
+  "skipped": [
+   "2021Q1 单季营收同比",
+   "2021Q1 单季净利同比",
+   "2021Q1 单季扣非同比",
+   "2021Q2 单季营收同比",
+   "2021Q2 单季净利同比",
+   "2021Q2 单季扣非同比"
+  ],
+  "note": "本脚本「累计相减」差分 vs 东财 DJD_*_YOY「官方单季口径」，两条独立实现互校，容差 0.05"
+ },
+ "fetch_time": "2026-11-29T16:07:45+08:00",
+ "source": "东方财富 datacenter-web F10 三表"
+}

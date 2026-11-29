@@ -1,0 +1,100 @@
+{
+ "code": "300620",
+ "name": "光库科技",
+ "built_at": "2026-11-29T18:59:48+08:00",
+ "pool_size": 85,
+ "composite": 58.47331153008882,
+ "n_dims": 10,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 55.952380952380956,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.52235835
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 79.76190476190476,
+   "confidence": "high",
+   "raw": {
+    "rev_cagr3": 31.892071789094565,
+    "np_cagr3": 14.458468403911873,
+    "rev_yoy_latest": 86.4058
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 59.92063492063492,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 34.3357,
+    "nm_avg3": 9.298333333333334,
+    "roe_avg3": 5.29
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 53.968253968253975,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 1.9900000000000002,
+    "deduct_avg3": 72.48,
+    "ar_gap_inv": 7.7257999999999925
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 59.523809523809526,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -48.76
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 39.285714285714285,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -49.07,
+    "net_debt_ratio_inv": -4.096989966555183
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 80.35714285714286,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": 8.970733333333332,
+    "growth_premium": 24.5156159978696
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 32.933255269320846,
+   "confidence": "high",
+   "raw": {
+    "pe_cheap": 85.2,
+    "pb_cheap": 20.599999999999994
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 63.41463414634146,
+   "confidence": "low",
+   "raw": {
+    "dividend_n": 3
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": 59.61538461538461,
+   "confidence": "high",
+   "raw": {
+    "anchor_n": 4,
+    "anchor_confirmed_ratio": 0.0
+   }
+  }
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "code": "601689",
+ "name": "拓普集团",
+ "built_at": "2026-11-29T18:59:48+08:00",
+ "pool_size": 85,
+ "composite": 53.948251183856925,
+ "n_dims": 10,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 95.23809523809523,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.76035466
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 64.02116402116401,
+   "confidence": "high",
+   "raw": {
+    "rev_cagr3": 22.75283147244316,
+    "np_cagr3": 17.79647825778483,
+    "rev_yoy_latest": 8.061
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 61.904761904761905,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 21.043400000000002,
+    "nm_avg3": 10.5374,
+    "roe_avg3": 15.18
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 65.07936507936508,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 1.4166666666666667,
+    "deduct_avg3": 92.95,
+    "ar_gap_inv": 8.891
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 42.857142857142854,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -78.03
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 45.83333333333333,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -43.09,
+    "net_debt_ratio_inv": -1.9770378874856485
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 56.54761904761905,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": -4.321566666666669,
+    "growth_premium": 15.376375681218192
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 43.10109289617486,
+   "confidence": "high",
+   "raw": {
+    "pe_cheap": 39.1,
+    "pb_cheap": 81.2
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 21.951219512195124,
+   "confidence": "low",
+   "raw": {
+    "dividend_n": 2
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": 42.94871794871795,
+   "confidence": "high",
+   "raw": {
+    "anchor_n": 1,
+    "anchor_confirmed_ratio": 0.0
+   }
+  }
+ }
+}

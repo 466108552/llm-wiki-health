@@ -1,0 +1,202 @@
+{
+  "code": "600487",
+  "name": "亨通光电",
+  "date": "2025-12-31",
+  "confidence": "medium",
+  "confidence_note": "东财 F10 转述年报/半年报「分部报告」，非一手 PDF；分部划分口径可能逐年调整，跨年比较须核年报原文",
+  "by_product": [
+    {
+      "code": "600487",
+      "date": "2025-12-31",
+      "dim": "按产品",
+      "item": "智能电网",
+      "revenue_yi": 247.96,
+      "revenue_ratio_pct": 37.09,
+      "cost_yi": 215.69,
+      "gross_margin_pct": 13.02,
+      "note": ""
+    },
+    {
+      "code": "600487",
+      "date": "2025-12-31",
+      "dim": "按产品",
+      "item": "铜导体",
+      "revenue_yi": 200.84,
+      "revenue_ratio_pct": 30.04,
+      "cost_yi": 197.93,
+      "gross_margin_pct": 1.45,
+      "note": ""
+    },
+    {
+      "code": "600487",
+      "date": "2025-12-31",
+      "dim": "按产品",
+      "item": "工业与新能源智能",
+      "revenue_yi": 73.08,
+      "revenue_ratio_pct": 10.93,
+      "cost_yi": 62.84,
+      "gross_margin_pct": 14.01,
+      "note": ""
+    },
+    {
+      "code": "600487",
+      "date": "2025-12-31",
+      "dim": "按产品",
+      "item": "海洋能源与通信",
+      "revenue_yi": 57.37,
+      "revenue_ratio_pct": 8.58,
+      "cost_yi": 38.05,
+      "gross_margin_pct": 33.68,
+      "note": ""
+    },
+    {
+      "code": "600487",
+      "date": "2025-12-31",
+      "dim": "按产品",
+      "item": "光通信",
+      "revenue_yi": 56.09,
+      "revenue_ratio_pct": 8.39,
+      "cost_yi": 40.65,
+      "gross_margin_pct": 27.53,
+      "note": ""
+    },
+    {
+      "code": "600487",
+      "date": "2025-12-31",
+      "dim": "按产品",
+      "item": "其他",
+      "revenue_yi": 25.7,
+      "revenue_ratio_pct": 3.84,
+      "cost_yi": 22.78,
+      "gross_margin_pct": 11.37,
+      "note": ""
+    },
+    {
+      "code": "600487",
+      "date": "2025-12-31",
+      "dim": "按产品",
+      "item": "其他(补充)",
+      "revenue_yi": 7.52,
+      "revenue_ratio_pct": 1.12,
+      "cost_yi": 7.33,
+      "gross_margin_pct": 2.43,
+      "note": ""
+    }
+  ],
+  "by_region": [
+    {
+      "code": "600487",
+      "date": "2025-12-31",
+      "dim": "按地区",
+      "item": "境内",
+      "revenue_yi": 514.03,
+      "revenue_ratio_pct": 76.89,
+      "cost_yi": 450.89,
+      "gross_margin_pct": 12.28,
+      "note": ""
+    },
+    {
+      "code": "600487",
+      "date": "2025-12-31",
+      "dim": "按地区",
+      "item": "境外",
+      "revenue_yi": 147.0,
+      "revenue_ratio_pct": 21.99,
+      "cost_yi": 127.04,
+      "gross_margin_pct": 13.58,
+      "note": ""
+    },
+    {
+      "code": "600487",
+      "date": "2025-12-31",
+      "dim": "按地区",
+      "item": "其他(补充)",
+      "revenue_yi": 7.52,
+      "revenue_ratio_pct": 1.12,
+      "cost_yi": 7.33,
+      "gross_margin_pct": 2.43,
+      "note": ""
+    }
+  ],
+  "by_industry": [
+    {
+      "code": "600487",
+      "date": "2025-12-31",
+      "dim": "按行业",
+      "item": "制造业",
+      "revenue_yi": 654.88,
+      "revenue_ratio_pct": 97.95,
+      "cost_yi": 573.6,
+      "gross_margin_pct": 12.41,
+      "note": ""
+    },
+    {
+      "code": "600487",
+      "date": "2025-12-31",
+      "dim": "按行业",
+      "item": "其他(补充)",
+      "revenue_yi": 7.52,
+      "revenue_ratio_pct": 1.12,
+      "cost_yi": 7.33,
+      "gross_margin_pct": 2.43,
+      "note": ""
+    },
+    {
+      "code": "600487",
+      "date": "2025-12-31",
+      "dim": "按行业",
+      "item": "服务业",
+      "revenue_yi": 6.16,
+      "revenue_ratio_pct": 0.92,
+      "cost_yi": 4.33,
+      "gross_margin_pct": 29.7,
+      "note": ""
+    }
+  ],
+  "overseas_revenue_ratio_pct": 21.99,
+  "domestic_revenue_ratio_pct": 76.89,
+  "blended_gross_margin_pct": 12.46,
+  "industry_gross_margin_pct": 12.46,
+  "margin_gap_pct": 0.0,
+  "margin_gap_ok": true,
+  "checks": [
+    {
+      "dim": "按产品",
+      "ratio_sum_pct": 99.99,
+      "ok": true
+    },
+    {
+      "dim": "按地区",
+      "ratio_sum_pct": 100.0,
+      "ok": true
+    },
+    {
+      "dim": "按行业",
+      "ratio_sum_pct": 99.99,
+      "ok": true
+    }
+  ],
+  "history_dates": [
+    "2025-12-31",
+    "2024-12-31",
+    "2023-12-31",
+    "2022-12-31",
+    "2021-12-31",
+    "2020-12-31",
+    "2019-12-31",
+    "2019-06-30",
+    "2018-12-31",
+    "2017-12-31",
+    "2016-12-31",
+    "2016-06-30",
+    "2015-12-31",
+    "2015-06-30",
+    "2014-12-31",
+    "2014-06-30"
+  ],
+  "caveats": [
+    "分部毛利率为公司披露口径，含分摊假设；不可与同业分部直接横比",
+    "「智能硬件」等合并口径可能跨年调整（如 AI 眼镜并入口径变化），趋势判断须回年报原文",
+    "占比合计与加权毛利率两项校验见 checks / margin_gap_pct，不通过则本摘要不可用于结论"
+  ]
+}

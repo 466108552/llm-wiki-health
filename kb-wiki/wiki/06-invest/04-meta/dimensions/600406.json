@@ -1,0 +1,103 @@
+{
+ "code": "600406",
+ "name": "国电南瑞",
+ "built_at": "2026-11-29T18:59:48+08:00",
+ "pool_size": 85,
+ "composite": 63.43783971962701,
+ "n_dims": 10,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 57.73809523809524,
+   "confidence": "high",
+   "raw": {
+    "seg_hhi_inv": 0.6315938999999999,
+    "cust_top1_inv": 0.3304
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 56.87830687830688,
+   "confidence": "high",
+   "raw": {
+    "rev_cagr3": 12.247792163538417,
+    "np_cagr3": 8.69876926242583,
+    "rev_yoy_latest": 13.7469
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 71.82539682539682,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 26.403833333333335,
+    "nm_avg3": 14.076366666666667,
+    "roe_avg3": 16.05
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 70.23809523809523,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 1.5233333333333334,
+    "deduct_avg3": 96.84000000000002,
+    "ar_gap_inv": 8.6969
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 70.23809523809524,
+   "confidence": "high",
+   "raw": {
+    "inv_days_inv": -129.2,
+    "capex_ocf_inv": -16.53
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 62.5,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -39.03,
+    "net_debt_ratio_inv": 7.0362634865324045
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 57.73809523809524,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": 1.0388666666666637,
+    "growth_premium": 4.87133637231345
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 36.78766588602654,
+   "confidence": "high",
+   "raw": {
+    "pe_cheap": 62.8,
+    "pb_cheap": 51.1
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 88.25515947467167,
+   "confidence": "high",
+   "raw": {
+    "dividend_n": 3,
+    "buyback_incentive_n": 66
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": 62.17948717948718,
+   "confidence": "high",
+   "raw": {
+    "anchor_n": 3,
+    "anchor_confirmed_ratio": 0.0
+   }
+  }
+ }
+}

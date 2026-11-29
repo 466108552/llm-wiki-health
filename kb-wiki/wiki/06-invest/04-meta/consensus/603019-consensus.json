@@ -1,0 +1,236 @@
+{
+  "code": "603019",
+  "name": "中科曙光",
+  "as_of": "2026-11-29T16:04:34+08:00",
+  "close_used": 76.05,
+  "years": [
+    {
+      "year": 2023,
+      "mark": "A",
+      "eps": 1.2555,
+      "bvps": 12.7427,
+      "roe_pct": 10.3,
+      "net_profit_yi": 18.36,
+      "implied_pe": 60.57,
+      "implied_pb": 5.97,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2024,
+      "mark": "A",
+      "eps": 1.307,
+      "bvps": 13.9434,
+      "roe_pct": 9.81,
+      "net_profit_yi": 19.11,
+      "implied_pe": 58.19,
+      "implied_pb": 5.45,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2025,
+      "mark": "A",
+      "eps": 1.4883,
+      "bvps": 15.1958,
+      "roe_pct": 10.25,
+      "net_profit_yi": 21.76,
+      "implied_pe": 51.1,
+      "implied_pb": 5.0,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2026,
+      "mark": "E",
+      "eps": 2.1371,
+      "bvps": 16.9677,
+      "roe_pct": 12.75,
+      "net_profit_yi": 31.27,
+      "implied_pe": 35.59,
+      "implied_pb": 4.48,
+      "revision": {
+        "tag": "上修",
+        "delta_pct": 0.777,
+        "prev_eps": 2.120588235294
+      }
+    },
+    {
+      "year": 2027,
+      "mark": "E",
+      "eps": 2.8388,
+      "bvps": 19.2915,
+      "roe_pct": 14.91,
+      "net_profit_yi": 41.53,
+      "implied_pe": 26.79,
+      "implied_pb": 3.94,
+      "revision": {
+        "tag": "上修",
+        "delta_pct": 1.943,
+        "prev_eps": 2.784705882353
+      }
+    },
+    {
+      "year": 2028,
+      "mark": "E",
+      "eps": 3.65,
+      "bvps": 22.3758,
+      "roe_pct": 16.52,
+      "net_profit_yi": 53.42,
+      "implied_pe": 20.84,
+      "implied_pb": 3.4,
+      "revision": {
+        "tag": "上修",
+        "delta_pct": 2.08,
+        "prev_eps": 3.575625
+      }
+    }
+  ],
+  "rating": [
+    {
+      "window": "1月内",
+      "org_count": 4.8,
+      "rating": "买入"
+    },
+    {
+      "window": "2月内",
+      "org_count": 4.7,
+      "rating": "买入"
+    },
+    {
+      "window": "3月内",
+      "org_count": 4.67,
+      "rating": "买入"
+    },
+    {
+      "window": "6月内",
+      "org_count": 4.72,
+      "rating": "买入"
+    },
+    {
+      "window": "1年内",
+      "org_count": 4.75,
+      "rating": "买入"
+    }
+  ],
+  "progress": {
+    "year": 2026,
+    "as_of_report": "2026-09-30",
+    "realized_cum_yi": 17.25,
+    "full_year_forecast_yi": 31.27,
+    "completion_pct": 55.2,
+    "note": "已实现为年初至今累计，与全年预测同口径比较；季度间不均衡时完成度不代表线性进度"
+  },
+  "revision_summary": {
+    "count": 3,
+    "detail": [
+      {
+        "year": 2026,
+        "tag": "上修",
+        "delta_pct": 0.777,
+        "prev_eps": 2.120588235294
+      },
+      {
+        "year": 2027,
+        "tag": "上修",
+        "delta_pct": 1.943,
+        "prev_eps": 2.784705882353
+      },
+      {
+        "year": 2028,
+        "tag": "上修",
+        "delta_pct": 2.08,
+        "prev_eps": 3.575625
+      }
+    ],
+    "rule": "|修正幅度| ≤ 0.5% 记持平（避免四舍五入被读成上修）"
+  },
+  "forecast_inst_count": 11,
+  "warnings": [
+    {
+      "notice_date": "2023-09-27",
+      "report_date": "2023-09-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 6.86,
+      "amount_upper_yi": 7.52,
+      "yoy_lower_pct": 5,
+      "yoy_upper_pct": 15,
+      "content": "预计2023年1-9月归属于上市公司股东的净利润盈利:68,600万元至75,200万元,同比上年增长:5%至15%,同比上年增长3,200万元至9,800万元。"
+    },
+    {
+      "notice_date": "2021-07-01",
+      "report_date": "2021-06-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 3.26,
+      "amount_upper_yi": 3.63,
+      "yoy_lower_pct": 30,
+      "yoy_upper_pct": 45,
+      "content": "预计2021年1-6月归属于上市公司股东的净利润盈利:32,568.85万元至36,326.85万元,同比上年增长:30%至45%,同比上年增长7,516万元至11,274万元。"
+    },
+    {
+      "notice_date": "2021-07-01",
+      "report_date": "2021-06-30",
+      "metric": "扣除非经常性损益后的净利润",
+      "amount_lower_yi": 1.84,
+      "amount_upper_yi": 2.06,
+      "yoy_lower_pct": 30,
+      "yoy_upper_pct": 45,
+      "content": "预计2021年1-6月扣除非经常性损益后的净利润盈利:18,443.36万元至20,571.36万元,同比上年增长:30%至45%,同比上年增长4,256万元至6,384万元。"
+    },
+    {
+      "notice_date": "2016-01-20",
+      "report_date": "2015-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": null,
+      "amount_upper_yi": null,
+      "yoy_lower_pct": 50,
+      "yoy_upper_pct": 60,
+      "content": "预计2015年1-12月归属于上市公司股东的净利润与上年同期相比,将增加50%-60%。"
+    },
+    {
+      "notice_date": "2015-07-07",
+      "report_date": "2015-06-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": null,
+      "amount_upper_yi": null,
+      "yoy_lower_pct": 50,
+      "yoy_upper_pct": 55,
+      "content": "预计2015年1-6月归属于上市公司股东的净利润与上年同期相比,将增加50%-55%。"
+    },
+    {
+      "notice_date": "2014-11-05",
+      "report_date": "2014-12-31",
+      "metric": "主营业务收入",
+      "amount_lower_yi": null,
+      "amount_upper_yi": null,
+      "yoy_lower_pct": 20,
+      "yoy_upper_pct": 20,
+      "content": "预计2014年1-12月主营业收入同比增长约20%"
+    },
+    {
+      "notice_date": "2014-11-05",
+      "report_date": "2014-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": null,
+      "amount_upper_yi": null,
+      "yoy_lower_pct": 10,
+      "yoy_upper_pct": 10,
+      "content": "预计2014年1-12月归属于上市公司股东的净利润同比增长约10%"
+    }
+  ],
+  "gates": {
+    "no_target_price": "R1：隐含 PE/PB 为现价÷预期值的客观换算，不是目标估值",
+    "no_direction": "R5：一致预期是市场看法的记录，不是本库判断"
+  },
+  "caveats": [
+    "一致预期为卖方覆盖机构均值，覆盖家数少的年份代表性弱（见 forecast_inst_count）",
+    "隐含 PE 用当前收盘价，价格变动后需重跑",
+    "业绩预告区间为公告原文，正式财报可能落在区间外（预告修正/审计调整）"
+  ]
+}

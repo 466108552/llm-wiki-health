@@ -1,0 +1,693 @@
+# ============================================================================
+# 资料库更新范围（refresh-scope）—— daily_refresh.py 的唯一事实源
+# ============================================================================
+# 约定
+#   1. 本文件是「需要更新什么、多久更新一次、靠哪个脚本、产物落哪」的**唯一**定义；
+#      `wiki/06-invest/04-meta/refresh-scope.md` 的总表由脚本按本文件渲染，不手写。
+#   2. 顺序即执行顺序（同层），但真正的先后由 needs 声明；脚本会做拓扑排序，
+#      依赖失败则下游标 blocked，不会拿半成品继续算。
+#   3. 新增数据源 = 加一条 item，不要改脚本。脚本管调度，配置管范围。
+#
+# 字段
+#   id          唯一键，state/log 里的标识
+#   name        中文名（渲染进总表）
+#   group       data=只写 04-meta 数据层（每日默认）｜page=回填 md 页面（按需）｜meta=索引/体检
+#   kind        batch=多代码一次调用｜per_code=逐代码调用｜global=全库一次
+#   script      相对 scripts/ 的脚本名
+#   args        追加参数
+#   scope       all_a=全部 A 股｜page=已建标的页的股票（页在就要刷）｜tier=按 universe 的 tier（默认 T1）｜fixed=用 codes 字段
+#               实务取值：盘面类（行情/估值/均线/三大报表）=all_a；
+#               页上展示的派生数据（股东户数/资本行为/十年序列/预期/机构/分部/季报/事件/同业/缠论/乾坤）=page ——
+#               用 tier 会让 T2 的页停在建页那天，且不报错。
+#   cadence     daily｜weekly（距上次≥6天）｜quarterly（需落在 season_months 且≥min_days）
+#   gate        trading_day=仅沪深300 当日有新 K 线时跑｜none
+#   run         default=是否默认跑由 group 决定（page 组只在 --with-pages 时跑）｜
+#               always=无视 group，每日默认跑。给「写页面但属于每日必跑」的项用
+#               （大盘九法就属这类：先判大盘格局再判个股，不能等人工 --with-pages）
+#   needs       依赖 item id 列表
+#   min_hours   硬下限：距上次成功不足 N 小时一律跳过（防止重复跑）
+#   slow        标记慢步骤，--fast 可跳过
+#   outputs     产物 glob（相对 kb-wiki 根），可逗号分隔多个；用于算「数据时点」与文件数
+#               （曾只认单个 glob：写成 "a.md, b/*.json" 时 glob 整体匹配不到任何文件，
+#                产物时点列永远显示 —，陈旧告警也就永远不触发）
+#   source      数据源一句话（写进总表，便于回溯源）
+#   note        口径/坑提示
+# ============================================================================
+
+version: 1
+timezone: "+08:00"
+
+defaults:
+  tier: T1
+  timeout: 420          # 单次调用超时（秒）；per_code 是「每代码」
+  season_months: [1, 4, 7, 8, 10]   # A 股定期报告与预告集中月
+
+items:
+  # ---------------- 每个交易日必跑：行情 → 派生 ----------------
+  - id: quotes
+    name: 行情日K/30F/5F
+    group: data
+    kind: batch
+    script: fetch_quotes.py
+    args: ["--days", "500"]
+    scope: all_a
+    cadence: daily
+    gate: trading_day
+    needs: []
+    min_hours: 6
+    slow: false
+    outputs: "wiki/06-invest/04-meta/quotes/*-daily.csv"
+    source: "东财 push2his kline（前复权）"
+    note: "500 根供缠论线段/中枢；250 根会截断线段"
+
+  - id: index_quotes
+    name: 指数行情（上证/深证/沪深300/创业板）
+    group: data
+    kind: global
+    script: fetch_index_quotes.py
+    args: []
+    scope: fixed          # global 项不看 scope；写 fixed 只为标注「不是全 A 股扫描」
+    codes: ["000001", "399001", "000300", "399006"]
+    cadence: daily
+    gate: trading_day
+    needs: []
+    min_hours: 2
+    slow: false
+    outputs: "wiki/06-invest/04-meta/indexes/*-ohlcv.csv, wiki/06-invest/04-meta/indexes/*-m5.csv"
+    source: "东财 push2his kline 指数日K(klt=101, 500根) + 5min(klt=5, 1488根)"
+    note: "2026-11-30 从 build_index_qiankun 拆出：原先指数靠页面脚本 --fetch 才取，而 page 组默认不跑 → 大盘数据从未进日更（state 里 index_qiankun 长期为 null）。沪深300 兼作「最近交易日」基准；止步于 31 个交易日的 5min 是接口硬上限，不是参数写错。不动 {code}-daily.csv（三列，market_stage 在用）"
+
+  - id: valuation
+    name: PE/PB 历史分位
+    group: data
+    kind: per_code
+    script: build_valuation_band.py
+    args: []
+    scope: all_a
+    cadence: daily
+    gate: trading_day
+    needs: [quotes]
+    min_hours: 6
+    slow: false
+    outputs: "wiki/06-invest/04-meta/valuation/*-band.json"
+    source: "东财 RPT_VALUEANALYSIS_DET（逐交易日 PE_TTM/PB_MRQ）"
+    note: "1/3/5 年三档分位；分位是自身历史位置，不是横向比价"
+
+  - id: ma
+    name: 九法均线
+    group: data
+    kind: per_code
+    script: build_ma_lines.py
+    args: []
+    scope: all_a
+    cadence: daily
+    gate: trading_day
+    needs: [quotes]
+    min_hours: 6
+    slow: false
+    outputs: "wiki/06-invest/04-meta/ma/*-ma.json"
+    source: "由 quotes 派生"
+    note: "MA5/12/72 原文口径 + MA20/60 辅助；--date 会存 asof 快照不覆盖最新"
+
+  - id: chan
+    name: 缠论结构
+    group: data
+    kind: per_code
+    script: build_chan_structure.py
+    args: []
+    scope: page
+    cadence: daily
+    gate: trading_day
+    needs: [quotes]
+    min_hours: 6
+    slow: false
+    outputs: "wiki/06-invest/04-meta/chan-structure/*-chan.json"
+    source: "由 quotes 500 根派生（含 MACD 背驰）"
+    note: "背驰=同向相邻段 MACD 柱面积对比；面积为主判据，DIF 仅辅助"
+
+  - id: qiankun
+    name: 乾坤九法信号
+    group: data
+    kind: per_code
+    script: build_qiankun_signals.py
+    args: []
+    scope: page
+    cadence: daily
+    gate: trading_day
+    needs: [quotes]
+    min_hours: 6
+    slow: false
+    outputs: "wiki/06-invest/04-meta/qiankun-signals/*-signals.json"
+    source: "由 quotes 派生（九法择时信号）"
+    note: "只读 quotes，不依赖缠论；缺 quotes 时不要误判成脚本坏了"
+
+  - id: comparison
+    name: 比价（指数/板块/历史）
+    group: data
+    kind: batch
+    script: build_comparison.py
+    args: []
+    scope: page
+    cadence: daily
+    gate: trading_day
+    needs: [quotes]
+    min_hours: 6
+    slow: false
+    outputs: "wiki/06-invest/04-meta/comparison/*-comparison.json"
+    source: "东财板块行情 + 指数"
+    note: ""
+
+  - id: market_stage
+    name: 阶段判定（五阶段）
+    group: data
+    kind: per_code
+    script: build_market_stage.py
+    args: []
+    scope: page
+    cadence: daily
+    gate: trading_day
+    needs: [ma, comparison]
+    min_hours: 6
+    slow: false
+    outputs: "wiki/06-invest/04-meta/market-stage/*-stage.json"
+    source: "派生（均线 + 比价 + 沪深300 对齐）"
+    note: "缺数据记 unconfirmed，不判 False；指数自动补拉 04-meta/indexes"
+
+  # ---------------- 每个自然日（含周末/假日）：公告与预期照更 ----------------
+  - id: events
+    name: 公告事件 + 股权激励
+    group: data
+    kind: batch
+    script: fetch_events.py
+    args: ["--pages", "4"]
+    scope: page
+    cadence: daily
+    gate: none
+    needs: []
+    min_hours: 8
+    slow: false
+    outputs: "wiki/06-invest/04-meta/events/*-events.csv"
+    source: "东财公告 ann + RPT_EQUITY_INCENTIVE"
+    note: "9 类 × 400 条/只；考核目标仍在草案 PDF 正文，脚本不构造"
+
+  - id: consensus
+    name: 一致预期 + 业绩预告
+    group: data
+    kind: batch
+    script: fetch_consensus.py
+    args: []
+    scope: page
+    cadence: daily
+    gate: none
+    needs: []
+    min_hours: 8
+    slow: false
+    outputs: "wiki/06-invest/04-meta/consensus/*-consensus.json"
+    source: "东财 F10 预测（yctj/pjtj/jgyc）+ RPT_PUBLIC_OP_NEWPREDICT"
+    note: "修正幅度贴 ±0.5% 阈值时显 3 位，否则与「持平」自相矛盾"
+
+  # ---------------- 每周：慢步骤 ----------------
+  - id: financials
+    name: 财务主表（三表 + peers）
+    group: data
+    kind: batch
+    script: fetch_financials.py
+    args: []
+    scope: all_a
+    cadence: weekly
+    gate: none
+    needs: []
+    min_hours: 120
+    slow: true
+    outputs: "wiki/06-invest/04-meta/financials/statements.csv"
+    source: "东财 CPD 报表"
+    note: "必须早于 peer_ops；peers.csv 由它产出，后跑会导致 peer-ops 全报「找不到该代码」"
+
+  - id: peer_ops
+    name: 同业经营横比
+    group: data
+    kind: per_code
+    script: build_peer_ops.py
+    # 必须带 --page：脚本无 --page 时只算不写页，页上的「同业经营横比」区块永远空着，
+    # 而脚本仍退出 0、调度仍报 ✅（2026-11-29 实证：41 页 PEER_OPS 区全空，靠手补）。
+    args: ["--page", "{page}"]
+    scope: page
+    cadence: weekly
+    gate: none
+    needs: [financials]
+    min_hours: 120
+    slow: true
+    outputs: "wiki/06-invest/04-meta/peer-ops/*-peer-ops.json"
+    source: "申万行业成分 + financials"
+    note: "亏损标的 PE 无效不入表，不要误判成「没跑 financials」"
+
+  - id: institution
+    name: 机构持仓（基金/十大/北向）
+    group: data
+    kind: batch
+    script: fetch_institution.py
+    args: []
+    scope: page
+    cadence: weekly
+    gate: none
+    needs: []
+    min_hours: 120
+    slow: true
+    outputs: "wiki/06-invest/04-meta/institution/*-institution.json"
+    source: "RPT_MAIN_ORGHOLDDETAIL + F10 股东研究 + 北向"
+    note: "中报/年报披全部基金、一三季报只披前十大 → 家数跨口径不可比，明细须按 REPORT_DATE 精确过滤再翻页"
+
+  - id: holders
+    name: 股东户数（季度时序）
+    group: data
+    kind: batch
+    script: fetch_holders.py
+    args: ["--periods", "60"]
+    scope: page
+    cadence: weekly
+    gate: none
+    needs: []
+    min_hours: 120
+    slow: true
+    outputs: "wiki/06-invest/04-meta/holder/holder.csv"
+    source: "东财 F10 股东研究（户数/户均持股/十大股东）"
+    note: "合并单表；户数分位用自身历史算，样本不足 8 期不给分位（宁缺勿假）"
+
+  - id: insider
+    name: 资本行为（分红/解禁/增减持）
+    group: data
+    kind: batch
+    script: fetch_insider.py
+    args: []
+    scope: page
+    cadence: weekly
+    gate: none
+    needs: []
+    min_hours: 120
+    slow: true
+    outputs: "wiki/06-invest/04-meta/insider/insider.csv"
+    source: "东财 RPT_SHAREBONUS_DET + RPT_LIFT_STAGE + 高管持股变动"
+    note: "合并单表；「10 派 X 元」是每 10 股，读成每股会高估 10 倍；增减持接口 filter 常失效 → 缺则落 manual-checklist 待人工"
+
+  - id: workforce
+    name: 员工人数与人均指标
+    group: data
+    kind: batch
+    script: fetch_workforce.py
+    args: []
+    scope: page
+    cadence: quarterly
+    gate: none
+    needs: []
+    min_hours: 168
+    min_days: 7
+    slow: true
+    outputs: "wiki/06-invest/04-meta/workforce/workforce.csv"
+    source: "东财 F10 公司概况 + 年报员工结构"
+    note: "合并单表；一年只变一次，季报月跑即可"
+
+  - id: profit_quality
+    name: 近三年净利/ROE 与业绩质变·下滑·风险标注
+    group: meta
+    kind: global
+    script: build_profit_quality.py
+    args: []
+    scope: page
+    cadence: quarterly
+    gate: none
+    needs: [annual_series]
+    min_hours: 168
+    slow: false
+    outputs: "wiki/06-invest/04-meta/profit-quality.md + 04-meta/financials/profit-quality.csv + 02-assets/*.md 的 AUTO:PROFIT_QUALITY 区块"
+    source: "04-meta/financials/annual.csv（2021–2025 年报口径）"
+    note: "只判定不取数；18 条判据与阈值写死在脚本内，改判据改脚本。会回填每只标的页的三年表，属页面级写操作，但与人工区段无交集（AUTO 标记内）"
+
+  - id: annual_series
+    name: 十年财务序列（三表合流）
+    group: data
+    kind: batch
+    script: fetch_annual_series.py
+    args: ["--years", "11"]
+    scope: page
+    cadence: quarterly
+    gate: none
+    needs: []
+    min_hours: 168
+    min_days: 7
+    slow: true
+    outputs: "wiki/06-invest/04-meta/financials/annual.csv"
+    source: "东财 RPT_F10_FINANCE_MAINFINADATA / GCASHFLOW / GINCOME"
+    note: "合并单表（主键 code+year）；派生扣非占比/现金含量/研发强度；新标的首跑必须带上否则深页十年表空"
+
+  # ---------------- 季报窗口：财报驱动 ----------------
+  - id: quarters
+    name: 单季差分 + 现金流/有息负债
+    group: data
+    kind: per_code
+    script: fetch_quarters.py
+    args: ["--periods", "24"]
+    scope: page
+    cadence: quarterly
+    gate: none
+    needs: []
+    min_hours: 48
+    min_days: 5
+    slow: false
+    outputs: "wiki/06-invest/04-meta/quarters/*-single-quarter.csv"
+    source: "东财 CPD（累计转单季，元精度差分）"
+    note: "单季只有这一份实现；同比在亏损基期按 |基期| 作分母"
+
+  - id: segments
+    name: 分部收入 + 分部毛利率
+    group: data
+    kind: batch
+    script: fetch_segments.py
+    args: []
+    scope: page
+    cadence: quarterly
+    gate: none
+    needs: []
+    min_hours: 48
+    min_days: 5
+    slow: false
+    outputs: "wiki/06-invest/04-meta/segments/*-segments.json"
+    source: "东财 F10 BusinessAnalysis/zygcfx"
+    note: "转述稿；跨年比较分部划径须回年报原文。含境外收入占比"
+
+  - id: inventory
+    name: 存货结构（PDF 附注）
+    group: data
+    kind: per_code
+    script: fetch_inventory_note.py
+    args: ["--periods", "3"]
+    scope: fixed
+    codes: ["002241", "600309", "002273", "600893", "002594", "300750"]
+    cadence: quarterly
+    gate: none
+    needs: []
+    min_hours: 168
+    min_days: 7
+    slow: true
+    outputs: "wiki/06-invest/04-meta/inventory/*-inventory-structure.csv"
+    source: "巨潮定期报告 PDF 附注（pypdf 解析）"
+    note: "单位不信任表头，用资产负债表存货反推；季报不披露附注 → 结构必然滞后总额一期"
+
+  - id: orders
+    name: 分产品线订单 + 合同负债
+    group: data
+    kind: per_code
+    script: fetch_orders.py
+    args: []
+    scope: fixed
+    codes: ["002241", "600309", "002273", "600893", "002594", "300750"]
+    cadence: quarterly
+    gate: none
+    needs: []
+    min_hours: 168
+    min_days: 7
+    slow: true
+    outputs: "wiki/06-invest/04-meta/orders/*-orders.json"
+    source: "东财经营评述 + 会计前瞻代理"
+    note: "口径：6 只重点标的（4 只深页 + 比亚迪/宁德）。新标的建页后把它加进 codes，否则该页订单节永久空"
+
+  - id: customer_conc
+    name: 客户集中度（年报 PDF）
+    group: data
+    kind: per_code
+    script: fetch_customer_conc.py
+    args: ["--periods", "4"]
+    scope: fixed
+    codes: ["002241", "600309", "002273", "600893", "002594", "300750"]
+    cadence: quarterly
+    gate: none
+    needs: []
+    min_hours: 168
+    min_days: 7
+    slow: true
+    outputs: "wiki/06-invest/04-meta/orders/*-customers.csv"
+    source: "巨潮年报 PDF「前五名客户」段"
+    note: "口径：6 只重点标的解析 PDF。两种版式都支持：表格式（元）与一句话式（万元），单位按原文换算"
+
+  # ---------------- 页面回填（按需，默认不跑，避免每日刷 md 产生无意义 diff） ----------------
+  - id: page_depth
+    name: 标的页「深度维度」区块（十年序列/研发/驱动因子/成本结构/业务结构）
+    group: page
+    kind: global
+    script: build_page_depth.py
+    args: []
+    cadence: daily
+    gate: none
+    needs: [annual_series, segments, customer_conc, insider, quarters]
+    min_hours: 0
+    slow: false
+    outputs: "wiki/06-invest/02-assets/*.md"
+    source: "派生"
+    note: "只回填 AUTO:DEPTH 标记区，幂等；骨架页缺的维度由它补，深页人工正文不受影响。补齐后跑 audit_depth.py --write 重算覆盖率"
+
+  - id: page_quarterly
+    name: 标的页「财务节奏」区块
+    group: page
+    kind: per_code
+    script: build_quarterly_view.py
+    args: ["--page", "{page}"]
+    scope: page
+    cadence: daily
+    gate: none
+    needs: [quarters, segments, consensus, valuation]
+    min_hours: 0
+    slow: false
+    outputs: "wiki/06-invest/02-assets/*.md"
+    source: "派生"
+    note: "写 FUNDAMENTAL_PACE 标记区；QUARTERS 旧区块已废弃"
+
+  - id: page_crossview
+    name: 标的页「三源交叉验证」区块
+    group: page
+    kind: per_code
+    script: build_asset_crossview.py
+    args: ["--page", "{page}"]
+    scope: page
+    cadence: daily
+    gate: none
+    needs: [segments, consensus, institution, quarters]
+    min_hours: 0
+    slow: false
+    outputs: "wiki/06-invest/02-assets/*.md"
+    source: "派生"
+    note: "需页面含 ASSET_CROSSVIEW 标记区，否则跳过"
+
+  - id: stock_views
+    name: 单股窗口页（12-stock-views）
+    group: page
+    kind: global
+    script: build_stock_views.py
+    args: []
+    cadence: daily
+    gate: none
+    needs: [ma, chan, qiankun, quarters, consensus, valuation, segments, institution, peer_ops]
+    min_hours: 0
+    slow: false
+    outputs: "wiki/06-invest/12-stock-views/*.md"
+    source: "汇总 02-assets frontmatter + 各 04-meta 派生"
+    note: "锚点数取 frontmatter；正文表与 frontmatter 不一致时以 frontmatter 为准（脚本只读 frontmatter）"
+
+  # ---------------- 板块归属与行业基金（85 标的 → 东财行业 → 场内 ETF 六位码） ----------------
+  - id: sector_funds
+    name: 板块归属与行业基金映射
+    group: data
+    kind: global
+    script: fetch_sector_funds.py
+    args: []
+    scope: page
+    cadence: weekly
+    gate: none
+    needs: []
+    min_hours: 120
+    slow: true
+    outputs: "wiki/06-invest/04-meta/sectors/*"
+    source: "东财 f127/f129（行业/概念）+ 天天基金 ETF 主题标签 ZTJJInfo"
+    note: "以 02-assets 已建页为范围（脚本内部 page_codes，不用 universe tier）。ETF 全集表 etf-theme-map.csv 只在 --rebuild-etf 时重建，日常跑只取标的板块，否则每次多花 10 分钟"
+
+  - id: etf_anchors
+    name: ETF 锚点代码核验页
+    group: meta
+    kind: global
+    script: build_etf_anchors.py
+    args: []
+    cadence: weekly
+    gate: none
+    needs: [sector_funds]
+    min_hours: 120
+    slow: false
+    outputs: "wiki/06-invest/04-meta/sectors/etf-code-audit.md"
+    source: "config/etf-anchors-audit.csv（人工核验清单）× etf-theme-map.csv（接口真值）"
+    note: "只渲染不取数；needs sector_funds 是为了保证真值表存在"
+
+  - id: sector_map
+    name: 赛道页映射（06-themes + 02-assets/_index）
+    group: page
+    kind: global
+    script: build_sector_map.py
+    args: ["--index"]
+    cadence: daily
+    gate: none
+    needs: [quotes]
+    min_hours: 0
+    slow: false
+    outputs: "wiki/06-invest/06-themes/*.md"
+    source: "universe.csv 的赛道分组 + 标的页 frontmatter"
+    note: "off-track 组不生成赛道页属预期；--index 顺带刷新 02-assets/_index 个股段"
+
+  - id: market_views
+    name: 市场窗口页（13-market-views）
+    group: page
+    kind: global
+    script: build_market_views.py
+    args: []
+    cadence: daily
+    gate: trading_day
+    needs: [market_stage, peer_ops, valuation]
+    min_hours: 0
+    slow: false
+    outputs: "wiki/06-invest/13-market-views/*.md"
+    source: "market-stage / peer-ops / valuation 三源汇总"
+
+  # Q 层：九法量的是**日内择时**，M 层量的是**生意**。混进一个综合分会出现
+  # 「经营很烂但近期天天开低红」的票靠信号把分拉上去 —— 所以 Q 层单列、不入综合分。
+
+  # ---------------- 收尾：索引与体检 ----------------
+  - id: depth_audit
+    name: 标的深度审计（维度覆盖 + 锚点）
+    group: meta
+    kind: global
+    script: audit_depth.py
+    args: ["--write"]
+    cadence: weekly
+    gate: none
+    # 审计统计的是**页面上的锚点与维度**，必须排在两者之后：
+    # 否则首次建页那轮会读到「上一拍」的锚点（新页 0 条），把审计结论写滞后一拍。
+    needs: [page_verdicts, dimensions]
+    min_hours: 120
+    slow: false
+    outputs: "wiki/06-invest/04-meta/depth-audit.md"
+    source: "纯本地统计（02-assets / 12-stock-views / 10-chan / 04-meta）"
+    note: "无网络请求；AUTO:DEPTH 区由脚本重写。数据域按 {code}-* 前缀判定（不硬编码后缀），标题跨三处合并（技术面不在 02-assets）"
+
+  - id: qiankun_dim
+    name: 九法维度（价·向·量 + 势 · 7 项）
+    group: page
+    kind: global
+    script: build_qiankun_dimension.py
+    args: []
+    cadence: daily
+    gate: trading_day
+    # 必须等 ma 就位：Q7 三线势与命中规则的前提门控都读 04-meta/ma/*-ma.csv。
+    # 只写 quotes 会在 ma 还没生成时静默退化成「无势」（gate 全 unknown）。
+    needs: [quotes, ma]
+    min_hours: 6
+    slow: false
+    outputs: "wiki/06-invest/04-meta/qiankun-dim/*.json + qiankun-matrix.md + 85 页 AUTO:QKDIM 区"
+    source: "quotes/{code}-daily.csv（500 日，隔夜项）+ quotes/{code}-m5.csv（1488 根=31 日，日内项）；判读口径 import 自 build_qiankun_signals，不复制阈值"
+    note: "Q 层与 M 层分开算：九法是日内择时，进综合分会把「经营烂但日内活跃」的票拉上去；Q3–Q6 仅 31 日样本一律 low，不做排名推荐"
+
+  # 大盘九法：上证 / 深证 × 三要素 + 势。取数已交给 index_quotes（数据层每日一跑），
+  # 本项不再带 --fetch —— 一个脚本同时管取数与判读，结果就是「页面组不跑 = 数据也不更新」。
+  # 指数 5min 接口硬上限 1488 根（31 个交易日），Q6 类统计永远样本不足，页面已标不解读。
+  - id: index_qiankun
+    name: 大盘九法判读（上证 / 深证 × 价·向·量 + 势）
+    group: page
+    # 写页面，但**每日必跑**：本库的应用顺序是「先判大盘格局，再对个股用同一读法」，
+    # 等 --with-pages 就等于这一层长期停在手动执行那天。
+    run: always
+    kind: global
+    script: build_index_qiankun.py
+    args: []
+    cadence: daily
+    gate: trading_day
+    needs: [index_quotes]
+    min_hours: 0
+    slow: false
+    outputs: "wiki/06-invest/13-market-views/index-qiankun.md, wiki/06-invest/04-meta/index-qiankun/*.json"
+    source: "读 04-meta/indexes/{code}-{ohlcv,m5}.csv；判读口径 import 自 build_qiankun_signals，不复制阈值"
+    note: "只判形态不给买卖（守 R6）；门控用 T-1 均线；阈值个股口径与波动率标定口径并列不相加。各序列末根若落后沪深300，页面显式标滞后"
+
+  # L5 排序层：绝对阈值 + 否决 + 分档，回答「现在该研究谁」。
+  # 必须在 quotes / valuation 之后 —— 位置维要当日收盘算距 52 周低点，
+  # 估值维要 band.json 的三年分位。只写 quotes 会让估值维读到上一拍的 band。
+  - id: screen
+    name: 关注池筛选榜单（L5 排序 · 五维分档）
+    group: page
+    kind: global
+    script: build_screen.py
+    args: []
+    cadence: daily
+    gate: trading_day
+    needs: [quotes, valuation]
+    min_hours: 0
+    slow: false
+    outputs: "wiki/06-invest/08-reviews/monthly/screen-*.md"
+    source: "quarters 累计表 + valuation/band.json + quotes 日线 + insider 解禁"
+    note: "只排 T1（28 家）；全池 85 只都回填同构指标块。同日重跑覆盖 history 当日行，历史日期不动"
+
+  - id: dimensions
+    name: 抽象维度矩阵（10 维 · 池内分位）
+    group: page
+    kind: global
+    script: build_dimension_matrix.py
+    args: []
+    cadence: daily
+    gate: none
+    # m10「证伪强度」按页面锚点数算 —— 不排在 page_verdicts 之后，
+    # 新页首次入库时锚点区还是空的，会被判成「缺 1 维」，矩阵页写出假的缺维名单。
+    needs: [page_verdicts]
+    min_hours: 6
+    slow: false
+    outputs: "wiki/06-invest/04-meta/dimensions/*.json"
+    source: "纯本地计算：config/dimension-framework.yaml + financials/quarters/segments/orders/valuation/events（无网络请求）"
+    note: "依赖各域已有产物，缺数据记 — 不补 0（补 0 会把「查不到」判成「差」）；同时回填 depth-audit.md 的 AUTO:DIMLAYER 区与每页 §维度画像"
+
+  - id: page_verdicts
+    name: 候选锚点（可证伪命题）
+    group: page
+    kind: global
+    script: build_page_verdicts.py
+    args: []
+    cadence: weekly
+    gate: none
+    # 候选锚点是从估值分位/同业溢价/毛利序列等复算信号里生成的，数据层要先有。
+    needs: [valuation, financials, peer_ops]
+    min_hours: 120
+    slow: false
+    outputs: "wiki/06-invest/02-assets/*.md（AUTO:VERDICT 区）"
+    source: "13 类可复算信号（9 异常 + 4 结构特征），全部来自 04-meta"
+    note: "只补空白页，人工已建锚点整节跳过；状态一律 🔍 待确认 —— 机器提假设，人点头才算锚点"
+
+  - id: index
+    name: 全库索引重建
+    group: meta
+    kind: global
+    script: build_index.py
+    args: []
+    cadence: daily
+    gate: none
+    needs: []
+    min_hours: 0
+    slow: false
+    outputs: "wiki/04-meta/_auto-inventory.md"
+    source: "扫描 wiki/"
+    note: ""
+
+  - id: lint
+    name: 健康检查
+    group: meta
+    kind: global
+    script: kb_lint.py
+    args: []
+    cadence: daily
+    gate: none
+    needs: [index]
+    min_hours: 0
+    slow: false
+    outputs: ""
+    source: "扫描 wiki/"
+    note: "非 0 退出不阻断刷新，但会在总表标 ❌ 并在摘要里点名"

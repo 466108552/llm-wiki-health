@@ -1,0 +1,131 @@
+{
+  "code": "300383",
+  "date": "2026-11-27",
+  "built_at": "2026-11-29T19:12:21+08:00",
+  "units": "价格 元CNY / 量 手 / 幅度 %",
+  "facts": {
+    "prev_close": {
+      "value": 8.28,
+      "date": "2026-11-26"
+    },
+    "open": {
+      "value": 8.37,
+      "gap_vs_prev_close_pct": 1.09,
+      "position": "开高"
+    },
+    "first_bar_5min": {
+      "dt": "2026-11-27 09:35",
+      "open": 8.37,
+      "close": 8.61,
+      "direction": "红",
+      "volume_lots": 59292.0,
+      "volume_vs_5d_avg_ratio": 1.91,
+      "volume_tag": "量放大",
+      "avg_5d_first_bar_volume": 30986.0,
+      "compare_days": [
+        "2026-11-20",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26"
+      ]
+    },
+    "close": {
+      "value": 9.25,
+      "vs_prev_close_pct": 11.71,
+      "tag": "收红"
+    },
+    "high": 9.29,
+    "low": 8.33,
+    "volume_lots": 802394.0
+  },
+  "pattern": {
+    "grid": "开高红",
+    "volume": "量放大",
+    "close": "收红",
+    "composite": "开高红 · 量放大 · 收红"
+  },
+  "ma_structure": {
+    "date": "2026-11-27",
+    "as_of_match": true,
+    "lines": {
+      "ma5": {
+        "value": 8.682,
+        "slope_5d_pct": -7.76,
+        "price_vs_pct": 6.54
+      },
+      "ma12": {
+        "value": 9.1525,
+        "slope_5d_pct": -5.88,
+        "price_vs_pct": 1.07
+      },
+      "ma72": {
+        "value": 10.7804,
+        "slope_5d_pct": -3.07,
+        "price_vs_pct": -14.2
+      },
+      "ma20": {
+        "value": 9.454,
+        "slope_5d_pct": -2.87,
+        "price_vs_pct": -2.16
+      },
+      "ma60": {
+        "value": 10.414,
+        "slope_5d_pct": -2.78,
+        "price_vs_pct": -11.18
+      }
+    },
+    "alignment": {
+      "tag": "空头排列",
+      "detail": "MA5 < MA12 < MA72，三线依次向下",
+      "since": "2026-11-16",
+      "evidence_src": "SELF-DEFINED（阈值口径为脚本约定，非原书原文）"
+    },
+    "cross": {
+      "ma5_ma12": {
+        "type": "死叉",
+        "date": "2026-11-16",
+        "bars_ago": 9
+      },
+      "ma12_ma72": {
+        "type": "死叉",
+        "date": "2026-05-26",
+        "bars_ago": 126
+      }
+    },
+    "stage_hint": "下跌候选（5<12<72 三线空头）",
+    "evidence_src": "5/12/72 = 一手原文 SRC-20261129-QK-002；量化阈值 = SELF-DEFINED",
+    "note": "均线只给「阶段前提」的客观读数，阶段结论仍由人判定（R6.2）"
+  },
+  "matched_rules": [
+    {
+      "opens": [
+        "开高红",
+        "开高十字"
+      ],
+      "vols": [
+        "量微增",
+        "量放大"
+      ],
+      "closes": [
+        "收红"
+      ],
+      "result": "91 持续攻击",
+      "need": "上涨格局",
+      "gate": "against"
+    }
+  ],
+  "thresholds": {
+    "开盘位置": "|今开/昨收-1| < 0.3% 记开平",
+    "首根/全天方向": "|收/开-1| < 0.1% 记十字",
+    "量能": "首根量 / 近5日首根均量：≥1.5 放大 / 1.1-1.5 微增 / 0.8-1.1 微缩 / <0.8 萎缩",
+    "声明": "阈值为脚本约定，原表仅给定性描述，非原书原文"
+  },
+  "gates": {
+    "value_gate": "02-assets 价值闸门 — 由人确认，脚本不代判（R6.2）",
+    "stage_gate": "市场阶段前提 — 九法用 5/12/72 三线排列（见 ma_structure）；阶段判据见 11-qiankun/01-concepts/market-stage，由人确认",
+    "entry_window": "不生成",
+    "note": "命中规则仅为候选；双闸门未同时通过前不得视为入场时机（R6.1/R6.3）"
+  },
+  "compliance": "R6 只登记信号事实与候选规则，不输出买卖指令；R3 数值带单位+时点"
+}

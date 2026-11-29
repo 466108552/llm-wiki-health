@@ -1,0 +1,204 @@
+{
+  "code": "600105",
+  "name": "永鼎股份",
+  "date": "2026-06-30",
+  "confidence": "medium",
+  "confidence_note": "东财 F10 转述年报/半年报「分部报告」，非一手 PDF；分部划分口径可能逐年调整，跨年比较须核年报原文",
+  "by_product": [
+    {
+      "code": "600105",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "光通信",
+      "revenue_yi": 12.82,
+      "revenue_ratio_pct": 38.4,
+      "cost_yi": 5.42,
+      "gross_margin_pct": 57.75,
+      "note": ""
+    },
+    {
+      "code": "600105",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "汽车线束",
+      "revenue_yi": 9.0,
+      "revenue_ratio_pct": 26.96,
+      "cost_yi": 8.08,
+      "gross_margin_pct": 10.19,
+      "note": ""
+    },
+    {
+      "code": "600105",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "电力工程",
+      "revenue_yi": 6.56,
+      "revenue_ratio_pct": 19.66,
+      "cost_yi": 6.07,
+      "gross_margin_pct": 7.56,
+      "note": ""
+    },
+    {
+      "code": "600105",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "超导及铜导体",
+      "revenue_yi": 4.94,
+      "revenue_ratio_pct": 14.8,
+      "cost_yi": 4.5,
+      "gross_margin_pct": 8.87,
+      "note": ""
+    },
+    {
+      "code": "600105",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "大数据应用",
+      "revenue_yi": 0.06,
+      "revenue_ratio_pct": 0.18,
+      "cost_yi": 0.01,
+      "gross_margin_pct": 91.2,
+      "note": ""
+    }
+  ],
+  "by_region": [
+    {
+      "code": "600105",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "境内",
+      "revenue_yi": 24.6,
+      "revenue_ratio_pct": 73.67,
+      "cost_yi": 15.74,
+      "gross_margin_pct": 36.02,
+      "note": ""
+    },
+    {
+      "code": "600105",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "境外",
+      "revenue_yi": 8.79,
+      "revenue_ratio_pct": 26.33,
+      "cost_yi": 8.34,
+      "gross_margin_pct": 5.15,
+      "note": ""
+    }
+  ],
+  "by_industry": [
+    {
+      "code": "600105",
+      "date": "2026-06-30",
+      "dim": "按行业",
+      "item": "光通信",
+      "revenue_yi": 12.35,
+      "revenue_ratio_pct": 36.97,
+      "cost_yi": 5.12,
+      "gross_margin_pct": 58.52,
+      "note": ""
+    },
+    {
+      "code": "600105",
+      "date": "2026-06-30",
+      "dim": "按行业",
+      "item": "汽车线束",
+      "revenue_yi": 8.77,
+      "revenue_ratio_pct": 26.27,
+      "cost_yi": 8.02,
+      "gross_margin_pct": 8.61,
+      "note": ""
+    },
+    {
+      "code": "600105",
+      "date": "2026-06-30",
+      "dim": "按行业",
+      "item": "电力工程",
+      "revenue_yi": 6.56,
+      "revenue_ratio_pct": 19.66,
+      "cost_yi": 6.07,
+      "gross_margin_pct": 7.56,
+      "note": ""
+    },
+    {
+      "code": "600105",
+      "date": "2026-06-30",
+      "dim": "按行业",
+      "item": "超导及铜导体",
+      "revenue_yi": 4.84,
+      "revenue_ratio_pct": 14.51,
+      "cost_yi": 4.47,
+      "gross_margin_pct": 7.66,
+      "note": ""
+    },
+    {
+      "code": "600105",
+      "date": "2026-06-30",
+      "dim": "按行业",
+      "item": "其他(补充)",
+      "revenue_yi": 0.8,
+      "revenue_ratio_pct": 2.41,
+      "cost_yi": 0.4,
+      "gross_margin_pct": 50.83,
+      "note": ""
+    },
+    {
+      "code": "600105",
+      "date": "2026-06-30",
+      "dim": "按行业",
+      "item": "大数据应用",
+      "revenue_yi": 0.06,
+      "revenue_ratio_pct": 0.18,
+      "cost_yi": 0.01,
+      "gross_margin_pct": 91.2,
+      "note": ""
+    }
+  ],
+  "overseas_revenue_ratio_pct": 26.33,
+  "domestic_revenue_ratio_pct": 73.67,
+  "blended_gross_margin_pct": 27.89,
+  "industry_gross_margin_pct": 27.88,
+  "margin_gap_pct": 0.01,
+  "margin_gap_ok": true,
+  "checks": [
+    {
+      "dim": "按产品",
+      "ratio_sum_pct": 100.0,
+      "ok": true
+    },
+    {
+      "dim": "按地区",
+      "ratio_sum_pct": 100.0,
+      "ok": true
+    },
+    {
+      "dim": "按行业",
+      "ratio_sum_pct": 100.0,
+      "ok": true
+    }
+  ],
+  "history_dates": [
+    "2026-06-30",
+    "2025-12-31",
+    "2025-06-30",
+    "2024-12-31",
+    "2024-06-30",
+    "2023-12-31",
+    "2023-06-30",
+    "2022-12-31",
+    "2022-06-30",
+    "2021-12-31",
+    "2021-06-30",
+    "2020-12-31",
+    "2020-06-30",
+    "2019-12-31",
+    "2019-06-30",
+    "2018-12-31",
+    "2018-06-30",
+    "2017-12-31"
+  ],
+  "caveats": [
+    "分部毛利率为公司披露口径，含分摊假设；不可与同业分部直接横比",
+    "「智能硬件」等合并口径可能跨年调整（如 AI 眼镜并入口径变化），趋势判断须回年报原文",
+    "占比合计与加权毛利率两项校验见 checks / margin_gap_pct，不通过则本摘要不可用于结论"
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "code": "603596",
+  "name": "伯特利",
+  "date": "2025-12-31",
+  "confidence": "medium",
+  "confidence_note": "东财 F10 转述年报/半年报「分部报告」，非一手 PDF；分部划分口径可能逐年调整，跨年比较须核年报原文",
+  "by_product": [
+    {
+      "code": "603596",
+      "date": "2025-12-31",
+      "dim": "按产品",
+      "item": "智能电控产品",
+      "revenue_yi": 58.55,
+      "revenue_ratio_pct": 48.73,
+      "cost_yi": 46.61,
+      "gross_margin_pct": 20.4,
+      "note": ""
+    },
+    {
+      "code": "603596",
+      "date": "2025-12-31",
+      "dim": "按产品",
+      "item": "机械制动产品",
+      "revenue_yi": 51.7,
+      "revenue_ratio_pct": 43.03,
+      "cost_yi": 43.5,
+      "gross_margin_pct": 15.87,
+      "note": ""
+    },
+    {
+      "code": "603596",
+      "date": "2025-12-31",
+      "dim": "按产品",
+      "item": "机械转向产品",
+      "revenue_yi": 5.74,
+      "revenue_ratio_pct": 4.78,
+      "cost_yi": 5.15,
+      "gross_margin_pct": 10.18,
+      "note": ""
+    },
+    {
+      "code": "603596",
+      "date": "2025-12-31",
+      "dim": "按产品",
+      "item": "其他(补充)",
+      "revenue_yi": 3.04,
+      "revenue_ratio_pct": 2.53,
+      "cost_yi": 0.36,
+      "gross_margin_pct": 88.26,
+      "note": ""
+    },
+    {
+      "code": "603596",
+      "date": "2025-12-31",
+      "dim": "按产品",
+      "item": "其他产品",
+      "revenue_yi": 1.11,
+      "revenue_ratio_pct": 0.93,
+      "cost_yi": 0.92,
+      "gross_margin_pct": 17.25,
+      "note": ""
+    }
+  ],
+  "by_region": [
+    {
+      "code": "603596",
+      "date": "2025-12-31",
+      "dim": "按地区",
+      "item": "国内",
+      "revenue_yi": 102.96,
+      "revenue_ratio_pct": 85.7,
+      "cost_yi": 84.83,
+      "gross_margin_pct": 17.61,
+      "note": ""
+    },
+    {
+      "code": "603596",
+      "date": "2025-12-31",
+      "dim": "按地区",
+      "item": "国外",
+      "revenue_yi": 14.14,
+      "revenue_ratio_pct": 11.77,
+      "cost_yi": 11.35,
+      "gross_margin_pct": 19.75,
+      "note": ""
+    },
+    {
+      "code": "603596",
+      "date": "2025-12-31",
+      "dim": "按地区",
+      "item": "其他(补充)",
+      "revenue_yi": 3.04,
+      "revenue_ratio_pct": 2.53,
+      "cost_yi": 0.36,
+      "gross_margin_pct": 88.26,
+      "note": ""
+    }
+  ],
+  "by_industry": [
+    {
+      "code": "603596",
+      "date": "2025-12-31",
+      "dim": "按行业",
+      "item": "汽车零部件行业",
+      "revenue_yi": 117.1,
+      "revenue_ratio_pct": 97.47,
+      "cost_yi": 96.18,
+      "gross_margin_pct": 17.87,
+      "note": ""
+    },
+    {
+      "code": "603596",
+      "date": "2025-12-31",
+      "dim": "按行业",
+      "item": "其他(补充)",
+      "revenue_yi": 3.04,
+      "revenue_ratio_pct": 2.53,
+      "cost_yi": 0.36,
+      "gross_margin_pct": 88.26,
+      "note": ""
+    }
+  ],
+  "overseas_revenue_ratio_pct": 11.77,
+  "domestic_revenue_ratio_pct": 85.7,
+  "blended_gross_margin_pct": 19.65,
+  "industry_gross_margin_pct": 19.65,
+  "margin_gap_pct": 0.0,
+  "margin_gap_ok": true,
+  "checks": [
+    {
+      "dim": "按产品",
+      "ratio_sum_pct": 100.0,
+      "ok": true
+    },
+    {
+      "dim": "按地区",
+      "ratio_sum_pct": 100.0,
+      "ok": true
+    },
+    {
+      "dim": "按行业",
+      "ratio_sum_pct": 100.0,
+      "ok": true
+    }
+  ],
+  "history_dates": [
+    "2025-12-31",
+    "2024-12-31",
+    "2023-12-31",
+    "2022-12-31",
+    "2022-06-30",
+    "2021-12-31",
+    "2020-12-31",
+    "2019-12-31",
+    "2018-12-31",
+    "2017-12-31",
+    "2016-12-31",
+    "2016-06-30",
+    "2015-12-31",
+    "2015-06-30",
+    "2014-12-31",
+    "2013-12-31"
+  ],
+  "caveats": [
+    "分部毛利率为公司披露口径，含分摊假设；不可与同业分部直接横比",
+    "「智能硬件」等合并口径可能跨年调整（如 AI 眼镜并入口径变化），趋势判断须回年报原文",
+    "占比合计与加权毛利率两项校验见 checks / margin_gap_pct，不通过则本摘要不可用于结论"
+  ]
+}

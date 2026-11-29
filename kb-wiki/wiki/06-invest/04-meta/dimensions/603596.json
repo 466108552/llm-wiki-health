@@ -1,0 +1,101 @@
+{
+ "code": "603596",
+ "name": "伯特利",
+ "built_at": "2026-11-29T18:59:48+08:00",
+ "pool_size": 85,
+ "composite": 55.18796657161312,
+ "n_dims": 10,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 61.904761904761905,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.5743692
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 75.7936507936508,
+   "confidence": "high",
+   "raw": {
+    "rev_cagr3": 29.444160870487114,
+    "np_cagr3": 23.28460009032969,
+    "rev_yoy_latest": 26.2
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 65.47619047619047,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 20.8904,
+    "nm_avg3": 11.825266666666666,
+    "roe_avg3": 18.72
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 43.25396825396825,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 0.7633333333333333,
+    "deduct_avg3": 93.75,
+    "ar_gap_inv": -5.57
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 34.523809523809526,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -90.53
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 30.952380952380956,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -55.71,
+    "net_debt_ratio_inv": -7.9195167451363595
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 58.33333333333333,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": -4.4745666666666715,
+    "growth_premium": 22.067705079262147
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 82.27946916471507,
+   "confidence": "high",
+   "raw": {
+    "pe_cheap": 96.6,
+    "pb_cheap": 93.8
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 30.131332082551594,
+   "confidence": "high",
+   "raw": {
+    "dividend_n": 1,
+    "buyback_incentive_n": 25
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": 69.23076923076924,
+   "confidence": "high",
+   "raw": {
+    "anchor_n": 3,
+    "anchor_confirmed_ratio": 0.0
+   }
+  }
+ }
+}

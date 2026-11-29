@@ -1,0 +1,99 @@
+{
+ "code": "300451",
+ "name": "创业慧康",
+ "built_at": "2026-11-29T18:59:48+08:00",
+ "pool_size": 85,
+ "composite": 56.56213704994193,
+ "n_dims": 10,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 66.66666666666666,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.6078433799999999
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 7.142857142857142,
+   "confidence": "low",
+   "raw": {
+    "rev_cagr3": -11.690567606504265,
+    "rev_yoy_latest": -20.1255
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 36.5079365079365,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 42.59536666666667,
+    "nm_avg3": -15.353299999999999,
+    "roe_avg3": -4.196666666666666
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 56.349206349206355,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 1.2299999999999998,
+    "deduct_avg3": 101.97000000000001,
+    "ar_gap_inv": -8.465499999999999
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 96.42857142857143,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": 812.78
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 71.42857142857143,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -24.68,
+    "net_debt_ratio_inv": 4.15335463258786
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 46.42857142857142,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": 17.2304,
+    "growth_premium": -19.067023397729233
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 70.23809523809523,
+   "confidence": "low",
+   "raw": {
+    "pb_cheap": 88.6
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 58.02063789868668,
+   "confidence": "high",
+   "raw": {
+    "dividend_n": 3,
+    "buyback_incentive_n": 25
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": 56.41025641025641,
+   "confidence": "high",
+   "raw": {
+    "anchor_n": 4,
+    "anchor_confirmed_ratio": 0.0
+   }
+  }
+ }
+}

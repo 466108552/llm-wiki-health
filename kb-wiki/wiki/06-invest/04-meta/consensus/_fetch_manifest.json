@@ -1,0 +1,39 @@
+{
+  "fetch_time": "2026-11-29T18:53:09+08:00",
+  "apis": {
+    "一致预期": "https://emweb.securities.eastmoney.com/PC_HSF10/ProfitForecast/PageAjax",
+    "业绩预告": "https://datacenter-web.eastmoney.com/api/data/v1/get RPT_PUBLIC_OP_NEWPREDICT"
+  },
+  "files": {
+    "002281": {
+      "name": "002281",
+      "years": 6,
+      "warnings": 20,
+      "inst": 10
+    },
+    "688027": {
+      "name": "688027",
+      "years": 6,
+      "warnings": 19,
+      "inst": 3
+    },
+    "688048": {
+      "name": "688048",
+      "years": 6,
+      "warnings": 12,
+      "inst": 5
+    },
+    "300516": {
+      "name": "300516",
+      "years": 3,
+      "warnings": 20,
+      "inst": 0
+    },
+    "300620": {
+      "name": "300620",
+      "years": 6,
+      "warnings": 20,
+      "inst": 4
+    }
+  }
+}

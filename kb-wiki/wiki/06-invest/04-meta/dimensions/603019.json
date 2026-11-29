@@ -1,0 +1,103 @@
+{
+ "code": "603019",
+ "name": "中科曙光",
+ "built_at": "2026-11-29T18:59:48+08:00",
+ "pool_size": 85,
+ "composite": 54.52670763196553,
+ "n_dims": 10,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 23.214285714285715,
+   "confidence": "high",
+   "raw": {
+    "seg_hhi_inv": 0.19162890999999993,
+    "cust_top1_inv": 0.1744
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 58.730158730158735,
+   "confidence": "high",
+   "raw": {
+    "rev_cagr3": 4.779427089394472,
+    "np_cagr3": 12.114477777527387,
+    "rev_yoy_latest": 38.7549
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 67.85714285714286,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 28.668499999999998,
+    "nm_avg3": 14.221733333333333,
+    "roe_avg3": 10.12
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 59.126984126984134,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 1.31,
+    "deduct_avg3": 75.27,
+    "ar_gap_inv": 30.7949
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 39.285714285714285,
+   "confidence": "high",
+   "raw": {
+    "inv_days_inv": -211.7,
+    "capex_ocf_inv": -69.84
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 45.23809523809524,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -54.45,
+    "net_debt_ratio_inv": 5.817148798692858
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 49.404761904761905,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": 3.303533333333327,
+    "growth_premium": -2.597028701830495
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 47.06284153005465,
+   "confidence": "high",
+   "raw": {
+    "pe_cheap": 72.8,
+    "pb_cheap": 61.3
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 76.50093808630395,
+   "confidence": "high",
+   "raw": {
+    "dividend_n": 3,
+    "buyback_incentive_n": 26
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": 78.84615384615385,
+   "confidence": "high",
+   "raw": {
+    "anchor_n": 5,
+    "anchor_confirmed_ratio": 0.0
+   }
+  }
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "code": "603501",
+ "name": "豪威集团",
+ "built_at": "2026-11-29T18:59:48+08:00",
+ "pool_size": 85,
+ "composite": 58.05147521780869,
+ "n_dims": 10,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 40.476190476190474,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.36685216
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 66.005291005291,
+   "confidence": "high",
+   "raw": {
+    "rev_cagr3": 12.849063288776508,
+    "np_cagr3": 59.85669050265672,
+    "rev_yoy_latest": 1.6801
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 65.07936507936508,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 27.28,
+    "nm_avg3": 9.774533333333332,
+    "roe_avg3": 11.066666666666668
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 36.904761904761905,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 2.4866666666666664,
+    "deduct_avg3": 71.14999999999999,
+    "ar_gap_inv": -32.6699
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 51.19047619047619,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -56.72
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 56.54761904761905,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -37.47,
+    "net_debt_ratio_inv": 3.003580177124552
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 59.523809523809526,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": 1.91503333333333,
+    "growth_premium": 5.47260749755154
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 65.3688524590164,
+   "confidence": "high",
+   "raw": {
+    "pe_cheap": 74.2,
+    "pb_cheap": 92.0
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 77.87992495309568,
+   "confidence": "high",
+   "raw": {
+    "dividend_n": 3,
+    "buyback_incentive_n": 26
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": 61.53846153846153,
+   "confidence": "high",
+   "raw": {
+    "anchor_n": 2,
+    "anchor_confirmed_ratio": 0.0
+   }
+  }
+ }
+}

@@ -1,0 +1,169 @@
+{
+  "code": "688981",
+  "name": "中芯国际",
+  "as_of": "2026-11-29T18:36:02+08:00",
+  "close_used": 134.42,
+  "years": [
+    {
+      "year": 2023,
+      "mark": "A",
+      "eps": 0.5633,
+      "bvps": 17.9293,
+      "roe_pct": 3.5,
+      "net_profit_yi": 48.23,
+      "implied_pe": 238.65,
+      "implied_pb": 7.5,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2024,
+      "mark": "A",
+      "eps": 0.432,
+      "bvps": 18.5792,
+      "roe_pct": 2.5,
+      "net_profit_yi": 36.99,
+      "implied_pe": 311.18,
+      "implied_pb": 7.23,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2025,
+      "mark": "A",
+      "eps": 0.5887,
+      "bvps": 18.852,
+      "roe_pct": 3.4,
+      "net_profit_yi": 50.41,
+      "implied_pe": 228.33,
+      "implied_pb": 7.13,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2026,
+      "mark": "E",
+      "eps": 1.024,
+      "bvps": 20.3122,
+      "roe_pct": 5.11,
+      "net_profit_yi": 88.03,
+      "implied_pe": 131.27,
+      "implied_pb": 6.62,
+      "revision": {
+        "tag": "上修",
+        "delta_pct": 9.893,
+        "prev_eps": 0.931818181818
+      }
+    },
+    {
+      "year": 2027,
+      "mark": "E",
+      "eps": 1.34,
+      "bvps": 21.6344,
+      "roe_pct": 6.17,
+      "net_profit_yi": 114.68,
+      "implied_pe": 100.31,
+      "implied_pb": 6.21,
+      "revision": {
+        "tag": "上修",
+        "delta_pct": 11.329,
+        "prev_eps": 1.203636363636
+      }
+    },
+    {
+      "year": 2028,
+      "mark": "E",
+      "eps": 1.624,
+      "bvps": 23.2289,
+      "roe_pct": 6.97,
+      "net_profit_yi": 139.12,
+      "implied_pe": 82.77,
+      "implied_pb": 5.79,
+      "revision": {
+        "tag": "上修",
+        "delta_pct": 9.595,
+        "prev_eps": 1.481818181818
+      }
+    }
+  ],
+  "rating": [
+    {
+      "window": "1月内",
+      "org_count": 4.83,
+      "rating": "买入"
+    },
+    {
+      "window": "2月内",
+      "org_count": 4.83,
+      "rating": "买入"
+    },
+    {
+      "window": "3月内",
+      "org_count": 4.88,
+      "rating": "买入"
+    },
+    {
+      "window": "6月内",
+      "org_count": 4.92,
+      "rating": "买入"
+    },
+    {
+      "window": "1年内",
+      "org_count": 4.87,
+      "rating": "买入"
+    }
+  ],
+  "progress": null,
+  "revision_summary": {
+    "count": 3,
+    "detail": [
+      {
+        "year": 2026,
+        "tag": "上修",
+        "delta_pct": 9.893,
+        "prev_eps": 0.931818181818
+      },
+      {
+        "year": 2027,
+        "tag": "上修",
+        "delta_pct": 11.329,
+        "prev_eps": 1.203636363636
+      },
+      {
+        "year": 2028,
+        "tag": "上修",
+        "delta_pct": 9.595,
+        "prev_eps": 1.481818181818
+      }
+    ],
+    "rule": "|修正幅度| ≤ 0.5% 记持平（避免四舍五入被读成上修）"
+  },
+  "forecast_inst_count": 8,
+  "warnings": [
+    {
+      "notice_date": "2022-11-11",
+      "report_date": "2022-12-31",
+      "metric": "营业收入",
+      "amount_lower_yi": 494.0,
+      "amount_upper_yi": 494.0,
+      "yoy_lower_pct": 38,
+      "yoy_upper_pct": 38,
+      "content": "预计2022年1-12月营业收入约:4,940,000万元,同比上年增长:38%左右。"
+    }
+  ],
+  "gates": {
+    "no_target_price": "R1：隐含 PE/PB 为现价÷预期值的客观换算，不是目标估值",
+    "no_direction": "R5：一致预期是市场看法的记录，不是本库判断"
+  },
+  "caveats": [
+    "一致预期为卖方覆盖机构均值，覆盖家数少的年份代表性弱（见 forecast_inst_count）",
+    "隐含 PE 用当前收盘价，价格变动后需重跑",
+    "业绩预告区间为公告原文，正式财报可能落在区间外（预告修正/审计调整）"
+  ]
+}

@@ -1,0 +1,101 @@
+{
+ "code": "600363",
+ "name": "联创光电",
+ "built_at": "2026-11-29T18:59:48+08:00",
+ "pool_size": 85,
+ "composite": 49.84919642236715,
+ "n_dims": 10,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 64.28571428571429,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.5874811300000001
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 34.65608465608465,
+   "confidence": "high",
+   "raw": {
+    "rev_cagr3": 0.2862698133572872,
+    "np_cagr3": 21.556175180510362,
+    "rev_yoy_latest": -19.1785
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 50.79365079365079,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 19.061833333333333,
+    "nm_avg3": 12.732233333333333,
+    "roe_avg3": 8.536666666666667
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 40.87301587301587,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 0.59,
+    "deduct_avg3": 89.83333333333333,
+    "ar_gap_inv": -2.788499999999999
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 27.380952380952383,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -103.8
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 35.714285714285715,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -41.02,
+    "net_debt_ratio_inv": -15.81270182992465
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 23.809523809523807,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": -6.303133333333339,
+    "growth_premium": -7.09018597786768
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 100.0,
+   "confidence": "high",
+   "raw": {
+    "pe_cheap": 99.7,
+    "pb_cheap": 99.7
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 68.41463414634146,
+   "confidence": "high",
+   "raw": {
+    "dividend_n": 3,
+    "buyback_incentive_n": 26
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": 52.56410256410256,
+   "confidence": "high",
+   "raw": {
+    "anchor_n": 2,
+    "anchor_confirmed_ratio": 0.0
+   }
+  }
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "code": "688256",
+ "name": "寒武纪",
+ "built_at": "2026-11-29T18:59:48+08:00",
+ "pool_size": 85,
+ "composite": 62.140510828635584,
+ "n_dims": 10,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 9.523809523809524,
+   "confidence": "high",
+   "raw": {
+    "seg_hhi_inv": 0.0003999399999998765,
+    "cust_top1_inv": 0.11340000000000006
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 99.4047619047619,
+   "confidence": "low",
+   "raw": {
+    "rev_cagr3": 107.3291076584363,
+    "rev_yoy_latest": 106.762
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 39.68253968253968,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 60.339866666666666,
+    "nm_avg3": -43.667399999999994,
+    "roe_avg3": 1.1466666666666672
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 86.5079365079365,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 1.3466666666666667,
+    "deduct_avg3": 133.35999999999999,
+    "ar_gap_inv": 41.322
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 44.642857142857146,
+   "confidence": "high",
+   "raw": {
+    "inv_days_inv": -727.7,
+    "capex_ocf_inv": 114.11
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 61.904761904761905,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -32.36,
+    "net_debt_ratio_inv": 2.428009300661778
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 97.61904761904762,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": 34.97489999999999,
+    "growth_premium": 99.95265186721133
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 47.150663544106166,
+   "confidence": "high",
+   "raw": {
+    "pe_cheap": 86.5,
+    "pb_cheap": 40.8
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 45.225140712945596,
+   "confidence": "high",
+   "raw": {
+    "dividend_n": 0,
+    "buyback_incentive_n": 48
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": 89.74358974358975,
+   "confidence": "high",
+   "raw": {
+    "anchor_n": 5,
+    "anchor_confirmed_ratio": 0.0
+   }
+  }
+ }
+}

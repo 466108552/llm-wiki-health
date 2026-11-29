@@ -1,0 +1,99 @@
+{
+ "code": "688719",
+ "name": "爱科赛博",
+ "built_at": "2026-11-29T18:59:48+08:00",
+ "pool_size": 85,
+ "composite": 53.34390541707616,
+ "n_dims": 10,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 50.0,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.48005573999999995
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 64.88095238095238,
+   "confidence": "low",
+   "raw": {
+    "rev_cagr3": 15.961156093747796,
+    "rev_yoy_latest": 15.588
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 56.34920634920635,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 36.27393333333333,
+    "nm_avg3": 6.147433333333333,
+    "roe_avg3": 6.39
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 48.01587301587302,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 0.2833333333333334,
+    "deduct_avg3": 95.66000000000001,
+    "ar_gap_inv": 4.847999999999999
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 3.571428571428571,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -1030.1
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 56.547619047619044,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -36.18,
+    "net_debt_ratio_inv": 1.4385692068429239
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 72.61904761904762,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": 10.908966666666661,
+    "growth_premium": 8.58470030252283
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 32.142857142857146,
+   "confidence": "low",
+   "raw": {
+    "pb_cheap": 51.9
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 63.41463414634146,
+   "confidence": "high",
+   "raw": {
+    "dividend_n": 2,
+    "buyback_incentive_n": 67
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": 85.8974358974359,
+   "confidence": "high",
+   "raw": {
+    "anchor_n": 4,
+    "anchor_confirmed_ratio": 0.0
+   }
+  }
+ }
+}

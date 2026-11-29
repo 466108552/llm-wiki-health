@@ -1,0 +1,101 @@
+{
+ "code": "600487",
+ "name": "亨通光电",
+ "built_at": "2026-11-29T18:59:48+08:00",
+ "pool_size": 85,
+ "composite": 52.06645245849563,
+ "n_dims": 10,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 91.66666666666666,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.7442456900000001
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 70.1058201058201,
+   "confidence": "high",
+   "raw": {
+    "rev_cagr3": 12.894340357171806,
+    "np_cagr3": 19.106797975267288,
+    "rev_yoy_latest": 29.7176
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 36.507936507936506,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 13.628966666666665,
+    "nm_avg3": 4.629666666666666,
+    "roe_avg3": 9.316666666666668
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 54.76190476190476,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 1.03,
+    "deduct_avg3": 94.38333333333333,
+    "ar_gap_inv": -1.1123999999999974
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 28.57142857142857,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -101.08
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 34.523809523809526,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -51.73,
+    "net_debt_ratio_inv": -5.588750939210705
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 38.09523809523809,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": -11.736000000000006,
+    "growth_premium": 5.517884565946839
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 33.07962529274005,
+   "confidence": "high",
+   "raw": {
+    "pe_cheap": 77.7,
+    "pb_cheap": 26.400000000000006
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 78.86491557223265,
+   "confidence": "high",
+   "raw": {
+    "dividend_n": 3,
+    "buyback_incentive_n": 35
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": 54.48717948717949,
+   "confidence": "high",
+   "raw": {
+    "anchor_n": 2,
+    "anchor_confirmed_ratio": 0.0
+   }
+  }
+ }
+}

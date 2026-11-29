@@ -1,0 +1,107 @@
+{
+  "code": "002594",
+  "built_at": "2026-11-29T17:33:48+08:00",
+  "source": "巨潮资讯 cninfo 定期报告 PDF 正文「主要销售客户和主要供应商情况」（一手），pypdf 提取 + 正则解析",
+  "periods": [
+    {
+      "report_date": "2026-06-30",
+      "title": "2026年半年度报告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225531835.PDF",
+      "error": "本期报告未披露「前五名客户销售额」"
+    },
+    {
+      "report_date": "2025-12-31",
+      "title": "2025年年度报告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-03-28/1225045351.PDF",
+      "page": 31,
+      "customers": {
+        "top5_total_yi": 1456.48,
+        "top5_total_raw": "145,648,095,000.00",
+        "top5_ratio_pct": 18.12,
+        "items": [
+          {
+            "rank": 1,
+            "label": "客户一",
+            "amount_yi": 1007.37,
+            "amount_raw": "100,736,686,000.00",
+            "ratio_pct": 12.53
+          },
+          {
+            "rank": 2,
+            "label": "客户二",
+            "amount_yi": 164.98,
+            "amount_raw": "16,498,131,000.00",
+            "ratio_pct": 2.05
+          },
+          {
+            "rank": 3,
+            "label": "客户三",
+            "amount_yi": 103.34,
+            "amount_raw": "10,333,863,000.00",
+            "ratio_pct": 1.29
+          },
+          {
+            "rank": 4,
+            "label": "客户四",
+            "amount_yi": 91.35,
+            "amount_raw": "9,135,092,000.00",
+            "ratio_pct": 1.14
+          },
+          {
+            "rank": 5,
+            "label": "客户五",
+            "amount_yi": 89.44,
+            "amount_raw": "8,944,323,000.00",
+            "ratio_pct": 1.11
+          }
+        ],
+        "top1_ratio_pct": 12.53,
+        "top1_amount_yi": 1007.37
+      },
+      "suppliers": {
+        "top5_total_yi": 987.0,
+        "top5_ratio_pct": 15.31,
+        "items": [
+          {
+            "rank": 1,
+            "label": "供应商一",
+            "amount_yi": 628.02,
+            "ratio_pct": 9.74
+          },
+          {
+            "rank": 2,
+            "label": "供应商二",
+            "amount_yi": 98.78,
+            "ratio_pct": 1.53
+          },
+          {
+            "rank": 3,
+            "label": "供应商三",
+            "amount_yi": 87.89,
+            "ratio_pct": 1.36
+          },
+          {
+            "rank": 4,
+            "label": "供应商四",
+            "amount_yi": 86.19,
+            "ratio_pct": 1.34
+          },
+          {
+            "rank": 5,
+            "label": "供应商五",
+            "amount_yi": 86.12,
+            "ratio_pct": 1.34
+          }
+        ]
+      },
+      "raw_notes": []
+    }
+  ],
+  "methods": {
+    "解析目标": "「前五名客户合计销售金额（元）」/「占年度销售总额比例」+ 客户一~五明细 + 供应商同构",
+    "单位": "原文为元，同时折算亿元（1 亿 = 1e8 元）",
+    "口径陷阱1": "**只有年报披露**：实测半年报全文无「前五名客户」小节，故为年度序列、无法按半年滚动；年度间可直接比（分母同为年度销售总额）",
+    "口径陷阱2": "原文只称「客户一…客户五」，不披露名称；任何具名归属（苹果/Meta 等）均为外部推断，引用须标「🔄 推测」"
+  },
+  "compliance": "R3 数值带单位与期次与 URL 溯源；R5 只登记已发生的披露事实，不推断客户身份、不预测订单"
+}

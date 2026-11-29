@@ -1,0 +1,145 @@
+# ============================================================================
+# 投资知识域 运行配置（06-invest，L1-L5 分层）
+# ============================================================================
+# 与 health-kb.yaml 并列；库根脚本当前不读取配置（文档式契约），
+# 保留本文件供后续脚本按域加载，以及人工查阅阈值口径。
+
+paths:
+  domain_root: "wiki/06-invest"
+  dashboard: "wiki/06-invest/00-dashboard.md"
+  portfolio: "wiki/06-invest/01-portfolio"
+  assets: "wiki/06-invest/02-assets"
+  watchlist: "wiki/06-invest/02-assets/_watchlist.md"
+  foundation: "wiki/06-invest/03-foundation"
+  event_schema: "wiki/06-invest/03-foundation/schema/event.md"
+  current_events: "wiki/06-invest/07-events/2026-11/_index.md"
+  meta: "wiki/06-invest/04-meta"
+  resources: "wiki/06-invest/05-resources"   # L1 原始资料只读区
+  themes: "wiki/06-invest/06-themes"
+  events: "wiki/06-invest/07-events"
+  reviews: "wiki/06-invest/08-reviews"
+  templates: "wiki/06-invest/09-templates"   # 注意：不是 05-resources/templates
+  stock_views: "wiki/06-invest/12-stock-views"   # 单股档案窗口（只读聚合，脚本生成，勿手改）
+  market_views: "wiki/06-invest/13-market-views" # 市场/行业/板块窗口（只读聚合，脚本生成，勿手改）
+  chan: "wiki/06-invest/10-chan"             # 缠论技术面复盘域（仅复盘，不参与判断）
+  qiankun: "wiki/06-invest/11-qiankun"       # 乾坤九法入场时机域（双闸门：价值定标的+九法定时机）
+  qiankun_resources: "wiki/06-invest/05-resources/qiankun"  # 九法原始资料（只读）
+
+lint:
+  required_fields: ["title", "tags", "created", "updated", "status", "type"]
+  min_tags: 2
+  min_links: 2
+  fragment_chars: 200
+  stale_days: 180
+  # 投资域用 index.jsonl + dashboard 索引，不要求每目录铺 _index.md
+  require_index_per_dir: false
+  # 骨架页（state:skeleton）豁免断链与孤立检查
+  skeleton_tag: "state:skeleton"
+
+layers:
+  L1: "05-resources — 采集存储，只读留存，记录来源与入库时间"
+  "L1/L3": "04-meta — 来源/标签/版本/检索索引，保证可追溯"
+  "L2/L4": "03-foundation — Schema/分类法/口径/检索与生成规则，约束 LLM"
+  L2: "06-themes + 02-assets — 知识编译（赛道五要素 / 标的四要素）"
+  "L2/L5": "07-events — 事件结构化摘要，定期归并到赛道/标的页"
+  L5: "00-dashboard + 01-portfolio + 08-reviews — 决策工作流"
+
+invest:
+  # 数值三件套校验：记录页表格必须含 币种/单位 与 数据时点
+  enforce_unit_and_time: true
+  # 账户号/银行卡/身份证 脱敏长度（仅保留末 N 位）
+  mask_keep_tail: 4
+  # 建议性措辞 —— 投资域禁止输出（人工约束，未写入脚本全局词表）
+  forbidden_phrases:
+    - 买入这只
+    - 卖出这只
+    - 目标价
+    - 满仓
+    - 必然上涨
+    - 稳赚
+  account_ids: ["a-share", "fund", "hk", "us", "cash"]
+  theme_count_expected: 12   # 当前已建 10，待补 2
+  # 关注池 + 事件卡闭环（R4：只追能改变现金流/竞争地位/风险判断的公开信息）
+  watchlist:
+    target_size: "20-30"
+    mvp_size: 10
+    anchors_per_asset: "3-5"
+    no_anchor_no_entry: true   # 没有锚点的公司不进池
+  event_card:
+    id_pattern: "EVT-YYYYMMDD-NNN"
+    grades: ["A", "B", "C", "D"]
+    ab_only_can_update_anchor: true
+    ab_ratio_alert_below: 0.20   # 低于 20% 收紧锚点/信息源，不要加公司
+    llm_role: "抽取 / 去重 / 初筛 / 提醒复查，不替人做判断"
+    # 价值六问（第 6 问来自缠论人事内核）
+    value_dimensions: ["改变验证锚点", "改变收入驱动因子", "改变竞争格局", "改变风险判断", "改变时间表", "改变对人的判断"]
+    # 人事意图：非例行公开信息即使无财务数据也直接 A 级
+    people_intent_is_A: true
+  people_anchor:
+    required_per_asset: 1        # 每家公司至少 1 个人事/利益锚点
+    anchor_kind: "people"
+    anchor_id_example: "insider_intent"
+    forbid_vague: "管理层优秀"   # 禁止笼统评价，写可证伪的意图与底线
+  source:
+    id_pattern: "SRC-YYYYMMDD-NNN"
+    whitelist: ["公告", "监管", "互动易", "纪要", "研报", "媒体"]
+    media_needs_traceback: true
+  # 赛道页五要素（L2 编译必填）
+  theme_elements: ["政策锚点", "验证锚点", "关键节点", "代表标的", "反证条件"]
+  # 标的页四要素（L2 编译必填）
+  asset_elements: ["公司事实", "收入驱动因子", "订单/中标记录", "赛道映射"]
+
+tags:
+  registry: "wiki/06-invest/04-meta/tag-registry.md"
+  dimensions: ["kind", "invest", "acct", "state", "year", "chan", "qk"]
+
+chan:
+  # 缠论域：仅作复盘记录（用户定稿），不参与买卖判断
+  mode: "review-only"           # review-only | decision-support（后者禁用，违反 R4/R5）
+  isolation_from: ["02-assets", "00-dashboard", "08-reviews"]
+  concepts: ["fractal", "stroke", "segment", "pivot", "divergence", "buy-sell-points"]
+  level_required: true          # 结构记录必须写明 K 线级别
+  forbid: ["买卖建议", "目标价", "仓位指令", "回写基本面锚点"]
+
+qiankun:
+  # 乾坤九法域：双闸门（用户定稿）= 价值定标的 + 九法定时机
+  mode: "timing-only"           # timing-only | decision-engine（后者禁用，违反 R6.1/R6.3）
+  gate_order: ["02-assets 价值闸门", "11-qiankun 九法闸门"]
+  value_gate_required: true     # 价值未过 → 九法信号无效，不得建入场页
+  forbid: ["回写价值锚点", "买卖建议", "目标价", "承诺收益", "做T仓位隔夜转底仓"]
+  first_bar_window: "09:30-09:35"   # 首根5分钟K线，数据时点必须写明
+  signal_authority: "05-resources/qiankun/乾坤九法九种格局.xlsx 工作表1"  # 结构化表格 > 图片OCR
+  entry_sequence: ["1主力建仓", "2依然建仓", "3持续建仓", "4主力洗盘", "5落底信号",
+                   "6准备进攻", "7进行攻击", "8起攻阶段", "90突破攻击", "91持续攻击"]
+  entry_focus: ["6准备进攻", "7进行攻击", "8起攻阶段", "90突破攻击", "91持续攻击"]
+  do_t_same_day_exit: true      # R6.6，做T原则 §4
+  disputed_fields:              # 原表数据存疑，标待核不执行
+    - "股市交易.xlsx/指标 仓位数值与趋势策略相悖"
+    - "九种格局.xlsx 工作表2 收黑/收红口径与工作表1 不一"
+
+stock_views:
+  # 单股档案窗口：只读聚合视图（用户定稿 = 单股档案页 + 脚本自动聚合）
+  purpose: "看单只股票的分析结果，不是整合填写的模板"
+  generator: "scripts/build_stock_views.py"
+  refresh: "python3 scripts/build_stock_views.py"
+  readonly: true                # 脚本覆盖生成，勿手改
+  no_fabrication: true          # 各维无实质内容 → 待投喂，绝不编造
+  source_domains:
+    fundamental: ["02-assets", "07-events", "08-reviews"]   # ✅ 参与判断
+    technical: ["10-chan", "11-qiankun"]                    # ❌ R5 / ⏱ R6，只反映状态
+  status_light: true            # 每维标注是否参与判断，不构成综合结论
+
+market_views:
+  # 市场/行业/板块窗口：自上而下看整体（用户定稿）
+  purpose: "看市场/行业/板块整体情况，确定个股投资空间"
+  generator: "scripts/build_market_views.py"
+  refresh: "python3 scripts/build_market_views.py"
+  readonly: true
+  no_fabrication: true
+  space_dimensions: ["市场水位 + 行业景气", "板块位次 + 比价"]
+  excluded_dimensions: ["天花板测算", "政策催化框架"]   # 用户本轮未选
+  sources:
+    market: ["11-qiankun/01-concepts/market-regime", "03-foundation/stock-analysis-framework"]
+    industry: ["06-themes"]
+    ranking: ["02-assets 锚点对照", "10-chan 比价关系认知"]
+  caution: "market-regime 原表仓位数据存疑，标待核不执行；比价按 R5 只作参考不参与价值判断"

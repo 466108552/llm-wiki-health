@@ -1,0 +1,68 @@
+{
+  "code": "601965",
+  "name": "中国汽研",
+  "date": "2026-09-30",
+  "confidence": "medium",
+  "confidence_note": "东财 F10 转述年报/半年报「分部报告」，非一手 PDF；分部划分口径可能逐年调整，跨年比较须核年报原文",
+  "by_product": [
+    {
+      "code": "601965",
+      "date": "2026-09-30",
+      "dim": "按产品",
+      "item": "汽车技术服务业务",
+      "revenue_yi": 30.15,
+      "revenue_ratio_pct": 91.41,
+      "cost_yi": null,
+      "gross_margin_pct": null,
+      "note": ""
+    },
+    {
+      "code": "601965",
+      "date": "2026-09-30",
+      "dim": "按产品",
+      "item": "装备制造业务",
+      "revenue_yi": 2.83,
+      "revenue_ratio_pct": 8.58,
+      "cost_yi": null,
+      "gross_margin_pct": null,
+      "note": ""
+    }
+  ],
+  "by_region": [],
+  "by_industry": [],
+  "overseas_revenue_ratio_pct": null,
+  "domestic_revenue_ratio_pct": null,
+  "blended_gross_margin_pct": 0.0,
+  "industry_gross_margin_pct": null,
+  "margin_gap_pct": null,
+  "margin_gap_ok": null,
+  "checks": [
+    {
+      "dim": "按产品",
+      "ratio_sum_pct": 99.99,
+      "ok": true
+    }
+  ],
+  "history_dates": [
+    "2026-09-30",
+    "2026-06-30",
+    "2025-12-31",
+    "2025-09-30",
+    "2025-06-30",
+    "2024-12-31",
+    "2024-06-30",
+    "2023-12-31",
+    "2023-06-30",
+    "2022-12-31",
+    "2022-06-30",
+    "2021-12-31",
+    "2021-06-30",
+    "2020-12-31",
+    "2020-06-30"
+  ],
+  "caveats": [
+    "分部毛利率为公司披露口径，含分摊假设；不可与同业分部直接横比",
+    "「智能硬件」等合并口径可能跨年调整（如 AI 眼镜并入口径变化），趋势判断须回年报原文",
+    "占比合计与加权毛利率两项校验见 checks / margin_gap_pct，不通过则本摘要不可用于结论"
+  ]
+}

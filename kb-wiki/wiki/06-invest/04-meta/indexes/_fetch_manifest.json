@@ -1,0 +1,80 @@
+{
+  "files": {
+    "000300-daily.csv": {
+      "benchmark": "沪深300",
+      "secid": "1.000300",
+      "source": "push2his kline klt=101 fqt=1（指数日K，收盘）",
+      "bars_requested": 300,
+      "actual_bars": 300,
+      "first_date": "2025-09-01",
+      "last_date": "2026-11-27",
+      "fetched_at": "2026-11-29T14:42:16+08:00",
+      "note": "指数日K独立落盘，供 market-stage 指数同步自算；不依赖 comparison 实时产物"
+    },
+    "000001-ohlcv.csv": {
+      "name": "上证指数",
+      "secid": "1.000001",
+      "role": "九法判读",
+      "daily_bars": 500,
+      "first_date": "2024-11-07",
+      "last_date": "2026-11-27",
+      "fetched_at": "2026-11-30T00:36:53+08:00",
+      "source": "东财 push2his kline klt=101 fqt=1（指数日K）",
+      "m5_bars": 1488,
+      "m5_days": 31,
+      "m5_first": "2026-10-16",
+      "m5_last": "2026-11-27",
+      "m5_source": "东财 push2his kline klt=5（硬上限 1488 根 ≈ 31 个交易日）",
+      "files": [
+        "000001-ohlcv.csv",
+        "000001-m5.csv"
+      ]
+    },
+    "399001-ohlcv.csv": {
+      "name": "深证成指",
+      "secid": "0.399001",
+      "role": "九法判读",
+      "daily_bars": 500,
+      "first_date": "2024-11-07",
+      "last_date": "2026-11-27",
+      "fetched_at": "2026-11-30T00:36:54+08:00",
+      "source": "东财 push2his kline klt=101 fqt=1（指数日K）",
+      "m5_bars": 1488,
+      "m5_days": 31,
+      "m5_first": "2026-10-16",
+      "m5_last": "2026-11-27",
+      "m5_source": "东财 push2his kline klt=5（硬上限 1488 根 ≈ 31 个交易日）",
+      "files": [
+        "399001-ohlcv.csv",
+        "399001-m5.csv"
+      ]
+    },
+    "000300-ohlcv.csv": {
+      "name": "沪深300",
+      "secid": "1.000300",
+      "role": "广度参照 + 最近交易日基准",
+      "daily_bars": 500,
+      "first_date": "2024-11-07",
+      "last_date": "2026-11-27",
+      "fetched_at": "2026-11-30T00:36:54+08:00",
+      "source": "东财 push2his kline klt=101 fqt=1（指数日K）",
+      "files": [
+        "000300-ohlcv.csv"
+      ]
+    },
+    "399006-ohlcv.csv": {
+      "name": "创业板指",
+      "secid": "0.399006",
+      "role": "广度参照",
+      "daily_bars": 500,
+      "first_date": "2024-11-07",
+      "last_date": "2026-11-27",
+      "fetched_at": "2026-11-30T00:36:54+08:00",
+      "source": "东财 push2his kline klt=101 fqt=1（指数日K）",
+      "files": [
+        "399006-ohlcv.csv"
+      ]
+    }
+  },
+  "built_at": "2026-11-30T00:36:55+08:00"
+}

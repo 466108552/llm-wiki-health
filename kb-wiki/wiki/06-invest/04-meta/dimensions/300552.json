@@ -1,0 +1,99 @@
+{
+ "code": "300552",
+ "name": "万集科技",
+ "built_at": "2026-11-29T18:59:48+08:00",
+ "pool_size": 85,
+ "composite": 53.682874713362516,
+ "n_dims": 10,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 73.80952380952381,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.64772455
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 50.59523809523809,
+   "confidence": "low",
+   "raw": {
+    "rev_cagr3": 7.808853469107935,
+    "rev_yoy_latest": 7.9341
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 23.412698412698408,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 31.748266666666666,
+    "nm_avg3": -33.17313333333333,
+    "roe_avg3": -15.729999999999999
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 63.888888888888886,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 0.34666666666666673,
+    "deduct_avg3": 106.20333333333333,
+    "ar_gap_inv": 15.164100000000001
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 58.333333333333336,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -49.91
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 64.88095238095238,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -34.23,
+    "net_debt_ratio_inv": 4.201362604087812
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 60.11904761904761,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": 6.383299999999995,
+    "growth_premium": 0.43239767788296746
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 78.57142857142857,
+   "confidence": "low",
+   "raw": {
+    "pb_cheap": 93.1
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 11.294559099437148,
+   "confidence": "high",
+   "raw": {
+    "dividend_n": 2,
+    "buyback_incentive_n": 2
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": 51.92307692307692,
+   "confidence": "high",
+   "raw": {
+    "anchor_n": 3,
+    "anchor_confirmed_ratio": 0.0
+   }
+  }
+ }
+}

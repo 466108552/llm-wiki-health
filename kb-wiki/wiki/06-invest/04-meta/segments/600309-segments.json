@@ -1,0 +1,193 @@
+{
+  "code": "600309",
+  "name": "万华化学",
+  "date": "2026-06-30",
+  "confidence": "medium",
+  "confidence_note": "东财 F10 转述年报/半年报「分部报告」，非一手 PDF；分部划分口径可能逐年调整，跨年比较须核年报原文",
+  "by_product": [
+    {
+      "code": "600309",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "石化系列",
+      "revenue_yi": 477.38,
+      "revenue_ratio_pct": 40.01,
+      "cost_yi": 444.9,
+      "gross_margin_pct": 6.8,
+      "note": ""
+    },
+    {
+      "code": "600309",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "聚氨酯系列",
+      "revenue_yi": 449.57,
+      "revenue_ratio_pct": 37.68,
+      "cost_yi": 327.96,
+      "gross_margin_pct": 27.05,
+      "note": ""
+    },
+    {
+      "code": "600309",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "精细化学品及新材料系列",
+      "revenue_yi": 225.48,
+      "revenue_ratio_pct": 18.9,
+      "cost_yi": 188.78,
+      "gross_margin_pct": 16.28,
+      "note": ""
+    },
+    {
+      "code": "600309",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "其他",
+      "revenue_yi": 130.47,
+      "revenue_ratio_pct": 10.94,
+      "cost_yi": 120.06,
+      "gross_margin_pct": 7.98,
+      "note": ""
+    },
+    {
+      "code": "600309",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "其他(补充)",
+      "revenue_yi": 8.67,
+      "revenue_ratio_pct": 0.73,
+      "cost_yi": 6.18,
+      "gross_margin_pct": 28.69,
+      "note": ""
+    },
+    {
+      "code": "600309",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "产品间抵销",
+      "revenue_yi": -98.4,
+      "revenue_ratio_pct": -8.25,
+      "cost_yi": -98.56,
+      "gross_margin_pct": null,
+      "note": ""
+    }
+  ],
+  "by_region": [
+    {
+      "code": "600309",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "境内",
+      "revenue_yi": 614.49,
+      "revenue_ratio_pct": 51.5,
+      "cost_yi": 496.45,
+      "gross_margin_pct": 19.21,
+      "note": ""
+    },
+    {
+      "code": "600309",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "境外",
+      "revenue_yi": 570.0,
+      "revenue_ratio_pct": 47.77,
+      "cost_yi": 486.68,
+      "gross_margin_pct": 14.62,
+      "note": ""
+    },
+    {
+      "code": "600309",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "其他(补充)",
+      "revenue_yi": 8.67,
+      "revenue_ratio_pct": 0.73,
+      "cost_yi": 6.18,
+      "gross_margin_pct": 28.69,
+      "note": ""
+    }
+  ],
+  "by_industry": [
+    {
+      "code": "600309",
+      "date": "2026-06-30",
+      "dim": "按行业",
+      "item": "化工行业",
+      "revenue_yi": 1177.92,
+      "revenue_ratio_pct": 98.72,
+      "cost_yi": 978.32,
+      "gross_margin_pct": 16.94,
+      "note": ""
+    },
+    {
+      "code": "600309",
+      "date": "2026-06-30",
+      "dim": "按行业",
+      "item": "其他(补充)",
+      "revenue_yi": 8.67,
+      "revenue_ratio_pct": 0.73,
+      "cost_yi": 6.18,
+      "gross_margin_pct": 28.69,
+      "note": ""
+    },
+    {
+      "code": "600309",
+      "date": "2026-06-30",
+      "dim": "按行业",
+      "item": "其他",
+      "revenue_yi": 6.57,
+      "revenue_ratio_pct": 0.55,
+      "cost_yi": 4.81,
+      "gross_margin_pct": 26.77,
+      "note": ""
+    }
+  ],
+  "overseas_revenue_ratio_pct": 47.77,
+  "domestic_revenue_ratio_pct": 51.5,
+  "blended_gross_margin_pct": 17.07,
+  "industry_gross_margin_pct": 17.08,
+  "margin_gap_pct": -0.01,
+  "margin_gap_ok": true,
+  "checks": [
+    {
+      "dim": "按产品",
+      "ratio_sum_pct": 100.01,
+      "ok": true
+    },
+    {
+      "dim": "按地区",
+      "ratio_sum_pct": 100.0,
+      "ok": true
+    },
+    {
+      "dim": "按行业",
+      "ratio_sum_pct": 100.0,
+      "ok": true
+    }
+  ],
+  "history_dates": [
+    "2026-06-30",
+    "2025-12-31",
+    "2025-06-30",
+    "2024-12-31",
+    "2024-06-30",
+    "2023-12-31",
+    "2023-06-30",
+    "2022-12-31",
+    "2022-06-30",
+    "2021-12-31",
+    "2021-06-30",
+    "2020-12-31",
+    "2020-06-30",
+    "2019-12-31",
+    "2019-06-30",
+    "2018-12-31",
+    "2018-06-30",
+    "2017-12-31"
+  ],
+  "caveats": [
+    "分部毛利率为公司披露口径，含分摊假设；不可与同业分部直接横比",
+    "「智能硬件」等合并口径可能跨年调整（如 AI 眼镜并入口径变化），趋势判断须回年报原文",
+    "占比合计与加权毛利率两项校验见 checks / margin_gap_pct，不通过则本摘要不可用于结论"
+  ]
+}

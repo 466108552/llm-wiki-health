@@ -1,0 +1,366 @@
+{
+  "code": "600309",
+  "name": "万华化学",
+  "as_of": "2026-11-29T16:07:47+08:00",
+  "close_used": null,
+  "years": [
+    {
+      "year": 2023,
+      "mark": "A",
+      "eps": 5.3716,
+      "bvps": 28.2367,
+      "roe_pct": 20.42,
+      "net_profit_yi": 168.16,
+      "implied_pe": null,
+      "implied_pb": null,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2024,
+      "mark": "A",
+      "eps": 4.1633,
+      "bvps": 30.1381,
+      "roe_pct": 14.29,
+      "net_profit_yi": 130.33,
+      "implied_pe": null,
+      "implied_pb": null,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2025,
+      "mark": "A",
+      "eps": 4.0017,
+      "bvps": 34.5972,
+      "roe_pct": 12.44,
+      "net_profit_yi": 125.27,
+      "implied_pe": null,
+      "implied_pb": null,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2026,
+      "mark": "E",
+      "eps": 6.4308,
+      "bvps": 39.6668,
+      "roe_pct": 16.31,
+      "net_profit_yi": 202.22,
+      "implied_pe": null,
+      "implied_pb": null,
+      "revision": {
+        "tag": "上修",
+        "delta_pct": 1.512,
+        "prev_eps": 6.335
+      }
+    },
+    {
+      "year": 2027,
+      "mark": "E",
+      "eps": 7.0927,
+      "bvps": 45.0963,
+      "roe_pct": 15.78,
+      "net_profit_yi": 223.04,
+      "implied_pe": null,
+      "implied_pb": null,
+      "revision": {
+        "tag": "上修",
+        "delta_pct": 0.947,
+        "prev_eps": 7.026153846154
+      }
+    },
+    {
+      "year": 2028,
+      "mark": "E",
+      "eps": 7.8572,
+      "bvps": 51.235,
+      "roe_pct": 15.34,
+      "net_profit_yi": 247.05,
+      "implied_pe": null,
+      "implied_pb": null,
+      "revision": {
+        "tag": "上修",
+        "delta_pct": 0.64,
+        "prev_eps": 7.8072
+      }
+    }
+  ],
+  "rating": [
+    {
+      "window": "1月内",
+      "org_count": 5,
+      "rating": "买入"
+    },
+    {
+      "window": "2月内",
+      "org_count": 4.8,
+      "rating": "买入"
+    },
+    {
+      "window": "3月内",
+      "org_count": 4.83,
+      "rating": "买入"
+    },
+    {
+      "window": "6月内",
+      "org_count": 4.85,
+      "rating": "买入"
+    },
+    {
+      "window": "1年内",
+      "org_count": 4.87,
+      "rating": "买入"
+    }
+  ],
+  "progress": {
+    "year": 2026,
+    "as_of_report": "2026-09-30",
+    "realized_cum_yi": 156.58,
+    "full_year_forecast_yi": 202.22,
+    "completion_pct": 77.4,
+    "note": "已实现为年初至今累计，与全年预测同口径比较；季度间不均衡时完成度不代表线性进度"
+  },
+  "revision_summary": {
+    "count": 3,
+    "detail": [
+      {
+        "year": 2026,
+        "tag": "上修",
+        "delta_pct": 1.512,
+        "prev_eps": 6.335
+      },
+      {
+        "year": 2027,
+        "tag": "上修",
+        "delta_pct": 0.947,
+        "prev_eps": 7.026153846154
+      },
+      {
+        "year": 2028,
+        "tag": "上修",
+        "delta_pct": 0.64,
+        "prev_eps": 7.8072
+      }
+    ],
+    "rule": "|修正幅度| ≤ 0.5% 记持平（避免四舍五入被读成上修）"
+  },
+  "forecast_inst_count": 17,
+  "warnings": [
+    {
+      "notice_date": "2026-07-07",
+      "report_date": "2026-06-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 98.0,
+      "amount_upper_yi": 104.0,
+      "yoy_lower_pct": 60.05,
+      "yoy_upper_pct": 69.85,
+      "content": "预计2026年1-6月归属于上市公司股东的净利润盈利:980,000万元至1,040,000万元,同比上年增长:60.05%至69.85%。"
+    },
+    {
+      "notice_date": "2026-07-07",
+      "report_date": "2026-06-30",
+      "metric": "扣除非经常性损益后的净利润",
+      "amount_lower_yi": 96.0,
+      "amount_upper_yi": 102.0,
+      "yoy_lower_pct": 53.75,
+      "yoy_upper_pct": 63.36,
+      "content": "预计2026年1-6月扣除非经常性损益后的净利润盈利:960,000万元至1,020,000万元,同比上年增长:53.75%至63.36%。"
+    },
+    {
+      "notice_date": "2022-01-29",
+      "report_date": "2021-12-31",
+      "metric": "扣除非经常性损益后的净利润",
+      "amount_lower_yi": 240.0,
+      "amount_upper_yi": 252.0,
+      "yoy_lower_pct": 152,
+      "yoy_upper_pct": 165,
+      "content": "预计2021年1-12月扣除非经常性损益后的净利润盈利:2,400,000万元至2,520,000万元,同比上年增长:152%至165%,同比上年增长1,450,000万元至1,570,000万元。"
+    },
+    {
+      "notice_date": "2022-01-18",
+      "report_date": "2021-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 240.0,
+      "amount_upper_yi": 252.0,
+      "yoy_lower_pct": 139,
+      "yoy_upper_pct": 151,
+      "content": "预计2021年1-12月归属于上市公司股东的净利润盈利:2,400,000万元至2,520,000万元,同比上年增长:139%至151%。"
+    },
+    {
+      "notice_date": "2022-01-18",
+      "report_date": "2021-12-31",
+      "metric": "每股收益",
+      "amount_lower_yi": 0.0,
+      "amount_upper_yi": 0.0,
+      "yoy_lower_pct": null,
+      "yoy_upper_pct": null,
+      "content": "预计2021年1-12月每股收益盈利:7.64元至8.03元。"
+    },
+    {
+      "notice_date": "2021-07-09",
+      "report_date": "2021-06-30",
+      "metric": "每股收益",
+      "amount_lower_yi": 0.0,
+      "amount_upper_yi": 0.0,
+      "yoy_lower_pct": null,
+      "yoy_upper_pct": null,
+      "content": "预计2021年1-6月每股收益盈利:4.2700元至4.3300元。"
+    },
+    {
+      "notice_date": "2021-07-09",
+      "report_date": "2021-06-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 134.0,
+      "amount_upper_yi": 136.0,
+      "yoy_lower_pct": 373,
+      "yoy_upper_pct": 380,
+      "content": "预计2021年1-6月归属于上市公司股东的净利润盈利:1,340,000万元至1,360,000万元,同比上年增长:373%至380%。"
+    },
+    {
+      "notice_date": "2021-01-07",
+      "report_date": "2020-12-31",
+      "metric": "每股收益",
+      "amount_lower_yi": 0.0,
+      "amount_upper_yi": 0.0,
+      "yoy_lower_pct": null,
+      "yoy_upper_pct": null,
+      "content": "预计2020年1-12月每股收益盈利:3.06元至3.22元。"
+    },
+    {
+      "notice_date": "2021-01-07",
+      "report_date": "2020-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 96.0,
+      "amount_upper_yi": 101.0,
+      "yoy_lower_pct": -5,
+      "yoy_upper_pct": -0.3,
+      "content": "预计2020年1-12月归属于上市公司股东的净利润盈利:960,000万元至1,010,000万元,同比减少5%到基本持平。"
+    },
+    {
+      "notice_date": "2018-01-20",
+      "report_date": "2017-12-31",
+      "metric": "扣除非经常性损益后的净利润",
+      "amount_lower_yi": 106.16,
+      "amount_upper_yi": 106.16,
+      "yoy_lower_pct": 189,
+      "yoy_upper_pct": 189,
+      "content": "预计2017年1-12月扣除非经常性损益后的净利润盈利1,061,630.08万元,同比上期增长189%。"
+    },
+    {
+      "notice_date": "2018-01-20",
+      "report_date": "2017-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 110.39,
+      "amount_upper_yi": 110.39,
+      "yoy_lower_pct": 200,
+      "yoy_upper_pct": 200,
+      "content": "预计2017年1-12月归属于上市公司股东的净利润盈利1,103,942.18万元,同比上期增长200%。"
+    },
+    {
+      "notice_date": "2017-01-18",
+      "report_date": "2016-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 36.8,
+      "amount_upper_yi": 36.8,
+      "yoy_lower_pct": 130,
+      "yoy_upper_pct": 130,
+      "content": "预计2016年1-12月归属于上市公司股东的净利润368000万元左右,与上年同期相比将增长130%左右"
+    },
+    {
+      "notice_date": "2016-10-12",
+      "report_date": "2016-09-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": null,
+      "amount_upper_yi": null,
+      "yoy_lower_pct": 70,
+      "yoy_upper_pct": 70,
+      "content": "预计2016年1-9月归属于上市公司股东的净利润将增加70%左右"
+    },
+    {
+      "notice_date": "2011-10-12",
+      "report_date": "2011-09-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 0.0,
+      "amount_upper_yi": 0.0,
+      "yoy_lower_pct": 50,
+      "yoy_upper_pct": 60,
+      "content": "预计2011年1月1日至2011年9月30日，归属于上市公司股东的净利润约比去年同期增长50%-60%。"
+    },
+    {
+      "notice_date": "2011-07-14",
+      "report_date": "2011-06-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 0.0,
+      "amount_upper_yi": 0.0,
+      "yoy_lower_pct": 60,
+      "yoy_upper_pct": 60,
+      "content": "预计公司2011 年1-6月份归属于上市公司股东的净利润约比去年同期增长60%左右。\r\n业绩预增原因：\r\n公司控股子公司宁波万华聚氨酯有限公司第二套MDI装置投产，产能提升，利润增加。"
+    },
+    {
+      "notice_date": "2011-04-12",
+      "report_date": "2011-03-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 0.0,
+      "amount_upper_yi": 0.0,
+      "yoy_lower_pct": 80,
+      "yoy_upper_pct": 100,
+      "content": "预计公司2011 年1-3 月份归属于上市公司股东的净利润约比去年同期增长80%——100%之间。\r\n预增原因：本期产品销量增加、市场价格上涨。"
+    },
+    {
+      "notice_date": "2008-01-24",
+      "report_date": "2007-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": null,
+      "amount_upper_yi": 0.0,
+      "yoy_lower_pct": null,
+      "yoy_upper_pct": 75,
+      "content": "预计2007年度的净利润比去年同期增长75%左右。"
+    },
+    {
+      "notice_date": "2007-10-16",
+      "report_date": "2007-09-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": null,
+      "amount_upper_yi": 0.0,
+      "yoy_lower_pct": null,
+      "yoy_upper_pct": 90,
+      "content": "预计2007年1-9月的净利润比去年同期增长90%左右。"
+    },
+    {
+      "notice_date": "2007-07-11",
+      "report_date": "2007-06-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": null,
+      "amount_upper_yi": 0.0,
+      "yoy_lower_pct": null,
+      "yoy_upper_pct": 90,
+      "content": "预计2007年半年度的净利润比去年同期增长90%左右。"
+    },
+    {
+      "notice_date": "2006-01-24",
+      "report_date": "2005-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": null,
+      "amount_upper_yi": 0.0,
+      "yoy_lower_pct": null,
+      "yoy_upper_pct": 50,
+      "content": "预计2005年度的净利润比去年同期增长50%以上。"
+    }
+  ],
+  "gates": {
+    "no_target_price": "R1：隐含 PE/PB 为现价÷预期值的客观换算，不是目标估值",
+    "no_direction": "R5：一致预期是市场看法的记录，不是本库判断"
+  },
+  "caveats": [
+    "一致预期为卖方覆盖机构均值，覆盖家数少的年份代表性弱（见 forecast_inst_count）",
+    "隐含 PE 用当前收盘价，价格变动后需重跑",
+    "业绩预告区间为公告原文，正式财报可能落在区间外（预告修正/审计调整）"
+  ]
+}

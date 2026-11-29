@@ -1,0 +1,101 @@
+{
+ "code": "301215",
+ "name": "中汽股份",
+ "built_at": "2026-11-29T18:59:48+08:00",
+ "pool_size": 85,
+ "composite": 54.35407403989971,
+ "n_dims": 10,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 13.095238095238097,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.05669472000000009
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 67.72486772486774,
+   "confidence": "high",
+   "raw": {
+    "rev_cagr3": 21.175638426045595,
+    "np_cagr3": 14.344325174772932,
+    "rev_yoy_latest": 25.4875
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 80.55555555555556,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 65.65643333333334,
+    "nm_avg3": 38.935700000000004,
+    "roe_avg3": 6.383333333333333
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 35.714285714285715,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 1.4100000000000001,
+    "deduct_avg3": 85.76666666666665,
+    "ar_gap_inv": -34.332499999999996
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 48.80952380952381,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -60.23
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 41.666666666666664,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -38.15,
+    "net_debt_ratio_inv": -14.177467597208377
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 88.0952380952381,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": 40.291466666666665,
+    "growth_premium": 13.799182634820628
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 94.5647931303669,
+   "confidence": "high",
+   "raw": {
+    "pe_cheap": 99.5,
+    "pb_cheap": 99.0
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 26.51969981238274,
+   "confidence": "high",
+   "raw": {
+    "dividend_n": 2,
+    "buyback_incentive_n": 16
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": 46.794871794871796,
+   "confidence": "high",
+   "raw": {
+    "anchor_n": 2,
+    "anchor_confirmed_ratio": 0.0
+   }
+  }
+ }
+}

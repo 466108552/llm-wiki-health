@@ -1,0 +1,184 @@
+{
+  "code": "688387",
+  "name": "688387",
+  "date": "2025-12-31",
+  "confidence": "medium",
+  "confidence_note": "东财 F10 转述年报/半年报「分部报告」，非一手 PDF；分部划分口径可能逐年调整，跨年比较须核年报原文",
+  "by_product": [
+    {
+      "code": "688387",
+      "date": "2025-12-31",
+      "dim": "按产品",
+      "item": "移动通信一体化服务",
+      "revenue_yi": 22.15,
+      "revenue_ratio_pct": 36.05,
+      "cost_yi": 19.98,
+      "gross_margin_pct": 9.82,
+      "note": ""
+    },
+    {
+      "code": "688387",
+      "date": "2025-12-31",
+      "dim": "按产品",
+      "item": "系统设备",
+      "revenue_yi": 13.65,
+      "revenue_ratio_pct": 22.21,
+      "cost_yi": 7.97,
+      "gross_margin_pct": 41.59,
+      "note": ""
+    },
+    {
+      "code": "688387",
+      "date": "2025-12-31",
+      "dim": "按产品",
+      "item": "行业专网设备及其他",
+      "revenue_yi": 12.36,
+      "revenue_ratio_pct": 20.11,
+      "cost_yi": 8.07,
+      "gross_margin_pct": 34.7,
+      "note": ""
+    },
+    {
+      "code": "688387",
+      "date": "2025-12-31",
+      "dim": "按产品",
+      "item": "天馈设备",
+      "revenue_yi": 5.92,
+      "revenue_ratio_pct": 9.63,
+      "cost_yi": 4.9,
+      "gross_margin_pct": 17.16,
+      "note": ""
+    },
+    {
+      "code": "688387",
+      "date": "2025-12-31",
+      "dim": "按产品",
+      "item": "室分设备",
+      "revenue_yi": 3.77,
+      "revenue_ratio_pct": 6.13,
+      "cost_yi": 3.19,
+      "gross_margin_pct": 15.26,
+      "note": ""
+    },
+    {
+      "code": "688387",
+      "date": "2025-12-31",
+      "dim": "按产品",
+      "item": "移动通信网络运维服务",
+      "revenue_yi": 3.43,
+      "revenue_ratio_pct": 5.59,
+      "cost_yi": 3.09,
+      "gross_margin_pct": 10.07,
+      "note": ""
+    },
+    {
+      "code": "688387",
+      "date": "2025-12-31",
+      "dim": "按产品",
+      "item": "其他(补充)",
+      "revenue_yi": 0.18,
+      "revenue_ratio_pct": 0.29,
+      "cost_yi": 0.07,
+      "gross_margin_pct": 62.29,
+      "note": ""
+    }
+  ],
+  "by_region": [
+    {
+      "code": "688387",
+      "date": "2025-12-31",
+      "dim": "按地区",
+      "item": "境内",
+      "revenue_yi": 58.29,
+      "revenue_ratio_pct": 94.86,
+      "cost_yi": 45.56,
+      "gross_margin_pct": 21.84,
+      "note": ""
+    },
+    {
+      "code": "688387",
+      "date": "2025-12-31",
+      "dim": "按地区",
+      "item": "境外",
+      "revenue_yi": 2.98,
+      "revenue_ratio_pct": 4.85,
+      "cost_yi": 1.64,
+      "gross_margin_pct": 45.08,
+      "note": ""
+    },
+    {
+      "code": "688387",
+      "date": "2025-12-31",
+      "dim": "按地区",
+      "item": "其他(补充)",
+      "revenue_yi": 0.18,
+      "revenue_ratio_pct": 0.29,
+      "cost_yi": 0.07,
+      "gross_margin_pct": 62.29,
+      "note": ""
+    }
+  ],
+  "by_industry": [
+    {
+      "code": "688387",
+      "date": "2025-12-31",
+      "dim": "按行业",
+      "item": "通信",
+      "revenue_yi": 61.27,
+      "revenue_ratio_pct": 99.71,
+      "cost_yi": 47.2,
+      "gross_margin_pct": 22.97,
+      "note": ""
+    },
+    {
+      "code": "688387",
+      "date": "2025-12-31",
+      "dim": "按行业",
+      "item": "其他(补充)",
+      "revenue_yi": 0.18,
+      "revenue_ratio_pct": 0.29,
+      "cost_yi": 0.07,
+      "gross_margin_pct": 62.29,
+      "note": ""
+    }
+  ],
+  "overseas_revenue_ratio_pct": 4.85,
+  "domestic_revenue_ratio_pct": 94.86,
+  "blended_gross_margin_pct": 23.08,
+  "industry_gross_margin_pct": 23.08,
+  "margin_gap_pct": 0.0,
+  "margin_gap_ok": true,
+  "checks": [
+    {
+      "dim": "按产品",
+      "ratio_sum_pct": 100.01,
+      "ok": true
+    },
+    {
+      "dim": "按地区",
+      "ratio_sum_pct": 100.0,
+      "ok": true
+    },
+    {
+      "dim": "按行业",
+      "ratio_sum_pct": 100.0,
+      "ok": true
+    }
+  ],
+  "history_dates": [
+    "2025-12-31",
+    "2024-12-31",
+    "2023-12-31",
+    "2022-12-31",
+    "2021-12-31",
+    "2021-06-30",
+    "2020-12-31",
+    "2019-12-31",
+    "2018-12-31"
+  ],
+  "caveats": [
+    "分部毛利率为公司披露口径，含分摊假设；不可与同业分部直接横比",
+    "「智能硬件」等合并口径可能跨年调整（如 AI 眼镜并入口径变化），趋势判断须回年报原文",
+    "占比合计与加权毛利率两项校验见 checks / margin_gap_pct，不通过则本摘要不可用于结论"
+  ]
+}

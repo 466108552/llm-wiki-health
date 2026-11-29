@@ -1,0 +1,101 @@
+{
+ "code": "300502",
+ "name": "新易盛",
+ "built_at": "2026-11-29T18:59:48+08:00",
+ "pool_size": 85,
+ "composite": 65.57467639724737,
+ "n_dims": 10,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 5.952380952380952,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.0025966199999998274
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 98.28042328042329,
+   "confidence": "high",
+   "raw": {
+    "rev_cagr3": 95.77642178811085,
+    "np_cagr3": 119.31647636713514,
+    "rev_yoy_latest": 92.9736
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 93.65079365079366,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 41.171,
+    "nm_avg3": 31.165966666666666,
+    "roe_avg3": 33.22
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 64.28571428571428,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 0.9500000000000001,
+    "deduct_avg3": 99.3,
+    "ar_gap_inv": 5.48360000000001
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 77.38095238095238,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -17.14
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 70.23809523809524,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -36.9,
+    "net_debt_ratio_inv": 14.706606667114425
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 91.07142857142858,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": 15.806033333333328,
+    "growth_premium": 88.39996599688588
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 59.211553473848554,
+   "confidence": "high",
+   "raw": {
+    "pe_cheap": 93.5,
+    "pb_cheap": 58.1
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 45.67542213883677,
+   "confidence": "high",
+   "raw": {
+    "dividend_n": 1,
+    "buyback_incentive_n": 47
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": 50.0,
+   "confidence": "high",
+   "raw": {
+    "anchor_n": 3,
+    "anchor_confirmed_ratio": 0.0
+   }
+  }
+ }
+}

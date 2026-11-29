@@ -1,0 +1,103 @@
+{
+ "code": "002273",
+ "name": "水晶光电",
+ "built_at": "2026-11-29T18:59:48+08:00",
+ "pool_size": 85,
+ "composite": 59.62534745971372,
+ "n_dims": 10,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 45.238095238095234,
+   "confidence": "high",
+   "raw": {
+    "seg_hhi_inv": 0.2839393800000001,
+    "cust_top1_inv": 0.3942
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 70.50264550264549,
+   "confidence": "high",
+   "raw": {
+    "rev_cagr3": 16.556425449648216,
+    "np_cagr3": 26.707988703312346,
+    "rev_yoy_latest": 20.3031
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 69.84126984126983,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 30.063599999999997,
+    "nm_avg3": 15.227199999999998,
+    "roe_avg3": 10.466666666666667
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 45.23809523809524,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 1.6466666666666665,
+    "deduct_avg3": 89.62333333333333,
+    "ar_gap_inv": -19.786900000000003
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 75.0,
+   "confidence": "high",
+   "raw": {
+    "inv_days_inv": -60.2,
+    "capex_ocf_inv": -55.43
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 70.23809523809524,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -25.97,
+    "net_debt_ratio_inv": 4.374208174968327
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 65.47619047619047,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": 4.698633333333326,
+    "growth_premium": 9.17996965842325
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 53.249414519906324,
+   "confidence": "high",
+   "raw": {
+    "pe_cheap": 86.1,
+    "pb_cheap": 59.1
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 44.41838649155722,
+   "confidence": "high",
+   "raw": {
+    "dividend_n": 3,
+    "buyback_incentive_n": 22
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": 57.05128205128206,
+   "confidence": "high",
+   "raw": {
+    "anchor_n": 14,
+    "anchor_confirmed_ratio": 0.0
+   }
+  }
+ }
+}

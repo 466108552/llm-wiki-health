@@ -1,0 +1,259 @@
+{
+  "code": "300855",
+  "name": "图南股份",
+  "as_of": "2026-11-29T18:31:12+08:00",
+  "close_used": 26.37,
+  "years": [
+    {
+      "year": 2023,
+      "mark": "A",
+      "eps": 0.8351,
+      "bvps": 4.6251,
+      "roe_pct": 19.88,
+      "net_profit_yi": 3.3,
+      "implied_pe": 31.58,
+      "implied_pb": 5.7,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2024,
+      "mark": "A",
+      "eps": 0.6751,
+      "bvps": 4.9173,
+      "roe_pct": 14.13,
+      "net_profit_yi": 2.67,
+      "implied_pe": 39.06,
+      "implied_pb": 5.36,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2025,
+      "mark": "A",
+      "eps": 0.3926,
+      "bvps": 5.074,
+      "roe_pct": 7.82,
+      "net_profit_yi": 1.55,
+      "implied_pe": 67.17,
+      "implied_pb": 5.2,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2026,
+      "mark": "E",
+      "eps": 1.142,
+      "bvps": 6.041,
+      "roe_pct": 19.44,
+      "net_profit_yi": 4.52,
+      "implied_pe": 23.09,
+      "implied_pb": 4.37,
+      "revision": {
+        "tag": "上修",
+        "delta_pct": 1.062,
+        "prev_eps": 1.13
+      }
+    },
+    {
+      "year": 2027,
+      "mark": "E",
+      "eps": 1.4533,
+      "bvps": 7.216,
+      "roe_pct": 20.94,
+      "net_profit_yi": 5.75,
+      "implied_pe": 18.14,
+      "implied_pb": 3.65,
+      "revision": {
+        "tag": "上修",
+        "delta_pct": 0.554,
+        "prev_eps": 1.445333333333
+      }
+    },
+    {
+      "year": 2028,
+      "mark": "E",
+      "eps": 1.8133,
+      "bvps": 8.673,
+      "roe_pct": 21.94,
+      "net_profit_yi": 7.17,
+      "implied_pe": 14.54,
+      "implied_pb": 3.04,
+      "revision": {
+        "tag": "上修",
+        "delta_pct": 0.555,
+        "prev_eps": 1.803333333333
+      }
+    }
+  ],
+  "rating": [
+    {
+      "window": "1月内",
+      "org_count": 4.5,
+      "rating": "增持"
+    },
+    {
+      "window": "2月内",
+      "org_count": 4.78,
+      "rating": "买入"
+    },
+    {
+      "window": "3月内",
+      "org_count": 4.78,
+      "rating": "买入"
+    },
+    {
+      "window": "6月内",
+      "org_count": 4.75,
+      "rating": "买入"
+    },
+    {
+      "window": "1年内",
+      "org_count": 4.76,
+      "rating": "买入"
+    }
+  ],
+  "progress": null,
+  "revision_summary": {
+    "count": 3,
+    "detail": [
+      {
+        "year": 2026,
+        "tag": "上修",
+        "delta_pct": 1.062,
+        "prev_eps": 1.13
+      },
+      {
+        "year": 2027,
+        "tag": "上修",
+        "delta_pct": 0.554,
+        "prev_eps": 1.445333333333
+      },
+      {
+        "year": 2028,
+        "tag": "上修",
+        "delta_pct": 0.555,
+        "prev_eps": 1.803333333333
+      }
+    ],
+    "rule": "|修正幅度| ≤ 0.5% 记持平（避免四舍五入被读成上修）"
+  },
+  "forecast_inst_count": 9,
+  "warnings": [
+    {
+      "notice_date": "2024-01-16",
+      "report_date": "2023-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 3.2,
+      "amount_upper_yi": 3.4,
+      "yoy_lower_pct": 25.59,
+      "yoy_upper_pct": 33.44,
+      "content": "预计2023年1-12月归属于上市公司股东的净利润盈利:32,000万元至34,000万元,同比上年增长:25.59%至33.44%。"
+    },
+    {
+      "notice_date": "2024-01-16",
+      "report_date": "2023-12-31",
+      "metric": "扣除非经常性损益后的净利润",
+      "amount_lower_yi": 3.02,
+      "amount_upper_yi": 3.22,
+      "yoy_lower_pct": 20.84,
+      "yoy_upper_pct": 28.85,
+      "content": "预计2023年1-12月扣除非经常性损益后的净利润盈利:30,200万元至32,200万元,同比上年增长:20.84%至28.85%。"
+    },
+    {
+      "notice_date": "2023-01-19",
+      "report_date": "2022-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 2.48,
+      "amount_upper_yi": 2.58,
+      "yoy_lower_pct": 36.76,
+      "yoy_upper_pct": 42.28,
+      "content": "预计2022年1-12月归属于上市公司股东的净利润盈利:24,800万元至25,800万元,同比上年增长:36.76%至42.28%。"
+    },
+    {
+      "notice_date": "2023-01-19",
+      "report_date": "2022-12-31",
+      "metric": "扣除非经常性损益后的净利润",
+      "amount_lower_yi": 2.42,
+      "amount_upper_yi": 2.52,
+      "yoy_lower_pct": 47.77,
+      "yoy_upper_pct": 53.87,
+      "content": "预计2022年1-12月扣除非经常性损益后的净利润盈利:24,200万元至25,200万元,同比上年增长:47.77%至53.87%。"
+    },
+    {
+      "notice_date": "2022-01-14",
+      "report_date": "2021-12-31",
+      "metric": "非经常性损益",
+      "amount_lower_yi": 0.15,
+      "amount_upper_yi": 0.2,
+      "yoy_lower_pct": 2.09,
+      "yoy_upper_pct": 36.12,
+      "content": "预计2021年1-12月非经常性损益:1,500万元至2,000万元。"
+    },
+    {
+      "notice_date": "2022-01-14",
+      "report_date": "2021-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 1.69,
+      "amount_upper_yi": 1.85,
+      "yoy_lower_pct": 54.93,
+      "yoy_upper_pct": 69.6,
+      "content": "预计2021年1-12月归属于上市公司股东的净利润盈利:16,900万元至18,500万元,同比上年增长:54.93%至69.6%。"
+    },
+    {
+      "notice_date": "2022-01-14",
+      "report_date": "2021-12-31",
+      "metric": "扣除非经常性损益后的净利润",
+      "amount_lower_yi": 1.49,
+      "amount_upper_yi": 1.7,
+      "yoy_lower_pct": 57.86,
+      "yoy_upper_pct": 80.11,
+      "content": "预计2021年1-12月扣除非经常性损益后的净利润盈利:14,900万元至17,000万元,同比上年增长:57.86%至80.11%。"
+    },
+    {
+      "notice_date": "2020-07-22",
+      "report_date": "2020-06-30",
+      "metric": "扣除非经常性损益后的净利润",
+      "amount_lower_yi": 0.4,
+      "amount_upper_yi": 0.42,
+      "yoy_lower_pct": 9.18,
+      "yoy_upper_pct": 14.63,
+      "content": "预计2020年1-6月扣除非经常性损益后的净利润盈利:4,000万元-4,200万元,同比上年上升:9.18%-14.63%。"
+    },
+    {
+      "notice_date": "2020-07-22",
+      "report_date": "2020-06-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 0.44,
+      "amount_upper_yi": 0.46,
+      "yoy_lower_pct": 4.89,
+      "yoy_upper_pct": 9.65,
+      "content": "预计2020年1-6月归属于上市公司股东的净利润盈利:4,400万元-4,600万元,同比上年上升:4.89%-9.65%。"
+    },
+    {
+      "notice_date": "2020-07-22",
+      "report_date": "2020-06-30",
+      "metric": "营业收入",
+      "amount_lower_yi": 2.4,
+      "amount_upper_yi": 2.45,
+      "yoy_lower_pct": 9.67,
+      "yoy_upper_pct": 11.96,
+      "content": "预计2020年1-6月营业收入:24,000万元-24,500万元,同比上年上升:9.67%-11.96%。"
+    }
+  ],
+  "gates": {
+    "no_target_price": "R1：隐含 PE/PB 为现价÷预期值的客观换算，不是目标估值",
+    "no_direction": "R5：一致预期是市场看法的记录，不是本库判断"
+  },
+  "caveats": [
+    "一致预期为卖方覆盖机构均值，覆盖家数少的年份代表性弱（见 forecast_inst_count）",
+    "隐含 PE 用当前收盘价，价格变动后需重跑",
+    "业绩预告区间为公告原文，正式财报可能落在区间外（预告修正/审计调整）"
+  ]
+}

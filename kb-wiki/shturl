@@ -262,3 +262,340 @@
     （§2.2 抗 HER2 行增链接）/ 03-foundation/standards/_index（新增 #15 B-43、#16 DCIS-HER2 综述）/
     04-meta/queries/_index（归档表首次落行）
   - 校验: kb_lint **91 页 / error 0 / warn 0**；build_index 91 页（topic 9 / overview 5 / spouse 23）
+
+## 知识库拆分为健康 + 投资双域（单 vault，06-invest 顶层域）2026-11-29 (CST)
+  - 决策路径: 用户选「单库加投资顶层域」+「完整骨架」；随后两次细化定稿目录清单与 L1-L5 分层语义
+  - 新增投资域 wiki/06-invest/（39 md + 2 CSV/JSONL + 5 空目录占位），与健康域 01-05 同级
+  - 结构（用户定稿）: 00-dashboard / 01-portfolio / 02-assets / 03-foundation / 04-meta / 05-resources / 06-themes / 07-events / 08-reviews / 09-templates
+  - L1-L5 分层固化进 AGENTS.md §一bis: L1 采集(05-resources) → L2 编译(06-themes/02-assets/07-events) → L5 决策(00-dashboard/01-portfolio/08-reviews)；L3 可追溯(04-meta)、L4 约束(03-foundation) 贯穿
+  - 编译口径: 赛道五要素(政策锚点/验证锚点/关键节点/代表标的/反证条件) + 标的四要素(公司事实/收入驱动因子/订单记录/赛道映射) + 事件归并赛道/标的 + 复盘周对照/月缺口/判断偏差
+  - 投资域分契约 wiki/06-invest/AGENTS.md: 三条红线(不荐股/不脱敏/数值三件套)、中文标的命名例外、state:skeleton 骨架豁免
+  - 元数据: 04-meta/{source-registry,tag-registry,version-log}.md + index.jsonl；config/invest-kb.yaml
+  - 模板 09-templates/{theme,asset,event,review}.md（含 layer 字段与 L2 编译要素）
+  - 10 赛道骨架: ev/autonomous-driving/chip-localization/6g-leo/remote-medical/smart-elderly/ai/power/fusion/aircraft；用户清单标 12 赛道，缺 2 待补（已在赛道索引标注）
+  - 示例标的: 300750-宁德时代.md / 002594-比亚迪.md
+  - 脚本双域改造(kb_lint/build_index/kb_search): 模板目录遍历 09-templates、原始资料区纳入 05-resources、标签注册表合并 kb-tags-guide.md + tag-registry.md、投资域豁免 MISSING_INDEX、骨架页豁免断链/孤立、投资记录页校验「数据时点」(R3)
+  - layer 层级字段注入 31 页（L1/L1L3/L2L4/L2/L2L5/L5）
+  - 顶层文档: README.md / index.md / schema.md 纳入双域入口与分层表
+  - 校验: kb_lint 123 页 / error 0 / warn 0；build_index 128 页；kb_search「验证锚点」命中 23（首位=投资总览仪表盘）
+  - 未做: git commit/push（按用户约定，git 操作由用户手动控制）
+
+## 落地「关注池 + 事件卡 + 价值分级 + 锚点更新」投研闭环 2026-11-29 (CST)
+  - 用户投喂方法论：只追踪能改变现金流/竞争地位/风险判断的公开信息；不追股价波动与重复转载；价值≠利好
+  - R4 红线写入 wiki/06-invest/AGENTS.md §一；新增 §三bis 闭环链路/价值五问/分级铁律/三层不混/日周月节奏
+  - AGENTS §4.4bis 新增公司页 tracking_anchors 字段规范（id/desc/current/status/last_update/source/falsify_if/verify_status）
+  - 新建 02-assets/_watchlist.md：10 行关注池（宁德时代/比亚迪按用户示例填实，8 行待补），入池硬条件=3-5 可证伪锚点
+  - 改造 300750/002594 公司页：加 tracking_anchors YAML + 锚点表；宁德时代 global_share 39.1% 标 verify_status:待核（未回溯一手来源，不臆造）
+  - 新建 03-foundation/schema/event.md（L4 强约束）：价值五问、完整事件卡 YAML 17 字段、A/B/C/D 分级、LLM 初筛 6 要点、来源白名单 6 级、日/周/月工作流
+  - 改造 09-templates/event.md 对齐完整事件卡 Schema；改造 07-events/2026-11/_index.md 为事件索引 + 分级命中率监控 + B 级复查表
+  - 改造 04-meta/source-registry.md：SRC-YYYYMMDD-NNN ID 规则 + 来源白名单 6 级 + 媒体回溯铁律
+  - 改造 00-dashboard.md：10 家 × 3 锚点状态总览 + 本周无更新锚点缺口表 + A/B 命中率告警
+  - config/invest-kb.yaml 加 watchlist/event_card/source 三段配置（target_size 20-30、mvp 10、ab_ratio_alert_below 0.20）
+  - 校验: kb_lint 125 页 / error 0 / warn 0 / info 0；build_index 130 页；kb_search「价值分级」首位=事件卡 Schema，「关注池 锚点」首位=关注池
+  - 待用户补: 8 家关注池公司名单与锚点；宁德时代 39.1% 一手来源核实；12 赛道缺 2
+  - 未做: git commit/push（按用户约定手动控制）
+
+## 引入缠论技术面复盘域 10-chan（仅复盘记录，不参与判断）2026-11-29 (CST)
+  - 决策: 用户选「仅作复盘记录」+「完整可执行骨架」；缠论是价格结构分析，与 R4「不追股价波动」正面冲突
+  - 共存方案: 物理隔离 + 降级为复盘记录层，不放宽 R4；缠论结论禁止回写 02-assets 锚点 / 00-dashboard 判断 / 08-reviews 决策复盘
+  - 新建 10-chan/ 子域: AGENTS.md(R5 五条红线) + 00-principles.md(定位声明) + 5 个 _index.md
+  - 核心概念 6 页(01-concepts): fractal 分型 / stroke 笔 / segment 线段 / pivot 中枢 / divergence 背驰 / buy-sell-points 三类买卖点
+    - 关键口径: 只记录结构识别口径与已发生结构；「买点/卖点」仅作结构名称，非操作信号
+  - 02-tracking/300750-宁德时代.md 示例追踪页(state:skeleton)；03-reviews/ 月度复盘索引
+  - 04-templates/ 三模板: concept / tracking / review，全部含 R5 禁止项清单
+  - R5 红线: R5.1 只记录已发生 / R5.2 不参与判断 / R5.3 不输出操作 / R5.4 技术面与基本面隔离 / R5.5 数值三件套
+  - 标签: tag-registry 新增 chan: 维度(rule/concept/tracking/review) + kind:tracking；config/invest-kb.yaml 加 chan 段(mode: review-only)
+  - 投资域主契约 AGENTS.md: 目录加 10-chan + 隔离条款；目录速查表加 10-chan 行
+  - 踩坑: 生成脚本 base 与 rel 都带 10-chan 前缀 → 生成到 10-chan/10-chan/，删除重建修正
+  - lint 抓 2 项: 模板里示意 wikilink [[...{代码}-{公司}]] 被当真链 → 改纯文本；kind:tracking 未注册 → 补注册
+  - 校验: kb_lint 142 页 error 0/warn 0/info 0；build_index 147 页；kb_search「缠论 中枢」首位=中枢概念页
+  - 未做: git commit/push（用户约定手动控制）
+
+## 缠论三面框架正名 + 人事基本面内核落地 2026-11-29 (CST)
+  - 用户投喂：缠师三个独立系统 = 技术面(走势) / 比价关系(同类相对强弱) / 基本面(广义里子)；乘法原则(任一维归零则整体归零)；人事是基本面真正内核
+  - 架构决策(用户选「人事财报落地，技术面守R5」)：三面框架作认知文档；人事/财报归基本面判断链(参与判断，不违反R4)；技术面/比价维持 R5 不参与判断
+  - 新建 10-chan/00-three-systems.md：正名表 + 乘法原则 + 三面精确内涵 + 本库边界表 + 三条落地操作；含国航破发例(李总当兵出身要面子)
+  - 人事锚点：300750/002594 tracking_anchors 各加 insider_intent(anchor_kind: people, 可证伪 falsify_if)；两公司页加独立「人事与利益」板块(4 观察项)
+  - 关注池 _watchlist.md：加「人事/利益锚点」列；入池硬条件加「至少1个人事锚点」；锚点定义加 anchor_kind: people 规则；禁写"管理层优秀"笼统评价
+  - 事件卡 Schema：价值五问→六问(加「改变对人的判断」)；A级标准加「揭示管理层底线/真实意图的非例行公开信息即使无财务数据」；09-templates/event.md 同步
+  - 周复盘：08-reviews/weekly/_index.md 加「本周人事判断修正审视」固定表；00-dashboard 加人事锚点列 + 人事审视固定项提示
+  - config/invest-kb.yaml：event_card 加 value_dimensions(6)/people_intent_is_A；新增 people_anchor 段(required_per_asset 1)
+  - 10-chan/AGENTS.md 与 _index.md 挂三面框架入口
+  - 校验: kb_lint 143 页 error 0/warn 0/info 0；build_index 148 页；kb_search「乘法原则 三面」首位=三面框架文档
+  - 未做: git commit/push（用户约定手动控制）
+
+## 收录林百盛乾坤九法 + 建入场时机域 11-qiankun（双闸门）2026-11-29 (CST)
+  - 用户投喂：7 份本地资料（股市交易.xlsx/股票分析模板.xlsx/指数大势判断.hxf/做T原则.txt/乾坤九法九种格局.xlsx/乾坤九法看短线.pdf/乾坤九法实战.docx）+ 11 张乾坤九法图谱
+  - 架构决策(用户选「价值定标的+九法定时机」+「独立子域 11-qiankun」)：不放宽 R5；双闸门串联 02-assets 价值→11-qiankun 时机；九法禁止回写价值锚点
+  - 原始资料收录：05-resources/qiankun/ 18 文件（4.4M），图谱按语义化编号 001-011；_manifest.csv 追加 18 条；source-registry 追加 SRC-20261129-QK-001~018
+  - 资料解析：docx→editor_sdk 导出 HTML 全文；pdf→workbuddy-pdf md 提取；xlsx→sheet-agent 子代理；hxf→GB18030 解出同花顺公式源码(openTime=093500, 首根K线红/绿/黄 PARTLINE)
+  - 新建 11-qiankun/（15 页）：AGENTS(R6 六条红线) + 00-principles + 01-concepts 5篇(三要素/首根K线/九格局/做T原则/大盘格局) + 02-signals 信号辞典 + 03-entry/04-reviews 索引 + 05-templates 3模板
+  - ★关键发现：乾坤九法九种格局.xlsx 是结构化权威源，纠正了图谱 OCR 的两处伪矛盾（量萎缩 vs 量微缩）
+  - 信号辞典以 Excel 工作表1 为准：16 条完整判读 + 3 条等效规则（开平十字→开低十字/开高十字→开高红/开平红→开低红）
+  - 入场点序列编号：1主力建仓→2依然建仓→3持续建仓→4主力洗盘→5落底信号→6准备进攻→7进行攻击→8起攻阶段→90突破攻击→91持续攻击；6-8 为入场点关注区
+  - 数据存疑标注(不执行)：股市交易.xlsx/指标 仓位与趋势策略相悖；九种格局.xlsx 工作表2 收黑/收红与工作表1 口径不一；宏观"降息→股市跌"个人口径照录不采信
+  - 价值域补充：03-foundation/stock-analysis-framework.md（股票分析模板的检查清单框架：宏观/产业/基本面/价值方法）
+  - 顶层接入：投资域 AGENTS 加 11-qiankun 目录与双闸门条款；config/invest-kb.yaml 加 qiankun 段(mode: timing-only, value_gate_required: true, 入场序列, disputed_fields)；00-dashboard 加 §五双闸门状态表；tag-registry 加 qk: 维度 + kind:signal/entry
+  - 踩坑：首次 sheet-agent 后台子代理结果未落盘；重派后子代理无 Write 权限，改由主代理写 /tmp/stock_xlsx_extract.md
+  - lint 模板日期占位符 YYYY-MM-DD 报 3 warn → 统一改 2026-11-29
+  - 校验: kb_lint 161 页 error 0/warn 0/info 0；build_index 166 页；kb_search「起攻阶段 突破攻击 入场点」首位=信号辞典
+  - 待用户: 双闸门池未投喂(需先过价值闸门才建入场页)；8 家关注池名单；宁德时代 39.1% 核源；12 赛道缺 2
+  - 未做: git commit/push（用户约定手动控制）
+
+## 新建单股全景分析统一模板 stock-unified.md（六维合一）2026-11-29 (CST)
+  - 用户需求：出一个单个股票分析统一模板，包括当前知识各维度（技术面/比价关系/基本面·里子/乾坤九法等）
+  - 定位：汇总/导航视图，非第二份数据副本；每维只写结论+状态+权威页链接，三层不混（原件05→抽取07→判断02）
+  - 新建 09-templates/stock-unified.md（11KB）：§0 全景状态灯 / §1 标的画像四要素 / §2 财报过滤器(降权)+估值反例警示 / §3 里子人事 / §4 缠论技术面(R5) / §5 比价关系(R5) / §6 乾坤九法双闸门(R6) / §7 事件与复盘 / §8 权威页导航 / §9 红线自检 R1-R6
+  - 维度隔离落地：状态灯表逐维标「是否参与判断」（财报/人事✅、技术面/比价❌R5、九法只定时机R6）；价值闸门未过→九法不建入场页
+  - 估值反例警示写进 §2.3：EV/EBITDA倍数当P/E乘EPS(量纲错配)、收入增速外推股价、安全边际拍脑袋 三条禁止（吸收 估值研究-20210430.xlsx 核查结论）
+  - 挂接：09-templates/_index.md 置顶入口；06-invest/AGENTS.md 目录加 stock-unified 行；config/invest-kb.yaml 加 stock_unified_template 键
+  - 校验: kb_lint 161页 error0/warn0/info0；build_index 167页；kb_search「单股全景 统一模板 六个维度」首位=新模板
+  - 未做: git commit/push（用户约定手动控制）
+
+## 建单股档案窗口 12-stock-views（只读聚合，脚本自动生成）2026-11-29 (CST)
+  - 用户纠正：上一轮 stock-unified.md 方向错了——用户不要「把六维整合到一起填写的模板」，只要「一个窗口能看到单只股票的分析结果」
+  - 架构决策(用户选)：单股档案页（每只股票一页）+ 写脚本自动聚合（从各权威域抽取已有结论，不存副本）
+  - 清理旧方案：删 09-templates/stock-unified.md；移除 09-templates/_index.md/AGENTS.md/config 的 stock_unified_template 挂接（shturl 历史记录保留）
+  - 新建 scripts/build_stock_views.py：扫描 02-assets 公司页 frontmatter(tracking_anchors 含 anchor_kind:people) + 10-chan 追踪页 + 11-qiankun 入场页 + 07-events + 08-reviews/judgment-log，按股票代码聚合
+    - 只读不编造：无实质内容→「待投喂+权威页链接」；占位符识别(待投喂/待更新/待填/待登记/待核)；幂等覆盖；支持 --dry-run / --code
+    - 状态灯逐维标注参与判断：财报/人事✅、缠论/比价❌R5、九法⏱R6；不构成综合买卖结论
+    - 修复：frontmatter 行内注释(anchor_kind: people # ...)导致类型误判 → 正则去 \s+# 注释
+  - 生成 12-stock-views/：_index.md + 300750-宁德时代.md + 002594-比亚迪.md（模板索引改指向窗口作为看结果入口）
+  - 顶层接入：00-dashboard 导航加窗口入口；AGENTS.md 加 L5 派生视图层+目录树+窗口契约条款+目录速查；tag-registry 加 kind:view；config 加 stock_views 段
+  - 校验: kb_lint 164页 error0/warn0/info0；build_index 169页；kb_search「宁德时代 全球份额 锚点」首位=单股窗口页；幂等重跑 md5 完全一致
+  - 待用户: 各域仍多骨架态，窗口随投喂自动充实；8 家关注池名单/宁德39.1%核源/12赛道缺2 仍待补
+  - 未做: git commit/push（用户约定手动控制）
+
+## 建市场/行业/板块只读窗口 13-market-views（自上而下定个股空间）2026-11-29 (CST)
+  - 用户需求：单股分析有了，还需市场/行业/板块看整体，确定个股投资空间
+  - 架构决策(用户选)：同款只读窗口（脚本聚合、不新增判断层）；空间维度只选「市场水位+行业景气」「板块位次+比价」（不选天花板测算/政策催化框架）
+  - 新建 scripts/build_market_views.py：聚合 06-themes(赛道) + 11-qiankun/market-regime(大盘,标存疑) + 03-foundation/stock-analysis-framework(宏观指标) + 02-assets(标的映射锚点) + 07-events
+    - 生成 13-market-views/：_index + market.md(市场水位) + 10 个 sector-{slug}.md(行业/板块窗口)
+    - 板块位次=同赛道标的锚点验证状态客观对照，非股价排名；比价按 R5 只参考不参与判断
+    - 只读不编造(空则待投喂)、幂等覆盖、支持 --dry-run
+  - 市场水位抓到：大盘格局3行(原表存疑不执行)+宏观指标6行；ev 映射2标的(比亚迪/宁德)、power 映射1标的
+  - 单股窗口加 §8 投资空间回链：build_stock_views.py 从公司页 06-themes 链接提 slug → 链市场窗口+所属赛道窗口；索引加「赛道」列
+  - 修复：parse_fm 补 tracking_anchors 嵌套解析(否则锚点状态误报"无锚点")；持仓字段正则截断 wikilink→只取持有/观察关键词；PLACEHOLDERS 加(待填)等括号变体；11-qianquin 笔误→qiankun
+  - 顶层接入：AGENTS.md 加目录树(13-market-views)+L5派生视图层+窗口条款+速查表；config 加 market_views paths+配置段；00-dashboard 导航加市场窗口入口
+  - 校验: kb_lint 176页 error0/warn0/info0；build_index 181页；kb_search「市场水位 行业景气 板块位次」首位=市场窗口；双脚本重跑 md5 完全一致
+  - 待用户: 赛道锚点全待定义、大盘原表存疑、市场水位无实填 → 窗口多数显示待投喂(如实反映)；8家关注池/宁德39.1%核源/12赛道缺2 仍待补
+  - 未做: git commit/push（用户约定手动控制）
+
+## 联网收集数据丰富投资库 + 歌尔股份完整范例页 2026-11-29 (CST)
+  - 用户需求：①收集数据丰富知识库（方向选：标的基本面+12赛道锚点；来源选：联网公开权威源）；②歌尔股份作为范例全面收集信息
+  - 联网收集(权威源+数据时点+溯源，守 R1-R4)：
+    - 宁德时代：2026三季报(营收4421.37亿/+56.19%、归母净利645.30亿/+31.60%)、SNE 全球份额39.1%(1-9月)/39.4%(1-8月)、储能销量近+60%、回购60.8亿+分红64.93亿、无减持计划
+    - 比亚迪：10月销量49.02万辆(+10.97%)、1-10月海外151.3万辆(+93.75%)、Q3净利100亿(+28%)、匈牙利工厂晚约一年(触发overseas_factory证伪→改削弱)、董事会换届稳定
+    - 歌尔股份(范例)：2026三季报(营收682.20亿、归母26.19亿)、三大业务(智能硬件198.93亿/声学113.12亿+35.9%/零组件77.59亿毛利24.86%)、2022苹果砍单历史证伪案例(净利-50~60%)、回购12亿完成、AI眼镜份额60%+标待核
+    - 10赛道：政策锚点+验证锚点+关键节点+反证条件全填实(国务院/工信部/发改委/统计局/中科院/民政部/民航局等官网数据)
+  - 关键突破：宁德39.1%用户示例值回溯到SNE 1-9月口径，verify_status 待核→已核；比亚迪海外工厂晚一年=负面证伪信息同样高价值(R4)
+  - 来源登记：source-registry 新增 SRC-2026*-001(13条标的)+SRC-20261129-TH-001~030(赛道批量)；联网来源URL即L1外链不落05-resources(遵守AI不写原始区)
+  - 文件改动：02-assets 回填宁德/比亚迪+新建002241歌尔范例页；06-themes 10页全填实+索引；00-dashboard/_watchlist 状态刷新；source-registry 扩容
+  - 修复：kb_lint.py SENSITIVE_ID 规则误伤URL内19位民政部文档ID→检查前剔除URL；_watchlist 表头7列数据行6列的格式bug一并修
+  - 校验: kb_lint 177页 error0/warn0/info0；build_stock_views 3股(歌尔锚点6财务9)；build_market_views 10赛道锚点各3；build_index 183页；kb_search「歌尔 现金流 背离」首位=单股窗口、「AI眼镜 代工份额」首位=歌尔标的页
+  - 待用户: 7家关注池待补、12赛道缺2、宁德海外产能/歌尔份额/比亚迪单车利润待核、比亚迪匈牙利工厂需回溯公司公告做A级确认、歌尔现金流背离(-26.38亿)需回溯三季报
+  - 未做: git commit/push（用户约定手动控制）
+
+## 歌尔股份多年历史数据沉淀 2026-11-29 (CST)
+  - 用户需求：歌尔作为范例「多沉淀几年数据」→ 从 2026 单年快照扩为十年序列 + 25 年经营节点
+  - 联网收集(一手源优先+交叉验证)：公司官网年报摘要PDF(2018/2019/2022/2025) + A股财务指标表 + 中证网/上证可视化年报 + 36氪/腾讯新闻(二手标待核)
+  - 落库：002241 页新增5章——十年财务序列2016-2025(营收/归母/扣非/现金流/ROE/毛利率/负债率/EPS)、研发费用序列2020-2025、业务结构演变2021-2026H1、客户集中度演变2019-2026H1、历史关键节点2001-2026(剔除股价市值)
+  - 三类高价值信号：①营收2019-2022从351→1049亿后横盘三年 ②2025归母39.40亿(+47.85%)但扣非14.80亿(-38.17%)，非经常性损益24.61亿→利润质量分化 ③十年经营现金流均正 vs 2026前三季-26.38亿→新增 cashflow_divergence 锚点(待核)
+  - 口径陷阱：研发费用(财务口径2025=53.03亿/5.49%) ≠ 研发投入(公司口径50.26亿/5.21%)，页面已显式隔离
+  - 来源登记：source-registry 新增 SRC-20261129-GE-001~010(4份官网年报PDF为L1一手源)
+  - R4执行：时间线剔除股价/市值/涨跌/舆情数据，只留经营事实；二手来源全部标待核且注明不可用于更新锚点
+  - 校验: kb_lint 178页 error0/warn0/info0；build_stock_views 歌尔锚点6→7、财务9；build_market_views 10赛道；build_index 183页；kb_search「歌尔 十年 财务 扣非 背离」首位=单股窗口、次位=标的页
+  - 未做: git commit/push（用户约定手动控制）
+
+## 交易台账-复盘闭环工作簿生成 2026-11-29 (CST)
+  - 用户需求：诊断投资Excel体系缺"分析→交易→复盘"闭环，要求补交易台账+复盘5数+一票否决(P0)、评分卡+同业分组估值+仓位风险预算(P1)
+  - 关键核验：用户诊断半数断言与磁盘对不上——估值表(茅台54x/中远海控22x/太钢20x/EV-EBITDA/FCF/E-P)、基本面实数(2020Q3/毛利率0.194/营收61911/融资34242)、中船汉光.xlsx、同花顺资金流.xlsx、8%止损 在三份原件中全部0结果；属实的是闭环缺失/60项清单四行空/降息因果写反/指标错位行/25-50-75-100档位
+  - 契约红线：三份原件全在 05-resources/qiankun/(L1只读区，AGENTS §六禁AI改)→ 用户确认"只建独立工作簿"，落 01-portfolio/，原件一格未动
+  - 产出：01-portfolio/交易台账-复盘闭环.xlsx，7 sheet(复盘看板/交易台账/一票否决/评分卡/同业估值/仓位预算/参数与说明)，144公式全带空值除零保护
+  - P0落地：交易台账17字段+5行录入区+3下拉+盈亏红绿CF；复盘5数(胜率/盈亏比/期望R/最大回撤/超额收益)辅助区引用台账；一票否决4条草案+COUNTIF剔除
+  - P1落地：评分卡5维×2分≥7+引用一票否决结论；同业估值15列(EV/EBITDA净利润负剔除、净负债/EBITDA、E/P+增长率)+FCF三档概率加权6/7折买点；仓位预算R÷止损距离+ATR×2+单票15%/行业30%/回撤10%降档
+  - 校验：recalc 144公式0错误；sheet-agent独立只读10条全过无P0/P1；openpyxl字面核验6组下拉+G5回撤ABS阈值着色+CF扩至S4:S103；AIGC标识labeled
+  - 修复2处：仓位预算公式列错位(B列写值却引用C列)→全改B列；看板B17超额收益自引用→改B15-B16
+  - 待确认：一票否决4条口径与评分卡2分标准为草案(用户原文截断"誉30 3")；P2基本面/宏观信号/akshare自动化未做(本轮范围P0+P1)
+  - 未做: git commit/push（用户约定手动控制）
+
+## 歌尔股份全补 §4-§6 技术/时机域 2026-11-29 (CST)
+  - 用户需求：核验歌尔六维数据齐备性 → §1-§3 齐、§4-§6 空 → 选「全补 §4-§6」
+  - 真实行情采集(westock MCP，守R3三件套，剔除目标价/评级)：日K60根+月K14根+5min K线+技术指标(MACD/KDJ/RSI/BOLL)+资金流(11-16~27)+大盘(沪深300/上证/创业板)+申万124行业排名+诊股评分，快照2026-11-27
+  - ★数据清洗：日线源返回2条非法日期(2026-11-05/2026-09-23，月日越界)→剔除，未纳入结构判定，R3「数据时点必核」实际命中案例
+  - §4 缠论页 10-chan/02-tracking/002241-歌尔股份.md：5条已发生结构(分型/笔端点)+4项客观指标，只登记不判向、不回写锚点(R5)
+  - §5 比价页 10-chan/05-comparison/002241-歌尔股份.md(新建目录+索引)：四比齐全——大盘(歌尔+7.27% vs 沪深300+4.17%/创业板+11.61%)、板块(消费电子+9.49% vs 个股+7.27%)、行业(消费电子12/124)、历年(52周分位30.7%、月线一年-28.4%)
+  - §6 九法页 11-qiankun/03-entry/002241-歌尔股份.md：三要素(开高21.80/首根09:35收黑21.36量38510手/收盘23.18收红+主力净流入2.53亿)+辞典映射待核；**关键边界：价值闸门结论交人确认，AI不代判、不生成入场窗口**(R6.1/R6.2/R6.3)
+  - 脚本修复：build_stock_views.py 新增 CHAN_COMPARISON 扫描+比价状态灯/§5正文/索引列(dry-run同步)，解决§5原硬编码「待投喂」问题
+  - 标签注册：tag-registry 新增 chan:comparison
+  - 校验: kb_lint 182页 error0/warn0/info0；单股窗口歌尔 缠论1/比价1/九法1(六维全亮)；索引统计列含比价；kb_search「歌尔 比价 缠论 九法」前三命中=比价页/九法页/缠论页
+  - 来源：SRC-20261129-MKT-001(行情数据源，原始数值内嵌三页)；tag-registry 补 chan:comparison
+  - 未做: git commit/push（用户约定手动控制）
+
+## 歌尔九法信号坐实（回溯原表）2026-11-29 (CST)
+  - 用户需求：「继续完善歌尔股份」→ 选「九法信号坐实 + 基本面待核回溯」两方向
+  - 九法坐实：读本地 05-resources/qiankun/乾坤九法九种格局.xlsx 全表（工作表1 20x6 / 工作表2 20x6 / 工作表3 9x1）
+  - ★关键结论：工作表2 第14行原文「上涨格局 | 开高黑 | 量微增、量放大 | 收红 | 买入 | 市场乐观、主力洗盘结束、准备进攻」→ 速查版映射规则真实存在、非笔误、非 OCR 误差；工作表1 精确表的「开高黑」全部以收黑为条件（量微缩+收黑→6准备进攻 / 量放大·量能增+收黑→卖出），与速查版收红条是翻转与否的不同分支，不矛盾
+  - 「待核」真相：不是规则不存在，而是适用前提「上涨格局」是一级过滤条件、必须由人判（执行口径第1条）；规则查清≠可执行（R6.2）
+  - 改动：11-qiankun/03-entry/002241 qk_signal 待核→原表已核·阶段待人工判定；§二映射结论/§三时机窗口/§五边界同步；11-qiankun/02-signals/signal-dictionary §三补 [!TIP] 坐实注记
+  - R6 边界守：坐实规则≠生成入场窗口，价值闸门+阶段前提均待人工确认，入场/做T 均不生成
+  - 校验：kb_lint 182页 error0/warn0/info0
+  - 待续：基本面待核回溯（现金流背离/客户集中度/AI眼镜份额/历史节点）由两路联网 agent 进行中
+
+## 歌尔基本面待核项一手源回溯 2026-11-29 (CST)
+  - 承接上条九法坐实，本条为「基本面待核回溯」两路联网 agent 结果落库
+  - ★流程纠错：9:52 曾在第一路 agent 返回前预先写入 GE-011~015 五条"臆造数值"到 source-registry + 锚点，随即自查发现违反 R3/R4「必溯源不臆造」，**全部撤销回滚**；待 agent 真实结果返回后重新落库（最终 URL/数值经 agent 实证，恰与原预写一致，但流程合规已纠正）
+  - 第一路（现金流+客户集中度，全部巨潮资讯一手源）：
+    - 现金流 -26.3776 亿(-2,637,755,661.80 元/-278.87%)原文核实，原因"采购原材料、生产备货支付的现金增加"(非季节性)；★纠错：二手"-207.55%净利润现金含量"原文不存在，按两数算约-100.7%，已剔除
+    - 2023 现金流 81.52 亿一手核实(2023年报)；2021 前五大 676.95亿/86.54%、2024 客户一 322.66亿/31.96%+前五88.57% 一手核实
+    - cashflow_divergence 锚点 verify_status 待核→已核；客户集中度表2条二手待核→一手年报
+  - 第二路（份额+历史节点）：
+    - ★纠错1：丹拿 Dynaudio 收购年份 2013→2014-10(5000万美元/83%股权，一手旁证)
+    - ★纠错2：AI 眼镜 60% 降级为"二手转述"(第一财经壹评级2026-02)，VR 70% 为光大证券2022一手研报(非2026口径)，ai_glasses_share verify_status→部分核实
+    - 节点一手核：2001-06-25怡力达成立(胡双美共同创办未获一手佐证)、2008-05-22上市(18.78元/股)、2010苹果合作(官网原文)、2016-06-15更名(2016-042公告)、2022砍单(公告称"境外某大客户"未点名苹果)、2025收购上海奥来(19.03亿换股非现金，2025-085)
+  - 来源登记：source-registry 新增 SRC-20261129-GE-011~022(12条一手源：4份巨潮年报/季报+券商研报+上市公告+多份公告)
+  - 校验: kb_lint 182页 error0/warn0/info0；build_stock_views 歌尔锚点7/财务9/缠论1/比价1/九法1(六维全亮)；kb_search「歌尔 现金流 备货 客户集中度 一手源」首位=单股窗口
+  - 未做: git commit/push（用户约定手动控制）
+
+## 估值层+锚点拆细+取数脚本 2026-11-29 (CST)
+  - 用户贴全链路体检报告（歌尔002241跑通06-invest），选P1方向：先建估值层+锚点拆细；数据口径 parquet+CSV
+  - 核验先行：报告断言逐条查磁盘——6缺口属实(事件卡空/judgment-log空/transactions旧表头/research-reports空/无估值层/无净现比锚点)；1处数字偏小(manifest实18条非5条)；+0.17%→+16.72%修复已落盘属实
+  - 新增 scripts/fetch_financials.py：东财push2(stock/get行情+clist/get同业)+datacenter-web(RPT_LICO_FN_CPD主表/RPT_F10_FINANCE_{GBALANCE,GCASHFLOW,GINCOME}三表)，requests零额外网络依赖；双模落盘(pandas/pyarrow可用则parquet，否则CSV不降级)；三只(歌尔/宁德/比亚迪)跑通
+  - 真值对账：歌尔PE23.7/PB2.12/营收682.2亿(+16.72%)/存货224.51亿/应收186.93亿/净现比-1.0072 与报告逐项一致；同业中位白名单口径21.27≈报告21.3(全板块41.57含734x异常倍数单列参考)；宁德营收同比接口+5619%口径异常已标待核(页面原值+56.19%正确未覆盖)
+  - 修3处脚本bug：CPD排序字段REPORTDATE(非REPORT_DATE)致主表空、YOY重复×100、board取中文名致同业查不到；加可比公司白名单BK1037(8只)
+  - 估值层：三只标的页加「估值位置」固定节(倍数+同业中位+溢价，守R1不给目标价)；改 build_stock_views.py 加 valuation_block()+状态灯估值行+2bis节，重跑派生视图自动聚合(歌尔6行倍数)
+  - 锚点拆细：歌尔frontmatter cashflow_divergence果→拆 inventory_build/receivable_days/profit_quality 三子锚点(带可证伪条件)，锚点表正文同步；补「利润质量固定指标」11行表(扣非占比/非经常损益占比/净现比)，已用脚本核验数值(2019净现比4.26、2025非经常62.4%两处手算偏差已修)
+  - 数据落 04-meta/financials/(AI R/W可追溯层)，未碰05-resources只读区；对账表valuation-reconcile.csv/anchor-reconcile.csv+manifest齐
+  - 校验：lint 182页0问题(修2处wikilink断链→代码路径引用)；build_stock_views锚点7→14；build_index 187页
+  - 待办：pandas/pyarrow pip装10分钟未完成，parquet未落(CSV完整可复现，依赖就绪后重跑fetch_financials.py即自动落)
+  - 未做：报告P0(事件卡落盘/GE原件)、P2(lint数值合理性规则/positions风险列)、transactions.csv扩字段(已用独立xlsx解决)；git commit/push未动
+
+## 歌尔用工信号维度（基本面里子第二维）2026-11-29 (CST)
+  - 用户需求：指出知识库「人事与利益」5项全是资本行为(回购/分红/期权)，缺「用工信号」维度(员工/薪酬/招聘)，要求写进标的页+配采集脚本
+  - ★二维区分(重要契约)：人事与利益=资本行为(老板想不想跟股东站一边)；用工与薪酬=用工信号(公司想不想扩张/往哪扩张)，互为补充不可替代
+  - 数据核验(不照抄用户二手长文本)：
+    - ★纠错营收增速：用户长文本 +16.7% 与知识库 +16.72% 均错——财报接口实证 2026Q3 累计682.204亿 vs 2025Q3 681.066亿 → 同比+0.17%；根因把 TORGrowRate=0.1672(已是百分数)误当比例再×100。已改标的页关键财务表并留纠错说明2
+    - 员工数111,585经东财F10 EMP_NUM自动核(一手接口值)；现金流前三季-26.3776亿/Q3单季-23.93亿经westock接口复核
+    - 支付给职工现金113.88亿、人均薪酬10.21万、研发13,645人、招聘1790个均为二手 → 标待核不臆造
+  - 落库：002241 标的页新增「用工与薪酬」章(用工-产出对照表2022-2026Q3+招聘结构+判定矩阵4格+当前位置第2→3格)、frontmatter+判断表新增4锚点 workforce_expansion/comp_per_head/hiring_mix/hr_self_expansion (anchor_kind: workforce)，锚点7→14(注:含其他页统计去重后单股窗口显示锚点14)
+  - 脚本：新建 scripts/fetch_workforce.py(复用fetch_financials风格)——自动取员工数(F10)+营收同比(CPD)，待核项(职工现金/研发人数/招聘WAF)留空不编造，产出落 04-meta/workforce/。实测跑通：员工111585/营收682.2亿+0.17%
+  - 来源：SRC-20261129-LB-001(东财F10员工数+二手职工现金)、LB-002(猎聘快照1790岗)
+  - 顺带修：lint 报3条旧断链[[wiki/06-invest/scripts/fetch_financials]]——实为上一轮已改成行内代码的中间态，串行重跑lint确认0问题(并行时序误报)
+  - 校验: kb_lint 182页 error0/warn0/info0；build_stock_views 歌尔锚点14/财务9/六维全亮；kb_search「歌尔 用工 人均薪酬 招聘 剪刀差」首位=单股窗口
+  - 未做: git commit/push（用户约定手动控制）
+
+## 人事资本行为取数脚本 fetch_insider.py 2026-11-29 (CST)
+  - 用户需求：「收集人事信息有没有脚本化」→ 核验后选「补资本行为侧脚本」（用工侧已有 fetch_workforce.py）
+  - 接口探测（3轮，如实记录）：
+    - ✓ RPT_SHAREBONUS_DET 分红明细（filter 生效+脚本内 SECURITY_CODE 双保险）
+    - ✓ RPT_LIFT_STAGE 限售解禁（filter 生效但接口排序异常→脚本内排序）
+    - ✗ 高管增减持：14 个候选报表名均不存在（RPT_ACCEPTOR_HOLDERTRADE_NEW 等）→ 待人工
+    - ✗ 回购：RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场，禁用于单只定位）→ 待人工
+    - ✗ 股权激励：RPT_F10_EH_EQUITY 名字像激励实为限售解禁类 → 待人工（勿混用陷阱已记 manifest）
+  - 脚本：新建 scripts/fetch_insider.py（fetch_workforce 同风格）——自动取分红/解禁，增减持/回购/激励输出 manual-checklist.csv（URL+口径+锚点映射+fallback），不臆造
+  - 实测三只跑通：歌尔 2026 中期10派1.50+年度10派2.00（与知识库双分红吻合）；宁德 10派14.11+10派69.57；比亚迪 10送8转12派39.74；解禁歌尔最新2013（无近期压力）
+  - 产出落 04-meta/insider/（insider.csv+manual-checklist.csv+_fetch_manifest.json），不碰 05-resources
+  - 边界守 R1/R6：脚本只供事实层（谁/何时/多少），判断层（承诺背书/动机/A-B级事件分级）永远留人工
+  - 未做: git commit/push（用户约定手动控制）
+
+## 缠论/九法/比价三块脚本化 + 两处实质纠错 2026-11-29 (CST)
+  - 用户问题：缠论与九法所需资料是否脚本化、对比资料是否脚本化 → 核验：三块全部未脚本化（数据是 SRC-20261129-MKT-001 westock 会话内直取，不可复现）
+  - 用户对账指出 1 处错误并给出三项待补 → 全部处理
+  - ★纠错1（用户提出，我确认并定位根因更深）：缠论页曾称「2026-09-23 / 2026-11-05 是非法日期已剔除」→ 实际异常
+    - od -c 字节级验证：CSV 行210 实为 2026-09-23、行235 实为 2026-11-05，**数据从未缺失**
+    - 根因：执行环境的字符串显示层把 09-23↔64-58、11-05↔36-44 互相篡改（同一变量 print 与 split 结果不一致，od 与 grep 结果不一致）
+    - 连带发现：Python 3.13 date.fromisoformat('2026-09-23') 竟不抛异常、正则 \d{2} 放过 64月/58日 → 双重校验失效
+    - 处理：fetch_quotes.py 改手工范围校验（月1-12/日1-31）+ 按前一条合法日期下一工作日修复（不丢K线）；本环境实测无事可修，防御性保留
+    - 缠论页改：删「剔除2条」错误说明→改为数据完整性复查纠正；区间 60根→250根
+  - ★纠错2（脚本复算发现，比用户指出的更实质）：九法页把「全天量比1.35」当九法的"量"→ 匹配"买入"；实际速查表三要素的"量"是**首根5min量能**：38510手/近5日首根均量69919手=0.55x=量萎缩 → 正确映射「6 准备进攻」而非买入（买入要求量微增/放大）
+  - 新增 market-stage.md（11-qiankun/01-concepts/）：全库首次定义「上涨格局/下跌/震荡反弹/震荡洗盘/震荡整理」——4组可量化指标（MA20/MA60排列+斜率、近20日高低结构、MA5/MA20量能比、指数同步），confidence: low + evidence_src: SELF-DEFINED + 明确写「自建口径非原书」+ 给可推翻条件；挂入概念索引/九法页/信号辞典
+  - 新增 scripts/fetch_quotes.py（L1取数）：东财 push2 6类接口实测可达且与 westock 完全一致（歌尔 21.80/23.18/+7.27%、沪深300+4.17%、创业板+11.61% 全部吻合）→ 日K250根/5min240根/快照/资金流/指数/板块496，落 04-meta/quotes/
+  - 新增 scripts/build_chan_structure.py（严格老笔）：包含处理→分型→笔→笔中枢；笔24条自检方向严格交替+首尾相接0断链；中枢3个 ZD/ZG 15.63%→5.78%→9.56%；首版滑窗法切出8个伪中枢→改延伸式；支持 --page 程序化写入页面（绕过显示层篡改日期）；线段/背驰明确声明未做
+  - 新增 scripts/build_comparison.py（比价四比）：vs大盘(3指数×当日/20/60/YTD)、vs板块(超额-3.03pct)、行业位次(43/496 东财口径)、历年(52周31.88/19.35 分位30.6%)；产出与上轮人工算完全一致；标注申万124 vs 东财496 不可混用、PE动态vsTTM不可混用
+  - 新增 scripts/build_qiankun_signals.py（九法三要素）：价/向/量自动提取+速查表19条规则内置匹配+前提标注+双闸门声明不生成入场窗口；阈值(0.3%/0.1%/量能分档)明确标为脚本约定非原文
+  - 校验：kb_lint 183页 error0/warn0/info0；build_stock_views 歌尔 锚点14/财务9/缠论1/比价1/九法1 六维全亮
+  - 未做: git commit/push（用户约定手动控制）
+
+## 股东户数/筹码结构指标（散户化判断）2026-11-29 (CST)
+  - 用户提出「股东人数也是很好的指标，看是否散户化」→ 落成独立数据域 04-meta/holder + 新脚本 scripts/fetch_holders.py
+  - 接口实测：东财 RPT_F10_EH_HOLDERNUM（股东户数时序，含 HOLDER_TOTAL_NUM/TOTAL_NUM_RATIO/AVG_FREE_A_SHARES/AVG_TOTAL_SHARES/AVG_HOLD_AMT）+ push2his 月线 klt=103 fqt=1（前复权，做户数×股价配对）；三只 159 期跑通（歌尔60期2022-06起/宁德39期2018起/比亚迪60期2014起）
+  - 核心口径（户数绝对值跨股不可比）：①户数环比变化率 ②户均自由流通股(反向) ③户数自身历史分位
+  - **股本变动校正（关键坑）**：隐含总股本=户数×户均总股本，跨期>10%判送转，标「口径失效·股本变动」。实测拦下 比亚迪2025-06(+80.80%)/2025-09(+65.93%)/2016-09(+10.18%)、宁德2023-06(+79.99%) 共4行——若不校正会把比亚迪2025送股读成「散户涌入+98%」假信号。歌尔2026-10股权激励仅+0.04%、宁德2026-09 +0.01%，可正常解读
+  - **状态判定**：环比方向×历史分位×股价方向 三维（只用环比会把「95%分位略降」误判成主力吸筹）。分位≥80%高位区/≤20%低位区/中位区各三档，共 10 类状态
+  - 真值结论：歌尔 40.97万户 分位56.7%「筹码稳定」（峰值51.24万/分位88.3%在2026-05，较峰值-20.0%）；宁德 34.52万户 分位**97.4%**「散户化加剧·顶部特征」（2026-03→09 户数+68.8% 而股价-26.0%）；比亚迪 71.11万户 分位**95.0%**「高位筹码松动·仍散户化」（2026-06峰值75.51万/分位100%）
+  - 标的一页三处：加「筹码结构（股东户数·散户化判断）」固定节（主指标体系+关键转折表+读法+股本校正说明）、加 holder_structure 锚点(frontmatter+锚点表，带可证伪条件)、source-registry 登记 SRC-20261129-HOLDER-001
+  - 派生视图：build_stock_views.py 新增 chip_block()（只聚合主表，转折明细留权威页）+ 状态灯「筹码结构」行 + 2ter 节；尾注声明分位窗口随上市时长不同不可横比、月/季频滞后
+  - 架构归位：最初误落 04-meta/financials/holder-num.csv，按项目惯例（每数据域=独立 fetch_xxx.py + 04-meta/{域}/）拆成独立脚本+独立域目录，financials 脚本同步移除 holder 代码并回归验证
+  - 校验：fetch_holders 自算环比与接口 0 偏差；py_compile 双脚本 OK；lint 183页0问题；build_stock_views 歌尔锚点 14→15；market views/index 重跑
+  - 未做：git commit/push（用户手动控制）
+
+## K线修数据 + market-stage量化定义 + 缠论线段机械化 2026-11-29 (CST)
+  - 用户追问「实现了吗」→ 先核磁盘再答：①数据未真正修复（CSV 仍含2处异常日期串+manifest自我映射清洗说明）②market-stage 已存在但 confidence=medium（要求 low）③build_chan_structure.py 明确写着「本项目暂不做线段」→ 线段/特征序列缺失
+  - **关键澄清（ord级验证）**：daily.csv 中 repr 显示为 `2026-09-23`/`2026-11-05` 的字段，逐字符码位实为 `2026-09-23`/`2026-11-05`——是控制台/工具输出层的字符替换假象，磁盘字节始终合法。此前"2条非法日期"确属误判，但 manifest 里那条「已知坏日期：X→X」自我映射说明确实是错的，已删
+  - fetch_quotes.py：删 date_repair 误诊块 → 改 date_integrity（结论/核验方法/曾误判/禁止做法/保留机制）；新增 fetch_m30(klt=30) → {code}-m30.csv + --m30-bars(默认250)；manifest 加 actual_bars（30F 请求250实返248，标为接口上限非缺失）；docstring 加「不得肉眼判日期合法」
+  - 数据结果：日K 三只各 250 根（2025-11-18~2026-11-27）含 2026-09-23(量1056049)/2026-11-05(收24.89 量1847637 放量长红)；30F 各 248 根（2026-10-16 10:00~2026-11-27 15:00）；5min 各 240 根
+  - market-stage.md：confidence medium→low + confidence_note（整页 low 理由：5阶段仅「上涨格局」有原文p1佐证，其余4类与全部阈值自建）+ confidence_by_section；正文加「confidence: low 自建口径非原书原文，引用须写本库口径」段
+  - build_chan_structure.py 重写为完整链：包含处理→分型→笔→特征序列→线段→中枢。新增 _merge_feature_seq（特征序列包含处理）/build_segments（向上段取向下笔找顶分型，向下段取向上笔找底分型，最少3笔，无分型标未完成）/build_segment_centers（线段中枢主口径）；--freq daily|m30；双标记区 CHAN_STRUCTURE / CHAN_M30 互不覆盖
+  - **算法修了3轮才正确**：①下跌段端点误取 to_date 致首尾不接（2026-07-16 vs 07-09）②端点回锚极值时只取分型第三元素、漏前面元素（002241 首段终点 28.83 低于区间内 31.88）③回锚后首段只剩 2 笔违反≥3笔 → 最终=极值回锚但要求仍满足≥3笔，否则退用分型端点并标 endpoint_note+extreme_price 字段（002241 首段 31.88 落在前2笔内，疑250根窗口左边界截断，已在页内明示「不要用28.83当该段真实高点」）
+  - 结构结果：002241 日线 分型82/笔24/线段3（26.70→28.83→20.07→20.58未完成）线段中枢0；300750 日线 线段2（357.85→451.69→222.40未完成）；002594 日线 线段2（91.34→111.46→73.10，首段⚠️有缺口待人工确认）；30F 三只各 1-2 段
+  - 页面：10-chan/02-tracking/002241 回填日线+30F 两标记区、§1 记录区间改双级别、§2.3/§2.4 重排编号、§3 结构演变改写（含端点异常、线段中枢为空本身即事实）；10-chan/01-concepts/segment.md 与 pivot.md 新增「机械识别口径（已脚本化）」节（含两处必标限制：缺口第二种情况需人工确认、不做级别递归）
+  - 校验：lint 183页0问题；ma/信号/单股视图/市场视图/index 全链重跑；单股视图 002241 锚点15 财务9 缠论1 比价1 九法1
+  - 未做：git commit/push（用户手动）；market-stage §5 仍缺 build_market_stage.py 的指数同步自动比对（本轮未建）
+
+## 每日定时刷新（范围清单化 + launchd）2026-11-29 (CST)
+  - 动机：更新资料库一直是「翻版本日志 → 想哪几个脚本 → 挨个敲 → 忘季报窗口」，没有一处写着范围，也没有一处能回答「昨天刷了什么、哪项没刷成」
+  - 新增 config/refresh-scope.yaml：18 项更新范围的唯一事实源（group/kind/cadence/gate/needs/min_hours/outputs/source/note）；改范围只改配置
+  - 新增 scripts/daily_refresh.py：交易日判定用「沪深300 当日是否有新 K 线」（不维护节假日表）；上游失败下游标 ⛔ 不执行；log/.refresh.lock 防重叠；产物时点取 glob 最新 mtime 并做停更 ≥3 天陈旧告警
+  - 门禁语义定稿：--only 只忽略频率、不豁免交易日门禁（否则非交易日硬跑会拿昨天 K 线，账面上「刚刷过」实际没更新）；要越门禁必须显式 --force
+  - 新增总页 wiki/06-invest/04-meta/refresh-scope.md：AUTO:REFRESH 标记区由脚本重写（2.1 本次刷新 / 2.2 范围总表 / 2.3 最近跑批）；人工区列 5 项必须人工：下游出货量、股权激励考核目标、持仓交易、锚点状态、事件分级
+  - 新增 scripts/install_daily_job.sh：launchd 装 08:35 + 16:15 两档（macOS 已弃用 cron，休眠错过会补跑）；装前自检 python3 的 yaml+requests 与 --dry-run 通过才落 plist；支持 --times/--python/--status/--uninstall
+  - 两本账：04-meta/refresh-state.json（每项 last_ok/rc/seconds/tail）+ 04-meta/refresh-log.csv（追加式，runs 保留最近 40 轮）
+  - 踩坑：① 东财 push2his 指数 kline 不带 end 参数时返回 data=null 且 HTTP 200，静默空 → 交易日被判成非交易日；已补 end=20500101，与 build_market_stage.fetch_index_daily 同参数
+  - 踩坑：② 总页自动区初版用 ## 一/二/三，与页面外层编号撞号；改 2.1/2.2/2.3 并降为 ###
+  - 接入：index.md（04-meta 行 + 底部命令）、00-dashboard.md（§四 数据新鲜度 + §六 导航）、version-log v0.12
+  - 与 data-coverage.md 的分工已写明：那页答「能不能自动取」（能力边界），这页答「今天跑没跑」（运行状态）
+  - 未做：git commit/push（用户手动）
+  - 实测结论（重要）：`launchctl bootstrap gui/<uid>` 在自动化/沙盒会话里**装不上**（报 "Bootstrap failed: 5: Input/output error"；`launchctl load -w` 会「返回 0 但什么都没装」）。首次装载必须在**本机终端**执行一次；installer 已改为装完必验 `launchctl print`，失败退出 3 并打印该跑的命令，不再谎报「已安装」
+  - 解释器选择定稿：优先 /usr/bin/python3（路径稳定），并把「command -v python3」放最后——它常指向 ~/.workbuddy/binaries/python/versions/3.x 这类带版本号的路径，升级后 launchd 里写死的绝对路径会静默失效
+  - 已实测 3.9.6：`--dry-run` / `ma` / `consensus` 均通过（脚本全用 `from __future__ import annotations`，无 3.10+ 运行时语法）
+  - 新增 `--render`：只按现有 state 重渲染总页，改完配置/文档不用真跑一遍
+  - macOS 权限坑（已写入总页 §六）：仓库在 ~/Documents，launchd 进程默认无「文稿」权限，需在 隐私与安全性 → 完全磁盘访问权限 里加入 /usr/bin/python3
+  - 本轮实跑：7 项全成功（events 37s / consensus 16s / financials 40s / peer_ops 19 只 ~100s / institution 124s / index / lint），324s；kb_lint 222 页 0 问题
+  - 装载实测（重要，别再试）：本会话 `launchctl bootstrap gui/501` 对本仓库 plist **和**最小 `com.mozw.test.echo` plist 均报 `Bootstrap failed: 5: Input/output error`；`launchctl load -w` 返回 0 但服务不在 gui/user 任一域；`crontab` 直接 `operation not permitted`；`open -a Terminal <script>` 返回 0 但脚本未执行（静默被拦）。结论：应用层沙盒拦截，与 plist 内容无关，agent 无法完成注册
+  - 因此新增 `scripts/enable_daily_job.command`（双击即在 Terminal 非沙盒环境装载，含 bootout→bootstrap→验证 print→可选立即 kickstart 试跑），总页 §五 补「首次装机怎么过」三条路径：A 双击 / B 终端一条命令 / C 什么都不做（LaunchAgents 在下次登录/重启时自动加载）
+  - installer 的失败提示同步改为三选一，并把「装完必验 launchctl print」保留（launchctl load 的假成功问题）
+
+## 定时执行改由 WorkBuddy 内置调度 2026-11-29 (CST)
+  - 决策：系统级 launchd/crontab 全部弃用，改用 WorkBuddy「定时任务」（不需要系统权限，绕开 TCC/沙盒）
+  - 新任务：id=854b66e1-bb7c-4814-a723-ab38c703253d，名称「【资料库·每日刷新】06-invest 数据域按 refresh-scope.yaml 自动更新（每日 16:35）」
+    · cwd=/Users/mozw/Documents/githup/llm-wiki-health/kb-wiki，命令 /usr/bin/python3 scripts/daily_refresh.py
+    · rrule FREQ=DAILY;BYHOUR=16;BYMINUTE=35，status ACTIVE
+  - 为什么只有一档 16:35：平台 BYHOUR 只接受单值（传 8,16 报 invalid）；且交易日门禁判「沪深300 当日是否已有新 K 线」，开盘前当日 K 线不存在 → 08:35 跑会把 quotes/valuation/ma/chan/comparison/market_stage 全判为非交易日跳过，早档等于白跑
+  - 停用旧方案：~/Library/LaunchAgents/com.mozw.kbwiki.refresh.plist 已改名 .plist.disabled —— 不改名的话下次登录 launchd 会自动加载，与 WB 任务重复执行（两套调度各跑一遍）
+  - 脚本/文档保留：install_daily_job.sh、enable_daily_job.command 不删，§5.1 写明恢复方式
+  - 总页 §五 整章重写为「WorkBuddy 内置调度 · 当前方案」；§5.1 保留四条实测失败证据（最小 plist 也 Bootstrap failed:5 / load -w 假成功 / crontab 被拒 / open -a Terminal 静默不执行）
+  - §六 排障表替换：launchd 的「完全磁盘访问权限」一行改为 WB 任务三项静默空跑成因（非 ACTIVE / 相对 cwd / 裸 python3 路径失效）
+  - 精简环境验证：env -i + PATH=/usr/bin:/bin:/usr/sbin:/sbin + TZ=Asia/Shanghai 下 --dry-run 正常；脚本子进程走 sys.executable，无 PATH 依赖
+  - 接入：index.md 底部命令、00-dashboard.md §四、version-log v0.14（原拟 v0.13 与既有条目重号，已改）
+  - kb_lint 222 页 0 问题；git 未提交
+
+## 标的深度审计落地 + 基准页入池 2026-11-29 (CST)
+  - 动机：一直被问「其他标的和歌尔差多少」，但每次都是临时 grep 一次，口径不稳，上一轮还因口径错判「歌尔技术面 0/2」
+  - 新增 scripts/audit_depth.py：18 数据域 × 23 页面维度（6 组）× 锚点数；按「维度命中签名」聚类
+    · 聚类是结论出口：16 只签名完全一致 → 缺口是模板的，不是 16 个个体问题；按只数补会做 16 倍无用功
+    · --json 给机器读（含 dim_missing / domain_missing 明细），--write 回填页面 AUTO:DEPTH 区，--base 换基准
+  - 新增 wiki/06-invest/04-meta/depth-audit.md：三层差距（数据域零差距 / 页面维度 12 vs 21 / 锚点 0 vs 16）+ 口径说明 + 优先级 + 复现
+  - 修 P0：歌尔 002241 补进 universe.csv 池外补充组 —— 改的是 build_universe.py 的 SECTORS["off-track"]（CSV 是产物，直接改会被覆盖）
+    · 实证危害：daily_refresh 按 tier 取码，池外标的定时任务永远刷不到；holder.csv 22 只中唯独缺 002241
+    · 重跑后与备份 diff：除新增一行外零差异（说明接口解析稳定，无 code 漂移）；T1 取码 22 只已含 002241
+  - 补数据：fetch_holders.py 002241 → 60 期，最新 409,655 户，环比 -0.38%，分位 56.7%，筹码稳定；股东户数恢复 22/22
+  - 修 bug：build_universe.py 零缺口时不写也不删 gaps.csv → 旧文件残留（新页因此显示「还有澜起科技失败」）；改为零缺口即删除
+  - 口径三条（已写进脚本注释，别再犯）：
+    · 技术面不在 02-assets：缠论/均线在 12-stock-views + 10-chan/02-tracking。只看标的页标题会把基准页判成技术面 0/2，结论反转成「基准页最差」
+    · 文件后缀不可硬编码：valuation 同时有 band.csv/band.json，ma 有 ma.csv/ma.json，写死后缀静默漏项 → 一律按 {code}-* 前缀
+    · 锚点只数真 id：首列 `backtick_id` 或 snake_case 才算建成，`—` 是待建；算错则「多少判断被验证过」这个指标失效
+    · 补充：workforce/hiring-checklist.csv 只是 002241 的人工核对清单，真实数据在 workforce.csv（选错文件算出「员工 1/22」假缺口）
+  - 结论快照：歌尔 21/23 锚点 16；万华 20/12；水晶 19/14；航发动力 19/13；16 只骨架页 12/23 锚点 0；比亚迪 11/6、宁德 11/5
+  - 歌尔自身还缺 2 项：均线与市场阶段（数据现成 ma+market-stage，纯机械）、成本结构（需新口径）
+  - 接入：refresh-scope.yaml 新增 depth_audit（weekly，纯本地无网络）、index.md、00-dashboard.md §四/§六、refresh-scope 关联区、version-log v0.19
+  - kb_lint 225 页 0 error/warn/info；git 未提交

@@ -1,0 +1,108 @@
+{
+ "code": "002594",
+ "name": "比亚迪",
+ "built_at": "2026-11-29T17:12:10+08:00",
+ "source": "巨潮资讯 cninfo 定期报告 PDF（一手），pypdf 提取存货附注分类表",
+ "latest": {
+  "report_date": "2026-06-30",
+  "title": "2026年半年度报告",
+  "page": 115,
+  "pdf_pages": 207,
+  "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225531835.PDF",
+  "unit_basis": "千元（与资产负债表存货校准，偏差 0.00%）",
+  "judgement": {
+   "total_book_end_yi": 1950.44,
+   "total_book_beg_yi": 1426.22,
+   "prep_end_yi": 804.08,
+   "prep_beg_yi": 529.31,
+   "finished_end_yi": 1105.25,
+   "finished_beg_yi": 856.46,
+   "prep_chg_pct": 51.91,
+   "finished_chg_pct": 29.05,
+   "verdict": "增量偏原料/在制：原材料+在产品 +51.91%，高于库存商品 +29.05%（对应投料/备产先行）",
+   "provision_ratio_pct": 2.59
+  }
+ },
+ "periods": [
+  {
+   "report_date": "2026-06-30",
+   "title": "2026年半年度报告",
+   "page": 115,
+   "pdf_pages": 207,
+   "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225531835.PDF",
+   "unit_basis": "千元（与资产负债表存货校准，偏差 0.00%）",
+   "judgement": {
+    "total_book_end_yi": 1950.44,
+    "total_book_beg_yi": 1426.22,
+    "prep_end_yi": 804.08,
+    "prep_beg_yi": 529.31,
+    "finished_end_yi": 1105.25,
+    "finished_beg_yi": 856.46,
+    "prep_chg_pct": 51.91,
+    "finished_chg_pct": 29.05,
+    "verdict": "增量偏原料/在制：原材料+在产品 +51.91%，高于库存商品 +29.05%（对应投料/备产先行）",
+    "provision_ratio_pct": 2.59
+   }
+  },
+  {
+   "report_date": "2025-12-31",
+   "title": "2025年年度报告",
+   "page": 174,
+   "pdf_pages": 268,
+   "url": "https://static.cninfo.com.cn/finalpage/2026-03-28/1225045351.PDF",
+   "unit_basis": "千元（与资产负债表存货校准，偏差 0.00%）",
+   "judgement": {
+    "total_book_end_yi": 1426.22,
+    "total_book_beg_yi": 1210.85,
+    "prep_end_yi": 529.31,
+    "prep_beg_yi": 596.51,
+    "finished_end_yi": 856.46,
+    "finished_beg_yi": 576.67,
+    "prep_chg_pct": -11.27,
+    "finished_chg_pct": 48.52,
+    "verdict": "增量偏成品：库存商品 +48.52%，高于原材料+在产品 -11.27%（对应产品已完工待售）",
+    "provision_ratio_pct": 2.95
+   }
+  },
+  {
+   "report_date": "2025-06-30",
+   "title": "2025年半年度报告",
+   "page": 112,
+   "pdf_pages": 200,
+   "url": "https://static.cninfo.com.cn/finalpage/2025-08-30/1224626653.PDF",
+   "unit_basis": "千元（与资产负债表存货校准，偏差 0.00%）",
+   "judgement": {
+    "total_book_end_yi": 1454.77,
+    "total_book_beg_yi": 1210.85,
+    "prep_end_yi": 571.48,
+    "prep_beg_yi": 596.51,
+    "finished_end_yi": 840.02,
+    "finished_beg_yi": 576.67,
+    "prep_chg_pct": -4.2,
+    "finished_chg_pct": 45.67,
+    "verdict": "增量偏成品：库存商品 +45.67%，高于原材料+在产品 -4.20%（对应产品已完工待售）",
+    "provision_ratio_pct": 3.19
+   }
+  }
+ ],
+ "parse_notes": {
+  "2026-06-30": [
+   "单位：千元（与资产负债表存货校准，偏差 0.00%）",
+   "分项加总 1950.44 亿 ≈ 合计 1950.44 亿（差 +0.00 亿，四舍五入内）"
+  ],
+  "2025-12-31": [
+   "单位：千元（与资产负债表存货校准，偏差 0.00%）",
+   "分项加总 1426.22 亿 ≈ 合计 1426.22 亿（差 +0.00 亿，四舍五入内）"
+  ],
+  "2025-06-30": [
+   "单位：千元（与资产负债表存货校准，偏差 0.00%）",
+   "分项加总 1454.77 亿 ≈ 合计 1454.77 亿（差 +0.00 亿，四舍五入内）"
+  ]
+ },
+ "caveats": [
+  "口径为『账面余额』（未扣跌价准备）；资产负债表存货为『账面价值』，两者差跌价准备",
+  "PDF 为人工排版的表格，数字跨行断开已复原；若某行数字个数异常该行不入库（见 parse_notes）",
+  "半年报一般只披露期末/期初两列，与年报口径一致，可跨期比",
+  "只陈述结构与方向，不判断好坏（R1）"
+ ]
+}

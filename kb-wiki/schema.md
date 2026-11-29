@@ -11,10 +11,11 @@ member: family
 confidence: high
 ---
 
-# 家庭健康知识库目录 Schema
+# 知识库目录 Schema（健康域 + 投资域）
 
-> 本文件描述健康库的终极目录结构与设计原则，参照 DCS 库（llm-wiki-dcs/kb-wiki）五分架构移植。
-> 遵循「扁平化 + 原始/结构化严格分离 + 个人记录与医学知识分家」理念。
+> 本文件描述双域知识库的终极目录结构与设计原则，参照 DCS 库（llm-wiki-dcs/kb-wiki）五分架构移植。
+> 遵循「扁平化 + 原始/结构化严格分离 + 个人记录与客观知识分家」理念。
+> 健康域：`01`–`05`；投资域：`06-invest/`（内部 L1–L5 分层，详见 [[wiki/06-invest/AGENTS|投资域契约]] §一bis）。
 
 ---
 
@@ -74,7 +75,35 @@ kb-wiki/
         │   ├── inbox/  checkup-reports/  lab-reports/
         │   └── prescriptions/  articles/  notes/
         └── templates/                 ← 页面模板
+    └── 06-invest/                     ← 投资域（L1-L5 分层编译）
+        ├── 00-dashboard.md            ← L5 总览：锚点状态 + 缺口
+        ├── 01-portfolio/              ← L5 持仓/交易/决策（个人事实）
+        ├── 02-assets/                 ← L2 标的：公司事实/驱动因子/订单/赛道映射
+        ├── 03-foundation/             ← L2/L4 Schema/分类法/口径/策略
+        ├── 04-meta/                   ← L1/L3 来源/标签/版本/index.jsonl
+        ├── 05-resources/              ← L1 原始资料只读区
+        ├── 06-themes/                 ← L2 赛道：政策/验证锚点/节点/标的/反证
+        ├── 07-events/                 ← L2/L5 事件流（归并到赛道/标的）
+        ├── 08-reviews/                ← L5 周/月复盘 + 判断日志
+        └── 09-templates/              ← theme/asset/event/review 模板
 ```
+
+## 投资域 L1–L5 分层
+
+```
+L1 采集（05-resources） → L2 编译（06-themes / 02-assets / 07-events）
+        ↑ 溯源                      ↓ 决策
+L3 可追溯（04-meta） ←──── L5 工作流（00-dashboard / 01-portfolio / 08-reviews）
+L4 约束（03-foundation schema/policy 贯穿 L2/L5）
+```
+
+| 层级 | 铁律 |
+|:----:|------|
+| L1 | 只进不出，原件只读，引用必溯源 |
+| L2 | 编译留痕，事实与推断分离，推断标 `🔄 推测` |
+| L3 | 来源/标签/版本/索引四件套贯穿全程 |
+| L4 | foundation 规则是强约束，LLM 必须遵循 |
+| L5 | 个人事实（01）与客观知识（02/06）隔离互链 |
 
 ---
 

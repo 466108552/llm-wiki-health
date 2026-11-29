@@ -1,0 +1,37 @@
+{
+  "fetch_time": "2026-11-29T18:54:17+08:00",
+  "api": "https://emweb.securities.eastmoney.com/PC_HSF10/BusinessAnalysis/PageAjax (zygcfx 主营构成分析)",
+  "files": {
+    "002281": {
+      "name": "光迅科技",
+      "rows": 200,
+      "latest": "2026-06-30",
+      "periods": 25
+    },
+    "688027": {
+      "name": "国盾量子",
+      "rows": 178,
+      "latest": "2026-06-30",
+      "periods": 15
+    },
+    "688048": {
+      "name": "长光华芯",
+      "rows": 117,
+      "latest": "2026-06-30",
+      "periods": 13
+    },
+    "300516": {
+      "name": "久之洋",
+      "rows": 156,
+      "latest": "2026-06-30",
+      "periods": 26
+    },
+    "300620": {
+      "name": "光库科技",
+      "rows": 163,
+      "latest": "2026-06-30",
+      "periods": 22
+    }
+  },
+  "note": "MAINOP_TYPE 1=按行业 2=按产品 3=按地区；比率为小数需 ×100"
+}

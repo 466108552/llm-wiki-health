@@ -1,0 +1,99 @@
+{
+ "code": "002796",
+ "name": "世嘉科技",
+ "built_at": "2026-11-29T18:59:48+08:00",
+ "pool_size": 85,
+ "composite": 29.30937490693588,
+ "n_dims": 10,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 94.04761904761905,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.74928984
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 16.666666666666668,
+   "confidence": "low",
+   "raw": {
+    "rev_cagr3": -4.806510039392398,
+    "rev_yoy_latest": -8.1851
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 17.460317460317462,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 9.299366666666666,
+    "nm_avg3": 0.19833333333333325,
+    "roe_avg3": 0.7633333333333333
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 42.857142857142854,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": -1.1433333333333333,
+    "deduct_avg3": 96.95666666666666,
+    "ar_gap_inv": -0.5451000000000006
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 7.142857142857142,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -301.58
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 23.809523809523807,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -51.06,
+    "net_debt_ratio_inv": -17.325227963525837
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 8.333333333333334,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": -16.065600000000003,
+    "growth_premium": -12.182965830617366
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 21.428571428571427,
+   "confidence": "low",
+   "raw": {
+    "pb_cheap": 38.2
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 42.75797373358349,
+   "confidence": "high",
+   "raw": {
+    "dividend_n": 1,
+    "buyback_incentive_n": 40
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": 18.58974358974359,
+   "confidence": "high",
+   "raw": {
+    "anchor_n": 1,
+    "anchor_confirmed_ratio": 0.0
+   }
+  }
+ }
+}

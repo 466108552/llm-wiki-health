@@ -1,0 +1,103 @@
+{
+ "code": "002241",
+ "name": "歌尔股份",
+ "built_at": "2026-11-29T18:59:48+08:00",
+ "pool_size": 85,
+ "composite": 46.27573683591277,
+ "n_dims": 10,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 51.78571428571428,
+   "confidence": "high",
+   "raw": {
+    "seg_hhi_inv": 0.63519542,
+    "cust_top1_inv": 0.20950000000000002
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 44.047619047619044,
+   "confidence": "high",
+   "raw": {
+    "rev_cagr3": -2.7251976677435397,
+    "np_cagr3": 31.088711874910825,
+    "rev_yoy_latest": 0.1672
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 30.158730158730155,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 10.613066666666667,
+    "nm_avg3": 2.5219666666666667,
+    "roe_avg3": 7.78
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 53.57142857142858,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 3.0233333333333334,
+    "deduct_avg3": 68.79666666666667,
+    "ar_gap_inv": 0.9172
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 58.333333333333336,
+   "confidence": "high",
+   "raw": {
+    "inv_days_inv": -82.9,
+    "capex_ocf_inv": -104.1
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 25.0,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -62.42,
+    "net_debt_ratio_inv": -7.945472249269719
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 11.904761904761903,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": -14.751900000000004,
+    "growth_premium": -10.101653458968507
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 62.48048399687744,
+   "confidence": "high",
+   "raw": {
+    "pe_cheap": 87.9,
+    "pb_cheap": 73.9
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 68.42401500938087,
+   "confidence": "high",
+   "raw": {
+    "dividend_n": 3,
+    "buyback_incentive_n": 62
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": 57.05128205128205,
+   "confidence": "high",
+   "raw": {
+    "anchor_n": 16,
+    "anchor_confirmed_ratio": 0.0
+   }
+  }
+ }
+}

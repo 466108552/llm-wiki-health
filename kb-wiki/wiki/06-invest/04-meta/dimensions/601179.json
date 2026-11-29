@@ -1,0 +1,97 @@
+{
+ "code": "601179",
+ "name": "中国西电",
+ "built_at": "2026-11-29T18:59:48+08:00",
+ "pool_size": 85,
+ "composite": 57.122186398809085,
+ "n_dims": 9,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 69.04761904761905,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.6318177300000001
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 61.507936507936506,
+   "confidence": "high",
+   "raw": {
+    "rev_cagr3": 8.27247499627446,
+    "np_cagr3": 27.052975374414643,
+    "rev_yoy_latest": 10.651
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 36.507936507936506,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 20.515599999999996,
+    "nm_avg3": 5.6503000000000005,
+    "roe_avg3": 4.890000000000001
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 64.28571428571429,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 2.2966666666666664,
+    "deduct_avg3": 86.68,
+    "ar_gap_inv": 8.821
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 65.47619047619048,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -35.68
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 60.714285714285715,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -43.44,
+    "net_debt_ratio_inv": 14.031700227036431
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 41.07142857142858,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": -4.8493666666666755,
+    "growth_premium": 0.896019205049492
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 28.9032006245121,
+   "confidence": "high",
+   "raw": {
+    "pe_cheap": 66.6,
+    "pb_cheap": 29.5
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 86.58536585365853,
+   "confidence": "low",
+   "raw": {
+    "dividend_n": 3
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": null,
+   "confidence": "none",
+   "raw": {}
+  }
+ }
+}

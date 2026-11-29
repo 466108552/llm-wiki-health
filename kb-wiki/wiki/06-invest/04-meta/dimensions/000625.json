@@ -1,0 +1,101 @@
+{
+ "code": "000625",
+ "name": "长安汽车",
+ "built_at": "2026-11-29T18:59:48+08:00",
+ "pool_size": 85,
+ "composite": 34.440343602078904,
+ "n_dims": 10,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 17.857142857142858,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.09103032000000022
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 31.878306878306876,
+   "confidence": "high",
+   "raw": {
+    "rev_cagr3": 10.590318567688373,
+    "np_cagr3": -19.454500777232596,
+    "rev_yoy_latest": -11.3491
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 40.873015873015866,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 15.911866666666668,
+    "nm_avg3": 4.011066666666667,
+    "roe_avg3": 10.513333333333334
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 43.65079365079365,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 0.9533333333333335,
+    "deduct_avg3": 45.77333333333333,
+    "ar_gap_inv": 12.8309
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 11.904761904761903,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -254.89
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 52.38095238095238,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -59.17,
+    "net_debt_ratio_inv": 16.445566609109356
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 37.5,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": -9.453100000000003,
+    "growth_premium": 3.2138627764634053
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 51.86377829820453,
+   "confidence": "high",
+   "raw": {
+    "pe_cheap": 2.5,
+    "pb_cheap": 99.7
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 44.315196998123824,
+   "confidence": "high",
+   "raw": {
+    "dividend_n": 3,
+    "buyback_incentive_n": 26
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": 12.179487179487179,
+   "confidence": "high",
+   "raw": {
+    "anchor_n": 2,
+    "anchor_confirmed_ratio": 0.0
+   }
+  }
+ }
+}

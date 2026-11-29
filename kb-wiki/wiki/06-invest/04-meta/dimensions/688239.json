@@ -1,0 +1,98 @@
+{
+ "code": "688239",
+ "name": "航宇科技",
+ "built_at": "2026-11-29T18:59:48+08:00",
+ "pool_size": 85,
+ "composite": 46.1577543269311,
+ "n_dims": 9,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 46.42857142857143,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.4684087899999999
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 56.48148148148149,
+   "confidence": "high",
+   "raw": {
+    "rev_cagr3": 11.832977943713786,
+    "np_cagr3": 0.4704163606818357,
+    "rev_yoy_latest": 21.1036
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 65.07936507936508,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 27.583633333333335,
+    "nm_avg3": 9.358933333333333,
+    "roe_avg3": 11.036666666666667
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 58.730158730158735,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 1.0166666666666666,
+    "deduct_avg3": 89.69,
+    "ar_gap_inv": 12.733600000000001
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 20.238095238095237,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -131.63
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 19.047619047619044,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -61.42,
+    "net_debt_ratio_inv": -15.747224594363793
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 58.92857142857143,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": 2.218666666666664,
+    "growth_premium": 4.4565221524888186
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 53.83489461358314,
+   "confidence": "high",
+   "raw": {
+    "pe_cheap": 73.5,
+    "pb_cheap": 77.9
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 36.651031894934334,
+   "confidence": "high",
+   "raw": {
+    "dividend_n": 2,
+    "buyback_incentive_n": 22
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": null,
+   "confidence": "none",
+   "raw": {}
+  }
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "code": "600309",
+ "name": "600309",
+ "built_at": "2026-11-29T17:11:38+08:00",
+ "source": "巨潮资讯 cninfo 定期报告 PDF（一手），pypdf 提取存货附注分类表",
+ "latest": {
+  "report_date": "2026-06-30",
+  "title": "万华化学2026年半年度报告",
+  "page": 94,
+  "pdf_pages": 194,
+  "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497561.PDF",
+  "unit_basis": "元（与资产负债表存货校准，偏差 0.00%）",
+  "judgement": {
+   "total_book_end_yi": 336.05,
+   "total_book_beg_yi": 264.33,
+   "prep_end_yi": 144.27,
+   "prep_beg_yi": 102.14,
+   "finished_end_yi": 163.68,
+   "finished_beg_yi": 132.64,
+   "prep_chg_pct": 41.25,
+   "finished_chg_pct": 23.4,
+   "verdict": "增量偏原料/在制：原材料+在产品 +41.25%，高于库存商品 +23.40%（对应投料/备产先行）",
+   "provision_ratio_pct": 1.99
+  }
+ },
+ "periods": [
+  {
+   "report_date": "2026-06-30",
+   "title": "万华化学2026年半年度报告",
+   "page": 94,
+   "pdf_pages": 194,
+   "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497561.PDF",
+   "unit_basis": "元（与资产负债表存货校准，偏差 0.00%）",
+   "judgement": {
+    "total_book_end_yi": 336.05,
+    "total_book_beg_yi": 264.33,
+    "prep_end_yi": 144.27,
+    "prep_beg_yi": 102.14,
+    "finished_end_yi": 163.68,
+    "finished_beg_yi": 132.64,
+    "prep_chg_pct": 41.25,
+    "finished_chg_pct": 23.4,
+    "verdict": "增量偏原料/在制：原材料+在产品 +41.25%，高于库存商品 +23.40%（对应投料/备产先行）",
+    "provision_ratio_pct": 1.99
+   }
+  },
+  {
+   "report_date": "2025-12-31",
+   "title": "万华化学2025年年度报告",
+   "page": 134,
+   "pdf_pages": 229,
+   "url": "https://static.cninfo.com.cn/finalpage/2026-04-21/1225130793.PDF",
+   "unit_basis": "元（与资产负债表存货校准，偏差 0.00%）",
+   "judgement": {
+    "total_book_end_yi": 264.33,
+    "total_book_beg_yi": 245.11,
+    "prep_end_yi": 102.14,
+    "prep_beg_yi": 97.52,
+    "finished_end_yi": 132.64,
+    "finished_beg_yi": 123.01,
+    "prep_chg_pct": 4.74,
+    "finished_chg_pct": 7.83,
+    "verdict": "增量偏成品：库存商品 +7.83%，高于原材料+在产品 +4.74%（对应产品已完工待售）",
+    "provision_ratio_pct": 1.59
+   }
+  },
+  {
+   "report_date": "2025-06-30",
+   "title": "万华化学2025年半年度报告",
+   "page": 86,
+   "pdf_pages": 173,
+   "url": "https://static.cninfo.com.cn/finalpage/2025-08-12/1224444522.PDF",
+   "unit_basis": "元（与资产负债表存货校准，偏差 0.00%）",
+   "judgement": {
+    "total_book_end_yi": 255.2,
+    "total_book_beg_yi": 245.11,
+    "prep_end_yi": 94.71,
+    "prep_beg_yi": 97.52,
+    "finished_end_yi": 133.2,
+    "finished_beg_yi": 123.01,
+    "prep_chg_pct": -2.88,
+    "finished_chg_pct": 8.28,
+    "verdict": "增量偏成品：库存商品 +8.28%，高于原材料+在产品 -2.88%（对应产品已完工待售）",
+    "provision_ratio_pct": 2.0
+   }
+  }
+ ],
+ "parse_notes": {
+  "2026-06-30": [
+   "单位：元（与资产负债表存货校准，偏差 0.00%）",
+   "⚠️ 分项加总 307.95 亿 ≠ 合计 336.05 亿（差 8.36%），疑有行串列，请人工核对 PDF"
+  ],
+  "2025-12-31": [
+   "单位：元（与资产负债表存货校准，偏差 0.00%）",
+   "⚠️ 分项加总 234.78 亿 ≠ 合计 264.33 亿（差 11.18%），疑有行串列，请人工核对 PDF"
+  ],
+  "2025-06-30": [
+   "单位：元（与资产负债表存货校准，偏差 0.00%）",
+   "⚠️ 分项加总 227.91 亿 ≠ 合计 255.20 亿（差 10.69%），疑有行串列，请人工核对 PDF"
+  ]
+ },
+ "caveats": [
+  "口径为『账面余额』（未扣跌价准备）；资产负债表存货为『账面价值』，两者差跌价准备",
+  "PDF 为人工排版的表格，数字跨行断开已复原；若某行数字个数异常该行不入库（见 parse_notes）",
+  "半年报一般只披露期末/期初两列，与年报口径一致，可跨期比",
+  "只陈述结构与方向，不判断好坏（R1）"
+ ]
+}

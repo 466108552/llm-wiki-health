@@ -1,0 +1,99 @@
+{
+ "code": "002465",
+ "name": "海格通信",
+ "built_at": "2026-11-29T18:59:48+08:00",
+ "pool_size": 85,
+ "composite": 43.98488638732541,
+ "n_dims": 10,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 79.76190476190477,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.67405286
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 20.833333333333336,
+   "confidence": "low",
+   "raw": {
+    "rev_cagr3": -7.8934419824913675,
+    "rev_yoy_latest": -0.9701
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 32.93650793650794,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 28.316866666666666,
+    "nm_avg3": -1.3780999999999999,
+    "roe_avg3": 0.07666666666666651
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 17.857142857142858,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": -0.8533333333333334,
+    "deduct_avg3": 16.153333333333325,
+    "ar_gap_inv": -1.1801
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 90.47619047619048,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": 120.45
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 36.30952380952381,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -42.44,
+    "net_debt_ratio_inv": -14.490885656416866
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 33.33333333333333,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": 2.951899999999995,
+    "growth_premium": -15.269897773716334
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 69.04761904761905,
+   "confidence": "low",
+   "raw": {
+    "pb_cheap": 88.3
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 33.01125703564728,
+   "confidence": "high",
+   "raw": {
+    "dividend_n": 3,
+    "buyback_incentive_n": 10
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": 26.28205128205128,
+   "confidence": "high",
+   "raw": {
+    "anchor_n": 2,
+    "anchor_confirmed_ratio": 0.0
+   }
+  }
+ }
+}

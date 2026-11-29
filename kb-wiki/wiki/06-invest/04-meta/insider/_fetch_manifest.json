@@ -1,0 +1,36 @@
+{
+  "fetch_time": "2026-11-29T18:53:47+08:00",
+  "codes": [
+    "002281",
+    "688027",
+    "688048",
+    "300516",
+    "300620"
+  ],
+  "apis": {
+    "分红明细": "RPT_SHAREBONUS_DET → IMPL_PLAN_PROFILE/PRETAX_BONUS_RMB/PLAN_NOTICE_DATE（filter 已验证生效，脚本内双保险复核 SECURITY_CODE）",
+    "限售解禁": "RPT_LIFT_STAGE → FREE_DATE/FREE_SHARES/FREE_RATIO（接口排序异常，脚本内排序）"
+  },
+  "grading": {
+    "自动(一手接口)": [
+      "dividends_recent",
+      "lift_recent"
+    ],
+    "待人工(不臆造)": [
+      "exec_trade 高管增减持",
+      "buyback 回购",
+      "equity_incentive 股权激励"
+    ]
+  },
+  "warnings": [
+    "高管增减持：datacenter-web 14 个候选报表名均不存在（RPT_ACCEPTOR_HOLDERTRADE_NEW 等），网页接口需抓包；走巨潮公告检索",
+    "回购：RPTA_WEB_BUYBACK 的 filter 参数被忽略，返回全市场数据，禁止用于单只标的定位",
+    "RPT_F10_EH_EQUITY 名字像股权激励，实为限售解禁类数据，勿混用",
+    "判断层（承诺背书/利益绑定动机/A-B级事件分级）永远留人工，脚本只供事实层"
+  ],
+  "outputs": [
+    "insider.csv",
+    "manual-checklist.csv"
+  ],
+  "compliance": "R1/R3 守；落 04-meta（AI R/W），不碰 05-resources 只读区"
+}

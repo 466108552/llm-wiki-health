@@ -1,0 +1,100 @@
+{
+ "code": "688981",
+ "name": "中芯国际",
+ "built_at": "2026-11-29T18:59:48+08:00",
+ "pool_size": 85,
+ "composite": 39.991518044796734,
+ "n_dims": 10,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 22.61904761904762,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.13346077999999983
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 46.42857142857142,
+   "confidence": "high",
+   "raw": {
+    "rev_cagr3": 10.782920519177797,
+    "np_cagr3": -25.38248329202778,
+    "rev_yoy_latest": 22.4349
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 43.65079365079365,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 20.700599999999998,
+    "nm_avg3": 11.3799,
+    "roe_avg3": 3.1333333333333333
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 64.68253968253968,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 4.586666666666667,
+    "deduct_avg3": 73.71,
+    "ar_gap_inv": 10.264899999999999
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 8.333333333333332,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -298.54
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 53.57142857142857,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -34.46,
+    "net_debt_ratio_inv": -6.923208293986459
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 44.64285714285714,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": -4.664366666666673,
+    "growth_premium": 3.4064647279528293
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 24.960967993754878,
+   "confidence": "high",
+   "raw": {
+    "pe_cheap": 66.6,
+    "pb_cheap": 11.299999999999997
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 15.384615384615385,
+   "confidence": "low",
+   "raw": {
+    "buyback_incentive_n": 8
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": 75.64102564102564,
+   "confidence": "high",
+   "raw": {
+    "anchor_n": 2,
+    "anchor_confirmed_ratio": 0.0
+   }
+  }
+ }
+}

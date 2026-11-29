@@ -1,0 +1,160 @@
+{
+  "code": "002036",
+  "name": "联创电子",
+  "date": "2026-06-30",
+  "confidence": "medium",
+  "confidence_note": "东财 F10 转述年报/半年报「分部报告」，非一手 PDF；分部划分口径可能逐年调整，跨年比较须核年报原文",
+  "by_product": [
+    {
+      "code": "002036",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "车载光学",
+      "revenue_yi": 13.13,
+      "revenue_ratio_pct": 41.12,
+      "cost_yi": 11.8,
+      "gross_margin_pct": 10.15,
+      "note": ""
+    },
+    {
+      "code": "002036",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "应用终端",
+      "revenue_yi": 12.97,
+      "revenue_ratio_pct": 40.62,
+      "cost_yi": 12.49,
+      "gross_margin_pct": 3.73,
+      "note": ""
+    },
+    {
+      "code": "002036",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "非车载光学",
+      "revenue_yi": 4.96,
+      "revenue_ratio_pct": 15.53,
+      "cost_yi": 4.28,
+      "gross_margin_pct": 13.66,
+      "note": ""
+    },
+    {
+      "code": "002036",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "触控显示产品",
+      "revenue_yi": 0.87,
+      "revenue_ratio_pct": 2.74,
+      "cost_yi": 0.98,
+      "gross_margin_pct": -12.34,
+      "note": ""
+    }
+  ],
+  "by_region": [
+    {
+      "code": "002036",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "国内",
+      "revenue_yi": 23.46,
+      "revenue_ratio_pct": 73.46,
+      "cost_yi": 22.53,
+      "gross_margin_pct": 3.95,
+      "note": ""
+    },
+    {
+      "code": "002036",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "国外",
+      "revenue_yi": 8.47,
+      "revenue_ratio_pct": 26.54,
+      "cost_yi": 7.01,
+      "gross_margin_pct": 17.23,
+      "note": ""
+    }
+  ],
+  "by_industry": [
+    {
+      "code": "002036",
+      "date": "2026-06-30",
+      "dim": "按行业",
+      "item": "光学元件",
+      "revenue_yi": 18.09,
+      "revenue_ratio_pct": 56.65,
+      "cost_yi": 16.08,
+      "gross_margin_pct": 11.11,
+      "note": ""
+    },
+    {
+      "code": "002036",
+      "date": "2026-06-30",
+      "dim": "按行业",
+      "item": "应用终端",
+      "revenue_yi": 12.97,
+      "revenue_ratio_pct": 40.62,
+      "cost_yi": 12.49,
+      "gross_margin_pct": 3.73,
+      "note": ""
+    },
+    {
+      "code": "002036",
+      "date": "2026-06-30",
+      "dim": "按行业",
+      "item": "触控显示",
+      "revenue_yi": 0.87,
+      "revenue_ratio_pct": 2.74,
+      "cost_yi": 0.98,
+      "gross_margin_pct": -12.34,
+      "note": ""
+    }
+  ],
+  "overseas_revenue_ratio_pct": 26.54,
+  "domestic_revenue_ratio_pct": 73.46,
+  "blended_gross_margin_pct": 7.47,
+  "industry_gross_margin_pct": 7.47,
+  "margin_gap_pct": 0.0,
+  "margin_gap_ok": true,
+  "checks": [
+    {
+      "dim": "按产品",
+      "ratio_sum_pct": 100.01,
+      "ok": true
+    },
+    {
+      "dim": "按地区",
+      "ratio_sum_pct": 100.0,
+      "ok": true
+    },
+    {
+      "dim": "按行业",
+      "ratio_sum_pct": 100.01,
+      "ok": true
+    }
+  ],
+  "history_dates": [
+    "2026-06-30",
+    "2025-12-31",
+    "2025-06-30",
+    "2024-12-31",
+    "2024-06-30",
+    "2023-12-31",
+    "2023-06-30",
+    "2022-12-31",
+    "2022-06-30",
+    "2021-12-31",
+    "2021-06-30",
+    "2020-12-31",
+    "2020-06-30",
+    "2019-12-31",
+    "2019-06-30",
+    "2018-12-31",
+    "2018-06-30",
+    "2017-12-31"
+  ],
+  "caveats": [
+    "分部毛利率为公司披露口径，含分摊假设；不可与同业分部直接横比",
+    "「智能硬件」等合并口径可能跨年调整（如 AI 眼镜并入口径变化），趋势判断须回年报原文",
+    "占比合计与加权毛利率两项校验见 checks / margin_gap_pct，不通过则本摘要不可用于结论"
+  ]
+}

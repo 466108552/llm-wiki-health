@@ -1,0 +1,119 @@
+{
+  "fetch_time": "2026-11-29T18:53:43+08:00",
+  "codes": [
+    "002281",
+    "688027",
+    "688048",
+    "300516",
+    "300620"
+  ],
+  "periods": 60,
+  "source": "SRC-20261129-HOLDER-001",
+  "apis": {
+    "股东户数": "RPT_F10_EH_HOLDERNUM（END_DATE/HOLDER_TOTAL_NUM/TOTAL_NUM_RATIO/AVG_FREE_A_SHARES/AVG_TOTAL_SHARES/AVG_HOLD_AMT）",
+    "月线": "push2his kline klt=103 fqt=1（前复权月收盘，用于户数×股价配对）"
+  },
+  "caliber": {
+    "可比口径": [
+      "户数环比变化率",
+      "户均自由流通股(反向)",
+      "户数自身历史分位"
+    ],
+    "股本校正": "隐含总股本=户数×户均总股本；跨期变化 >10.0% 判股本变动，标 口径失效·股本变动",
+    "稳定带": "户数环比 ±5.0% 内视为筹码稳定",
+    "分位": "相对自身全部回溯期，越高＝历史越散户"
+  },
+  "summary": [
+    {
+      "code": "002281",
+      "name": "光迅科技",
+      "periods": 60,
+      "span": "2014-06-30 ~ 2026-09-30",
+      "latest_num": 245607,
+      "latest_chg_pct": -19.88,
+      "latest_percentile": 98.3,
+      "latest_status": "高位筹码松动·仍散户化",
+      "peak_num": 306550,
+      "peak_date": "2026-06-30",
+      "low_num": 10463,
+      "low_date": "2014-09-30",
+      "split_periods": [
+        "2017-06-30",
+        "2023-03-31"
+      ]
+    },
+    {
+      "code": "688027",
+      "name": "国盾量子",
+      "periods": 30,
+      "span": "2019-03-27 ~ 2026-09-30",
+      "latest_num": 29139,
+      "latest_chg_pct": -9.33,
+      "latest_percentile": 96.7,
+      "latest_status": "高位筹码松动·仍散户化",
+      "peak_num": 32137,
+      "peak_date": "2026-06-30",
+      "low_num": 34,
+      "low_date": "2019-03-27",
+      "split_periods": [
+        "2020-06-30",
+        "2025-02-28"
+      ]
+    },
+    {
+      "code": "688048",
+      "name": "长光华芯",
+      "periods": 34,
+      "span": "2021-06-18 ~ 2026-09-30",
+      "latest_num": 42358,
+      "latest_chg_pct": -8.83,
+      "latest_percentile": 97.1,
+      "latest_status": "高位筹码松动·仍散户化",
+      "peak_num": 46458,
+      "peak_date": "2026-06-30",
+      "low_num": 15,
+      "low_date": "2021-06-18",
+      "split_periods": [
+        "2022-03-31",
+        "2023-06-30"
+      ]
+    },
+    {
+      "code": "300516",
+      "name": "久之洋",
+      "periods": 60,
+      "span": "2025-04-10 ~ 2026-11-20",
+      "latest_num": 28068,
+      "latest_chg_pct": -12.66,
+      "latest_percentile": 71.7,
+      "latest_status": "无人问津·深套不动",
+      "peak_num": 39383,
+      "peak_date": "2026-01-09",
+      "low_num": 14934,
+      "low_date": "2025-06-20",
+      "split_periods": [
+        "2026-05-20"
+      ]
+    },
+    {
+      "code": "300620",
+      "name": "光库科技",
+      "periods": 45,
+      "span": "2017-03-10 ~ 2026-09-30",
+      "latest_num": 76596,
+      "latest_chg_pct": -10.84,
+      "latest_percentile": 95.6,
+      "latest_status": "高位筹码松动·仍散户化",
+      "peak_num": 85905,
+      "peak_date": "2026-06-30",
+      "low_num": 9004,
+      "low_date": "2020-01-31",
+      "split_periods": [
+        "2020-12-31",
+        "2021-12-31",
+        "2023-06-30"
+      ]
+    }
+  ],
+  "compliance": "R1：仅客观事实与状态标签，无目标价与买卖建议；数据落 04-meta/holder（AI R/W），不碰 05-resources 只读区"
+}

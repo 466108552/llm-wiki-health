@@ -1,0 +1,101 @@
+{
+ "code": "300207",
+ "name": "欣旺达",
+ "built_at": "2026-11-29T18:59:48+08:00",
+ "pool_size": 85,
+ "composite": 38.843585398563405,
+ "n_dims": 10,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 80.95238095238095,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.67555274
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 55.55555555555555,
+   "confidence": "high",
+   "raw": {
+    "rev_cagr3": 6.633279441021966,
+    "np_cagr3": -0.337589667033078,
+    "rev_yoy_latest": 45.7772
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 25.0,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 14.4044,
+    "nm_avg3": 0.19269999999999995,
+    "roe_avg3": 5.1933333333333325
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 51.1904761904762,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 3.013333333333333,
+    "deduct_avg3": 83.36333333333333,
+    "ar_gap_inv": -9.412799999999997
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 14.285714285714285,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -231.57
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 16.666666666666668,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -74.06,
+    "net_debt_ratio_inv": -9.122324533300697
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 26.785714285714285,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": -10.96056666666667,
+    "growth_premium": -0.7431763502030009
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 33.18696330991413,
+   "confidence": "high",
+   "raw": {
+    "pe_cheap": 2.299999999999997,
+    "pb_cheap": 86.5
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 61.735459662288925,
+   "confidence": "high",
+   "raw": {
+    "dividend_n": 3,
+    "buyback_incentive_n": 27
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": 23.07692307692308,
+   "confidence": "high",
+   "raw": {
+    "anchor_n": 1,
+    "anchor_confirmed_ratio": 0.0
+   }
+  }
+ }
+}

@@ -17,9 +17,16 @@ __pycache__/
 # wiki/05-resources/imports/**/*.jpg
 # wiki/05-resources/imports/**/*.png
 
-# 私有记忆与运行时状态
-.workbuddy/memory/
-.workbuddy/automations/
+# 私有记忆与运行时状态（** 让 kb-wiki/ 下的子库记忆也一并忽略：
+# 根目录与子目录的 .workbuddy/memory 都只属于本机，跨设备同步无意义）
+**/.workbuddy/memory/
+**/.workbuddy/automations/
+
+# 每日刷新运行时产物（流水/状态/日志会天天长，且换机器无意义；
+# 人看的是 04-meta/refresh-scope.md 里的渲染结果，那个要提交）
+kb-wiki/log/
+kb-wiki/wiki/06-invest/04-meta/refresh-state.json
+kb-wiki/wiki/06-invest/04-meta/refresh-log.csv
 
 # 临时文件
 tmp/

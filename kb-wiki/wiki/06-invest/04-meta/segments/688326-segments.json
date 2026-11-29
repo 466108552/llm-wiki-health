@@ -1,0 +1,184 @@
+{
+  "code": "688326",
+  "name": "688326",
+  "date": "2026-06-30",
+  "confidence": "medium",
+  "confidence_note": "东财 F10 转述年报/半年报「分部报告」，非一手 PDF；分部划分口径可能逐年调整，跨年比较须核年报原文",
+  "by_product": [
+    {
+      "code": "688326",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "电子产品业务",
+      "revenue_yi": 23.58,
+      "revenue_ratio_pct": 89.89,
+      "cost_yi": 19.91,
+      "gross_margin_pct": 15.57,
+      "note": ""
+    },
+    {
+      "code": "688326",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "研发服务及解决方案业务",
+      "revenue_yi": 2.55,
+      "revenue_ratio_pct": 9.73,
+      "cost_yi": 1.86,
+      "gross_margin_pct": 27.1,
+      "note": ""
+    },
+    {
+      "code": "688326",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "其他",
+      "revenue_yi": 0.08,
+      "revenue_ratio_pct": 0.3,
+      "cost_yi": 0.21,
+      "gross_margin_pct": -170.39,
+      "note": ""
+    }
+  ],
+  "by_region": [
+    {
+      "code": "688326",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "华东地区",
+      "revenue_yi": 11.11,
+      "revenue_ratio_pct": 42.35,
+      "cost_yi": 10.14,
+      "gross_margin_pct": 8.74,
+      "note": ""
+    },
+    {
+      "code": "688326",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "华北地区",
+      "revenue_yi": 4.93,
+      "revenue_ratio_pct": 18.78,
+      "cost_yi": 3.64,
+      "gross_margin_pct": 26.02,
+      "note": ""
+    },
+    {
+      "code": "688326",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "华中地区",
+      "revenue_yi": 3.04,
+      "revenue_ratio_pct": 11.58,
+      "cost_yi": 2.51,
+      "gross_margin_pct": 17.4,
+      "note": ""
+    },
+    {
+      "code": "688326",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "海外",
+      "revenue_yi": 2.23,
+      "revenue_ratio_pct": 8.51,
+      "cost_yi": 1.71,
+      "gross_margin_pct": 23.26,
+      "note": ""
+    },
+    {
+      "code": "688326",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "西南地区",
+      "revenue_yi": 1.78,
+      "revenue_ratio_pct": 6.77,
+      "cost_yi": 1.26,
+      "gross_margin_pct": 28.96,
+      "note": ""
+    },
+    {
+      "code": "688326",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "东北地区",
+      "revenue_yi": 1.72,
+      "revenue_ratio_pct": 6.56,
+      "cost_yi": 1.63,
+      "gross_margin_pct": 5.15,
+      "note": ""
+    },
+    {
+      "code": "688326",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "华南地区",
+      "revenue_yi": 0.76,
+      "revenue_ratio_pct": 2.88,
+      "cost_yi": 0.53,
+      "gross_margin_pct": 30.44,
+      "note": ""
+    },
+    {
+      "code": "688326",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "西北地区",
+      "revenue_yi": 0.57,
+      "revenue_ratio_pct": 2.18,
+      "cost_yi": 0.49,
+      "gross_margin_pct": 14.46,
+      "note": ""
+    },
+    {
+      "code": "688326",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "港澳台地区",
+      "revenue_yi": 0.08,
+      "revenue_ratio_pct": 0.29,
+      "cost_yi": 0.06,
+      "gross_margin_pct": 18.44,
+      "note": ""
+    }
+  ],
+  "by_industry": [],
+  "overseas_revenue_ratio_pct": 8.51,
+  "domestic_revenue_ratio_pct": null,
+  "blended_gross_margin_pct": 16.13,
+  "industry_gross_margin_pct": null,
+  "margin_gap_pct": null,
+  "margin_gap_ok": null,
+  "checks": [
+    {
+      "dim": "按产品",
+      "ratio_sum_pct": 99.92,
+      "ok": true
+    },
+    {
+      "dim": "按地区",
+      "ratio_sum_pct": 99.9,
+      "ok": true
+    }
+  ],
+  "history_dates": [
+    "2026-06-30",
+    "2025-12-31",
+    "2025-06-30",
+    "2024-12-31",
+    "2024-06-30",
+    "2023-12-31",
+    "2023-06-30",
+    "2022-12-31",
+    "2022-06-30",
+    "2021-12-31",
+    "2021-09-30",
+    "2021-06-30",
+    "2020-12-31",
+    "2020-09-30",
+    "2019-12-31"
+  ],
+  "caveats": [
+    "分部毛利率为公司披露口径，含分摊假设；不可与同业分部直接横比",
+    "「智能硬件」等合并口径可能跨年调整（如 AI 眼镜并入口径变化），趋势判断须回年报原文",
+    "占比合计与加权毛利率两项校验见 checks / margin_gap_pct，不通过则本摘要不可用于结论"
+  ]
+}

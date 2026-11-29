@@ -1,0 +1,101 @@
+{
+ "code": "601965",
+ "name": "中国汽研",
+ "built_at": "2026-11-29T18:59:48+08:00",
+ "pool_size": 85,
+ "composite": 59.46323603240836,
+ "n_dims": 10,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 25.0,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.15705955000000016
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 59.25925925925926,
+   "confidence": "high",
+   "raw": {
+    "rev_cagr3": 14.70887718416467,
+    "np_cagr3": 15.349472078889814,
+    "rev_yoy_latest": 9.0556
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 86.5079365079365,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 44.3304,
+    "nm_avg3": 21.5547,
+    "roe_avg3": 13.623333333333333
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 50.0,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 0.9266666666666667,
+    "deduct_avg3": 93.83666666666666,
+    "ar_gap_inv": -1.9944000000000006
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 41.66666666666667,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -79.21
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 61.30952380952381,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -30.19,
+    "net_debt_ratio_inv": 0.10964160899061193
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 78.57142857142858,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": 18.965433333333326,
+    "growth_premium": 7.332421392939703
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 67.16432474629195,
+   "confidence": "high",
+   "raw": {
+    "pe_cheap": 86.3,
+    "pb_cheap": 87.4
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 66.81988742964353,
+   "confidence": "high",
+   "raw": {
+    "dividend_n": 3,
+    "buyback_incentive_n": 20
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": 58.333333333333336,
+   "confidence": "high",
+   "raw": {
+    "anchor_n": 2,
+    "anchor_confirmed_ratio": 0.0
+   }
+  }
+ }
+}

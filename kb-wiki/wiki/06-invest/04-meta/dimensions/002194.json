@@ -1,0 +1,99 @@
+{
+ "code": "002194",
+ "name": "武汉凡谷",
+ "built_at": "2026-11-29T18:59:48+08:00",
+ "pool_size": 85,
+ "composite": 41.468618779594394,
+ "n_dims": 10,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 41.66666666666667,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.42348297999999995
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 14.880952380952383,
+   "confidence": "low",
+   "raw": {
+    "rev_cagr3": -13.281717806980398,
+    "rev_yoy_latest": -3.3697
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 34.126984126984134,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 22.205333333333332,
+    "nm_avg3": 2.6769,
+    "roe_avg3": 1.6133333333333335
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 44.44444444444445,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 0.2866666666666668,
+    "deduct_avg3": 124.40333333333335,
+    "ar_gap_inv": -13.9797
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 72.61904761904762,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -22.88
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 98.80952380952381,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -15.71,
+    "net_debt_ratio_inv": 44.922139471902504
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 22.61904761904762,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": -3.159633333333339,
+    "growth_premium": -20.658173598205366
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 45.23809523809524,
+   "confidence": "low",
+   "raw": {
+    "pb_cheap": 65.8
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 32.589118198874296,
+   "confidence": "high",
+   "raw": {
+    "dividend_n": 3,
+    "buyback_incentive_n": 12
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": 7.6923076923076925,
+   "confidence": "high",
+   "raw": {
+    "anchor_n": 1,
+    "anchor_confirmed_ratio": 0.0
+   }
+  }
+ }
+}

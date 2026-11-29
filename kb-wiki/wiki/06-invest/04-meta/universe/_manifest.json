@@ -1,0 +1,27 @@
+{
+  "built_at": "2026-11-29T18:51:18+08:00",
+  "api": "https://searchapi.eastmoney.com/api/suggest/get（东财 suggest，type=14）",
+  "rule": "代码一律由接口解析，不手写；A 股类型白名单 = 沪A/深A/科创板/创业板/北交所/京A",
+  "sectors": {
+    "ev": "电动汽车",
+    "autonomous-driving": "自动驾驶",
+    "chip-localization": "芯片国产替代",
+    "6g-leo": "6G + 低轨卫星",
+    "remote-medical": "远程医疗",
+    "smart-elderly": "智慧养老",
+    "ai": "AI（算力与应用）",
+    "power": "电力（新型电力系统）",
+    "fusion": "核聚变",
+    "aircraft": "大飞机（机体 + 商用航发）",
+    "off-track": "池外补充（非 12 赛道）"
+  },
+  "counts": {
+    "total": 134,
+    "a_share": 119,
+    "non_a": 15,
+    "gaps": 0,
+    "t1": 28,
+    "multi_sector_codes": 1
+  },
+  "compliance": "只登记「谁在哪条赛道、为什么」，不含买卖建议（R1）；role 来自券商研报转述，未逐条回溯原文的标 🔄"
+}

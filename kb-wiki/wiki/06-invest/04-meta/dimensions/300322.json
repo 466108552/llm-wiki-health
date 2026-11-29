@@ -1,0 +1,100 @@
+{
+ "code": "300322",
+ "name": "硕贝德",
+ "built_at": "2026-11-29T18:59:48+08:00",
+ "pool_size": 85,
+ "composite": 55.772368219989175,
+ "n_dims": 10,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 82.14285714285714,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.6858528399999999
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 72.02380952380952,
+   "confidence": "low",
+   "raw": {
+    "rev_cagr3": 21.46431660660939,
+    "rev_yoy_latest": 19.2786
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 24.206349206349206,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 21.5972,
+    "nm_avg3": -4.697299999999999,
+    "roe_avg3": 0.3533333333333332
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 55.952380952380956,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 0.31666666666666665,
+    "deduct_avg3": 96.48,
+    "ar_gap_inv": 13.168600000000001
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 94.04761904761905,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": 553.65
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 4.761904761904762,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -69.13,
+    "net_debt_ratio_inv": -29.573333333333334
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 57.73809523809524,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": -3.7677666666666703,
+    "growth_premium": 14.087860815384424
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 64.79313036690085,
+   "confidence": "high",
+   "raw": {
+    "pe_cheap": 95.7,
+    "pb_cheap": 69.2
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 47.570356472795496,
+   "confidence": "high",
+   "raw": {
+    "dividend_n": 3,
+    "buyback_incentive_n": 17
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": 54.48717948717949,
+   "confidence": "high",
+   "raw": {
+    "anchor_n": 4,
+    "anchor_confirmed_ratio": 0.0
+   }
+  }
+ }
+}

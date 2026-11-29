@@ -1,0 +1,2348 @@
+{
+  "code": "600089",
+  "freq": "daily",
+  "built_at": "2026-11-29T18:11:54+08:00",
+  "data_point": "2026-11-27",
+  "raw_bars": 500,
+  "merged_bars": 383,
+  "range": {
+    "start": "2024-11-07",
+    "end": "2026-11-27"
+  },
+  "method": {
+    "笔": "严格老笔：顶底交替 + 分型中心索引差 >= 4（≥3 根分型K线之间至少 1 根独立K线）",
+    "线段": "特征序列法：向上线段取向下笔为特征序列找顶分型，向下线段取向上笔找底分型；最少 3 笔；有缺口的第二种情况标 gap 待人工确认；不做线段破坏的级别递归",
+    "中枢": "线段中枢（主，延伸式：三线段重叠定 ZD/ZG，后续重叠并入至完全脱离）+ 笔中枢（辅，三笔重叠），两者均未做级别递归",
+    "背驰": "MACD(12,26,9) 同向段力度对比：相邻同向两段比较「价格是否创新极值 + 同向柱面积缩水（阈值 10%）+ DIF 极值是否衰减」，结论一律为**候选**，不做级别递归/区间套，需人工看图确认"
+  },
+  "fractals": [
+    {
+      "kind": "top",
+      "idx": 2,
+      "date": "2024-11-12",
+      "price": 14.21
+    },
+    {
+      "kind": "bottom",
+      "idx": 6,
+      "date": "2024-11-20",
+      "price": 13.06
+    },
+    {
+      "kind": "top",
+      "idx": 7,
+      "date": "2024-11-21",
+      "price": 13.52
+    },
+    {
+      "kind": "bottom",
+      "idx": 9,
+      "date": "2024-11-25",
+      "price": 12.71
+    },
+    {
+      "kind": "top",
+      "idx": 10,
+      "date": "2024-11-26",
+      "price": 13.23
+    },
+    {
+      "kind": "bottom",
+      "idx": 11,
+      "date": "2024-11-28",
+      "price": 12.73
+    },
+    {
+      "kind": "top",
+      "idx": 12,
+      "date": "2024-11-29",
+      "price": 13.07
+    },
+    {
+      "kind": "bottom",
+      "idx": 15,
+      "date": "2024-12-05",
+      "price": 12.25
+    },
+    {
+      "kind": "top",
+      "idx": 18,
+      "date": "2024-12-10",
+      "price": 12.64
+    },
+    {
+      "kind": "bottom",
+      "idx": 23,
+      "date": "2024-12-19",
+      "price": 11.87
+    },
+    {
+      "kind": "top",
+      "idx": 24,
+      "date": "2024-12-23",
+      "price": 12.18
+    },
+    {
+      "kind": "bottom",
+      "idx": 25,
+      "date": "2024-12-24",
+      "price": 11.88
+    },
+    {
+      "kind": "top",
+      "idx": 28,
+      "date": "2024-12-30",
+      "price": 12.47
+    },
+    {
+      "kind": "bottom",
+      "idx": 35,
+      "date": "2025-01-13",
+      "price": 11.22
+    },
+    {
+      "kind": "top",
+      "idx": 38,
+      "date": "2025-01-16",
+      "price": 11.81
+    },
+    {
+      "kind": "bottom",
+      "idx": 42,
+      "date": "2025-01-22",
+      "price": 11.29
+    },
+    {
+      "kind": "top",
+      "idx": 43,
+      "date": "2025-01-23",
+      "price": 11.52
+    },
+    {
+      "kind": "bottom",
+      "idx": 44,
+      "date": "2025-01-24",
+      "price": 11.3
+    },
+    {
+      "kind": "top",
+      "idx": 45,
+      "date": "2025-01-27",
+      "price": 11.53
+    },
+    {
+      "kind": "bottom",
+      "idx": 46,
+      "date": "2025-02-05",
+      "price": 11.22
+    },
+    {
+      "kind": "top",
+      "idx": 48,
+      "date": "2025-02-10",
+      "price": 11.92
+    },
+    {
+      "kind": "bottom",
+      "idx": 49,
+      "date": "2025-02-17",
+      "price": 11.55
+    },
+    {
+      "kind": "top",
+      "idx": 50,
+      "date": "2025-02-18",
+      "price": 11.94
+    },
+    {
+      "kind": "bottom",
+      "idx": 54,
+      "date": "2025-02-25",
+      "price": 11.39
+    },
+    {
+      "kind": "top",
+      "idx": 56,
+      "date": "2025-02-27",
+      "price": 11.72
+    },
+    {
+      "kind": "bottom",
+      "idx": 58,
+      "date": "2025-03-05",
+      "price": 11.4
+    },
+    {
+      "kind": "top",
+      "idx": 59,
+      "date": "2025-03-07",
+      "price": 11.88
+    },
+    {
+      "kind": "bottom",
+      "idx": 61,
+      "date": "2025-03-11",
+      "price": 11.49
+    },
+    {
+      "kind": "top",
+      "idx": 64,
+      "date": "2025-03-19",
+      "price": 12.25
+    },
+    {
+      "kind": "bottom",
+      "idx": 67,
+      "date": "2025-03-24",
+      "price": 11.77
+    },
+    {
+      "kind": "top",
+      "idx": 68,
+      "date": "2025-03-26",
+      "price": 12.05
+    },
+    {
+      "kind": "bottom",
+      "idx": 72,
+      "date": "2025-04-08",
+      "price": 10.24
+    },
+    {
+      "kind": "top",
+      "idx": 74,
+      "date": "2025-04-10",
+      "price": 11.34
+    },
+    {
+      "kind": "bottom",
+      "idx": 77,
+      "date": "2025-04-16",
+      "price": 10.73
+    },
+    {
+      "kind": "top",
+      "idx": 78,
+      "date": "2025-04-17",
+      "price": 11.07
+    },
+    {
+      "kind": "bottom",
+      "idx": 79,
+      "date": "2025-04-21",
+      "price": 10.89
+    },
+    {
+      "kind": "top",
+      "idx": 80,
+      "date": "2025-04-23",
+      "price": 11.14
+    },
+    {
+      "kind": "bottom",
+      "idx": 83,
+      "date": "2025-04-29",
+      "price": 10.89
+    },
+    {
+      "kind": "top",
+      "idx": 86,
+      "date": "2025-05-08",
+      "price": 11.17
+    },
+    {
+      "kind": "bottom",
+      "idx": 87,
+      "date": "2025-05-09",
+      "price": 11.0
+    },
+    {
+      "kind": "top",
+      "idx": 89,
+      "date": "2025-05-15",
+      "price": 11.49
+    },
+    {
+      "kind": "bottom",
+      "idx": 90,
+      "date": "2025-05-19",
+      "price": 11.21
+    },
+    {
+      "kind": "top",
+      "idx": 92,
+      "date": "2025-05-21",
+      "price": 11.36
+    },
+    {
+      "kind": "bottom",
+      "idx": 96,
+      "date": "2025-05-28",
+      "price": 10.97
+    },
+    {
+      "kind": "top",
+      "idx": 97,
+      "date": "2025-05-30",
+      "price": 11.11
+    },
+    {
+      "kind": "bottom",
+      "idx": 98,
+      "date": "2025-06-03",
+      "price": 10.9
+    },
+    {
+      "kind": "top",
+      "idx": 100,
+      "date": "2025-06-05",
+      "price": 11.21
+    },
+    {
+      "kind": "bottom",
+      "idx": 101,
+      "date": "2025-06-12",
+      "price": 10.96
+    },
+    {
+      "kind": "top",
+      "idx": 102,
+      "date": "2025-06-13",
+      "price": 11.14
+    },
+    {
+      "kind": "bottom",
+      "idx": 103,
+      "date": "2025-06-16",
+      "price": 11.0
+    },
+    {
+      "kind": "top",
+      "idx": 105,
+      "date": "2025-06-18",
+      "price": 11.12
+    },
+    {
+      "kind": "bottom",
+      "idx": 108,
+      "date": "2025-06-23",
+      "price": 10.8
+    },
+    {
+      "kind": "top",
+      "idx": 116,
+      "date": "2025-07-09",
+      "price": 12.07
+    },
+    {
+      "kind": "bottom",
+      "idx": 117,
+      "date": "2025-07-11",
+      "price": 11.82
+    },
+    {
+      "kind": "top",
+      "idx": 118,
+      "date": "2025-07-14",
+      "price": 12.09
+    },
+    {
+      "kind": "bottom",
+      "idx": 120,
+      "date": "2025-07-16",
+      "price": 11.74
+    },
+    {
+      "kind": "top",
+      "idx": 125,
+      "date": "2025-07-23",
+      "price": 15.16
+    },
+    {
+      "kind": "bottom",
+      "idx": 126,
+      "date": "2025-07-24",
+      "price": 13.51
+    },
+    {
+      "kind": "top",
+      "idx": 127,
+      "date": "2025-07-25",
+      "price": 14.26
+    },
+    {
+      "kind": "bottom",
+      "idx": 128,
+      "date": "2025-07-29",
+      "price": 13.24
+    },
+    {
+      "kind": "top",
+      "idx": 129,
+      "date": "2025-07-30",
+      "price": 13.73
+    },
+    {
+      "kind": "bottom",
+      "idx": 132,
+      "date": "2025-08-04",
+      "price": 12.87
+    },
+    {
+      "kind": "top",
+      "idx": 135,
+      "date": "2025-08-12",
+      "price": 13.64
+    },
+    {
+      "kind": "bottom",
+      "idx": 137,
+      "date": "2025-08-15",
+      "price": 12.92
+    },
+    {
+      "kind": "top",
+      "idx": 138,
+      "date": "2025-08-19",
+      "price": 13.61
+    },
+    {
+      "kind": "bottom",
+      "idx": 139,
+      "date": "2025-08-20",
+      "price": 12.95
+    },
+    {
+      "kind": "top",
+      "idx": 142,
+      "date": "2025-08-26",
+      "price": 14.3
+    },
+    {
+      "kind": "bottom",
+      "idx": 144,
+      "date": "2025-08-28",
+      "price": 13.55
+    },
+    {
+      "kind": "top",
+      "idx": 146,
+      "date": "2025-09-02",
+      "price": 14.58
+    },
+    {
+      "kind": "bottom",
+      "idx": 147,
+      "date": "2025-09-04",
+      "price": 13.65
+    },
+    {
+      "kind": "top",
+      "idx": 149,
+      "date": "2025-09-08",
+      "price": 15.01
+    },
+    {
+      "kind": "bottom",
+      "idx": 151,
+      "date": "2025-09-10",
+      "price": 14.04
+    },
+    {
+      "kind": "top",
+      "idx": 153,
+      "date": "2025-09-15",
+      "price": 14.71
+    },
+    {
+      "kind": "bottom",
+      "idx": 154,
+      "date": "2025-09-16",
+      "price": 14.1
+    },
+    {
+      "kind": "top",
+      "idx": 158,
+      "date": "2025-09-23",
+      "price": 16.32
+    },
+    {
+      "kind": "bottom",
+      "idx": 159,
+      "date": "2025-09-24",
+      "price": 15.47
+    },
+    {
+      "kind": "top",
+      "idx": 165,
+      "date": "2025-10-10",
+      "price": 20.03
+    },
+    {
+      "kind": "bottom",
+      "idx": 166,
+      "date": "2025-10-13",
+      "price": 18.28
+    },
+    {
+      "kind": "top",
+      "idx": 167,
+      "date": "2025-10-14",
+      "price": 20.63
+    },
+    {
+      "kind": "bottom",
+      "idx": 168,
+      "date": "2025-10-15",
+      "price": 18.53
+    },
+    {
+      "kind": "top",
+      "idx": 169,
+      "date": "2025-10-16",
+      "price": 20.14
+    },
+    {
+      "kind": "bottom",
+      "idx": 170,
+      "date": "2025-10-20",
+      "price": 18.51
+    },
+    {
+      "kind": "top",
+      "idx": 171,
+      "date": "2025-10-21",
+      "price": 20.01
+    },
+    {
+      "kind": "bottom",
+      "idx": 173,
+      "date": "2025-10-23",
+      "price": 17.94
+    },
+    {
+      "kind": "top",
+      "idx": 176,
+      "date": "2025-10-30",
+      "price": 20.93
+    },
+    {
+      "kind": "bottom",
+      "idx": 177,
+      "date": "2025-10-31",
+      "price": 19.2
+    },
+    {
+      "kind": "top",
+      "idx": 182,
+      "date": "2025-11-10",
+      "price": 27.09
+    },
+    {
+      "kind": "bottom",
+      "idx": 184,
+      "date": "2025-11-12",
+      "price": 23.55
+    },
+    {
+      "kind": "top",
+      "idx": 185,
+      "date": "2025-11-13",
+      "price": 25.12
+    },
+    {
+      "kind": "bottom",
+      "idx": 189,
+      "date": "2025-11-19",
+      "price": 22.19
+    },
+    {
+      "kind": "top",
+      "idx": 190,
+      "date": "2025-11-20",
+      "price": 23.55
+    },
+    {
+      "kind": "bottom",
+      "idx": 192,
+      "date": "2025-11-24",
+      "price": 20.92
+    },
+    {
+      "kind": "top",
+      "idx": 193,
+      "date": "2025-11-26",
+      "price": 22.1
+    },
+    {
+      "kind": "bottom",
+      "idx": 195,
+      "date": "2025-11-28",
+      "price": 20.84
+    },
+    {
+      "kind": "top",
+      "idx": 196,
+      "date": "2025-12-01",
+      "price": 22.34
+    },
+    {
+      "kind": "bottom",
+      "idx": 199,
+      "date": "2025-12-04",
+      "price": 20.87
+    },
+    {
+      "kind": "top",
+      "idx": 201,
+      "date": "2025-12-09",
+      "price": 22.43
+    },
+    {
+      "kind": "bottom",
+      "idx": 202,
+      "date": "2025-12-10",
+      "price": 21.2
+    },
+    {
+      "kind": "top",
+      "idx": 205,
+      "date": "2025-12-15",
+      "price": 23.93
+    },
+    {
+      "kind": "bottom",
+      "idx": 207,
+      "date": "2025-12-18",
+      "price": 21.24
+    },
+    {
+      "kind": "top",
+      "idx": 213,
+      "date": "2025-12-26",
+      "price": 23.43
+    },
+    {
+      "kind": "bottom",
+      "idx": 216,
+      "date": "2025-12-31",
+      "price": 21.82
+    },
+    {
+      "kind": "top",
+      "idx": 223,
+      "date": "2026-01-14",
+      "price": 29.57
+    },
+    {
+      "kind": "bottom",
+      "idx": 224,
+      "date": "2026-01-15",
+      "price": 25.84
+    },
+    {
+      "kind": "top",
+      "idx": 225,
+      "date": "2026-01-16",
+      "price": 30.34
+    },
+    {
+      "kind": "bottom",
+      "idx": 226,
+      "date": "2026-01-19",
+      "price": 26.81
+    },
+    {
+      "kind": "top",
+      "idx": 227,
+      "date": "2026-01-21",
+      "price": 32.63
+    },
+    {
+      "kind": "bottom",
+      "idx": 229,
+      "date": "2026-01-23",
+      "price": 28.02
+    },
+    {
+      "kind": "top",
+      "idx": 230,
+      "date": "2026-01-26",
+      "price": 29.92
+    },
+    {
+      "kind": "bottom",
+      "idx": 231,
+      "date": "2026-01-27",
+      "price": 26.96
+    },
+    {
+      "kind": "top",
+      "idx": 232,
+      "date": "2026-01-29",
+      "price": 28.28
+    },
+    {
+      "kind": "bottom",
+      "idx": 233,
+      "date": "2026-01-30",
+      "price": 25.99
+    },
+    {
+      "kind": "top",
+      "idx": 234,
+      "date": "2026-02-02",
+      "price": 29.09
+    },
+    {
+      "kind": "bottom",
+      "idx": 235,
+      "date": "2026-02-03",
+      "price": 27.51
+    },
+    {
+      "kind": "top",
+      "idx": 236,
+      "date": "2026-02-04",
+      "price": 29.23
+    },
+    {
+      "kind": "bottom",
+      "idx": 238,
+      "date": "2026-02-11",
+      "price": 26.75
+    },
+    {
+      "kind": "top",
+      "idx": 243,
+      "date": "2026-03-02",
+      "price": 31.79
+    },
+    {
+      "kind": "bottom",
+      "idx": 245,
+      "date": "2026-03-04",
+      "price": 28.75
+    },
+    {
+      "kind": "top",
+      "idx": 246,
+      "date": "2026-03-06",
+      "price": 32.92
+    },
+    {
+      "kind": "bottom",
+      "idx": 254,
+      "date": "2026-03-24",
+      "price": 26.97
+    },
+    {
+      "kind": "top",
+      "idx": 255,
+      "date": "2026-03-25",
+      "price": 28.9
+    },
+    {
+      "kind": "bottom",
+      "idx": 261,
+      "date": "2026-04-07",
+      "price": 24.86
+    },
+    {
+      "kind": "top",
+      "idx": 264,
+      "date": "2026-04-10",
+      "price": 26.99
+    },
+    {
+      "kind": "bottom",
+      "idx": 265,
+      "date": "2026-04-13",
+      "price": 26.07
+    },
+    {
+      "kind": "top",
+      "idx": 267,
+      "date": "2026-04-15",
+      "price": 28.18
+    },
+    {
+      "kind": "bottom",
+      "idx": 268,
+      "date": "2026-04-20",
+      "price": 26.45
+    },
+    {
+      "kind": "top",
+      "idx": 269,
+      "date": "2026-04-21",
+      "price": 27.57
+    },
+    {
+      "kind": "bottom",
+      "idx": 270,
+      "date": "2026-04-22",
+      "price": 26.97
+    },
+    {
+      "kind": "top",
+      "idx": 271,
+      "date": "2026-04-23",
+      "price": 27.91
+    },
+    {
+      "kind": "bottom",
+      "idx": 273,
+      "date": "2026-04-28",
+      "price": 25.78
+    },
+    {
+      "kind": "top",
+      "idx": 276,
+      "date": "2026-05-07",
+      "price": 27.67
+    },
+    {
+      "kind": "bottom",
+      "idx": 277,
+      "date": "2026-05-08",
+      "price": 26.64
+    },
+    {
+      "kind": "top",
+      "idx": 280,
+      "date": "2026-05-13",
+      "price": 29.31
+    },
+    {
+      "kind": "bottom",
+      "idx": 283,
+      "date": "2026-05-18",
+      "price": 26.14
+    },
+    {
+      "kind": "top",
+      "idx": 284,
+      "date": "2026-05-20",
+      "price": 27.01
+    },
+    {
+      "kind": "bottom",
+      "idx": 286,
+      "date": "2026-05-22",
+      "price": 25.41
+    },
+    {
+      "kind": "top",
+      "idx": 287,
+      "date": "2026-05-25",
+      "price": 26.63
+    },
+    {
+      "kind": "bottom",
+      "idx": 288,
+      "date": "2026-05-26",
+      "price": 25.51
+    },
+    {
+      "kind": "top",
+      "idx": 289,
+      "date": "2026-05-27",
+      "price": 26.23
+    },
+    {
+      "kind": "bottom",
+      "idx": 291,
+      "date": "2026-05-29",
+      "price": 24.87
+    },
+    {
+      "kind": "top",
+      "idx": 292,
+      "date": "2026-06-02",
+      "price": 26.2
+    },
+    {
+      "kind": "bottom",
+      "idx": 298,
+      "date": "2026-06-11",
+      "price": 21.91
+    },
+    {
+      "kind": "top",
+      "idx": 301,
+      "date": "2026-06-16",
+      "price": 24.04
+    },
+    {
+      "kind": "bottom",
+      "idx": 303,
+      "date": "2026-06-22",
+      "price": 22.58
+    },
+    {
+      "kind": "top",
+      "idx": 304,
+      "date": "2026-06-23",
+      "price": 24.69
+    },
+    {
+      "kind": "bottom",
+      "idx": 310,
+      "date": "2026-07-09",
+      "price": 19.27
+    },
+    {
+      "kind": "top",
+      "idx": 311,
+      "date": "2026-07-10",
+      "price": 20.49
+    },
+    {
+      "kind": "bottom",
+      "idx": 313,
+      "date": "2026-07-14",
+      "price": 18.65
+    },
+    {
+      "kind": "top",
+      "idx": 314,
+      "date": "2026-07-15",
+      "price": 19.47
+    },
+    {
+      "kind": "bottom",
+      "idx": 315,
+      "date": "2026-07-17",
+      "price": 18.6
+    },
+    {
+      "kind": "top",
+      "idx": 319,
+      "date": "2026-07-24",
+      "price": 21.7
+    },
+    {
+      "kind": "bottom",
+      "idx": 321,
+      "date": "2026-07-28",
+      "price": 20.01
+    },
+    {
+      "kind": "top",
+      "idx": 326,
+      "date": "2026-08-06",
+      "price": 21.75
+    },
+    {
+      "kind": "bottom",
+      "idx": 327,
+      "date": "2026-08-07",
+      "price": 21.03
+    },
+    {
+      "kind": "top",
+      "idx": 328,
+      "date": "2026-08-10",
+      "price": 21.8
+    },
+    {
+      "kind": "bottom",
+      "idx": 331,
+      "date": "2026-08-14",
+      "price": 20.65
+    },
+    {
+      "kind": "top",
+      "idx": 333,
+      "date": "2026-08-18",
+      "price": 21.19
+    },
+    {
+      "kind": "bottom",
+      "idx": 337,
+      "date": "2026-08-25",
+      "price": 18.81
+    },
+    {
+      "kind": "top",
+      "idx": 340,
+      "date": "2026-08-28",
+      "price": 19.43
+    },
+    {
+      "kind": "bottom",
+      "idx": 342,
+      "date": "2026-09-03",
+      "price": 18.7
+    },
+    {
+      "kind": "top",
+      "idx": 344,
+      "date": "2026-09-10",
+      "price": 19.29
+    },
+    {
+      "kind": "bottom",
+      "idx": 347,
+      "date": "2026-09-17",
+      "price": 17.83
+    },
+    {
+      "kind": "top",
+      "idx": 350,
+      "date": "2026-09-22",
+      "price": 18.38
+    },
+    {
+      "kind": "bottom",
+      "idx": 354,
+      "date": "2026-09-29",
+      "price": 17.13
+    },
+    {
+      "kind": "top",
+      "idx": 357,
+      "date": "2026-10-12",
+      "price": 18.26
+    },
+    {
+      "kind": "bottom",
+      "idx": 360,
+      "date": "2026-10-15",
+      "price": 16.78
+    },
+    {
+      "kind": "top",
+      "idx": 362,
+      "date": "2026-10-19",
+      "price": 17.49
+    },
+    {
+      "kind": "bottom",
+      "idx": 363,
+      "date": "2026-10-21",
+      "price": 17.03
+    },
+    {
+      "kind": "top",
+      "idx": 367,
+      "date": "2026-10-28",
+      "price": 18.31
+    },
+    {
+      "kind": "bottom",
+      "idx": 369,
+      "date": "2026-11-02",
+      "price": 17.21
+    },
+    {
+      "kind": "top",
+      "idx": 373,
+      "date": "2026-11-09",
+      "price": 19.16
+    },
+    {
+      "kind": "bottom",
+      "idx": 377,
+      "date": "2026-11-17",
+      "price": 17.57
+    },
+    {
+      "kind": "top",
+      "idx": 378,
+      "date": "2026-11-18",
+      "price": 18.26
+    },
+    {
+      "kind": "bottom",
+      "idx": 379,
+      "date": "2026-11-20",
+      "price": 17.37
+    },
+    {
+      "kind": "top",
+      "idx": 381,
+      "date": "2026-11-24",
+      "price": 18.45
+    }
+  ],
+  "strokes": [
+    {
+      "from_date": "2024-11-12",
+      "from_price": 14.21,
+      "from_idx": 2,
+      "to_date": "2024-12-19",
+      "to_price": 11.87,
+      "to_idx": 23,
+      "direction": "down",
+      "amplitude_pct": -16.47,
+      "bars": 21
+    },
+    {
+      "from_date": "2024-12-19",
+      "from_price": 11.87,
+      "from_idx": 23,
+      "to_date": "2024-12-30",
+      "to_price": 12.47,
+      "to_idx": 28,
+      "direction": "up",
+      "amplitude_pct": 5.05,
+      "bars": 5
+    },
+    {
+      "from_date": "2024-12-30",
+      "from_price": 12.47,
+      "from_idx": 28,
+      "to_date": "2025-01-13",
+      "to_price": 11.22,
+      "to_idx": 35,
+      "direction": "down",
+      "amplitude_pct": -10.02,
+      "bars": 7
+    },
+    {
+      "from_date": "2025-01-13",
+      "from_price": 11.22,
+      "from_idx": 35,
+      "to_date": "2025-02-18",
+      "to_price": 11.94,
+      "to_idx": 50,
+      "direction": "up",
+      "amplitude_pct": 6.42,
+      "bars": 15
+    },
+    {
+      "from_date": "2025-02-18",
+      "from_price": 11.94,
+      "from_idx": 50,
+      "to_date": "2025-02-25",
+      "to_price": 11.39,
+      "to_idx": 54,
+      "direction": "down",
+      "amplitude_pct": -4.61,
+      "bars": 4
+    },
+    {
+      "from_date": "2025-02-25",
+      "from_price": 11.39,
+      "from_idx": 54,
+      "to_date": "2025-03-19",
+      "to_price": 12.25,
+      "to_idx": 64,
+      "direction": "up",
+      "amplitude_pct": 7.55,
+      "bars": 10
+    },
+    {
+      "from_date": "2025-03-19",
+      "from_price": 12.25,
+      "from_idx": 64,
+      "to_date": "2025-04-08",
+      "to_price": 10.24,
+      "to_idx": 72,
+      "direction": "down",
+      "amplitude_pct": -16.41,
+      "bars": 8
+    },
+    {
+      "from_date": "2025-04-08",
+      "from_price": 10.24,
+      "from_idx": 72,
+      "to_date": "2025-05-15",
+      "to_price": 11.49,
+      "to_idx": 89,
+      "direction": "up",
+      "amplitude_pct": 12.21,
+      "bars": 17
+    },
+    {
+      "from_date": "2025-05-15",
+      "from_price": 11.49,
+      "from_idx": 89,
+      "to_date": "2025-06-03",
+      "to_price": 10.9,
+      "to_idx": 98,
+      "direction": "down",
+      "amplitude_pct": -5.13,
+      "bars": 9
+    },
+    {
+      "from_date": "2025-06-03",
+      "from_price": 10.9,
+      "from_idx": 98,
+      "to_date": "2025-06-13",
+      "to_price": 11.14,
+      "to_idx": 102,
+      "direction": "up",
+      "amplitude_pct": 2.2,
+      "bars": 4
+    },
+    {
+      "from_date": "2025-06-13",
+      "from_price": 11.14,
+      "from_idx": 102,
+      "to_date": "2025-06-23",
+      "to_price": 10.8,
+      "to_idx": 108,
+      "direction": "down",
+      "amplitude_pct": -3.05,
+      "bars": 6
+    },
+    {
+      "from_date": "2025-06-23",
+      "from_price": 10.8,
+      "from_idx": 108,
+      "to_date": "2025-07-23",
+      "to_price": 15.16,
+      "to_idx": 125,
+      "direction": "up",
+      "amplitude_pct": 40.37,
+      "bars": 17
+    },
+    {
+      "from_date": "2025-07-23",
+      "from_price": 15.16,
+      "from_idx": 125,
+      "to_date": "2025-08-04",
+      "to_price": 12.87,
+      "to_idx": 132,
+      "direction": "down",
+      "amplitude_pct": -15.11,
+      "bars": 7
+    },
+    {
+      "from_date": "2025-08-04",
+      "from_price": 12.87,
+      "from_idx": 132,
+      "to_date": "2025-09-08",
+      "to_price": 15.01,
+      "to_idx": 149,
+      "direction": "up",
+      "amplitude_pct": 16.63,
+      "bars": 17
+    },
+    {
+      "from_date": "2025-09-08",
+      "from_price": 15.01,
+      "from_idx": 149,
+      "to_date": "2025-09-16",
+      "to_price": 14.1,
+      "to_idx": 154,
+      "direction": "down",
+      "amplitude_pct": -6.06,
+      "bars": 5
+    },
+    {
+      "from_date": "2025-09-16",
+      "from_price": 14.1,
+      "from_idx": 154,
+      "to_date": "2025-10-14",
+      "to_price": 20.63,
+      "to_idx": 167,
+      "direction": "up",
+      "amplitude_pct": 46.31,
+      "bars": 13
+    },
+    {
+      "from_date": "2025-10-14",
+      "from_price": 20.63,
+      "from_idx": 167,
+      "to_date": "2025-10-23",
+      "to_price": 17.94,
+      "to_idx": 173,
+      "direction": "down",
+      "amplitude_pct": -13.04,
+      "bars": 6
+    },
+    {
+      "from_date": "2025-10-23",
+      "from_price": 17.94,
+      "from_idx": 173,
+      "to_date": "2025-11-10",
+      "to_price": 27.09,
+      "to_idx": 182,
+      "direction": "up",
+      "amplitude_pct": 51.0,
+      "bars": 9
+    },
+    {
+      "from_date": "2025-11-10",
+      "from_price": 27.09,
+      "from_idx": 182,
+      "to_date": "2025-11-28",
+      "to_price": 20.84,
+      "to_idx": 195,
+      "direction": "down",
+      "amplitude_pct": -23.07,
+      "bars": 13
+    },
+    {
+      "from_date": "2025-11-28",
+      "from_price": 20.84,
+      "from_idx": 195,
+      "to_date": "2025-12-15",
+      "to_price": 23.93,
+      "to_idx": 205,
+      "direction": "up",
+      "amplitude_pct": 14.83,
+      "bars": 10
+    },
+    {
+      "from_date": "2025-12-15",
+      "from_price": 23.93,
+      "from_idx": 205,
+      "to_date": "2025-12-31",
+      "to_price": 21.82,
+      "to_idx": 216,
+      "direction": "down",
+      "amplitude_pct": -8.82,
+      "bars": 11
+    },
+    {
+      "from_date": "2025-12-31",
+      "from_price": 21.82,
+      "from_idx": 216,
+      "to_date": "2026-01-21",
+      "to_price": 32.63,
+      "to_idx": 227,
+      "direction": "up",
+      "amplitude_pct": 49.54,
+      "bars": 11
+    },
+    {
+      "from_date": "2026-01-21",
+      "from_price": 32.63,
+      "from_idx": 227,
+      "to_date": "2026-01-30",
+      "to_price": 25.99,
+      "to_idx": 233,
+      "direction": "down",
+      "amplitude_pct": -20.35,
+      "bars": 6
+    },
+    {
+      "from_date": "2026-01-30",
+      "from_price": 25.99,
+      "from_idx": 233,
+      "to_date": "2026-03-06",
+      "to_price": 32.92,
+      "to_idx": 246,
+      "direction": "up",
+      "amplitude_pct": 26.66,
+      "bars": 13
+    },
+    {
+      "from_date": "2026-03-06",
+      "from_price": 32.92,
+      "from_idx": 246,
+      "to_date": "2026-04-07",
+      "to_price": 24.86,
+      "to_idx": 261,
+      "direction": "down",
+      "amplitude_pct": -24.48,
+      "bars": 15
+    },
+    {
+      "from_date": "2026-04-07",
+      "from_price": 24.86,
+      "from_idx": 261,
+      "to_date": "2026-04-15",
+      "to_price": 28.18,
+      "to_idx": 267,
+      "direction": "up",
+      "amplitude_pct": 13.35,
+      "bars": 6
+    },
+    {
+      "from_date": "2026-04-15",
+      "from_price": 28.18,
+      "from_idx": 267,
+      "to_date": "2026-04-28",
+      "to_price": 25.78,
+      "to_idx": 273,
+      "direction": "down",
+      "amplitude_pct": -8.52,
+      "bars": 6
+    },
+    {
+      "from_date": "2026-04-28",
+      "from_price": 25.78,
+      "from_idx": 273,
+      "to_date": "2026-05-13",
+      "to_price": 29.31,
+      "to_idx": 280,
+      "direction": "up",
+      "amplitude_pct": 13.69,
+      "bars": 7
+    },
+    {
+      "from_date": "2026-05-13",
+      "from_price": 29.31,
+      "from_idx": 280,
+      "to_date": "2026-06-11",
+      "to_price": 21.91,
+      "to_idx": 298,
+      "direction": "down",
+      "amplitude_pct": -25.25,
+      "bars": 18
+    },
+    {
+      "from_date": "2026-06-11",
+      "from_price": 21.91,
+      "from_idx": 298,
+      "to_date": "2026-06-23",
+      "to_price": 24.69,
+      "to_idx": 304,
+      "direction": "up",
+      "amplitude_pct": 12.69,
+      "bars": 6
+    },
+    {
+      "from_date": "2026-06-23",
+      "from_price": 24.69,
+      "from_idx": 304,
+      "to_date": "2026-07-17",
+      "to_price": 18.6,
+      "to_idx": 315,
+      "direction": "down",
+      "amplitude_pct": -24.67,
+      "bars": 11
+    },
+    {
+      "from_date": "2026-07-17",
+      "from_price": 18.6,
+      "from_idx": 315,
+      "to_date": "2026-08-10",
+      "to_price": 21.8,
+      "to_idx": 328,
+      "direction": "up",
+      "amplitude_pct": 17.2,
+      "bars": 13
+    },
+    {
+      "from_date": "2026-08-10",
+      "from_price": 21.8,
+      "from_idx": 328,
+      "to_date": "2026-10-15",
+      "to_price": 16.78,
+      "to_idx": 360,
+      "direction": "down",
+      "amplitude_pct": -23.03,
+      "bars": 32
+    },
+    {
+      "from_date": "2026-10-15",
+      "from_price": 16.78,
+      "from_idx": 360,
+      "to_date": "2026-11-09",
+      "to_price": 19.16,
+      "to_idx": 373,
+      "direction": "up",
+      "amplitude_pct": 14.18,
+      "bars": 13
+    },
+    {
+      "from_date": "2026-11-09",
+      "from_price": 19.16,
+      "from_idx": 373,
+      "to_date": "2026-11-20",
+      "to_price": 17.37,
+      "to_idx": 379,
+      "direction": "down",
+      "amplitude_pct": -9.34,
+      "bars": 6
+    }
+  ],
+  "segments": [
+    {
+      "start_date": "2024-11-12",
+      "start_price": 14.21,
+      "end_date": "2025-01-13",
+      "end_price": 11.22,
+      "direction": "down",
+      "stroke_count": 4,
+      "status": "已完成（特征序列底分型）",
+      "fractal": "底分型",
+      "gap": false,
+      "extreme_price": 11.22,
+      "extreme_date": "2025-01-13",
+      "endpoint_note": "端点=区间极值",
+      "confirm": "第一种情况：无缺口，机械确认"
+    },
+    {
+      "start_date": "2025-01-13",
+      "start_price": 11.22,
+      "end_date": "2026-03-06",
+      "end_price": 32.92,
+      "direction": "up",
+      "stroke_count": 22,
+      "status": "已完成（特征序列顶分型）",
+      "fractal": "顶分型",
+      "gap": false,
+      "extreme_price": 32.92,
+      "extreme_date": "2026-03-06",
+      "endpoint_note": "端点=区间极值",
+      "confirm": "第一种情况：无缺口，机械确认"
+    },
+    {
+      "start_date": "2026-03-06",
+      "start_price": 32.92,
+      "end_date": "2026-11-20",
+      "end_price": 17.37,
+      "direction": "down",
+      "stroke_count": 11,
+      "status": "未完成（未见特征序列分型，延伸至末）",
+      "fractal": null,
+      "gap": null,
+      "confirm": "—"
+    }
+  ],
+  "segment_centers": [],
+  "centers": [
+    {
+      "start_date": "2024-11-12",
+      "end_date": "2025-04-08",
+      "zd": 11.87,
+      "zg": 12.47,
+      "width_pct": 5.05,
+      "stroke_count": 7,
+      "stroke_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "note": "笔中枢（辅口径），主口径见 segment_centers"
+    },
+    {
+      "start_date": "2025-04-08",
+      "end_date": "2025-07-23",
+      "zd": 10.9,
+      "zg": 11.14,
+      "width_pct": 2.2,
+      "stroke_count": 5,
+      "stroke_indices": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "note": "笔中枢（辅口径），主口径见 segment_centers"
+    },
+    {
+      "start_date": "2025-07-23",
+      "end_date": "2025-10-14",
+      "zd": 14.1,
+      "zg": 15.01,
+      "width_pct": 6.45,
+      "stroke_count": 4,
+      "stroke_indices": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "note": "笔中枢（辅口径），主口径见 segment_centers"
+    },
+    {
+      "start_date": "2025-10-23",
+      "end_date": "2026-01-21",
+      "zd": 20.84,
+      "zg": 23.93,
+      "width_pct": 14.83,
+      "stroke_count": 5,
+      "stroke_indices": [
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "note": "笔中枢（辅口径），主口径见 segment_centers"
+    },
+    {
+      "start_date": "2026-01-21",
+      "end_date": "2026-06-11",
+      "zd": 25.99,
+      "zg": 32.63,
+      "width_pct": 25.55,
+      "stroke_count": 7,
+      "stroke_indices": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "note": "笔中枢（辅口径），主口径见 segment_centers"
+    },
+    {
+      "start_date": "2026-06-23",
+      "end_date": "2026-11-20",
+      "zd": 18.6,
+      "zg": 21.8,
+      "width_pct": 17.2,
+      "stroke_count": 5,
+      "stroke_indices": [
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "note": "笔中枢（辅口径），主口径见 segment_centers"
+    }
+  ],
+  "macd_params": {
+    "fast": 12,
+    "slow": 26,
+    "signal": 9,
+    "min_shrink_pct": 10.0
+  },
+  "divergences": [
+    {
+      "level": "线段",
+      "direction": "down",
+      "prev": {
+        "start_date": "2024-11-12",
+        "end_date": "2025-01-13",
+        "end_price": 11.22,
+        "macd_area": 2.9679,
+        "dif_ext": -0.3481
+      },
+      "curr": {
+        "start_date": "2026-03-06",
+        "end_date": "2026-11-20",
+        "end_price": 17.37,
+        "macd_area": 29.2419,
+        "dif_ext": -1.3848
+      },
+      "price_new_extreme": false,
+      "area_shrink_pct": -885.27,
+      "dif_weaker": false,
+      "verdict": "无背驰",
+      "note": "候选，需人工看图确认（不做级别递归/区间套）"
+    },
+    {
+      "level": "笔",
+      "direction": "down",
+      "prev": {
+        "start_date": "2024-11-12",
+        "end_date": "2024-12-19",
+        "end_price": 11.87,
+        "macd_area": 2.6968,
+        "dif_ext": -0.3481
+      },
+      "curr": {
+        "start_date": "2024-12-30",
+        "end_date": "2025-01-13",
+        "end_price": 11.22,
+        "macd_area": 0.2124,
+        "dif_ext": -0.3227
+      },
+      "price_new_extreme": true,
+      "area_shrink_pct": 92.12,
+      "dif_weaker": true,
+      "verdict": "背驰候选（面积+DIF双衰减）",
+      "note": "候选，需人工看图确认（不做级别递归/区间套）"
+    },
+    {
+      "level": "笔",
+      "direction": "up",
+      "prev": {
+        "start_date": "2024-12-19",
+        "end_date": "2024-12-30",
+        "end_price": 12.47,
+        "macd_area": 0.3129,
+        "dif_ext": -0.2278
+      },
+      "curr": {
+        "start_date": "2025-01-13",
+        "end_date": "2025-02-18",
+        "end_price": 11.94,
+        "macd_area": 1.4719,
+        "dif_ext": -0.0499
+      },
+      "price_new_extreme": false,
+      "area_shrink_pct": -370.41,
+      "dif_weaker": false,
+      "verdict": "无背驰",
+      "note": "候选，需人工看图确认（不做级别递归/区间套）"
+    },
+    {
+      "level": "笔",
+      "direction": "down",
+      "prev": {
+        "start_date": "2024-12-30",
+        "end_date": "2025-01-13",
+        "end_price": 11.22,
+        "macd_area": 0.2124,
+        "dif_ext": -0.3227
+      },
+      "curr": {
+        "start_date": "2025-02-18",
+        "end_date": "2025-02-25",
+        "end_price": 11.39,
+        "macd_area": 0,
+        "dif_ext": -0.0607
+      },
+      "price_new_extreme": false,
+      "area_shrink_pct": 100.0,
+      "dif_weaker": true,
+      "verdict": "无法判定（后段无同向MACD柱，面积对比失效）",
+      "note": "候选，需人工看图确认（不做级别递归/区间套）"
+    },
+    {
+      "level": "笔",
+      "direction": "up",
+      "prev": {
+        "start_date": "2025-01-13",
+        "end_date": "2025-02-18",
+        "end_price": 11.94,
+        "macd_area": 1.4719,
+        "dif_ext": -0.0499
+      },
+      "curr": {
+        "start_date": "2025-02-25",
+        "end_date": "2025-03-19",
+        "end_price": 12.25,
+        "macd_area": 0.9344,
+        "dif_ext": 0.1166
+      },
+      "price_new_extreme": true,
+      "area_shrink_pct": 36.52,
+      "dif_weaker": false,
+      "verdict": "背驰候选（仅面积缩水，DIF未同步）",
+      "note": "候选，需人工看图确认（不做级别递归/区间套）"
+    },
+    {
+      "level": "笔",
+      "direction": "up",
+      "prev": {
+        "start_date": "2025-02-25",
+        "end_date": "2025-03-19",
+        "end_price": 12.25,
+        "macd_area": 0.9344,
+        "dif_ext": 0.1166
+      },
+      "curr": {
+        "start_date": "2025-04-08",
+        "end_date": "2025-05-15",
+        "end_price": 11.49,
+        "macd_area": 0.8799,
+        "dif_ext": -0.0148
+      },
+      "price_new_extreme": false,
+      "area_shrink_pct": 5.83,
+      "dif_weaker": true,
+      "verdict": "无背驰",
+      "note": "候选，需人工看图确认（不做级别递归/区间套）"
+    },
+    {
+      "level": "笔",
+      "direction": "down",
+      "prev": {
+        "start_date": "2025-03-19",
+        "end_date": "2025-04-08",
+        "end_price": 10.24,
+        "macd_area": 1.0411,
+        "dif_ext": -0.1749
+      },
+      "curr": {
+        "start_date": "2025-05-15",
+        "end_date": "2025-06-03",
+        "end_price": 10.9,
+        "macd_area": 0.112,
+        "dif_ext": -0.0362
+      },
+      "price_new_extreme": false,
+      "area_shrink_pct": 89.24,
+      "dif_weaker": true,
+      "verdict": "力度递减（未创新极值，非背驰）",
+      "note": "候选，需人工看图确认（不做级别递归/区间套）"
+    },
+    {
+      "level": "笔",
+      "direction": "up",
+      "prev": {
+        "start_date": "2025-04-08",
+        "end_date": "2025-05-15",
+        "end_price": 11.49,
+        "macd_area": 0.8799,
+        "dif_ext": -0.0148
+      },
+      "curr": {
+        "start_date": "2025-06-03",
+        "end_date": "2025-06-13",
+        "end_price": 11.14,
+        "macd_area": 0.0021,
+        "dif_ext": -0.0281
+      },
+      "price_new_extreme": false,
+      "area_shrink_pct": 99.76,
+      "dif_weaker": true,
+      "verdict": "力度递减（未创新极值，非背驰）",
+      "note": "候选，需人工看图确认（不做级别递归/区间套）"
+    },
+    {
+      "level": "笔",
+      "direction": "down",
+      "prev": {
+        "start_date": "2025-05-15",
+        "end_date": "2025-06-03",
+        "end_price": 10.9,
+        "macd_area": 0.112,
+        "dif_ext": -0.0362
+      },
+      "curr": {
+        "start_date": "2025-06-13",
+        "end_date": "2025-06-23",
+        "end_price": 10.8,
+        "macd_area": 0.0881,
+        "dif_ext": -0.0561
+      },
+      "price_new_extreme": true,
+      "area_shrink_pct": 21.34,
+      "dif_weaker": false,
+      "verdict": "背驰候选（仅面积缩水，DIF未同步）",
+      "note": "候选，需人工看图确认（不做级别递归/区间套）"
+    },
+    {
+      "level": "笔",
+      "direction": "up",
+      "prev": {
+        "start_date": "2025-06-03",
+        "end_date": "2025-06-13",
+        "end_price": 11.14,
+        "macd_area": 0.0021,
+        "dif_ext": -0.0281
+      },
+      "curr": {
+        "start_date": "2025-06-23",
+        "end_date": "2025-07-23",
+        "end_price": 15.16,
+        "macd_area": 2.7172,
+        "dif_ext": 0.5212
+      },
+      "price_new_extreme": true,
+      "area_shrink_pct": -129290.48,
+      "dif_weaker": false,
+      "verdict": "无背驰",
+      "note": "候选，需人工看图确认（不做级别递归/区间套）"
+    },
+    {
+      "level": "笔",
+      "direction": "down",
+      "prev": {
+        "start_date": "2025-06-13",
+        "end_date": "2025-06-23",
+        "end_price": 10.8,
+        "macd_area": 0.0881,
+        "dif_ext": -0.0561
+      },
+      "curr": {
+        "start_date": "2025-07-23",
+        "end_date": "2025-08-04",
+        "end_price": 12.87,
+        "macd_area": 0.0931,
+        "dif_ext": 0.4785
+      },
+      "price_new_extreme": false,
+      "area_shrink_pct": -5.68,
+      "dif_weaker": true,
+      "verdict": "无背驰",
+      "note": "候选，需人工看图确认（不做级别递归/区间套）"
+    },
+    {
+      "level": "笔",
+      "direction": "up",
+      "prev": {
+        "start_date": "2025-06-23",
+        "end_date": "2025-07-23",
+        "end_price": 15.16,
+        "macd_area": 2.7172,
+        "dif_ext": 0.5212
+      },
+      "curr": {
+        "start_date": "2025-08-04",
+        "end_date": "2025-09-08",
+        "end_price": 15.01,
+        "macd_area": 0.5377,
+        "dif_ext": 0.4785
+      },
+      "price_new_extreme": false,
+      "area_shrink_pct": 80.21,
+      "dif_weaker": true,
+      "verdict": "力度递减（未创新极值，非背驰）",
+      "note": "候选，需人工看图确认（不做级别递归/区间套）"
+    },
+    {
+      "level": "笔",
+      "direction": "down",
+      "prev": {
+        "start_date": "2025-07-23",
+        "end_date": "2025-08-04",
+        "end_price": 12.87,
+        "macd_area": 0.0931,
+        "dif_ext": 0.4785
+      },
+      "curr": {
+        "start_date": "2025-09-08",
+        "end_date": "2025-09-16",
+        "end_price": 14.1,
+        "macd_area": 0.0429,
+        "dif_ext": 0.329
+      },
+      "price_new_extreme": false,
+      "area_shrink_pct": 53.92,
+      "dif_weaker": false,
+      "verdict": "力度递减（未创新极值，非背驰）",
+      "note": "候选，需人工看图确认（不做级别递归/区间套）"
+    },
+    {
+      "level": "笔",
+      "direction": "up",
+      "prev": {
+        "start_date": "2025-08-04",
+        "end_date": "2025-09-08",
+        "end_price": 15.01,
+        "macd_area": 0.5377,
+        "dif_ext": 0.4785
+      },
+      "curr": {
+        "start_date": "2025-09-16",
+        "end_date": "2025-10-14",
+        "end_price": 20.63,
+        "macd_area": 4.8745,
+        "dif_ext": 1.3474
+      },
+      "price_new_extreme": true,
+      "area_shrink_pct": -806.55,
+      "dif_weaker": false,
+      "verdict": "无背驰",
+      "note": "候选，需人工看图确认（不做级别递归/区间套）"
+    },
+    {
+      "level": "笔",
+      "direction": "down",
+      "prev": {
+        "start_date": "2025-09-08",
+        "end_date": "2025-09-16",
+        "end_price": 14.1,
+        "macd_area": 0.0429,
+        "dif_ext": 0.329
+      },
+      "curr": {
+        "start_date": "2025-10-14",
+        "end_date": "2025-10-23",
+        "end_price": 17.94,
+        "macd_area": 0.1554,
+        "dif_ext": 1.1257
+      },
+      "price_new_extreme": false,
+      "area_shrink_pct": -262.24,
+      "dif_weaker": true,
+      "verdict": "无背驰",
+      "note": "候选，需人工看图确认（不做级别递归/区间套）"
+    },
+    {
+      "level": "笔",
+      "direction": "up",
+      "prev": {
+        "start_date": "2025-09-16",
+        "end_date": "2025-10-14",
+        "end_price": 20.63,
+        "macd_area": 4.8745,
+        "dif_ext": 1.3474
+      },
+      "curr": {
+        "start_date": "2025-10-23",
+        "end_date": "2025-11-10",
+        "end_price": 27.09,
+        "macd_area": 3.7518,
+        "dif_ext": 2.1259
+      },
+      "price_new_extreme": true,
+      "area_shrink_pct": 23.03,
+      "dif_weaker": false,
+      "verdict": "背驰候选（仅面积缩水，DIF未同步）",
+      "note": "候选，需人工看图确认（不做级别递归/区间套）"
+    },
+    {
+      "level": "笔",
+      "direction": "down",
+      "prev": {
+        "start_date": "2025-10-14",
+        "end_date": "2025-10-23",
+        "end_price": 17.94,
+        "macd_area": 0.1554,
+        "dif_ext": 1.1257
+      },
+      "curr": {
+        "start_date": "2025-11-10",
+        "end_date": "2025-11-28",
+        "end_price": 20.84,
+        "macd_area": 7.9192,
+        "dif_ext": 0.3583
+      },
+      "price_new_extreme": false,
+      "area_shrink_pct": -4996.01,
+      "dif_weaker": false,
+      "verdict": "无背驰",
+      "note": "候选，需人工看图确认（不做级别递归/区间套）"
+    },
+    {
+      "level": "笔",
+      "direction": "up",
+      "prev": {
+        "start_date": "2025-10-23",
+        "end_date": "2025-11-10",
+        "end_price": 27.09,
+        "macd_area": 3.7518,
+        "dif_ext": 2.1259
+      },
+      "curr": {
+        "start_date": "2025-11-28",
+        "end_date": "2025-12-15",
+        "end_price": 23.93,
+        "macd_area": 0.1424,
+        "dif_ext": 0.3583
+      },
+      "price_new_extreme": false,
+      "area_shrink_pct": 96.2,
+      "dif_weaker": true,
+      "verdict": "力度递减（未创新极值，非背驰）",
+      "note": "候选，需人工看图确认（不做级别递归/区间套）"
+    },
+    {
+      "level": "笔",
+      "direction": "down",
+      "prev": {
+        "start_date": "2025-11-10",
+        "end_date": "2025-11-28",
+        "end_price": 20.84,
+        "macd_area": 7.9192,
+        "dif_ext": 0.3583
+      },
+      "curr": {
+        "start_date": "2025-12-15",
+        "end_date": "2025-12-31",
+        "end_price": 21.82,
+        "macd_area": 0.705,
+        "dif_ext": 0.0924
+      },
+      "price_new_extreme": false,
+      "area_shrink_pct": 91.1,
+      "dif_weaker": false,
+      "verdict": "力度递减（未创新极值，非背驰）",
+      "note": "候选，需人工看图确认（不做级别递归/区间套）"
+    },
+    {
+      "level": "笔",
+      "direction": "up",
+      "prev": {
+        "start_date": "2025-11-28",
+        "end_date": "2025-12-15",
+        "end_price": 23.93,
+        "macd_area": 0.1424,
+        "dif_ext": 0.3583
+      },
+      "curr": {
+        "start_date": "2025-12-31",
+        "end_date": "2026-01-21",
+        "end_price": 32.63,
+        "macd_area": 8.7694,
+        "dif_ext": 1.9163
+      },
+      "price_new_extreme": true,
+      "area_shrink_pct": -6058.29,
+      "dif_weaker": false,
+      "verdict": "无背驰",
+      "note": "候选，需人工看图确认（不做级别递归/区间套）"
+    },
+    {
+      "level": "笔",
+      "direction": "down",
+      "prev": {
+        "start_date": "2025-12-15",
+        "end_date": "2025-12-31",
+        "end_price": 21.82,
+        "macd_area": 0.705,
+        "dif_ext": 0.0924
+      },
+      "curr": {
+        "start_date": "2026-01-21",
+        "end_date": "2026-01-30",
+        "end_price": 25.99,
+        "macd_area": 0.7867,
+        "dif_ext": 1.2465
+      },
+      "price_new_extreme": false,
+      "area_shrink_pct": -11.59,
+      "dif_weaker": true,
+      "verdict": "无背驰",
+      "note": "候选，需人工看图确认（不做级别递归/区间套）"
+    },
+    {
+      "level": "笔",
+      "direction": "up",
+      "prev": {
+        "start_date": "2025-12-31",
+        "end_date": "2026-01-21",
+        "end_price": 32.63,
+        "macd_area": 8.7694,
+        "dif_ext": 1.9163
+      },
+      "curr": {
+        "start_date": "2026-01-30",
+        "end_date": "2026-03-06",
+        "end_price": 32.92,
+        "macd_area": 1.5939,
+        "dif_ext": 1.2705
+      },
+      "price_new_extreme": true,
+      "area_shrink_pct": 81.82,
+      "dif_weaker": true,
+      "verdict": "背驰候选（面积+DIF双衰减）",
+      "note": "候选，需人工看图确认（不做级别递归/区间套）"
+    },
+    {
+      "level": "笔",
+      "direction": "down",
+      "prev": {
+        "start_date": "2026-01-21",
+        "end_date": "2026-01-30",
+        "end_price": 25.99,
+        "macd_area": 0.7867,
+        "dif_ext": 1.2465
+      },
+      "curr": {
+        "start_date": "2026-03-06",
+        "end_date": "2026-04-07",
+        "end_price": 24.86,
+        "macd_area": 13.3733,
+        "dif_ext": -0.9236
+      },
+      "price_new_extreme": true,
+      "area_shrink_pct": -1599.92,
+      "dif_weaker": false,
+      "verdict": "无背驰",
+      "note": "候选，需人工看图确认（不做级别递归/区间套）"
+    },
+    {
+      "level": "笔",
+      "direction": "up",
+      "prev": {
+        "start_date": "2026-01-30",
+        "end_date": "2026-03-06",
+        "end_price": 32.92,
+        "macd_area": 1.5939,
+        "dif_ext": 1.2705
+      },
+      "curr": {
+        "start_date": "2026-04-07",
+        "end_date": "2026-04-15",
+        "end_price": 28.18,
+        "macd_area": 0.2965,
+        "dif_ext": -0.5061
+      },
+      "price_new_extreme": false,
+      "area_shrink_pct": 81.4,
+      "dif_weaker": true,
+      "verdict": "力度递减（未创新极值，非背驰）",
+      "note": "候选，需人工看图确认（不做级别递归/区间套）"
+    },
+    {
+      "level": "笔",
+      "direction": "down",
+      "prev": {
+        "start_date": "2026-03-06",
+        "end_date": "2026-04-07",
+        "end_price": 24.86,
+        "macd_area": 13.3733,
+        "dif_ext": -0.9236
+      },
+      "curr": {
+        "start_date": "2026-04-15",
+        "end_date": "2026-04-28",
+        "end_price": 25.78,
+        "macd_area": 0,
+        "dif_ext": -0.5061
+      },
+      "price_new_extreme": false,
+      "area_shrink_pct": 100.0,
+      "dif_weaker": true,
+      "verdict": "无法判定（后段无同向MACD柱，面积对比失效）",
+      "note": "候选，需人工看图确认（不做级别递归/区间套）"
+    },
+    {
+      "level": "笔",
+      "direction": "up",
+      "prev": {
+        "start_date": "2026-04-07",
+        "end_date": "2026-04-15",
+        "end_price": 28.18,
+        "macd_area": 0.2965,
+        "dif_ext": -0.5061
+      },
+      "curr": {
+        "start_date": "2026-04-28",
+        "end_date": "2026-05-13",
+        "end_price": 29.31,
+        "macd_area": 1.8732,
+        "dif_ext": 0.1409
+      },
+      "price_new_extreme": true,
+      "area_shrink_pct": -531.77,
+      "dif_weaker": false,
+      "verdict": "无背驰",
+      "note": "候选，需人工看图确认（不做级别递归/区间套）"
+    },
+    {
+      "level": "笔",
+      "direction": "up",
+      "prev": {
+        "start_date": "2026-04-28",
+        "end_date": "2026-05-13",
+        "end_price": 29.31,
+        "macd_area": 1.8732,
+        "dif_ext": 0.1409
+      },
+      "curr": {
+        "start_date": "2026-06-11",
+        "end_date": "2026-06-23",
+        "end_price": 24.69,
+        "macd_area": 0.2495,
+        "dif_ext": -0.788
+      },
+      "price_new_extreme": false,
+      "area_shrink_pct": 86.68,
+      "dif_weaker": true,
+      "verdict": "力度递减（未创新极值，非背驰）",
+      "note": "候选，需人工看图确认（不做级别递归/区间套）"
+    },
+    {
+      "level": "笔",
+      "direction": "down",
+      "prev": {
+        "start_date": "2026-05-13",
+        "end_date": "2026-06-11",
+        "end_price": 21.91,
+        "macd_area": 4.9494,
+        "dif_ext": -1.0116
+      },
+      "curr": {
+        "start_date": "2026-06-23",
+        "end_date": "2026-07-17",
+        "end_price": 18.6,
+        "macd_area": 3.3452,
+        "dif_ext": -1.3848
+      },
+      "price_new_extreme": true,
+      "area_shrink_pct": 32.41,
+      "dif_weaker": false,
+      "verdict": "背驰候选（仅面积缩水，DIF未同步）",
+      "note": "候选，需人工看图确认（不做级别递归/区间套）"
+    },
+    {
+      "level": "笔",
+      "direction": "up",
+      "prev": {
+        "start_date": "2026-06-11",
+        "end_date": "2026-06-23",
+        "end_price": 24.69,
+        "macd_area": 0.2495,
+        "dif_ext": -0.788
+      },
+      "curr": {
+        "start_date": "2026-07-17",
+        "end_date": "2026-08-10",
+        "end_price": 21.8,
+        "macd_area": 7.9114,
+        "dif_ext": -0.0201
+      },
+      "price_new_extreme": false,
+      "area_shrink_pct": -3070.9,
+      "dif_weaker": false,
+      "verdict": "无背驰",
+      "note": "候选，需人工看图确认（不做级别递归/区间套）"
+    },
+    {
+      "level": "笔",
+      "direction": "down",
+      "prev": {
+        "start_date": "2026-06-23",
+        "end_date": "2026-07-17",
+        "end_price": 18.6,
+        "macd_area": 3.3452,
+        "dif_ext": -1.3848
+      },
+      "curr": {
+        "start_date": "2026-08-10",
+        "end_date": "2026-10-15",
+        "end_price": 16.78,
+        "macd_area": 4.1785,
+        "dif_ext": -0.6336
+      },
+      "price_new_extreme": true,
+      "area_shrink_pct": -24.91,
+      "dif_weaker": true,
+      "verdict": "背驰倾向（仅DIF衰减，面积未缩水）",
+      "note": "候选，需人工看图确认（不做级别递归/区间套）"
+    },
+    {
+      "level": "笔",
+      "direction": "up",
+      "prev": {
+        "start_date": "2026-07-17",
+        "end_date": "2026-08-10",
+        "end_price": 21.8,
+        "macd_area": 7.9114,
+        "dif_ext": -0.0201
+      },
+      "curr": {
+        "start_date": "2026-10-15",
+        "end_date": "2026-11-09",
+        "end_price": 19.16,
+        "macd_area": 3.5114,
+        "dif_ext": 0.0986
+      },
+      "price_new_extreme": false,
+      "area_shrink_pct": 55.62,
+      "dif_weaker": false,
+      "verdict": "力度递减（未创新极值，非背驰）",
+      "note": "候选，需人工看图确认（不做级别递归/区间套）"
+    },
+    {
+      "level": "笔",
+      "direction": "down",
+      "prev": {
+        "start_date": "2026-08-10",
+        "end_date": "2026-10-15",
+        "end_price": 16.78,
+        "macd_area": 4.1785,
+        "dif_ext": -0.6336
+      },
+      "curr": {
+        "start_date": "2026-11-09",
+        "end_date": "2026-11-20",
+        "end_price": 17.37,
+        "macd_area": 0.0515,
+        "dif_ext": 0.0218
+      },
+      "price_new_extreme": false,
+      "area_shrink_pct": 98.77,
+      "dif_weaker": true,
+      "verdict": "力度递减（未创新极值，非背驰）",
+      "note": "候选，需人工看图确认（不做级别递归/区间套）"
+    }
+  ],
+  "compliance": "R5 只登记已发生结构，不预测方向、不判买卖点、不回写价值锚点"
+}

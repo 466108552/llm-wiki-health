@@ -1,0 +1,256 @@
+﻿code,check,url,metric,reason,anchor_id,fallback
+002241,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+002241,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+002241,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ002241,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+002594,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+002594,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+002594,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ002594,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+300750,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+300750,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+300750,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ300750,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+002920,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+002920,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+002920,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ002920,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+688326,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+688326,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+688326,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ688326,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+002371,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+002371,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+002371,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ002371,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+688012,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+688012,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+688012,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ688012,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+688256,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+688256,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+688256,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ688256,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+688375,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+688375,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+688375,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ688375,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+688387,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+688387,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+688387,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ688387,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+300760,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+300760,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+300760,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ300760,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+002223,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+002223,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+002223,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ002223,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+603019,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+603019,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+603019,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ603019,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+688041,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+688041,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+688041,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ688041,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+600312,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+600312,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+600312,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ600312,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+600406,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+600406,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+600406,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ600406,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+000969,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+000969,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+000969,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ000969,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+688122,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+688122,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+688122,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ688122,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+000738,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+000738,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+000738,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ000738,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+600893,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+600893,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+600893,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ600893,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+002273,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+002273,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+002273,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ002273,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+600309,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+600309,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+600309,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ600309,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+300207,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+300207,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+300207,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ300207,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+603659,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+603659,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+603659,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ603659,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+600699,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+600699,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+600699,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ600699,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+603596,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+603596,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+603596,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ603596,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+601965,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+601965,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+601965,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ601965,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+002703,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+002703,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+002703,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ002703,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+601689,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+601689,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+601689,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ601689,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+002036,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+002036,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+002036,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ002036,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+603501,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+603501,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+603501,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ603501,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+301488,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+301488,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+301488,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ301488,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+300552,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+300552,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+300552,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ300552,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+002405,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+002405,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+002405,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ002405,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+002373,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+002373,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+002373,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ002373,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+301215,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+301215,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+301215,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ301215,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+000625,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+000625,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+000625,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ000625,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+601127,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+601127,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+601127,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ601127,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+688126,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+688126,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+688126,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ688126,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+000063,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+000063,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+000063,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ000063,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+002194,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+002194,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+002194,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ002194,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+002796,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+002796,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+002796,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ002796,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+002792,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+002792,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+002792,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ002792,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+002446,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+002446,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+002446,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ002446,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+300322,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+300322,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+300322,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ300322,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+300136,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+300136,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+300136,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ300136,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+600118,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+600118,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+600118,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ600118,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+601698,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+601698,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+601698,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ601698,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+002465,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+002465,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+002465,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ002465,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+688418,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+688418,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+688418,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ688418,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+300045,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+300045,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+300045,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ300045,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+002065,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+002065,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+002065,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ002065,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+300451,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+300451,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+300451,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ300451,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+002777,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+002777,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+002777,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ002777,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+300168,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+300168,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+300168,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ300168,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+300308,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+300308,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+300308,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ300308,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+300502,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+300502,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+300502,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ300502,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+300383,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+300383,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+300383,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ300383,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+000400,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+000400,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+000400,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ000400,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+600089,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+600089,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+600089,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ600089,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+600522,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+600522,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+600522,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ600522,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+600487,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+600487,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+600487,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ600487,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+600363,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+600363,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+600363,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ600363,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+300014,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+300014,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+300014,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ300014,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+688019,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+688019,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+688019,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ688019,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+000977,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+000977,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+000977,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ000977,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+601179,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+601179,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+601179,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ601179,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+600353,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+600353,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+600353,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ600353,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+603011,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+603011,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+603011,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ603011,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+688776,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+688776,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+688776,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ688776,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+600105,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+600105,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+600105,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ600105,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+688719,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+688719,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+688719,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ688719,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+600862,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+600862,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+600862,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ600862,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+688239,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+688239,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+688239,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ688239,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+688510,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+688510,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+688510,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ688510,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+300855,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+300855,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+300855,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ300855,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+002432,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+002432,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+002432,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ002432,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+603610,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+603610,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+603610,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ603610,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+688981,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+688981,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+688981,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ688981,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+000768,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+000768,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+000768,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ000768,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+002281,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+002281,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+002281,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ002281,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+688027,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+688027,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+688027,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ688027,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+688048,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+688048,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+688048,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ688048,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+300516,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+300516,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+300516,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ300516,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节
+300620,高管增减持,https://data.eastmoney.com/executive/gdzjc.html,董监高/实控人买卖日期·方向·股数·价格·变动后持股,datacenter-web 14 个候选报表名均不存在；网页接口需抓包,insider_intent,巨潮资讯公告检索 static.cninfo.com.cn（增减持/变动公告）
+300620,回购,https://static.cninfo.com.cn/,回购方案（金额区间/价格上限）→ 实施进展 → 完成公告,RPTA_WEB_BUYBACK 存在但 filter 被忽略（返回全市场），无法定位单只标的,insider_intent,知识库公告一手源（如歌尔 SRC-20260410-001）
+300620,股权激励,https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/Index?type=web&code=SZ300620,激励计划草案/授予/归属/注销各期要素,RPT_F10_EH_EQUITY 实为限售解禁类数据，非激励计划,insider_intent,年报「股权激励」章节

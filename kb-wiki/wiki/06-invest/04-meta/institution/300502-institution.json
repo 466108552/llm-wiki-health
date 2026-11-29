@@ -1,0 +1,139 @@
+{
+  "code": "300502",
+  "name": "新易盛",
+  "as_of": "2026-11-29T17:41:58+08:00",
+  "institution_trend": {
+    "基金": [
+      {
+        "date": "2025-12-31",
+        "org_count": 2330,
+        "free_ratio_pct": 34.62,
+        "disc_basis": "年报/中报（全量披露）"
+      },
+      {
+        "date": "2026-03-31",
+        "org_count": 1486,
+        "free_ratio_pct": 29.22,
+        "disc_basis": "季报（仅前十大）"
+      },
+      {
+        "date": "2026-06-30",
+        "org_count": 2886,
+        "free_ratio_pct": 28.77,
+        "disc_basis": "年报/中报（全量披露）"
+      },
+      {
+        "date": "2026-09-30",
+        "org_count": 1820,
+        "free_ratio_pct": 29.33,
+        "disc_basis": "季报（仅前十大）"
+      }
+    ],
+    "其他(含法人)": [
+      {
+        "date": "2025-12-31",
+        "org_count": 1,
+        "free_ratio_pct": 4.51,
+        "disc_basis": "年报/中报（全量披露）"
+      },
+      {
+        "date": "2026-03-31",
+        "org_count": 1,
+        "free_ratio_pct": 6.34,
+        "disc_basis": "季报（仅前十大）"
+      },
+      {
+        "date": "2026-06-30",
+        "org_count": 1,
+        "free_ratio_pct": 6.44,
+        "disc_basis": "年报/中报（全量披露）"
+      },
+      {
+        "date": "2026-09-30",
+        "org_count": 1,
+        "free_ratio_pct": 3.86,
+        "disc_basis": "季报（仅前十大）"
+      }
+    ],
+    "券商": [
+      {
+        "date": "2025-12-31",
+        "org_count": 19,
+        "free_ratio_pct": 1.02,
+        "disc_basis": "年报/中报（全量披露）"
+      },
+      {
+        "date": "2026-03-31",
+        "org_count": 24,
+        "free_ratio_pct": 0.68,
+        "disc_basis": "季报（仅前十大）"
+      },
+      {
+        "date": "2026-06-30",
+        "org_count": 39,
+        "free_ratio_pct": 1.08,
+        "disc_basis": "年报/中报（全量披露）"
+      },
+      {
+        "date": "2026-09-30",
+        "org_count": 16,
+        "free_ratio_pct": 0.71,
+        "disc_basis": "季报（仅前十大）"
+      }
+    ],
+    "保险": [
+      {
+        "date": "2026-09-30",
+        "org_count": 1,
+        "free_ratio_pct": 0.65,
+        "disc_basis": "季报（仅前十大）"
+      }
+    ]
+  },
+  "fund_count": 50,
+  "fund_total_value_yi": 629.35,
+  "top10_concentration": {
+    "report_date": "2026-10-22",
+    "top10_free_ratio_sum_pct": 17.47
+  },
+  "top10_in_out": {
+    "cur": "2026-10-22",
+    "prev": "2026-09-30",
+    "new_in": [
+      "中国工商银行股份有限公司-华泰柏瑞沪深300交易型开放式指数证券投资基金"
+    ],
+    "exit": [
+      "中国人寿保险股份有限公司-传统-普通保险产品-005L-CT001沪"
+    ]
+  },
+  "northbound": {
+    "from": "2024-08-15",
+    "to": "2024-09-30",
+    "ratio_from_pct": 0,
+    "ratio_to_pct": 0.01,
+    "delta_pct_point": 0.01
+  },
+  "org_type_map": {
+    "00": "全部机构",
+    "01": "基金",
+    "02": "QFII",
+    "03": "社保",
+    "04": "券商",
+    "05": "保险",
+    "06": "信托",
+    "07": "其他(含法人)"
+  },
+  "jgcc_check": {
+    "report_date": "2026-09-30",
+    "agg_fund_count": 1820,
+    "f10_fund_count": 1820,
+    "match": true
+  },
+  "caveats": [
+    "🚨 家数与占比都不可跨披露类型比：中报/年报披露全部基金持仓，一/三季报只披露前十大基金；季报口径下家数少、占比也天然偏低（只统计已披露的前十大）。年报家数掉到季报口径的零头，看着像「赎回 90%+」，实为披露范围变化（见 disc_basis 字段）",
+    "ORG_TYPE 07「其他」常含控股股东/一般法人，机构占流通比不可直接读作公募重仓",
+    "基金明细为最新报告期披露的前若干只，非全部公募持仓（披露有滞后与门槛）",
+    "十大流通股东进出按名称比对，更名/合并会造成误判，须回公告核对",
+    "北向逐日披露已于 2024-08 起改为季度披露（交易所规则变更），逐日序列止于 2024-09-30，之后不可用本接口判断边际变化"
+  ]
+}

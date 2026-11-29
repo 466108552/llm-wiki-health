@@ -1,0 +1,203 @@
+{
+  "code": "300451",
+  "name": "创业慧康",
+  "date": "2026-06-30",
+  "confidence": "medium",
+  "confidence_note": "东财 F10 转述年报/半年报「分部报告」，非一手 PDF；分部划分口径可能逐年调整，跨年比较须核年报原文",
+  "by_product": [
+    {
+      "code": "300451",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "技术服务",
+      "revenue_yi": 2.08,
+      "revenue_ratio_pct": 45.64,
+      "cost_yi": 1.2,
+      "gross_margin_pct": 42.09,
+      "note": ""
+    },
+    {
+      "code": "300451",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "软件销售",
+      "revenue_yi": 1.88,
+      "revenue_ratio_pct": 41.39,
+      "cost_yi": 1.19,
+      "gross_margin_pct": 36.98,
+      "note": ""
+    },
+    {
+      "code": "300451",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "系统集成",
+      "revenue_yi": 0.5,
+      "revenue_ratio_pct": 11.03,
+      "cost_yi": 0.48,
+      "gross_margin_pct": 3.76,
+      "note": ""
+    },
+    {
+      "code": "300451",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "其他",
+      "revenue_yi": 0.09,
+      "revenue_ratio_pct": 1.94,
+      "cost_yi": 0.1,
+      "gross_margin_pct": -11.91,
+      "note": ""
+    }
+  ],
+  "by_region": [
+    {
+      "code": "300451",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "华东地区",
+      "revenue_yi": 1.77,
+      "revenue_ratio_pct": 39.0,
+      "cost_yi": 1.08,
+      "gross_margin_pct": 39.03,
+      "note": ""
+    },
+    {
+      "code": "300451",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "西北地区",
+      "revenue_yi": 0.68,
+      "revenue_ratio_pct": 15.0,
+      "cost_yi": 0.58,
+      "gross_margin_pct": 14.51,
+      "note": ""
+    },
+    {
+      "code": "300451",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "华中地区",
+      "revenue_yi": 0.65,
+      "revenue_ratio_pct": 14.26,
+      "cost_yi": 0.34,
+      "gross_margin_pct": 47.56,
+      "note": ""
+    },
+    {
+      "code": "300451",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "华北地区",
+      "revenue_yi": 0.64,
+      "revenue_ratio_pct": 14.0,
+      "cost_yi": 0.45,
+      "gross_margin_pct": 30.06,
+      "note": ""
+    },
+    {
+      "code": "300451",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "华南地区",
+      "revenue_yi": 0.47,
+      "revenue_ratio_pct": 10.24,
+      "cost_yi": 0.29,
+      "gross_margin_pct": 38.71,
+      "note": ""
+    },
+    {
+      "code": "300451",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "其他地区",
+      "revenue_yi": 0.34,
+      "revenue_ratio_pct": 7.51,
+      "cost_yi": 0.23,
+      "gross_margin_pct": 31.3,
+      "note": ""
+    }
+  ],
+  "by_industry": [
+    {
+      "code": "300451",
+      "date": "2026-06-30",
+      "dim": "按行业",
+      "item": "医疗行业",
+      "revenue_yi": 4.1,
+      "revenue_ratio_pct": 90.13,
+      "cost_yi": 2.54,
+      "gross_margin_pct": 38.07,
+      "note": ""
+    },
+    {
+      "code": "300451",
+      "date": "2026-06-30",
+      "dim": "按行业",
+      "item": "其他主营业务",
+      "revenue_yi": 0.43,
+      "revenue_ratio_pct": 9.52,
+      "cost_yi": 0.39,
+      "gross_margin_pct": 8.77,
+      "note": ""
+    },
+    {
+      "code": "300451",
+      "date": "2026-06-30",
+      "dim": "按行业",
+      "item": "其他(补充)",
+      "revenue_yi": 0.02,
+      "revenue_ratio_pct": 0.35,
+      "cost_yi": 0.04,
+      "gross_margin_pct": -128.85,
+      "note": ""
+    }
+  ],
+  "overseas_revenue_ratio_pct": null,
+  "domestic_revenue_ratio_pct": null,
+  "blended_gross_margin_pct": 34.7,
+  "industry_gross_margin_pct": 34.7,
+  "margin_gap_pct": 0.0,
+  "margin_gap_ok": true,
+  "checks": [
+    {
+      "dim": "按产品",
+      "ratio_sum_pct": 100.0,
+      "ok": true
+    },
+    {
+      "dim": "按地区",
+      "ratio_sum_pct": 100.01,
+      "ok": true
+    },
+    {
+      "dim": "按行业",
+      "ratio_sum_pct": 100.0,
+      "ok": true
+    }
+  ],
+  "history_dates": [
+    "2026-06-30",
+    "2025-12-31",
+    "2025-06-30",
+    "2024-12-31",
+    "2024-06-30",
+    "2023-12-31",
+    "2023-06-30",
+    "2022-12-31",
+    "2022-06-30",
+    "2021-12-31",
+    "2021-06-30",
+    "2020-12-31",
+    "2020-06-30",
+    "2019-12-31",
+    "2019-06-30",
+    "2018-12-31",
+    "2018-06-30"
+  ],
+  "caveats": [
+    "分部毛利率为公司披露口径，含分摊假设；不可与同业分部直接横比",
+    "「智能硬件」等合并口径可能跨年调整（如 AI 眼镜并入口径变化），趋势判断须回年报原文",
+    "占比合计与加权毛利率两项校验见 checks / margin_gap_pct，不通过则本摘要不可用于结论"
+  ]
+}

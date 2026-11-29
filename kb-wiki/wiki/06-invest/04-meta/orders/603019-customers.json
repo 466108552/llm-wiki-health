@@ -1,0 +1,42 @@
+{
+  "code": "603019",
+  "built_at": "2026-11-29T17:35:39+08:00",
+  "source": "巨潮资讯 cninfo 定期报告 PDF 正文「主要销售客户和主要供应商情况」（一手），pypdf 提取 + 正则解析",
+  "periods": [
+    {
+      "report_date": "2026-06-30",
+      "title": "中科曙光2026年半年度报告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225507613.PDF",
+      "error": "本期报告未披露「前五名客户销售额」"
+    },
+    {
+      "report_date": "2025-12-31",
+      "title": "中科曙光2025年年度报告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-04-15/1225104539.PDF",
+      "page": 20,
+      "customers": {
+        "top5_total_yi": 123.53,
+        "top5_total_raw": "1,235,347.29万元",
+        "top5_ratio_pct": 82.56,
+        "disclosure_format": "一句话式（新版年报，无明细）",
+        "related_party_yi": 6.95,
+        "related_party_ratio_pct": 4.65
+      },
+      "suppliers": {
+        "top5_total_yi": 18.86,
+        "top5_ratio_pct": 19.19,
+        "disclosure_format": "一句话式（新版年报，无明细）",
+        "related_party_yi": 3.25,
+        "related_party_ratio_pct": 3.31
+      },
+      "raw_notes": []
+    }
+  ],
+  "methods": {
+    "解析目标": "「前五名客户合计销售金额（元）」/「占年度销售总额比例」+ 客户一~五明细 + 供应商同构",
+    "单位": "原文为元，同时折算亿元（1 亿 = 1e8 元）",
+    "口径陷阱1": "**只有年报披露**：实测半年报全文无「前五名客户」小节，故为年度序列、无法按半年滚动；年度间可直接比（分母同为年度销售总额）",
+    "口径陷阱2": "原文只称「客户一…客户五」，不披露名称；任何具名归属（苹果/Meta 等）均为外部推断，引用须标「🔄 推测」"
+  },
+  "compliance": "R3 数值带单位与期次与 URL 溯源；R5 只登记已发生的披露事实，不推断客户身份、不预测订单"
+}

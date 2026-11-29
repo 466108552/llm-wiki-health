@@ -1,0 +1,101 @@
+{
+ "code": "000400",
+ "name": "许继电气",
+ "built_at": "2026-11-29T18:59:48+08:00",
+ "pool_size": 85,
+ "composite": 49.68416792827029,
+ "n_dims": 10,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 98.80952380952381,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.7828204299999999
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 39.41798941798942,
+   "confidence": "high",
+   "raw": {
+    "rev_cagr3": -0.08397081153398434,
+    "np_cagr3": 14.124400189763374,
+    "rev_yoy_latest": 6.097
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 50.79365079365079,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 20.709633333333333,
+    "nm_avg3": 7.7545,
+    "roe_avg3": 9.81
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 68.25396825396825,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 2.06,
+    "deduct_avg3": 92.54,
+    "ar_gap_inv": 7.367000000000001
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 80.95238095238095,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -9.3
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 63.69047619047619,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -47.67,
+    "net_debt_ratio_inv": 19.512008858681128
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 25.0,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": -4.655333333333338,
+    "growth_premium": -7.460426602758952
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 21.731069476971115,
+   "confidence": "high",
+   "raw": {
+    "pe_cheap": 3.799999999999997,
+    "pb_cheap": 57.8
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 47.551594746716695,
+   "confidence": "high",
+   "raw": {
+    "dividend_n": 3,
+    "buyback_incentive_n": 27
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": 0.641025641025641,
+   "confidence": "high",
+   "raw": {
+    "anchor_n": 1,
+    "anchor_confirmed_ratio": 0.0
+   }
+  }
+ }
+}

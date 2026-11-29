@@ -1,0 +1,116 @@
+{
+  "code": "688256",
+  "name": "688256",
+  "date": "2026-06-30",
+  "confidence": "medium",
+  "confidence_note": "东财 F10 转述年报/半年报「分部报告」，非一手 PDF；分部划分口径可能逐年调整，跨年比较须核年报原文",
+  "by_product": [
+    {
+      "code": "688256",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "云端产品线",
+      "revenue_yi": 59.94,
+      "revenue_ratio_pct": 99.98,
+      "cost_yi": 26.82,
+      "gross_margin_pct": 55.25,
+      "note": ""
+    },
+    {
+      "code": "688256",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "边缘产品线",
+      "revenue_yi": 0.01,
+      "revenue_ratio_pct": 0.01,
+      "cost_yi": 0.0,
+      "gross_margin_pct": 48.29,
+      "note": ""
+    },
+    {
+      "code": "688256",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "其他(补充)",
+      "revenue_yi": 0.0,
+      "revenue_ratio_pct": 0.01,
+      "cost_yi": 0.0,
+      "gross_margin_pct": 68.86,
+      "note": ""
+    }
+  ],
+  "by_region": [
+    {
+      "code": "688256",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "境内",
+      "revenue_yi": 59.96,
+      "revenue_ratio_pct": 100,
+      "cost_yi": 26.83,
+      "gross_margin_pct": 55.25,
+      "note": ""
+    }
+  ],
+  "by_industry": [
+    {
+      "code": "688256",
+      "date": "2026-06-30",
+      "dim": "按行业",
+      "item": "集成电路行业",
+      "revenue_yi": 59.96,
+      "revenue_ratio_pct": 100,
+      "cost_yi": 26.83,
+      "gross_margin_pct": 55.25,
+      "note": ""
+    }
+  ],
+  "overseas_revenue_ratio_pct": null,
+  "domestic_revenue_ratio_pct": 100,
+  "blended_gross_margin_pct": 55.25,
+  "industry_gross_margin_pct": 55.25,
+  "margin_gap_pct": 0.0,
+  "margin_gap_ok": true,
+  "checks": [
+    {
+      "dim": "按产品",
+      "ratio_sum_pct": 100.0,
+      "ok": true
+    },
+    {
+      "dim": "按地区",
+      "ratio_sum_pct": 100,
+      "ok": true
+    },
+    {
+      "dim": "按行业",
+      "ratio_sum_pct": 100,
+      "ok": true
+    }
+  ],
+  "history_dates": [
+    "2026-06-30",
+    "2025-12-31",
+    "2025-06-30",
+    "2024-12-31",
+    "2024-06-30",
+    "2023-12-31",
+    "2023-06-30",
+    "2022-12-31",
+    "2022-06-30",
+    "2021-12-31",
+    "2021-06-30",
+    "2020-12-31",
+    "2020-06-30",
+    "2020-03-31",
+    "2019-12-31",
+    "2019-03-31",
+    "2018-12-31",
+    "2017-12-31"
+  ],
+  "caveats": [
+    "分部毛利率为公司披露口径，含分摊假设；不可与同业分部直接横比",
+    "「智能硬件」等合并口径可能跨年调整（如 AI 眼镜并入口径变化），趋势判断须回年报原文",
+    "占比合计与加权毛利率两项校验见 checks / margin_gap_pct，不通过则本摘要不可用于结论"
+  ]
+}

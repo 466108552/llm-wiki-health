@@ -1,0 +1,98 @@
+{
+ "code": "600699",
+ "name": "均胜电子",
+ "built_at": "2026-11-29T18:59:48+08:00",
+ "pool_size": 85,
+ "composite": 45.969777647662056,
+ "n_dims": 9,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 54.761904761904766,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.50907356
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 51.05820105820106,
+   "confidence": "high",
+   "raw": {
+    "rev_cagr3": 7.107300577476461,
+    "np_cagr3": 50.205021604913156,
+    "rev_yoy_latest": -8.6319
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 33.333333333333336,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 16.327233333333332,
+    "nm_avg3": 2.4132666666666664,
+    "roe_avg3": 8.233333333333334
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 75.7936507936508,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 4.153333333333333,
+    "deduct_avg3": 112.70333333333333,
+    "ar_gap_inv": -4.9719
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 40.476190476190474,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -79.81
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 10.714285714285715,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -64.8,
+    "net_debt_ratio_inv": -21.15902964959569
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 32.142857142857146,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": -9.037733333333339,
+    "growth_premium": -0.2691552137485065
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 39.978532396565186,
+   "confidence": "high",
+   "raw": {
+    "pe_cheap": 41.8,
+    "pb_cheap": 73.1
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 75.46904315196997,
+   "confidence": "high",
+   "raw": {
+    "dividend_n": 3,
+    "buyback_incentive_n": 29
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": null,
+   "confidence": "none",
+   "raw": {}
+  }
+ }
+}

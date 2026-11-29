@@ -1,0 +1,95 @@
+{
+  "code": "688825",
+  "date": "2026-11-27",
+  "built_at": "2026-11-29T16:00:24+08:00",
+  "units": "价格 元CNY / 量 手 / 幅度 %",
+  "source": {
+    "file": "04-meta/quotes/688825-daily.csv",
+    "adjust": "前复权（东财 push2his klt=101 fqt=1）",
+    "method": "收盘价简单均线 SMA，无前置填充，不使用未来数据"
+  },
+  "params": {
+    "qiankun_ma": [
+      5,
+      12,
+      72
+    ],
+    "stage_ma": [
+      20,
+      60
+    ],
+    "vol_ma": [
+      5,
+      20
+    ],
+    "slope_back": 5
+  },
+  "coverage": {
+    "bars": 84,
+    "first_date": "2026-07-27",
+    "last_date": "2026-11-27",
+    "ma72_first_valid_date": "2026-11-11",
+    "ma72_valid_points": 13
+  },
+  "snapshot": {
+    "close": 36.93,
+    "ma5": {
+      "value": 35.076,
+      "slope_5d_pct": -4.74,
+      "price_vs_pct": 5.29
+    },
+    "ma12": {
+      "value": 36.7025,
+      "slope_5d_pct": -6.39,
+      "price_vs_pct": 0.62
+    },
+    "ma72": {
+      "value": 48.5829,
+      "slope_5d_pct": -2.37,
+      "price_vs_pct": -23.99
+    },
+    "ma20": {
+      "value": 38.5245,
+      "slope_5d_pct": -4.85,
+      "price_vs_pct": -4.14
+    },
+    "ma60": {
+      "value": 46.8993,
+      "slope_5d_pct": -3.79,
+      "price_vs_pct": -21.26
+    }
+  },
+  "alignment": {
+    "tag": "空头排列",
+    "detail": "MA5 < MA12 < MA72，三线依次向下",
+    "since": "2026-11-11",
+    "evidence_src": "SELF-DEFINED（阈值口径为脚本约定，非原书原文）"
+  },
+  "cross": {
+    "ma5_ma12": {
+      "type": "死叉",
+      "date": "2026-11-04",
+      "bars_ago": 17
+    },
+    "ma12_ma72": null
+  },
+  "stage_aux": {
+    "vol_ma5_over_ma20": 1.05,
+    "window_20d": [
+      "2026-11-02",
+      "2026-11-27"
+    ],
+    "high_20d": 44.14,
+    "low_20d": 32.17,
+    "high_prev_20d": 56.29,
+    "low_prev_20d": 38.75,
+    "price_basis": "日内最高/最低价（非收盘价），前复权"
+  },
+  "caveats": [
+    "5/12/72 为九法所需均线，一手原文见 SRC-20261129-QK-002（乾坤九法看短线 4.09.pdf p1）",
+    "原文只写「72多、12多、5多」这一句定性，未给量化阈值；斜率/排列/交叉的阈值均为脚本约定（SELF-DEFINED）",
+    "排列/斜率/金叉死叉的定性阈值是脚本约定，原表未给出可量化定义",
+    "日K共 84 根，MA72 自 2026-11-11 起才有值，之前区间不可用",
+    "均线只描述已发生的位置关系，不含方向预测；阶段判定权在人（R6.2）"
+  ]
+}

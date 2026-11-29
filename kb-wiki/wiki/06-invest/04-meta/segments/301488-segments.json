@@ -1,0 +1,158 @@
+{
+  "code": "301488",
+  "name": "豪恩汽电",
+  "date": "2026-06-30",
+  "confidence": "medium",
+  "confidence_note": "东财 F10 转述年报/半年报「分部报告」，非一手 PDF；分部划分口径可能逐年调整，跨年比较须核年报原文",
+  "by_product": [
+    {
+      "code": "301488",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "汽车智能驾驶感知系统",
+      "revenue_yi": 11.14,
+      "revenue_ratio_pct": 93.92,
+      "cost_yi": 9.2,
+      "gross_margin_pct": 17.47,
+      "note": ""
+    },
+    {
+      "code": "301488",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "智算系统",
+      "revenue_yi": 0.67,
+      "revenue_ratio_pct": 5.61,
+      "cost_yi": 0.57,
+      "gross_margin_pct": 14.89,
+      "note": ""
+    },
+    {
+      "code": "301488",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "租赁及物业",
+      "revenue_yi": 0.03,
+      "revenue_ratio_pct": 0.25,
+      "cost_yi": 0.01,
+      "gross_margin_pct": 61.49,
+      "note": ""
+    },
+    {
+      "code": "301488",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "其他",
+      "revenue_yi": 0.03,
+      "revenue_ratio_pct": 0.23,
+      "cost_yi": 0.05,
+      "gross_margin_pct": -85.57,
+      "note": ""
+    }
+  ],
+  "by_region": [
+    {
+      "code": "301488",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "境内销售",
+      "revenue_yi": 9.27,
+      "revenue_ratio_pct": 78.13,
+      "cost_yi": 8.19,
+      "gross_margin_pct": 11.69,
+      "note": ""
+    },
+    {
+      "code": "301488",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "境外销售",
+      "revenue_yi": 2.59,
+      "revenue_ratio_pct": 21.87,
+      "cost_yi": 1.64,
+      "gross_margin_pct": 36.87,
+      "note": ""
+    }
+  ],
+  "by_industry": [
+    {
+      "code": "301488",
+      "date": "2026-06-30",
+      "dim": "按行业",
+      "item": "汽车电子",
+      "revenue_yi": 11.17,
+      "revenue_ratio_pct": 94.14,
+      "cost_yi": 9.25,
+      "gross_margin_pct": 17.22,
+      "note": ""
+    },
+    {
+      "code": "301488",
+      "date": "2026-06-30",
+      "dim": "按行业",
+      "item": "智算系统",
+      "revenue_yi": 0.67,
+      "revenue_ratio_pct": 5.61,
+      "cost_yi": 0.57,
+      "gross_margin_pct": 14.89,
+      "note": ""
+    },
+    {
+      "code": "301488",
+      "date": "2026-06-30",
+      "dim": "按行业",
+      "item": "租赁及物业",
+      "revenue_yi": 0.03,
+      "revenue_ratio_pct": 0.25,
+      "cost_yi": 0.01,
+      "gross_margin_pct": 61.49,
+      "note": ""
+    }
+  ],
+  "overseas_revenue_ratio_pct": 21.87,
+  "domestic_revenue_ratio_pct": 78.13,
+  "blended_gross_margin_pct": 17.2,
+  "industry_gross_margin_pct": 17.2,
+  "margin_gap_pct": 0.0,
+  "margin_gap_ok": true,
+  "checks": [
+    {
+      "dim": "按产品",
+      "ratio_sum_pct": 100.01,
+      "ok": true
+    },
+    {
+      "dim": "按地区",
+      "ratio_sum_pct": 100.0,
+      "ok": true
+    },
+    {
+      "dim": "按行业",
+      "ratio_sum_pct": 100.0,
+      "ok": true
+    }
+  ],
+  "history_dates": [
+    "2026-06-30",
+    "2025-12-31",
+    "2025-06-30",
+    "2024-12-31",
+    "2024-06-30",
+    "2023-12-31",
+    "2023-06-30",
+    "2023-03-31",
+    "2022-12-31",
+    "2022-06-30",
+    "2022-03-31",
+    "2021-12-31",
+    "2021-06-30",
+    "2020-12-31",
+    "2019-12-31",
+    "2018-12-31"
+  ],
+  "caveats": [
+    "分部毛利率为公司披露口径，含分摊假设；不可与同业分部直接横比",
+    "「智能硬件」等合并口径可能跨年调整（如 AI 眼镜并入口径变化），趋势判断须回年报原文",
+    "占比合计与加权毛利率两项校验见 checks / margin_gap_pct，不通过则本摘要不可用于结论"
+  ]
+}

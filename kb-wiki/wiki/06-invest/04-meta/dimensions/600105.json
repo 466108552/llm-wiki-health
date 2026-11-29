@@ -1,0 +1,101 @@
+{
+ "code": "600105",
+ "name": "永鼎股份",
+ "built_at": "2026-11-29T18:59:48+08:00",
+ "pool_size": 85,
+ "composite": 39.94203616884543,
+ "n_dims": 10,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 86.90476190476191,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.71930104
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 60.58201058201058,
+   "confidence": "high",
+   "raw": {
+    "rev_cagr3": 7.7374961857966,
+    "np_cagr3": 2.918828079253988,
+    "rev_yoy_latest": 49.5662
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 28.57142857142857,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 15.928833333333335,
+    "nm_avg3": 2.7708,
+    "roe_avg3": 3.723333333333334
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 52.38095238095238,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 1.11,
+    "deduct_avg3": 62.31999999999999,
+    "ar_gap_inv": 30.9662
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 21.428571428571427,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -114.4
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 11.30952380952381,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -63.6,
+    "net_debt_ratio_inv": -21.85844550586192
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 34.523809523809526,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": -9.436133333333336,
+    "growth_premium": 0.3610403945716323
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 26.814988290398126,
+   "confidence": "high",
+   "raw": {
+    "pe_cheap": 58.8,
+    "pb_cheap": 30.799999999999997
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 42.28893058161351,
+   "confidence": "high",
+   "raw": {
+    "dividend_n": 3,
+    "buyback_incentive_n": 8
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": 34.61538461538461,
+   "confidence": "high",
+   "raw": {
+    "anchor_n": 1,
+    "anchor_confirmed_ratio": 0.0
+   }
+  }
+ }
+}

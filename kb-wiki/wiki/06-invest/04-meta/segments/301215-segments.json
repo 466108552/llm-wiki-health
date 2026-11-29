@@ -1,0 +1,182 @@
+{
+  "code": "301215",
+  "name": "中汽股份",
+  "date": "2026-06-30",
+  "confidence": "medium",
+  "confidence_note": "东财 F10 转述年报/半年报「分部报告」，非一手 PDF；分部划分口径可能逐年调整，跨年比较须核年报原文",
+  "by_product": [
+    {
+      "code": "301215",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "场地试验技术服务",
+      "revenue_yi": 3.19,
+      "revenue_ratio_pct": 97.08,
+      "cost_yi": 1.0,
+      "gross_margin_pct": 68.68,
+      "note": ""
+    },
+    {
+      "code": "301215",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "其他(补充)",
+      "revenue_yi": 0.1,
+      "revenue_ratio_pct": 2.92,
+      "cost_yi": 0.09,
+      "gross_margin_pct": 1.86,
+      "note": ""
+    }
+  ],
+  "by_region": [
+    {
+      "code": "301215",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "华东",
+      "revenue_yi": 2.01,
+      "revenue_ratio_pct": 61.23,
+      "cost_yi": 0.65,
+      "gross_margin_pct": 67.53,
+      "note": ""
+    },
+    {
+      "code": "301215",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "华北",
+      "revenue_yi": 0.87,
+      "revenue_ratio_pct": 26.38,
+      "cost_yi": 0.27,
+      "gross_margin_pct": 68.75,
+      "note": ""
+    },
+    {
+      "code": "301215",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "华南",
+      "revenue_yi": 0.21,
+      "revenue_ratio_pct": 6.47,
+      "cost_yi": 0.08,
+      "gross_margin_pct": 63.23,
+      "note": ""
+    },
+    {
+      "code": "301215",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "东北",
+      "revenue_yi": 0.09,
+      "revenue_ratio_pct": 2.72,
+      "cost_yi": 0.04,
+      "gross_margin_pct": 57.79,
+      "note": ""
+    },
+    {
+      "code": "301215",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "西南",
+      "revenue_yi": 0.07,
+      "revenue_ratio_pct": 2.07,
+      "cost_yi": 0.04,
+      "gross_margin_pct": 48.12,
+      "note": ""
+    },
+    {
+      "code": "301215",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "华中",
+      "revenue_yi": 0.02,
+      "revenue_ratio_pct": 0.73,
+      "cost_yi": 0.01,
+      "gross_margin_pct": 56.59,
+      "note": ""
+    },
+    {
+      "code": "301215",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "西北",
+      "revenue_yi": 0.01,
+      "revenue_ratio_pct": 0.4,
+      "cost_yi": 0.01,
+      "gross_margin_pct": 44.54,
+      "note": ""
+    }
+  ],
+  "by_industry": [
+    {
+      "code": "301215",
+      "date": "2026-06-30",
+      "dim": "按行业",
+      "item": "专业技术服务业",
+      "revenue_yi": 3.19,
+      "revenue_ratio_pct": 97.08,
+      "cost_yi": 1.0,
+      "gross_margin_pct": 68.68,
+      "note": ""
+    },
+    {
+      "code": "301215",
+      "date": "2026-06-30",
+      "dim": "按行业",
+      "item": "其他(补充)",
+      "revenue_yi": 0.1,
+      "revenue_ratio_pct": 2.92,
+      "cost_yi": 0.09,
+      "gross_margin_pct": 1.86,
+      "note": ""
+    }
+  ],
+  "overseas_revenue_ratio_pct": null,
+  "domestic_revenue_ratio_pct": null,
+  "blended_gross_margin_pct": 66.73,
+  "industry_gross_margin_pct": 66.73,
+  "margin_gap_pct": 0.0,
+  "margin_gap_ok": true,
+  "checks": [
+    {
+      "dim": "按产品",
+      "ratio_sum_pct": 100.0,
+      "ok": true
+    },
+    {
+      "dim": "按地区",
+      "ratio_sum_pct": 100.0,
+      "ok": true
+    },
+    {
+      "dim": "按行业",
+      "ratio_sum_pct": 100.0,
+      "ok": true
+    }
+  ],
+  "history_dates": [
+    "2026-06-30",
+    "2025-12-31",
+    "2025-06-30",
+    "2024-12-31",
+    "2024-06-30",
+    "2023-12-31",
+    "2023-06-30",
+    "2022-12-31",
+    "2022-06-30",
+    "2021-12-31",
+    "2021-09-30",
+    "2021-06-30",
+    "2020-12-31",
+    "2020-09-30",
+    "2020-06-30",
+    "2019-12-31",
+    "2018-12-31",
+    "2017-12-31"
+  ],
+  "caveats": [
+    "分部毛利率为公司披露口径，含分摊假设；不可与同业分部直接横比",
+    "「智能硬件」等合并口径可能跨年调整（如 AI 眼镜并入口径变化），趋势判断须回年报原文",
+    "占比合计与加权毛利率两项校验见 checks / margin_gap_pct，不通过则本摘要不可用于结论"
+  ]
+}

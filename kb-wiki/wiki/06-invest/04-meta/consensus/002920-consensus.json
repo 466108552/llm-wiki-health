@@ -1,0 +1,360 @@
+{
+  "code": "002920",
+  "name": "德赛西威",
+  "as_of": "2026-11-29T16:04:27+08:00",
+  "close_used": 76.58,
+  "years": [
+    {
+      "year": 2023,
+      "mark": "A",
+      "eps": 2.5917,
+      "bvps": 14.3278,
+      "roe_pct": 21.94,
+      "net_profit_yi": 15.47,
+      "implied_pe": 29.55,
+      "implied_pb": 5.34,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2024,
+      "mark": "A",
+      "eps": 3.3593,
+      "bvps": 17.3765,
+      "roe_pct": 23.07,
+      "net_profit_yi": 20.05,
+      "implied_pe": 22.8,
+      "implied_pb": 4.41,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2025,
+      "mark": "A",
+      "eps": 4.1112,
+      "bvps": 25.8328,
+      "roe_pct": 21.67,
+      "net_profit_yi": 24.54,
+      "implied_pe": 18.63,
+      "implied_pb": 2.96,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2026,
+      "mark": "E",
+      "eps": 4.5889,
+      "bvps": 29.2557,
+      "roe_pct": 15.78,
+      "net_profit_yi": 27.37,
+      "implied_pe": 16.69,
+      "implied_pb": 2.62,
+      "revision": {
+        "tag": "下修",
+        "delta_pct": -0.978,
+        "prev_eps": 4.634210526316
+      }
+    },
+    {
+      "year": 2027,
+      "mark": "E",
+      "eps": 5.4747,
+      "bvps": 33.3036,
+      "roe_pct": 16.63,
+      "net_profit_yi": 32.76,
+      "implied_pe": 13.99,
+      "implied_pb": 2.3,
+      "revision": {
+        "tag": "持平",
+        "delta_pct": 0.178,
+        "prev_eps": 5.465
+      }
+    },
+    {
+      "year": 2028,
+      "mark": "E",
+      "eps": 6.52,
+      "bvps": 38.1869,
+      "roe_pct": 17.25,
+      "net_profit_yi": 39.06,
+      "implied_pe": 11.75,
+      "implied_pb": 2.01,
+      "revision": {
+        "tag": "上修",
+        "delta_pct": 1.058,
+        "prev_eps": 6.451764705882
+      }
+    }
+  ],
+  "rating": [
+    {
+      "window": "1月内",
+      "org_count": 4.57,
+      "rating": "买入"
+    },
+    {
+      "window": "2月内",
+      "org_count": 4.64,
+      "rating": "买入"
+    },
+    {
+      "window": "3月内",
+      "org_count": 4.62,
+      "rating": "买入"
+    },
+    {
+      "window": "6月内",
+      "org_count": 4.58,
+      "rating": "买入"
+    },
+    {
+      "window": "1年内",
+      "org_count": 4.64,
+      "rating": "买入"
+    }
+  ],
+  "progress": {
+    "year": 2026,
+    "as_of_report": "2026-09-30",
+    "realized_cum_yi": 18.35,
+    "full_year_forecast_yi": 27.37,
+    "completion_pct": 67.0,
+    "note": "已实现为年初至今累计，与全年预测同口径比较；季度间不均衡时完成度不代表线性进度"
+  },
+  "revision_summary": {
+    "count": 2,
+    "detail": [
+      {
+        "year": 2026,
+        "tag": "下修",
+        "delta_pct": -0.978,
+        "prev_eps": 4.634210526316
+      },
+      {
+        "year": 2028,
+        "tag": "上修",
+        "delta_pct": 1.058,
+        "prev_eps": 6.451764705882
+      }
+    ],
+    "rule": "|修正幅度| ≤ 0.5% 记持平（避免四舍五入被读成上修）"
+  },
+  "forecast_inst_count": 14,
+  "warnings": [
+    {
+      "notice_date": "2022-01-11",
+      "report_date": "2021-12-31",
+      "metric": "每股收益",
+      "amount_lower_yi": 0.0,
+      "amount_upper_yi": 0.0,
+      "yoy_lower_pct": null,
+      "yoy_upper_pct": null,
+      "content": "预计2021年1-12月每股收益盈利:1.45元至1.55元。"
+    },
+    {
+      "notice_date": "2022-01-11",
+      "report_date": "2021-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 8.0,
+      "amount_upper_yi": 8.5,
+      "yoy_lower_pct": 54.4,
+      "yoy_upper_pct": 64.05,
+      "content": "预计2021年1-12月归属于上市公司股东的净利润盈利:80,000万元至85,000万元,同比上年增长:54.4%至64.05%。"
+    },
+    {
+      "notice_date": "2022-01-11",
+      "report_date": "2021-12-31",
+      "metric": "扣除非经常性损益后的净利润",
+      "amount_lower_yi": 7.85,
+      "amount_upper_yi": 8.35,
+      "yoy_lower_pct": 69.88,
+      "yoy_upper_pct": 80.7,
+      "content": "预计2021年1-12月扣除非经常性损益后的净利润盈利:78,500万元至83,500万元,同比上年增长:69.88%至80.7%。"
+    },
+    {
+      "notice_date": "2021-10-15",
+      "report_date": "2021-09-30",
+      "metric": "每股收益",
+      "amount_lower_yi": 0.0,
+      "amount_upper_yi": 0.0,
+      "yoy_lower_pct": null,
+      "yoy_upper_pct": null,
+      "content": "预计2021年1-9月每股收益盈利:0.87元至0.9元。"
+    },
+    {
+      "notice_date": "2021-10-15",
+      "report_date": "2021-09-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 4.8,
+      "amount_upper_yi": 4.95,
+      "yoy_lower_pct": 50.79,
+      "yoy_upper_pct": 55.5,
+      "content": "预计2021年1-9月归属于上市公司股东的净利润盈利:48,000万元至49,500万元,同比上年增长:50.79%至55.5%。"
+    },
+    {
+      "notice_date": "2021-07-14",
+      "report_date": "2021-06-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 3.6,
+      "amount_upper_yi": 3.75,
+      "yoy_lower_pct": 56.81,
+      "yoy_upper_pct": 63.35,
+      "content": "预计2021年1-6月归属于上市公司股东的净利润盈利:36,000万元至37,500万元,同比上年增长:56.81%至63.35%。"
+    },
+    {
+      "notice_date": "2021-07-14",
+      "report_date": "2021-06-30",
+      "metric": "每股收益",
+      "amount_lower_yi": 0.0,
+      "amount_upper_yi": 0.0,
+      "yoy_lower_pct": null,
+      "yoy_upper_pct": null,
+      "content": "预计2021年1-6月每股收益盈利:0.65元至0.68元。"
+    },
+    {
+      "notice_date": "2021-01-15",
+      "report_date": "2020-12-31",
+      "metric": "每股收益",
+      "amount_lower_yi": 0.0,
+      "amount_upper_yi": 0.0,
+      "yoy_lower_pct": null,
+      "yoy_upper_pct": null,
+      "content": "预计2020年1-12月每股收益盈利:0.91元至0.95元。"
+    },
+    {
+      "notice_date": "2021-01-15",
+      "report_date": "2020-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 5.0,
+      "amount_upper_yi": 5.2,
+      "yoy_lower_pct": 71.15,
+      "yoy_upper_pct": 77.99,
+      "content": "预计2020年1-12月归属于上市公司股东的净利润盈利:50,000万元至52,000万元,同比上年增长:71.15%至77.99%。"
+    },
+    {
+      "notice_date": "2020-08-14",
+      "report_date": "2020-09-30",
+      "metric": "每股收益",
+      "amount_lower_yi": 0.0,
+      "amount_upper_yi": 0.0,
+      "yoy_lower_pct": 80.77,
+      "yoy_upper_pct": 137.76,
+      "content": "预计2020年1-9月每股收益盈利:0.47元-0.62元,同比增长80.77%-137.76%。"
+    },
+    {
+      "notice_date": "2020-08-14",
+      "report_date": "2020-09-30",
+      "metric": "净利润",
+      "amount_lower_yi": 2.6,
+      "amount_upper_yi": 3.4,
+      "yoy_lower_pct": 82.01,
+      "yoy_upper_pct": 138.02,
+      "content": "预计2020年1-9月净利润盈利:26,000万元-34,000万元,同比增长82.01%-138.02%。"
+    },
+    {
+      "notice_date": "2020-07-13",
+      "report_date": "2020-06-30",
+      "metric": "非经常性损益",
+      "amount_lower_yi": 1.1,
+      "amount_upper_yi": 1.3,
+      "yoy_lower_pct": 97.06,
+      "yoy_upper_pct": 132.89,
+      "content": "预计2020年1-6月非经常性损益:11,000万元至13,000万元。"
+    },
+    {
+      "notice_date": "2020-07-13",
+      "report_date": "2020-06-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 2.0,
+      "amount_upper_yi": 2.3,
+      "yoy_lower_pct": 95.62,
+      "yoy_upper_pct": 124.96,
+      "content": "预计2020年1-6月归属于上市公司股东的净利润盈利:20,000万元至23,000万元,同比上年增长:95.62%至124.96%。"
+    },
+    {
+      "notice_date": "2019-08-20",
+      "report_date": "2019-09-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 1.35,
+      "amount_upper_yi": 1.55,
+      "yoy_lower_pct": -60.08,
+      "yoy_upper_pct": -54.17,
+      "content": "预计2019年1-9月归属于上市公司股东的净利润盈利:13,500万元-15,500万元,比上年同期下降:54.17%-60.08%。"
+    },
+    {
+      "notice_date": "2019-07-15",
+      "report_date": "2019-06-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 0.9,
+      "amount_upper_yi": 1.1,
+      "yoy_lower_pct": -68.63,
+      "yoy_upper_pct": -61.66,
+      "content": "预计2019年1-6月归属于上市公司股东的净利润盈利:9,000万元至11,000万元,同比上年下降:61.66%至68.63%。"
+    },
+    {
+      "notice_date": "2019-04-08",
+      "report_date": "2019-03-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 0.35,
+      "amount_upper_yi": 0.5,
+      "yoy_lower_pct": -78.15,
+      "yoy_upper_pct": -68.79,
+      "content": "预计2019年1-3月归属于上市公司股东的净利润盈利:3,500万元–5,000万元,比上年同期下降:68.79%-78.15%。"
+    },
+    {
+      "notice_date": "2018-10-25",
+      "report_date": "2018-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 4.0,
+      "amount_upper_yi": 4.5,
+      "yoy_lower_pct": -35.11,
+      "yoy_upper_pct": -27,
+      "content": "预计2018年1-12月归属于上市公司股东的净利润盈利:40,000万元-45,000万元,比上年同期下降:27.00%-35.11%"
+    },
+    {
+      "notice_date": "2018-08-20",
+      "report_date": "2018-09-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 3.1,
+      "amount_upper_yi": 3.6,
+      "yoy_lower_pct": -33.89,
+      "yoy_upper_pct": -23.23,
+      "content": "预计2018年1-9月归属于上市公司股东的净利润盈利31,000万元-36,000万元,同比下降23.23%-33.89%。"
+    },
+    {
+      "notice_date": "2018-04-25",
+      "report_date": "2018-06-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 2.8,
+      "amount_upper_yi": 3.3,
+      "yoy_lower_pct": -21.69,
+      "yoy_upper_pct": -7.7,
+      "content": "预计2018年1-6月归属于上市公司股东的净利润盈利28,000万元-33,000万元,同比下降7.70%-21.69%。"
+    },
+    {
+      "notice_date": "2017-12-05",
+      "report_date": "2017-12-31",
+      "metric": "扣除非经常性损益后的净利润",
+      "amount_lower_yi": 5.68,
+      "amount_upper_yi": 5.96,
+      "yoy_lower_pct": 0,
+      "yoy_upper_pct": 5,
+      "content": "预计2017年1-12月扣除非经常性损益后的净利润为56,783.76万元-59,622.95万元,较上期同期增长0%-5%。"
+    }
+  ],
+  "gates": {
+    "no_target_price": "R1：隐含 PE/PB 为现价÷预期值的客观换算，不是目标估值",
+    "no_direction": "R5：一致预期是市场看法的记录，不是本库判断"
+  },
+  "caveats": [
+    "一致预期为卖方覆盖机构均值，覆盖家数少的年份代表性弱（见 forecast_inst_count）",
+    "隐含 PE 用当前收盘价，价格变动后需重跑",
+    "业绩预告区间为公告原文，正式财报可能落在区间外（预告修正/审计调整）"
+  ]
+}

@@ -1,0 +1,128 @@
+{
+ "code": "688776",
+ "name": "国光电气",
+ "cashflow_pattern": "经营 -0.39 亿 / 投资 -6.00 亿 / 筹资 -0.02 亿",
+ "profit_bridge": {
+  "gross_margin_pct": 21.3271,
+  "gross_margin_delta_pct_point": -1.27,
+  "finance_expense_yi": -0.01,
+  "finance_expense_yoy_pct": 76.75,
+  "finance_expense_delta_yi": -0.0,
+  "interest_expense_yi": null,
+  "interest_expense_yoy_pct": null,
+  "interest_income_yi": null,
+  "interest_income_yoy_pct": null,
+  "np_yi": -0.93,
+  "np_yoy_pct": -132.4759,
+  "implied_np_yoy_if_fe_flat_pct": null,
+  "note": "毛利端与费用端未出现明显反向，无需拆解"
+ },
+ "as_of": "2026-09-30",
+ "latest": {
+  "report_type": "2026年 三季报",
+  "revenue_yi": 1.86,
+  "revenue_yoy_pct": -26.5926,
+  "np_yi": -0.93,
+  "np_yoy_pct": -132.4759,
+  "deduct_np_yi": -0.97,
+  "deduct_np_yoy_pct": null,
+  "gross_margin_pct": 21.3271,
+  "ocf_yi": -0.39,
+  "icf_yi": -6.0,
+  "fcf_yi": -0.02,
+  "inventory_yi": 2.51,
+  "contract_liab_yi": 0.26,
+  "lease_liab_yi": null,
+  "interest_debt_yi": 0.0,
+  "interest_debt_with_lease_yi": null,
+  "net_debt_yi": -2.26,
+  "fx_and_fee_yi": null,
+  "debt_ratio_pct": 25.4
+ },
+ "order_vs_inventory": {
+  "contract_liab_yoy_pct": 71.38,
+  "inventory_yoy_pct": -8.12,
+  "inventory_delta_vs_yearstart_yi": -0.15,
+  "contract_liab_delta_vs_yearstart_yi": 0.1,
+  "contract_liab_single_q_delta_yi": 0.08,
+  "inventory_over_contract_liab": 9.65,
+  "inventory_over_contract_liab_yearstart": 16.62,
+  "verdict": "订单支撑充分（合同负债较年初 +0.1 亿 ≥ 存货 +-0.15 亿）"
+ },
+ "single_quarter_trend": {
+  "quarters": [
+   "2025Q4",
+   "2026Q1",
+   "2026Q2",
+   "2026Q3"
+  ],
+  "revenue_yi": [
+   0.23,
+   0.51,
+   0.86,
+   0.49
+  ],
+  "revenue_yoy_pct": [
+   -72.4,
+   -51.32,
+   -31.3,
+   112.68
+  ],
+  "np_yoy_pct": [
+   -1661.04,
+   -1994.63,
+   -125.96,
+   26.51
+  ],
+  "deduct_np_yi": [
+   -0.59,
+   -0.42,
+   -0.34,
+   -0.21
+  ],
+  "deduct_yoy_pct": [
+   -1034.87,
+   -2422.49,
+   -86.13,
+   27.82
+  ],
+  "gross_margin_pct": [
+   -21.54,
+   7.81,
+   24.51,
+   29.86
+  ],
+  "ocf_yi": [
+   0.4,
+   -0.47,
+   0.15,
+   -0.06
+  ],
+  "note": "近 4 季毛利率 -21.54% → 29.86%（上行）；基期 2025Q4 属季节性低毛利季（Q4 集中结算降价返利），跨 Q4 比较会得出假趋势，趋势应以同季对比为准"
+ },
+ "caveats": [
+  "单季由累计差分得出（Q2=H1-Q1 等），若某期缺报则该季整季不出行，不补齐",
+  "单季同比基期为亏损时按 |基期| 作分母，与东财官方 DJD 口径一致",
+  "单季毛利率 = (本期累计毛利额 − 上期累计毛利额) / 单季营收，毛利额由 累计营收×累计毛利率 反算，为近似值",
+  "汇兑及其他 = 财务费用 − 利息费用 + 利息收入（残差），含手续费净额，非纯汇兑损益；接口 EXCHANGE_INCOME 字段实测恒为 None（三只 0/12 期有值，已废弃）",
+  "存货结构（原材料/在产品/库存商品/发出商品）接口不提供，只能读年报附注，本脚本无此数据",
+  "所有数值为财务报表口径，未经审计口径调整（年报审计、季报未审）"
+ ],
+ "cross_check": {
+  "status": "ok",
+  "compared_fields": 56,
+  "diff_count": 0,
+  "diffs": [],
+  "skipped": [
+   "2021Q1 单季营收同比",
+   "2021Q1 单季净利同比",
+   "2021Q1 单季扣非同比",
+   "2021Q2 单季营收同比",
+   "2021Q2 单季净利同比",
+   "2021Q2 单季扣非同比"
+  ],
+  "note": "本脚本「累计相减」差分 vs 东财 DJD_*_YOY「官方单季口径」，两条独立实现互校，容差 0.05"
+ },
+ "fetch_time": "2026-11-29T18:34:48+08:00",
+ "source": "东方财富 datacenter-web F10 三表"
+}

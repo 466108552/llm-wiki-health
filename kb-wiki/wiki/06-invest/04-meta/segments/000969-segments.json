@@ -1,0 +1,138 @@
+{
+  "code": "000969",
+  "name": "000969",
+  "date": "2026-06-30",
+  "confidence": "medium",
+  "confidence_note": "东财 F10 转述年报/半年报「分部报告」，非一手 PDF；分部划分口径可能逐年调整，跨年比较须核年报原文",
+  "by_product": [
+    {
+      "code": "000969",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "特种粉末冶金材料及制品",
+      "revenue_yi": 20.64,
+      "revenue_ratio_pct": 39.88,
+      "cost_yi": 16.69,
+      "gross_margin_pct": 19.15,
+      "note": ""
+    },
+    {
+      "code": "000969",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "先进功能材料及器件",
+      "revenue_yi": 19.0,
+      "revenue_ratio_pct": 36.72,
+      "cost_yi": 16.15,
+      "gross_margin_pct": 15.0,
+      "note": ""
+    },
+    {
+      "code": "000969",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "高品质特钢及焊接材料",
+      "revenue_yi": 12.12,
+      "revenue_ratio_pct": 23.41,
+      "cost_yi": 10.28,
+      "gross_margin_pct": 15.13,
+      "note": ""
+    }
+  ],
+  "by_region": [
+    {
+      "code": "000969",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "国内市场",
+      "revenue_yi": 37.78,
+      "revenue_ratio_pct": 72.98,
+      "cost_yi": 31.55,
+      "gross_margin_pct": 16.48,
+      "note": ""
+    },
+    {
+      "code": "000969",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "国外市场",
+      "revenue_yi": 13.98,
+      "revenue_ratio_pct": 27.02,
+      "cost_yi": 11.57,
+      "gross_margin_pct": 17.24,
+      "note": ""
+    }
+  ],
+  "by_industry": [
+    {
+      "code": "000969",
+      "date": "2026-06-30",
+      "dim": "按行业",
+      "item": "金属新材料及制品",
+      "revenue_yi": 51.76,
+      "revenue_ratio_pct": 100,
+      "cost_yi": 43.12,
+      "gross_margin_pct": 16.69,
+      "note": ""
+    }
+  ],
+  "overseas_revenue_ratio_pct": 27.02,
+  "domestic_revenue_ratio_pct": 72.98,
+  "blended_gross_margin_pct": 16.69,
+  "industry_gross_margin_pct": 16.69,
+  "margin_gap_pct": 0.0,
+  "margin_gap_ok": true,
+  "checks": [
+    {
+      "dim": "按产品",
+      "ratio_sum_pct": 100.01,
+      "ok": true
+    },
+    {
+      "dim": "按地区",
+      "ratio_sum_pct": 100.0,
+      "ok": true
+    },
+    {
+      "dim": "按行业",
+      "ratio_sum_pct": 100,
+      "ok": true
+    }
+  ],
+  "history_dates": [
+    "2026-06-30",
+    "2026-03-31",
+    "2025-12-31",
+    "2025-06-30",
+    "2024-12-31",
+    "2024-06-30",
+    "2023-12-31",
+    "2023-06-30",
+    "2022-12-31",
+    "2022-06-30",
+    "2021-12-31",
+    "2021-06-30",
+    "2020-12-31",
+    "2020-06-30",
+    "2019-12-31",
+    "2019-06-30",
+    "2018-12-31",
+    "2018-06-30",
+    "2017-12-31",
+    "2017-06-30",
+    "2016-12-31",
+    "2016-06-30",
+    "2015-12-31",
+    "2015-06-30",
+    "2014-12-31",
+    "2014-06-30",
+    "2013-12-31",
+    "2013-06-30",
+    "2012-12-31"
+  ],
+  "caveats": [
+    "分部毛利率为公司披露口径，含分摊假设；不可与同业分部直接横比",
+    "「智能硬件」等合并口径可能跨年调整（如 AI 眼镜并入口径变化），趋势判断须回年报原文",
+    "占比合计与加权毛利率两项校验见 checks / margin_gap_pct，不通过则本摘要不可用于结论"
+  ]
+}

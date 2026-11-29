@@ -1,0 +1,101 @@
+{
+ "code": "688019",
+ "name": "安集科技",
+ "built_at": "2026-11-29T18:59:48+08:00",
+ "pool_size": 85,
+ "composite": 65.82299485578176,
+ "n_dims": 10,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 39.285714285714285,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.33545654999999996
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 84.92063492063492,
+   "confidence": "high",
+   "raw": {
+    "rev_cagr3": 32.489203341701824,
+    "np_cagr3": 37.50138909418838,
+    "rev_yoy_latest": 35.4479
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 95.23809523809524,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 56.99666666666667,
+    "nm_avg3": 30.969566666666665,
+    "roe_avg3": 22.94333333333333
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 52.38095238095238,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 0.77,
+    "deduct_avg3": 89.15333333333332,
+    "ar_gap_inv": 12.437899999999996
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 39.285714285714285,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -80.81
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 87.5,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -17.01,
+    "net_debt_ratio_inv": 16.112385321100916
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 91.66666666666667,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": 31.6317,
+    "growth_premium": 25.112747550476858
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 47.823965651834506,
+   "confidence": "high",
+   "raw": {
+    "pe_cheap": 90.7,
+    "pb_cheap": 36.5
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 36.15384615384615,
+   "confidence": "high",
+   "raw": {
+    "dividend_n": 0,
+    "buyback_incentive_n": 29
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": 83.97435897435898,
+   "confidence": "high",
+   "raw": {
+    "anchor_n": 5,
+    "anchor_confirmed_ratio": 0.0
+   }
+  }
+ }
+}

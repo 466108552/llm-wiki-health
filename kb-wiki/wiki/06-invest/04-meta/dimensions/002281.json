@@ -1,0 +1,101 @@
+{
+ "code": "002281",
+ "name": "光迅科技",
+ "built_at": "2026-11-29T18:59:48+08:00",
+ "pool_size": 85,
+ "composite": 51.24519134145284,
+ "n_dims": 10,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 44.047619047619044,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.45539077000000017
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 72.4867724867725,
+   "confidence": "high",
+   "raw": {
+    "rev_cagr3": 19.949647389650682,
+    "np_cagr3": 15.863655146809496,
+    "rev_yoy_latest": 36.9383
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 53.57142857142858,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 22.827833333333334,
+    "nm_avg3": 8.653,
+    "roe_avg3": 8.476666666666667
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 37.3015873015873,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 0.8166666666666668,
+    "deduct_avg3": 94.37666666666667,
+    "ar_gap_inv": -21.901700000000005
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 57.14285714285714,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -50.7
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 69.04761904761905,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -41.84,
+    "net_debt_ratio_inv": 17.80088814665806
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 60.714285714285715,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": -2.537133333333337,
+    "growth_premium": 12.573191598425716
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 41.18852459016394,
+   "confidence": "high",
+   "raw": {
+    "pe_cheap": 74.9,
+    "pb_cheap": 42.0
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 55.79737335834897,
+   "confidence": "high",
+   "raw": {
+    "dividend_n": 3,
+    "buyback_incentive_n": 28
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": 21.153846153846153,
+   "confidence": "high",
+   "raw": {
+    "anchor_n": 2,
+    "anchor_confirmed_ratio": 0.0
+   }
+  }
+ }
+}

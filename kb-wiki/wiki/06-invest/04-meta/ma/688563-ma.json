@@ -1,0 +1,99 @@
+{
+  "code": "688563",
+  "date": "2026-11-27",
+  "built_at": "2026-11-29T16:03:44+08:00",
+  "units": "价格 元CNY / 量 手 / 幅度 %",
+  "source": {
+    "file": "04-meta/quotes/688563-daily.csv",
+    "adjust": "前复权（东财 push2his klt=101 fqt=1）",
+    "method": "收盘价简单均线 SMA，无前置填充，不使用未来数据"
+  },
+  "params": {
+    "qiankun_ma": [
+      5,
+      12,
+      72
+    ],
+    "stage_ma": [
+      20,
+      60
+    ],
+    "vol_ma": [
+      5,
+      20
+    ],
+    "slope_back": 5
+  },
+  "coverage": {
+    "bars": 250,
+    "first_date": "2025-11-18",
+    "last_date": "2026-11-27",
+    "ma72_first_valid_date": "2026-03-09",
+    "ma72_valid_points": 179
+  },
+  "snapshot": {
+    "close": 43.3,
+    "ma5": {
+      "value": 42.11,
+      "slope_5d_pct": -7.41,
+      "price_vs_pct": 2.83
+    },
+    "ma12": {
+      "value": 44.6383,
+      "slope_5d_pct": -7.06,
+      "price_vs_pct": -3.0
+    },
+    "ma72": {
+      "value": 50.2228,
+      "slope_5d_pct": -1.37,
+      "price_vs_pct": -13.78
+    },
+    "ma20": {
+      "value": 46.8185,
+      "slope_5d_pct": -3.74,
+      "price_vs_pct": -7.52
+    },
+    "ma60": {
+      "value": 50.2128,
+      "slope_5d_pct": -1.2,
+      "price_vs_pct": -13.77
+    }
+  },
+  "alignment": {
+    "tag": "空头排列",
+    "detail": "MA5 < MA12 < MA72，三线依次向下",
+    "since": "2026-11-13",
+    "evidence_src": "SELF-DEFINED（阈值口径为脚本约定，非原书原文）"
+  },
+  "cross": {
+    "ma5_ma12": {
+      "type": "死叉",
+      "date": "2026-11-13",
+      "bars_ago": 10
+    },
+    "ma12_ma72": {
+      "type": "死叉",
+      "date": "2026-10-15",
+      "bars_ago": 31
+    }
+  },
+  "stage_aux": {
+    "vol_ma5_over_ma20": 1.07,
+    "window_20d": [
+      "2026-11-02",
+      "2026-11-27"
+    ],
+    "high_20d": 51.96,
+    "low_20d": 40.04,
+    "high_prev_20d": 54.23,
+    "low_prev_20d": 47.41,
+    "price_basis": "日内最高/最低价（非收盘价），前复权"
+  },
+  "caveats": [
+    "5/12/72 为九法所需均线，一手原文见 SRC-20261129-QK-002（乾坤九法看短线 4.09.pdf p1）",
+    "原文只写「72多、12多、5多」这一句定性，未给量化阈值；斜率/排列/交叉的阈值均为脚本约定（SELF-DEFINED）",
+    "排列/斜率/金叉死叉的定性阈值是脚本约定，原表未给出可量化定义",
+    "日K共 250 根，MA72 自 2026-03-09 起才有值，之前区间不可用",
+    "均线只描述已发生的位置关系，不含方向预测；阶段判定权在人（R6.2）"
+  ]
+}

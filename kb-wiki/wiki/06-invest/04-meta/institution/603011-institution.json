@@ -1,0 +1,131 @@
+{
+  "code": "603011",
+  "name": "合锻智能",
+  "as_of": "2026-11-29T18:32:51+08:00",
+  "institution_trend": {
+    "基金": [
+      {
+        "date": "2025-12-31",
+        "org_count": 73,
+        "free_ratio_pct": 3.33,
+        "disc_basis": "年报/中报（全量披露）"
+      },
+      {
+        "date": "2026-03-31",
+        "org_count": 9,
+        "free_ratio_pct": 3.62,
+        "disc_basis": "季报（仅前十大）"
+      },
+      {
+        "date": "2026-06-30",
+        "org_count": 158,
+        "free_ratio_pct": 8.31,
+        "disc_basis": "年报/中报（全量披露）"
+      },
+      {
+        "date": "2026-09-30",
+        "org_count": 16,
+        "free_ratio_pct": 4.71,
+        "disc_basis": "季报（仅前十大）"
+      }
+    ],
+    "其他(含法人)": [
+      {
+        "date": "2025-12-31",
+        "org_count": 3,
+        "free_ratio_pct": 4.91,
+        "disc_basis": "年报/中报（全量披露）"
+      },
+      {
+        "date": "2026-03-31",
+        "org_count": 3,
+        "free_ratio_pct": 4.91,
+        "disc_basis": "季报（仅前十大）"
+      },
+      {
+        "date": "2026-06-30",
+        "org_count": 3,
+        "free_ratio_pct": 6.45,
+        "disc_basis": "年报/中报（全量披露）"
+      },
+      {
+        "date": "2026-09-30",
+        "org_count": 2,
+        "free_ratio_pct": 4.57,
+        "disc_basis": "季报（仅前十大）"
+      }
+    ],
+    "QFII": [
+      {
+        "date": "2025-12-31",
+        "org_count": 3,
+        "free_ratio_pct": 1.11,
+        "disc_basis": "年报/中报（全量披露）"
+      },
+      {
+        "date": "2026-03-31",
+        "org_count": 1,
+        "free_ratio_pct": 0.28,
+        "disc_basis": "季报（仅前十大）"
+      },
+      {
+        "date": "2026-06-30",
+        "org_count": 1,
+        "free_ratio_pct": 1.58,
+        "disc_basis": "年报/中报（全量披露）"
+      },
+      {
+        "date": "2026-09-30",
+        "org_count": 2,
+        "free_ratio_pct": 2.14,
+        "disc_basis": "季报（仅前十大）"
+      }
+    ]
+  },
+  "fund_count": 16,
+  "fund_total_value_yi": 5.57,
+  "top10_concentration": {
+    "report_date": "2026-09-30",
+    "top10_free_ratio_sum_pct": 40.68
+  },
+  "top10_in_out": {
+    "cur": "2026-09-30",
+    "prev": "2026-06-30",
+    "new_in": [
+      "MORGAN STANLEY & CO.INTERNATIONAL PLC.",
+      "中国建设银行股份有限公司-富国中小盘精选混合型证券投资基金",
+      "招商银行股份有限公司-东方阿尔法优势产业混合型发起式证券投资基金",
+      "融通新蓝筹证券投资基金"
+    ],
+    "exit": [
+      "周晓真",
+      "李威",
+      "秦皇岛宏兴钢铁集团有限公司",
+      "郑健"
+    ]
+  },
+  "northbound": null,
+  "org_type_map": {
+    "00": "全部机构",
+    "01": "基金",
+    "02": "QFII",
+    "03": "社保",
+    "04": "券商",
+    "05": "保险",
+    "06": "信托",
+    "07": "其他(含法人)"
+  },
+  "jgcc_check": {
+    "report_date": "2026-09-30",
+    "agg_fund_count": 16,
+    "f10_fund_count": 16,
+    "match": true
+  },
+  "caveats": [
+    "🚨 家数与占比都不可跨披露类型比：中报/年报披露全部基金持仓，一/三季报只披露前十大基金；季报口径下家数少、占比也天然偏低（只统计已披露的前十大）。年报家数掉到季报口径的零头，看着像「赎回 90%+」，实为披露范围变化（见 disc_basis 字段）",
+    "ORG_TYPE 07「其他」常含控股股东/一般法人，机构占流通比不可直接读作公募重仓",
+    "基金明细为最新报告期披露的前若干只，非全部公募持仓（披露有滞后与门槛）",
+    "十大流通股东进出按名称比对，更名/合并会造成误判，须回公告核对",
+    "北向逐日披露已于 2024-08 起改为季度披露（交易所规则变更），逐日序列止于 2024-09-30，之后不可用本接口判断边际变化"
+  ]
+}

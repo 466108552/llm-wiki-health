@@ -1,0 +1,99 @@
+{
+ "code": "688418",
+ "name": "震有科技",
+ "built_at": "2026-11-29T18:59:48+08:00",
+ "pool_size": 85,
+ "composite": 55.12822001846392,
+ "n_dims": 10,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 92.85714285714286,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.74578041
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 41.07142857142857,
+   "confidence": "low",
+   "raw": {
+    "rev_cagr3": 18.088716713002206,
+    "rev_yoy_latest": -19.7521
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 38.095238095238095,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 41.81293333333333,
+    "nm_avg3": -4.098866666666667,
+    "roe_avg3": -4.71
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 38.49206349206349,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 1.446666666666667,
+    "deduct_avg3": 87.28666666666668,
+    "ar_gap_inv": -30.8521
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 95.23809523809523,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": 600.38
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 22.61904761904762,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -51.08,
+    "net_debt_ratio_inv": -17.361507709880065
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 79.16666666666667,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": 16.447966666666662,
+    "growth_premium": 10.71226092177724
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 46.42857142857143,
+   "confidence": "low",
+   "raw": {
+    "pb_cheap": 65.8
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 13.339587242026266,
+   "confidence": "high",
+   "raw": {
+    "dividend_n": 1,
+    "buyback_incentive_n": 9
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": 83.97435897435896,
+   "confidence": "high",
+   "raw": {
+    "anchor_n": 4,
+    "anchor_confirmed_ratio": 0.0
+   }
+  }
+ }
+}

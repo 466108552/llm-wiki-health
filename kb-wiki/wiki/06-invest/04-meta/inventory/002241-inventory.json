@@ -1,0 +1,113 @@
+{
+ "code": "002241",
+ "name": "歌尔股份",
+ "built_at": "2026-11-29T17:11:26+08:00",
+ "source": "巨潮资讯 cninfo 定期报告 PDF（一手），pypdf 提取存货附注分类表",
+ "latest": {
+  "report_date": "2026-06-30",
+  "title": "2026年半年度报告",
+  "page": 108,
+  "pdf_pages": 172,
+  "url": "https://static.cninfo.com.cn/finalpage/2026-08-21/1225484419.PDF",
+  "unit_basis": "元（与资产负债表存货校准，偏差 0.00%）",
+  "judgement": {
+   "total_book_end_yi": 190.44,
+   "total_book_beg_yi": 134.32,
+   "prep_end_yi": 107.67,
+   "prep_beg_yi": 81.58,
+   "finished_end_yi": 72.39,
+   "finished_beg_yi": 40.59,
+   "prep_chg_pct": 31.98,
+   "finished_chg_pct": 78.34,
+   "verdict": "增量偏成品：库存商品 +78.34%，高于原材料+在产品 +31.98%（对应产品已完工待售）",
+   "provision_ratio_pct": 1.91
+  }
+ },
+ "periods": [
+  {
+   "report_date": "2026-06-30",
+   "title": "2026年半年度报告",
+   "page": 108,
+   "pdf_pages": 172,
+   "url": "https://static.cninfo.com.cn/finalpage/2026-08-21/1225484419.PDF",
+   "unit_basis": "元（与资产负债表存货校准，偏差 0.00%）",
+   "judgement": {
+    "total_book_end_yi": 190.44,
+    "total_book_beg_yi": 134.32,
+    "prep_end_yi": 107.67,
+    "prep_beg_yi": 81.58,
+    "finished_end_yi": 72.39,
+    "finished_beg_yi": 40.59,
+    "prep_chg_pct": 31.98,
+    "finished_chg_pct": 78.34,
+    "verdict": "增量偏成品：库存商品 +78.34%，高于原材料+在产品 +31.98%（对应产品已完工待售）",
+    "provision_ratio_pct": 1.91
+   }
+  },
+  {
+   "report_date": "2025-12-31",
+   "title": "2025年年度报告",
+   "page": 146,
+   "pdf_pages": 219,
+   "url": "https://static.cninfo.com.cn/finalpage/2026-04-24/1225160177.PDF",
+   "unit_basis": "元（与资产负债表存货校准，偏差 0.00%）",
+   "judgement": {
+    "total_book_end_yi": 134.32,
+    "total_book_beg_yi": 107.23,
+    "prep_end_yi": 81.58,
+    "prep_beg_yi": 55.5,
+    "finished_end_yi": 40.59,
+    "finished_beg_yi": 46.35,
+    "prep_chg_pct": 46.99,
+    "finished_chg_pct": -12.43,
+    "verdict": "增量偏原料/在制：原材料+在产品 +46.99%，高于库存商品 -12.43%（对应投料/备产先行）",
+    "provision_ratio_pct": 2.64
+   }
+  },
+  {
+   "report_date": "2025-06-30",
+   "title": "2025年半年度报告",
+   "page": 105,
+   "pdf_pages": 169,
+   "url": "https://static.cninfo.com.cn/finalpage/2025-08-22/1224534596.PDF",
+   "unit_basis": "元（与资产负债表存货校准，偏差 0.00%）",
+   "judgement": {
+    "total_book_end_yi": 136.77,
+    "total_book_beg_yi": 107.23,
+    "prep_end_yi": 83.37,
+    "prep_beg_yi": 55.5,
+    "finished_end_yi": 46.66,
+    "finished_beg_yi": 46.35,
+    "prep_chg_pct": 50.22,
+    "finished_chg_pct": 0.67,
+    "verdict": "增量偏原料/在制：原材料+在产品 +50.22%，高于库存商品 +0.67%（对应投料/备产先行）",
+    "provision_ratio_pct": 1.67
+   }
+  }
+ ],
+ "parse_notes": {
+  "2026-06-30": [
+   "单位：元（与资产负债表存货校准，偏差 0.00%）",
+   "周转材料 无跌价准备列（余额=价值），已按 0 计提处理",
+   "合同履约成本 无跌价准备列（余额=价值），已按 0 计提处理",
+   "分项加总 190.44 亿 ≈ 合计 190.44 亿（差 +0.00 亿，四舍五入内）"
+  ],
+  "2025-12-31": [
+   "单位：元（与资产负债表存货校准，偏差 0.00%）",
+   "周转材料 无跌价准备列（余额=价值），已按 0 计提处理",
+   "合同履约成本 仅期末两列（无跌价、无期初），同比留空不猜",
+   "分项加总 134.32 亿 ≈ 合计 134.32 亿（差 +0.00 亿，四舍五入内）"
+  ],
+  "2025-06-30": [
+   "单位：元（与资产负债表存货校准，偏差 0.00%）",
+   "周转材料 无跌价准备列（余额=价值），已按 0 计提处理",
+   "分项加总 136.77 亿 ≈ 合计 136.77 亿（差 -0.00 亿，四舍五入内）"
+  ]
+ },
+ "caveats": [
+  "口径为『账面余额』（未扣跌价准备）；资产负债表存货为『账面价值』，两者差跌价准备",
+  "PDF 为人工排版的表格，数字跨行断开已复原；若某行数字个数异常该行不入库（见 parse_notes）",
+  "半年报一般只披露期末/期初两列，与年报口径一致，可跨期比",
+  "只陈述结构与方向，不判断好坏（R1）"
+ ]
+}

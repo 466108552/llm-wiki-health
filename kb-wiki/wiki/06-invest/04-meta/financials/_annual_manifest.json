@@ -1,0 +1,28 @@
+{
+  "built_at": "2026-11-29T18:54:02+08:00",
+  "api": [
+    "https://datacenter-web.eastmoney.com/api/data/v1/get（RPT_F10_FINANCE_MAINFINADATA / GCASHFLOW / GINCOME，REPORT_TYPE=年报）"
+  ],
+  "columns": {
+    "revenue_yi": "TOTALOPERATEREVE ÷ 100000000（亿元）",
+    "net_profit_yi": "PARENTNETPROFIT ÷ 100000000（亿元）",
+    "deduct_np_yi": "KCFJCXSYJLR ÷ 100000000（亿元）",
+    "roe_weighted_pct": "ROEJQ ÷ 1（%）",
+    "gross_margin_pct": "XSMLL ÷ 1（%）",
+    "net_margin_pct": "XSJLL ÷ 1（%）",
+    "debt_ratio_pct": "ZCFZL ÷ 1（%）",
+    "eps_yuan": "EPSJB ÷ 1（元/股）",
+    "ocf_yi": "NETCASH_OPERATE ÷ 100000000（亿元）",
+    "capex_yi": "CONSTRUCT_LONG_ASSET ÷ 100000000（亿元）",
+    "rd_expense_yi": "RESEARCH_EXPENSE ÷ 100000000（亿元）"
+  },
+  "derived": {
+    "deduct_ratio_pct": "扣非 ÷ 归母 × 100",
+    "nonrecurring_ratio_pct": "100 − 扣非占比",
+    "cash_to_profit": "经营现金流净额 ÷ 归母（净现比）",
+    "rd_ratio_pct": "研发费用 ÷ 营收 × 100",
+    "capex_to_ocf_pct": "购建长期资产 ÷ 经营现金流 × 100（扩张强度）"
+  },
+  "caveat": "研发费用为利润表科目，与年报「研发投入」（含资本化）口径不同；ROE 为加权口径",
+  "compliance": "R3 每列带单位与年度；R5 只登记已披露年度数据，不预测"
+}

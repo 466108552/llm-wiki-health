@@ -1,0 +1,101 @@
+{
+ "code": "603659",
+ "name": "璞泰来",
+ "built_at": "2026-11-29T18:59:48+08:00",
+ "pool_size": 85,
+ "composite": 55.35290527663578,
+ "n_dims": 10,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 32.142857142857146,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.27662467
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 46.296296296296305,
+   "confidence": "high",
+   "raw": {
+    "rev_cagr3": 0.5304231313990826,
+    "np_cagr3": -8.746031982153756,
+    "rev_yoy_latest": 46.4285
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 69.44444444444444,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 30.681066666666666,
+    "nm_avg3": 13.600299999999999,
+    "roe_avg3": 10.663333333333334
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 69.44444444444444,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 1.2366666666666666,
+    "deduct_avg3": 92.17333333333333,
+    "ar_gap_inv": 35.3785
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 52.38095238095239,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -56.32
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 25.595238095238095,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -61.03,
+    "net_debt_ratio_inv": -10.342663694162333
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 43.45238095238095,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": 5.316099999999995,
+    "growth_premium": -6.846032659825885
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 83.10889929742389,
+   "confidence": "high",
+   "raw": {
+    "pe_cheap": 99.6,
+    "pb_cheap": 87.8
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 82.94559099437149,
+   "confidence": "high",
+   "raw": {
+    "dividend_n": 3,
+    "buyback_incentive_n": 29
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": 48.717948717948715,
+   "confidence": "high",
+   "raw": {
+    "anchor_n": 1,
+    "anchor_confirmed_ratio": 0.0
+   }
+  }
+ }
+}

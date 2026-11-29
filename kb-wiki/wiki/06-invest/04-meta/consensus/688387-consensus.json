@@ -1,0 +1,326 @@
+{
+  "code": "688387",
+  "name": "信科移动-U",
+  "as_of": "2026-11-29T16:04:31+08:00",
+  "close_used": 9.93,
+  "years": [
+    {
+      "year": 2023,
+      "mark": "A",
+      "eps": -0.1045,
+      "bvps": 1.9183,
+      "roe_pct": -5.31,
+      "net_profit_yi": -3.57,
+      "implied_pe": null,
+      "implied_pb": 5.18,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2024,
+      "mark": "A",
+      "eps": -0.0815,
+      "bvps": 1.836,
+      "roe_pct": -4.35,
+      "net_profit_yi": -2.79,
+      "implied_pe": null,
+      "implied_pb": 5.41,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2025,
+      "mark": "A",
+      "eps": -0.0788,
+      "bvps": 1.7544,
+      "roe_pct": -4.39,
+      "net_profit_yi": -2.7,
+      "implied_pe": null,
+      "implied_pb": 5.66,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2026,
+      "mark": "E",
+      "eps": -0.0175,
+      "bvps": 1.76,
+      "roe_pct": -1.08,
+      "net_profit_yi": -0.63,
+      "implied_pe": null,
+      "implied_pb": 5.64,
+      "revision": {
+        "tag": "下修",
+        "delta_pct": -133.333,
+        "prev_eps": -0.0075
+      }
+    },
+    {
+      "year": 2027,
+      "mark": "E",
+      "eps": 0.045,
+      "bvps": 1.825,
+      "roe_pct": 2.46,
+      "net_profit_yi": 1.51,
+      "implied_pe": 220.67,
+      "implied_pb": 5.44,
+      "revision": {
+        "tag": "下修",
+        "delta_pct": -10.0,
+        "prev_eps": 0.05
+      }
+    },
+    {
+      "year": 2028,
+      "mark": "E",
+      "eps": 0.1067,
+      "bvps": 1.95,
+      "roe_pct": 5.76,
+      "net_profit_yi": 3.7,
+      "implied_pe": 93.09,
+      "implied_pb": 5.09,
+      "revision": {
+        "tag": "下修",
+        "delta_pct": -8.571,
+        "prev_eps": 0.116666666667
+      }
+    }
+  ],
+  "rating": [
+    {
+      "window": "1月内",
+      "org_count": 5,
+      "rating": "买入"
+    },
+    {
+      "window": "2月内",
+      "org_count": 5,
+      "rating": "买入"
+    },
+    {
+      "window": "3月内",
+      "org_count": 4.67,
+      "rating": "买入"
+    },
+    {
+      "window": "6月内",
+      "org_count": 4.5,
+      "rating": "增持"
+    },
+    {
+      "window": "1年内",
+      "org_count": 4.33,
+      "rating": "增持"
+    }
+  ],
+  "progress": {
+    "year": 2026,
+    "as_of_report": "2026-09-30",
+    "realized_cum_yi": -1.61,
+    "full_year_forecast_yi": -0.63,
+    "completion_pct": 255.6,
+    "note": "已实现为年初至今累计，与全年预测同口径比较；季度间不均衡时完成度不代表线性进度"
+  },
+  "revision_summary": {
+    "count": 3,
+    "detail": [
+      {
+        "year": 2026,
+        "tag": "下修",
+        "delta_pct": -133.333,
+        "prev_eps": -0.0075
+      },
+      {
+        "year": 2027,
+        "tag": "下修",
+        "delta_pct": -10.0,
+        "prev_eps": 0.05
+      },
+      {
+        "year": 2028,
+        "tag": "下修",
+        "delta_pct": -8.571,
+        "prev_eps": 0.116666666667
+      }
+    ],
+    "rule": "|修正幅度| ≤ 0.5% 记持平（避免四舍五入被读成上修）"
+  },
+  "forecast_inst_count": 3,
+  "warnings": [
+    {
+      "notice_date": "2026-01-24",
+      "report_date": "2025-12-31",
+      "metric": "扣除非经常性损益后的净利润",
+      "amount_lower_yi": -4.1,
+      "amount_upper_yi": -4.1,
+      "yoy_lower_pct": 3.94,
+      "yoy_upper_pct": 3.94,
+      "content": "预计2025年1-12月扣除非经常性损益后的净利润亏损约:41,000万元。"
+    },
+    {
+      "notice_date": "2026-01-24",
+      "report_date": "2025-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": -2.7,
+      "amount_upper_yi": -2.7,
+      "yoy_lower_pct": 3.1,
+      "yoy_upper_pct": 3.1,
+      "content": "预计2025年1-12月归属于上市公司股东的净利润亏损约:27,000万元。"
+    },
+    {
+      "notice_date": "2025-01-18",
+      "report_date": "2024-12-31",
+      "metric": "扣除非经常性损益后的净利润",
+      "amount_lower_yi": -4.1,
+      "amount_upper_yi": -4.1,
+      "yoy_lower_pct": 27.57,
+      "yoy_upper_pct": 27.57,
+      "content": "预计2024年1-12月扣除非经常性损益后的净利润亏损约:41,000万元,同比上年增长:27.57%左右,同比上年增长15,605.61万元。"
+    },
+    {
+      "notice_date": "2025-01-18",
+      "report_date": "2024-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": -2.7,
+      "amount_upper_yi": -2.7,
+      "yoy_lower_pct": 24.44,
+      "yoy_upper_pct": 24.44,
+      "content": "预计2024年1-12月归属于上市公司股东的净利润亏损约:27,000万元,同比上年增长:24.44%左右,同比上年增长8,731.33万元。"
+    },
+    {
+      "notice_date": "2024-01-27",
+      "report_date": "2023-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": -3.7,
+      "amount_upper_yi": -3.7,
+      "yoy_lower_pct": 45.09,
+      "yoy_upper_pct": 45.09,
+      "content": "预计2023年1-12月归属于上市公司股东的净利润亏损约:37,000万元,同比上年增长:45.09%左右,同比上年增长30,378.85万元。"
+    },
+    {
+      "notice_date": "2024-01-27",
+      "report_date": "2023-12-31",
+      "metric": "扣除非经常性损益后的净利润",
+      "amount_lower_yi": -5.6,
+      "amount_upper_yi": -5.6,
+      "yoy_lower_pct": 32.43,
+      "yoy_upper_pct": 32.43,
+      "content": "预计2023年1-12月扣除非经常性损益后的净利润亏损约:56,000万元,同比上年增长:32.43%左右,同比上年增长26,871.37万元。"
+    },
+    {
+      "notice_date": "2023-01-30",
+      "report_date": "2022-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": -6.6,
+      "amount_upper_yi": -6.6,
+      "yoy_lower_pct": 44.24,
+      "yoy_upper_pct": 44.24,
+      "content": "预计2022年1-12月归属于上市公司股东的净利润亏损约:66,000万元,同比上年增长:44.24%,同比上年增长52,371.03万元。"
+    },
+    {
+      "notice_date": "2023-01-30",
+      "report_date": "2022-12-31",
+      "metric": "扣除非经常性损益后的净利润",
+      "amount_lower_yi": -7.9,
+      "amount_upper_yi": -7.9,
+      "yoy_lower_pct": 40.43,
+      "yoy_upper_pct": 40.43,
+      "content": "预计2022年1-12月扣除非经常性损益后的净利润亏损约:79,000万元,同比上年增长:40.43%,同比上年增长53,606.64万元。"
+    },
+    {
+      "notice_date": "2022-09-23",
+      "report_date": "2022-09-30",
+      "metric": "营业收入",
+      "amount_lower_yi": 40.04,
+      "amount_upper_yi": 43.04,
+      "yoy_lower_pct": 44.04,
+      "yoy_upper_pct": 54.83,
+      "content": "预计2022年1-9月营业收入:400,436.91万元至430,436.91万元,同比上年增长:44.04%至54.83%。"
+    },
+    {
+      "notice_date": "2022-09-23",
+      "report_date": "2022-09-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": -3.36,
+      "amount_upper_yi": -3.06,
+      "yoy_lower_pct": 60.03,
+      "yoy_upper_pct": 63.61,
+      "content": "预计2022年1-9月归属于上市公司股东的净利润亏损:30,564.83万元至33,564.83万元,同比上年增长:60.03%至63.61%。"
+    },
+    {
+      "notice_date": "2022-09-23",
+      "report_date": "2022-09-30",
+      "metric": "扣除非经常性损益后的净利润",
+      "amount_lower_yi": -3.95,
+      "amount_upper_yi": -3.65,
+      "yoy_lower_pct": 54.09,
+      "yoy_upper_pct": 57.58,
+      "content": "预计2022年1-9月扣除非经常性损益后的净利润亏损:36,505.59万元至39,505.59万元,同比上年增长:54.09%至57.58%。"
+    },
+    {
+      "notice_date": "2022-09-21",
+      "report_date": "2022-09-30",
+      "metric": "净利润",
+      "amount_lower_yi": -3.36,
+      "amount_upper_yi": -3.06,
+      "yoy_lower_pct": 60.03,
+      "yoy_upper_pct": 63.61,
+      "content": "预计2022年1-9月净利润亏损:30,564.83万元至33,564.83万元,同比上年增长:60.03%至63.61%。"
+    },
+    {
+      "notice_date": "2022-07-21",
+      "report_date": "2022-06-30",
+      "metric": "营业收入",
+      "amount_lower_yi": 23.35,
+      "amount_upper_yi": 26.35,
+      "yoy_lower_pct": 60.3,
+      "yoy_upper_pct": 80.89,
+      "content": "预计2022年1-6月营业收入:233,530.33万元至263,530.33万元,同比上年增长:60.3%至80.89%。"
+    },
+    {
+      "notice_date": "2022-07-21",
+      "report_date": "2022-06-30",
+      "metric": "扣除非经常性损益后的净利润",
+      "amount_lower_yi": -3.63,
+      "amount_upper_yi": -3.29,
+      "yoy_lower_pct": 45.83,
+      "yoy_upper_pct": 50.97,
+      "content": "预计2022年1-6月扣除非经常性损益后的净利润亏损:32,886.5万元至36,332.29万元,同比上年增长:45.83%至50.97%。"
+    },
+    {
+      "notice_date": "2022-07-21",
+      "report_date": "2022-06-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": -3.08,
+      "amount_upper_yi": -2.79,
+      "yoy_lower_pct": 50.27,
+      "yoy_upper_pct": 54.98,
+      "content": "预计2022年1-6月归属于上市公司股东的净利润亏损:27,910.33万元至30,835.72万元,同比上年增长:50.27%至54.98%。"
+    },
+    {
+      "notice_date": "2022-07-21",
+      "report_date": "2022-06-30",
+      "metric": "净利润",
+      "amount_lower_yi": -3.16,
+      "amount_upper_yi": -2.86,
+      "yoy_lower_pct": 50.19,
+      "yoy_upper_pct": 54.91,
+      "content": "预计2022年1-6月净利润亏损:28,631.87万元至31,631.87万元,同比上年增长:50.19%至54.91%。"
+    }
+  ],
+  "gates": {
+    "no_target_price": "R1：隐含 PE/PB 为现价÷预期值的客观换算，不是目标估值",
+    "no_direction": "R5：一致预期是市场看法的记录，不是本库判断"
+  },
+  "caveats": [
+    "一致预期为卖方覆盖机构均值，覆盖家数少的年份代表性弱（见 forecast_inst_count）",
+    "隐含 PE 用当前收盘价，价格变动后需重跑",
+    "业绩预告区间为公告原文，正式财报可能落在区间外（预告修正/审计调整）"
+  ]
+}

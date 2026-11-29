@@ -1,0 +1,131 @@
+{
+ "code": "002273",
+ "name": "水晶光电",
+ "cashflow_pattern": "经营 +9.23 亿为正、投资 -10.88 亿净流出 → 内生现金覆盖投资，结构健康",
+ "profit_bridge": {
+  "gross_margin_pct": 35.2048,
+  "gross_margin_delta_pct_point": 3.46,
+  "finance_expense_yi": 0.27,
+  "finance_expense_yoy_pct": 189.61,
+  "finance_expense_delta_yi": 0.18,
+  "interest_expense_yi": 0.06,
+  "interest_expense_yoy_pct": 1557.26,
+  "interest_income_yi": 0.29,
+  "interest_income_yoy_pct": -17.44,
+  "np_yi": 10.44,
+  "np_yoy_pct": 6.2,
+  "implied_np_yoy_if_fe_flat_pct": 8.0,
+  "note": "毛利端改善但财务费用暴增 → 利润被利息吃掉。若财务费用与去年持平（少花 0.18 亿），净利增幅粗算约 +8.0%（假设其他项不变，非精确预测）"
+ },
+ "as_of": "2026-09-30",
+ "latest": {
+  "report_type": "2026年 三季报",
+  "revenue_yi": 61.63,
+  "revenue_yoy_pct": 20.3031,
+  "np_yi": 10.44,
+  "np_yoy_pct": 6.2,
+  "deduct_np_yi": 9.89,
+  "deduct_np_yoy_pct": null,
+  "gross_margin_pct": 35.2048,
+  "ocf_yi": 9.23,
+  "icf_yi": -10.88,
+  "fcf_yi": 2.52,
+  "inventory_yi": 10.7,
+  "contract_liab_yi": 0.07,
+  "lease_liab_yi": 0.28,
+  "interest_debt_yi": 6.48,
+  "interest_debt_with_lease_yi": 6.76,
+  "net_debt_yi": -6.56,
+  "fx_and_fee_yi": 0.51,
+  "debt_ratio_pct": 25.97
+ },
+ "order_vs_inventory": {
+  "contract_liab_yoy_pct": -18.83,
+  "inventory_yoy_pct": 38.43,
+  "inventory_delta_vs_yearstart_yi": 1.86,
+  "contract_liab_delta_vs_yearstart_yi": -0.08,
+  "contract_liab_single_q_delta_yi": 0.02,
+  "inventory_over_contract_liab": 152.86,
+  "inventory_over_contract_liab_yearstart": 58.93,
+  "verdict": "订单前瞻转弱（合同负债较年初 -0.08 亿），存货增 1.86 亿无订单支撑 → 积压风险"
+ },
+ "single_quarter_trend": {
+  "quarters": [
+   "2025Q4",
+   "2026Q1",
+   "2026Q2",
+   "2026Q3"
+  ],
+  "revenue_yi": [
+   18.05,
+   17.21,
+   17.57,
+   26.85
+  ],
+  "revenue_yoy_pct": [
+   15.14,
+   16.08,
+   14.26,
+   27.7
+  ],
+  "np_yoy_pct": [
+   12.36,
+   11.69,
+   -0.77,
+   7.74
+  ],
+  "deduct_np_yi": [
+   1.18,
+   2.27,
+   2.41,
+   5.2
+  ],
+  "deduct_yoy_pct": [
+   -5.5,
+   9.74,
+   0.94,
+   8.42
+  ],
+  "gross_margin_pct": [
+   30.0,
+   29.47,
+   33.83,
+   39.78
+  ],
+  "ocf_yi": [
+   5.23,
+   4.19,
+   3.02,
+   2.02
+  ],
+  "note": "近 4 季毛利率 30.00% → 39.78%（上行）；基期 2025Q4 属季节性低毛利季（Q4 集中结算降价返利），跨 Q4 比较会得出假趋势，趋势应以同季对比为准"
+ },
+ "caveats": [
+  "单季由累计差分得出（Q2=H1-Q1 等），若某期缺报则该季整季不出行，不补齐",
+  "单季同比基期为亏损时按 |基期| 作分母，与东财官方 DJD 口径一致",
+  "单季毛利率 = (本期累计毛利额 − 上期累计毛利额) / 单季营收，毛利额由 累计营收×累计毛利率 反算，为近似值",
+  "汇兑及其他 = 财务费用 − 利息费用 + 利息收入（残差），含手续费净额，非纯汇兑损益；接口 EXCHANGE_INCOME 字段实测恒为 None（三只 0/12 期有值，已废弃）",
+  "存货结构（原材料/在产品/库存商品/发出商品）接口不提供，只能读年报附注，本脚本无此数据",
+  "所有数值为财务报表口径，未经审计口径调整（年报审计、季报未审）"
+ ],
+ "cross_check": {
+  "status": "diff",
+  "compared_fields": 57,
+  "diff_count": 2,
+  "diffs": [
+   "2022Q4 单季扣非同比: 差分 84.96 vs 官方 85.32",
+   "2023Q4 单季扣非同比: 差分 82.13 vs 官方 82.46"
+  ],
+  "skipped": [
+   "2021Q1 单季营收同比",
+   "2021Q1 单季净利同比",
+   "2021Q1 单季扣非同比",
+   "2021Q2 单季营收同比",
+   "2021Q2 单季净利同比",
+   "2021Q2 单季扣非同比"
+  ],
+  "note": "本脚本「累计相减」差分 vs 东财 DJD_*_YOY「官方单季口径」，两条独立实现互校，容差 0.05"
+ },
+ "fetch_time": "2026-11-29T16:08:14+08:00",
+ "source": "东方财富 datacenter-web F10 三表"
+}

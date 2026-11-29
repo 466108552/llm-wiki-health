@@ -1,0 +1,353 @@
+{
+  "code": "300014",
+  "name": "亿纬锂能",
+  "as_of": "2026-11-29T18:31:02+08:00",
+  "close_used": 45.68,
+  "years": [
+    {
+      "year": 2023,
+      "mark": "A",
+      "eps": 1.8345,
+      "bvps": 16.9783,
+      "roe_pct": 12.48,
+      "net_profit_yi": 40.5,
+      "implied_pe": 24.9,
+      "implied_pb": 2.69,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2024,
+      "mark": "A",
+      "eps": 1.846,
+      "bvps": 18.3704,
+      "roe_pct": 11.3,
+      "net_profit_yi": 40.76,
+      "implied_pe": 24.74,
+      "implied_pb": 2.49,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2025,
+      "mark": "A",
+      "eps": 1.8726,
+      "bvps": 20.2589,
+      "roe_pct": 10.5,
+      "net_profit_yi": 41.34,
+      "implied_pe": 24.39,
+      "implied_pb": 2.25,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2026,
+      "mark": "E",
+      "eps": 3.3198,
+      "bvps": 22.9223,
+      "roe_pct": 14.74,
+      "net_profit_yi": 72.45,
+      "implied_pe": 13.76,
+      "implied_pb": 1.99,
+      "revision": {
+        "tag": "持平",
+        "delta_pct": -0.229,
+        "prev_eps": 3.327380952381
+      }
+    },
+    {
+      "year": 2027,
+      "mark": "E",
+      "eps": 4.5785,
+      "bvps": 26.7743,
+      "roe_pct": 17.48,
+      "net_profit_yi": 99.93,
+      "implied_pe": 9.98,
+      "implied_pb": 1.71,
+      "revision": {
+        "tag": "下修",
+        "delta_pct": -0.536,
+        "prev_eps": 4.603238095238
+      }
+    },
+    {
+      "year": 2028,
+      "mark": "E",
+      "eps": 5.624,
+      "bvps": 31.4307,
+      "roe_pct": 18.15,
+      "net_profit_yi": 122.5,
+      "implied_pe": 8.12,
+      "implied_pb": 1.45,
+      "revision": {
+        "tag": "下修",
+        "delta_pct": -0.525,
+        "prev_eps": 5.6537
+      }
+    }
+  ],
+  "rating": [
+    {
+      "window": "1月内",
+      "org_count": 4.78,
+      "rating": "买入"
+    },
+    {
+      "window": "2月内",
+      "org_count": 4.76,
+      "rating": "买入"
+    },
+    {
+      "window": "3月内",
+      "org_count": 4.78,
+      "rating": "买入"
+    },
+    {
+      "window": "6月内",
+      "org_count": 4.82,
+      "rating": "买入"
+    },
+    {
+      "window": "1年内",
+      "org_count": 4.8,
+      "rating": "买入"
+    }
+  ],
+  "progress": null,
+  "revision_summary": {
+    "count": 2,
+    "detail": [
+      {
+        "year": 2027,
+        "tag": "下修",
+        "delta_pct": -0.536,
+        "prev_eps": 4.603238095238
+      },
+      {
+        "year": 2028,
+        "tag": "下修",
+        "delta_pct": -0.525,
+        "prev_eps": 5.6537
+      }
+    ],
+    "rule": "|修正幅度| ≤ 0.5% 记持平（避免四舍五入被读成上修）"
+  },
+  "forecast_inst_count": 14,
+  "warnings": [
+    {
+      "notice_date": "2026-10-15",
+      "report_date": "2026-09-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 50.68,
+      "amount_upper_yi": 53.5,
+      "yoy_lower_pct": 80,
+      "yoy_upper_pct": 90,
+      "content": "预计2026年1-9月归属于上市公司股东的净利润盈利:506,823.97万元至534,980.85万元,同比上年增长:80%至90%。"
+    },
+    {
+      "notice_date": "2026-10-15",
+      "report_date": "2026-09-30",
+      "metric": "扣除非经常性损益后的净利润",
+      "amount_lower_yi": 38.75,
+      "amount_upper_yi": 42.62,
+      "yoy_lower_pct": 100,
+      "yoy_upper_pct": 120,
+      "content": "预计2026年1-9月扣除非经常性损益后的净利润盈利:387,475.14万元至426,222.65万元,同比上年增长:100%至120%。"
+    },
+    {
+      "notice_date": "2026-06-15",
+      "report_date": "2026-06-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 31.3,
+      "amount_upper_yi": 33.71,
+      "yoy_lower_pct": 95,
+      "yoy_upper_pct": 110,
+      "content": "预计2026年1-6月归属于上市公司股东的净利润盈利:313,008.43万元至337,086.01万元,同比上年增长:95%至110%。"
+    },
+    {
+      "notice_date": "2026-06-15",
+      "report_date": "2026-06-30",
+      "metric": "扣除非经常性损益后的净利润",
+      "amount_lower_yi": 24.3,
+      "amount_upper_yi": 26.03,
+      "yoy_lower_pct": 110,
+      "yoy_upper_pct": 125,
+      "content": "预计2026年1-6月扣除非经常性损益后的净利润盈利:242,962.53万元至260,317万元,同比上年增长:110%至125%。"
+    },
+    {
+      "notice_date": "2026-04-08",
+      "report_date": "2026-03-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 13.76,
+      "amount_upper_yi": 14.87,
+      "yoy_lower_pct": 25,
+      "yoy_upper_pct": 35,
+      "content": "预计2026年1-3月归属于上市公司股东的净利润盈利:137,639.49万元至148,650.65万元,同比上年增长:25%至35%。"
+    },
+    {
+      "notice_date": "2026-04-08",
+      "report_date": "2026-03-31",
+      "metric": "扣除非经常性损益后的净利润",
+      "amount_lower_yi": 10.63,
+      "amount_upper_yi": 11.45,
+      "yoy_lower_pct": 30,
+      "yoy_upper_pct": 40,
+      "content": "预计2026年1-3月扣除非经常性损益后的净利润盈利:106,302.98万元至114,480.13万元,同比上年增长:30%至40%。"
+    },
+    {
+      "notice_date": "2024-02-05",
+      "report_date": "2023-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 40.35,
+      "amount_upper_yi": 42.11,
+      "yoy_lower_pct": 15,
+      "yoy_upper_pct": 20,
+      "content": "预计2023年1-12月归属于上市公司股东的净利润盈利:403,530.84万元至421,075.66万元,同比上年增长:15%至20%。"
+    },
+    {
+      "notice_date": "2024-02-05",
+      "report_date": "2023-12-31",
+      "metric": "扣除非经常性损益后的净利润",
+      "amount_lower_yi": 25.6,
+      "amount_upper_yi": 28.3,
+      "yoy_lower_pct": -5,
+      "yoy_upper_pct": 5,
+      "content": "预计2023年1-12月扣除非经常性损益后的净利润盈利:256,027.58万元至282,977.85万元,同比上年变动:-5%至5%。"
+    },
+    {
+      "notice_date": "2023-08-03",
+      "report_date": "2023-06-30",
+      "metric": "扣除非经常性损益后的净利润",
+      "amount_lower_yi": 11.94,
+      "amount_upper_yi": 13.13,
+      "yoy_lower_pct": 0,
+      "yoy_upper_pct": 10,
+      "content": "预计2023年1-6月扣除非经常性损益后的净利润盈利:119,406.44万元至131,347.08万元,同比上年增长:0%至10%。"
+    },
+    {
+      "notice_date": "2023-08-03",
+      "report_date": "2023-06-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 20.39,
+      "amount_upper_yi": 22.42,
+      "yoy_lower_pct": 50,
+      "yoy_upper_pct": 65,
+      "content": "预计2023年1-6月归属于上市公司股东的净利润盈利:203,858.17万元至224,243.98万元,同比上年增长:50%至65%。"
+    },
+    {
+      "notice_date": "2023-04-10",
+      "report_date": "2023-03-31",
+      "metric": "营业收入",
+      "amount_lower_yi": null,
+      "amount_upper_yi": null,
+      "yoy_lower_pct": 60,
+      "yoy_upper_pct": 60,
+      "content": "预计2023年1-3月营业收入,同比上年增长:60%左右。"
+    },
+    {
+      "notice_date": "2023-04-10",
+      "report_date": "2023-03-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 10.42,
+      "amount_upper_yi": 11.47,
+      "yoy_lower_pct": 100,
+      "yoy_upper_pct": 120,
+      "content": "预计2023年1-3月归属于上市公司股东的净利润盈利:104,233.85万元至114,657.23万元,同比上年增长:100%至120%。"
+    },
+    {
+      "notice_date": "2023-04-10",
+      "report_date": "2023-03-31",
+      "metric": "扣除非经常性损益后的净利润",
+      "amount_lower_yi": 5.65,
+      "amount_upper_yi": 6.52,
+      "yoy_lower_pct": 30,
+      "yoy_upper_pct": 50,
+      "content": "预计2023年1-3月扣除非经常性损益后的净利润盈利:56,539.2万元至65,237.53万元,同比上年增长:30%至50%。"
+    },
+    {
+      "notice_date": "2023-01-11",
+      "report_date": "2022-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 31.96,
+      "amount_upper_yi": 36.32,
+      "yoy_lower_pct": 10,
+      "yoy_upper_pct": 25,
+      "content": "预计2022年1-12月归属于上市公司股东的净利润盈利:319,637.22万元至363,224.11万元,同比上年增长:10%至25%。"
+    },
+    {
+      "notice_date": "2023-01-11",
+      "report_date": "2022-12-31",
+      "metric": "扣除非经常性损益后的净利润",
+      "amount_lower_yi": 25.47,
+      "amount_upper_yi": 28.02,
+      "yoy_lower_pct": 0,
+      "yoy_upper_pct": 10,
+      "content": "预计2022年1-12月扣除非经常性损益后的净利润盈利:254,711.53万元至280,182.69万元,同比上年增长:0%至10%。"
+    },
+    {
+      "notice_date": "2022-10-10",
+      "report_date": "2022-09-30",
+      "metric": "营业收入",
+      "amount_lower_yi": null,
+      "amount_upper_yi": null,
+      "yoy_lower_pct": 110,
+      "yoy_upper_pct": 110,
+      "content": "预计2022年1-9月营业收入,同比上年增长:110%左右。"
+    },
+    {
+      "notice_date": "2022-10-10",
+      "report_date": "2022-09-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 24.37,
+      "amount_upper_yi": 26.59,
+      "yoy_lower_pct": 10,
+      "yoy_upper_pct": 20,
+      "content": "预计2022年1-9月归属于上市公司股东的净利润盈利:243,738.54万元至265,896.59万元,同比上年增长:10%至20%。"
+    },
+    {
+      "notice_date": "2022-10-10",
+      "report_date": "2022-09-30",
+      "metric": "扣除非经常性损益后的净利润",
+      "amount_lower_yi": 21.3,
+      "amount_upper_yi": 23.43,
+      "yoy_lower_pct": 0,
+      "yoy_upper_pct": 10,
+      "content": "预计2022年1-9月扣除非经常性损益后的净利润盈利:213,004.38万元至234,304.81万元,同比上年增长:0%至10%。"
+    },
+    {
+      "notice_date": "2022-01-25",
+      "report_date": "2021-12-31",
+      "metric": "营业收入",
+      "amount_lower_yi": null,
+      "amount_upper_yi": null,
+      "yoy_lower_pct": 100,
+      "yoy_upper_pct": null,
+      "content": "预计2021年1-12月营业收入,同比上年增长100%以上。"
+    },
+    {
+      "notice_date": "2022-01-25",
+      "report_date": "2021-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 27.26,
+      "amount_upper_yi": 30.56,
+      "yoy_lower_pct": 65,
+      "yoy_upper_pct": 85,
+      "content": "预计2021年1-12月归属于上市公司股东的净利润盈利:272,585.68万元至305,626.37万元,同比上年增长:65%至85%。"
+    }
+  ],
+  "gates": {
+    "no_target_price": "R1：隐含 PE/PB 为现价÷预期值的客观换算，不是目标估值",
+    "no_direction": "R5：一致预期是市场看法的记录，不是本库判断"
+  },
+  "caveats": [
+    "一致预期为卖方覆盖机构均值，覆盖家数少的年份代表性弱（见 forecast_inst_count）",
+    "隐含 PE 用当前收盘价，价格变动后需重跑",
+    "业绩预告区间为公告原文，正式财报可能落在区间外（预告修正/审计调整）"
+  ]
+}

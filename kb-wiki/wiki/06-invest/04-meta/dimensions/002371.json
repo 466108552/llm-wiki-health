@@ -1,0 +1,103 @@
+{
+ "code": "002371",
+ "name": "北方华创",
+ "built_at": "2026-11-29T18:59:48+08:00",
+ "pool_size": 85,
+ "composite": 53.6461125765404,
+ "n_dims": 10,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 44.04761904761905,
+   "confidence": "high",
+   "raw": {
+    "seg_hhi_inv": 0.09067818000000005,
+    "cust_top1_inv": 0.6096999999999999
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 78.7037037037037,
+   "confidence": "high",
+   "raw": {
+    "rev_cagr3": 38.89002232753731,
+    "np_cagr3": 32.89475530887229,
+    "rev_yoy_latest": 15.2582
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 85.71428571428571,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 41.272333333333336,
+    "nm_avg3": 17.0029,
+    "roe_avg3": 18.30666666666667
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 57.93650793650793,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 0.4266666666666667,
+    "deduct_avg3": 95.85666666666667,
+    "ar_gap_inv": 15.9182
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 19.047619047619044,
+   "confidence": "high",
+   "raw": {
+    "inv_days_inv": -442.4,
+    "capex_ocf_inv": -106.0
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 49.40476190476191,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -50.41,
+    "net_debt_ratio_inv": 6.397316633225918
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 89.28571428571428,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": 15.907366666666665,
+    "growth_premium": 31.513566536312343
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 11.992583918813427,
+   "confidence": "high",
+   "raw": {
+    "pe_cheap": 18.5,
+    "pb_cheap": 26.400000000000006
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 52.25140712945591,
+   "confidence": "high",
+   "raw": {
+    "dividend_n": 2,
+    "buyback_incentive_n": 56
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": 48.07692307692308,
+   "confidence": "high",
+   "raw": {
+    "anchor_n": 5,
+    "anchor_confirmed_ratio": 0.0
+   }
+  }
+ }
+}

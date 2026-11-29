@@ -1,0 +1,131 @@
+{
+ "code": "300136",
+ "name": "信维通信",
+ "cashflow_pattern": "经营 +13.66 亿为正、投资 -17.34 亿净流出 → 内生现金覆盖投资，结构健康",
+ "profit_bridge": {
+  "gross_margin_pct": 21.5332,
+  "gross_margin_delta_pct_point": 0.0,
+  "finance_expense_yi": 1.29,
+  "finance_expense_yoy_pct": 164.69,
+  "finance_expense_delta_yi": 0.8,
+  "interest_expense_yi": 0.5,
+  "interest_expense_yoy_pct": -13.07,
+  "interest_income_yi": 0.14,
+  "interest_income_yoy_pct": -29.41,
+  "np_yi": 4.68,
+  "np_yoy_pct": -3.79,
+  "implied_np_yoy_if_fe_flat_pct": 12.7,
+  "note": "毛利端与费用端未出现明显反向，无需拆解"
+ },
+ "as_of": "2026-09-30",
+ "latest": {
+  "report_type": "2026年 三季报",
+  "revenue_yi": 65.42,
+  "revenue_yoy_pct": 1.2377,
+  "np_yi": 4.68,
+  "np_yoy_pct": -3.79,
+  "deduct_np_yi": 3.65,
+  "deduct_np_yoy_pct": null,
+  "gross_margin_pct": 21.5332,
+  "ocf_yi": 13.66,
+  "icf_yi": -17.34,
+  "fcf_yi": 16.45,
+  "inventory_yi": 19.46,
+  "contract_liab_yi": 0.17,
+  "lease_liab_yi": 1.92,
+  "interest_debt_yi": 51.29,
+  "interest_debt_with_lease_yi": 53.22,
+  "net_debt_yi": 24.95,
+  "fx_and_fee_yi": 0.93,
+  "debt_ratio_pct": 50.35
+ },
+ "order_vs_inventory": {
+  "contract_liab_yoy_pct": -0.17,
+  "inventory_yoy_pct": 33.92,
+  "inventory_delta_vs_yearstart_yi": 5.35,
+  "contract_liab_delta_vs_yearstart_yi": 0.05,
+  "contract_liab_single_q_delta_yi": 0.1,
+  "inventory_over_contract_liab": 114.47,
+  "inventory_over_contract_liab_yearstart": 117.58,
+  "verdict": "备货快于订单（存货较年初 +5.35 亿，合同负债仅 +0.05 亿，订单仅覆盖备货的 0.9%）；存货/合同负债 由 117.58 降至 114.47（改善）；最近一季合同负债单季 +0.1 亿"
+ },
+ "single_quarter_trend": {
+  "quarters": [
+   "2025Q4",
+   "2026Q1",
+   "2026Q2",
+   "2026Q3"
+  ],
+  "revenue_yi": [
+   24.47,
+   19.92,
+   20.4,
+   25.1
+  ],
+  "revenue_yoy_pct": [
+   4.17,
+   14.31,
+   4.06,
+   -9.02
+  ],
+  "np_yoy_pct": [
+   73.1,
+   35.35,
+   -45.89,
+   -2.2
+  ],
+  "deduct_np_yi": [
+   2.14,
+   1.05,
+   0.35,
+   2.25
+  ],
+  "deduct_yoy_pct": [
+   67.13,
+   104.04,
+   -44.73,
+   -28.38
+  ],
+  "gross_margin_pct": [
+   26.11,
+   21.77,
+   18.25,
+   24.01
+  ],
+  "ocf_yi": [
+   3.95,
+   0.81,
+   3.59,
+   9.27
+  ],
+  "note": "近 4 季毛利率 26.11% → 24.01%（下行）；基期 2025Q4 属季节性低毛利季（Q4 集中结算降价返利），跨 Q4 比较会得出假趋势，趋势应以同季对比为准"
+ },
+ "caveats": [
+  "单季由累计差分得出（Q2=H1-Q1 等），若某期缺报则该季整季不出行，不补齐",
+  "单季同比基期为亏损时按 |基期| 作分母，与东财官方 DJD 口径一致",
+  "单季毛利率 = (本期累计毛利额 − 上期累计毛利额) / 单季营收，毛利额由 累计营收×累计毛利率 反算，为近似值",
+  "汇兑及其他 = 财务费用 − 利息费用 + 利息收入（残差），含手续费净额，非纯汇兑损益；接口 EXCHANGE_INCOME 字段实测恒为 None（三只 0/12 期有值，已废弃）",
+  "存货结构（原材料/在产品/库存商品/发出商品）接口不提供，只能读年报附注，本脚本无此数据",
+  "所有数值为财务报表口径，未经审计口径调整（年报审计、季报未审）"
+ ],
+ "cross_check": {
+  "status": "diff",
+  "compared_fields": 57,
+  "diff_count": 2,
+  "diffs": [
+   "2022Q4 单季扣非同比: 差分 257.29 vs 官方 251.31",
+   "2023Q4 单季扣非同比: 差分 -503.15 vs 官方 -519.09"
+  ],
+  "skipped": [
+   "2021Q1 单季营收同比",
+   "2021Q1 单季净利同比",
+   "2021Q1 单季扣非同比",
+   "2021Q2 单季营收同比",
+   "2021Q2 单季净利同比",
+   "2021Q2 单季扣非同比"
+  ],
+  "note": "本脚本「累计相减」差分 vs 东财 DJD_*_YOY「官方单季口径」，两条独立实现互校，容差 0.05"
+ },
+ "fetch_time": "2026-11-29T17:53:31+08:00",
+ "source": "东方财富 datacenter-web F10 三表"
+}

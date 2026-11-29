@@ -1,0 +1,173 @@
+{
+  "code": "002371",
+  "name": "北方华创",
+  "date": "2026-06-30",
+  "confidence": "medium",
+  "confidence_note": "东财 F10 转述年报/半年报「分部报告」，非一手 PDF；分部划分口径可能逐年调整，跨年比较须核年报原文",
+  "by_product": [
+    {
+      "code": "002371",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "电子工艺装备",
+      "revenue_yi": 192.05,
+      "revenue_ratio_pct": 95.25,
+      "cost_yi": 115.71,
+      "gross_margin_pct": 39.75,
+      "note": ""
+    },
+    {
+      "code": "002371",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "电子元器件",
+      "revenue_yi": 9.15,
+      "revenue_ratio_pct": 4.54,
+      "cost_yi": 4.92,
+      "gross_margin_pct": 46.24,
+      "note": ""
+    },
+    {
+      "code": "002371",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "其他(补充)",
+      "revenue_yi": 0.42,
+      "revenue_ratio_pct": 0.21,
+      "cost_yi": 0.2,
+      "gross_margin_pct": 51.26,
+      "note": ""
+    }
+  ],
+  "by_region": [
+    {
+      "code": "002371",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "中部及东南部",
+      "revenue_yi": 141.02,
+      "revenue_ratio_pct": 69.95,
+      "cost_yi": null,
+      "gross_margin_pct": null,
+      "note": ""
+    },
+    {
+      "code": "002371",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "东北及华北",
+      "revenue_yi": 44.08,
+      "revenue_ratio_pct": 21.86,
+      "cost_yi": null,
+      "gross_margin_pct": null,
+      "note": ""
+    },
+    {
+      "code": "002371",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "西北及西南",
+      "revenue_yi": 13.26,
+      "revenue_ratio_pct": 6.58,
+      "cost_yi": null,
+      "gross_margin_pct": null,
+      "note": ""
+    },
+    {
+      "code": "002371",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "其他地区",
+      "revenue_yi": 3.25,
+      "revenue_ratio_pct": 1.61,
+      "cost_yi": null,
+      "gross_margin_pct": null,
+      "note": ""
+    }
+  ],
+  "by_industry": [
+    {
+      "code": "002371",
+      "date": "2026-06-30",
+      "dim": "按行业",
+      "item": "电子工艺装备",
+      "revenue_yi": 192.05,
+      "revenue_ratio_pct": 95.25,
+      "cost_yi": 115.71,
+      "gross_margin_pct": 39.75,
+      "note": ""
+    },
+    {
+      "code": "002371",
+      "date": "2026-06-30",
+      "dim": "按行业",
+      "item": "电子元器件",
+      "revenue_yi": 9.15,
+      "revenue_ratio_pct": 4.54,
+      "cost_yi": 4.92,
+      "gross_margin_pct": 46.24,
+      "note": ""
+    },
+    {
+      "code": "002371",
+      "date": "2026-06-30",
+      "dim": "按行业",
+      "item": "其他(补充)",
+      "revenue_yi": 0.42,
+      "revenue_ratio_pct": 0.21,
+      "cost_yi": 0.2,
+      "gross_margin_pct": 51.26,
+      "note": ""
+    }
+  ],
+  "overseas_revenue_ratio_pct": null,
+  "domestic_revenue_ratio_pct": null,
+  "blended_gross_margin_pct": 40.07,
+  "industry_gross_margin_pct": 40.07,
+  "margin_gap_pct": 0.0,
+  "margin_gap_ok": true,
+  "checks": [
+    {
+      "dim": "按产品",
+      "ratio_sum_pct": 100.0,
+      "ok": true
+    },
+    {
+      "dim": "按地区",
+      "ratio_sum_pct": 100.0,
+      "ok": true
+    },
+    {
+      "dim": "按行业",
+      "ratio_sum_pct": 100.0,
+      "ok": true
+    }
+  ],
+  "history_dates": [
+    "2026-06-30",
+    "2025-12-31",
+    "2025-06-30",
+    "2024-12-31",
+    "2024-09-30",
+    "2024-06-30",
+    "2023-12-31",
+    "2023-06-30",
+    "2022-12-31",
+    "2022-06-30",
+    "2021-12-31",
+    "2021-06-30",
+    "2020-12-31",
+    "2020-06-30",
+    "2019-12-31",
+    "2019-06-30",
+    "2018-12-31",
+    "2018-06-30",
+    "2017-12-31",
+    "2017-06-30"
+  ],
+  "caveats": [
+    "分部毛利率为公司披露口径，含分摊假设；不可与同业分部直接横比",
+    "「智能硬件」等合并口径可能跨年调整（如 AI 眼镜并入口径变化），趋势判断须回年报原文",
+    "占比合计与加权毛利率两项校验见 checks / margin_gap_pct，不通过则本摘要不可用于结论"
+  ]
+}

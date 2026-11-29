@@ -1,0 +1,171 @@
+{
+  "code": "002273",
+  "name": "水晶光电",
+  "date": "2026-06-30",
+  "confidence": "medium",
+  "confidence_note": "东财 F10 转述年报/半年报「分部报告」，非一手 PDF；分部划分口径可能逐年调整，跨年比较须核年报原文",
+  "by_product": [
+    {
+      "code": "002273",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "消费电子",
+      "revenue_yi": 29.18,
+      "revenue_ratio_pct": 83.89,
+      "cost_yi": 19.84,
+      "gross_margin_pct": 32.0,
+      "note": ""
+    },
+    {
+      "code": "002273",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "汽车电子(AR+)",
+      "revenue_yi": 3.21,
+      "revenue_ratio_pct": 9.24,
+      "cost_yi": 2.32,
+      "gross_margin_pct": 27.92,
+      "note": ""
+    },
+    {
+      "code": "002273",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "反光材料",
+      "revenue_yi": 2.12,
+      "revenue_ratio_pct": 6.09,
+      "cost_yi": 1.35,
+      "gross_margin_pct": 36.09,
+      "note": ""
+    },
+    {
+      "code": "002273",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "其他(补充)",
+      "revenue_yi": 0.27,
+      "revenue_ratio_pct": 0.78,
+      "cost_yi": 0.25,
+      "gross_margin_pct": 6.63,
+      "note": ""
+    }
+  ],
+  "by_region": [
+    {
+      "code": "002273",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "外销",
+      "revenue_yi": 23.67,
+      "revenue_ratio_pct": 68.04,
+      "cost_yi": 16.18,
+      "gross_margin_pct": 31.63,
+      "note": ""
+    },
+    {
+      "code": "002273",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "内销",
+      "revenue_yi": 10.85,
+      "revenue_ratio_pct": 31.18,
+      "cost_yi": 7.33,
+      "gross_margin_pct": 32.39,
+      "note": ""
+    },
+    {
+      "code": "002273",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "其他(补充)",
+      "revenue_yi": 0.27,
+      "revenue_ratio_pct": 0.78,
+      "cost_yi": 0.25,
+      "gross_margin_pct": 6.63,
+      "note": ""
+    }
+  ],
+  "by_industry": [
+    {
+      "code": "002273",
+      "date": "2026-06-30",
+      "dim": "按行业",
+      "item": "光学光电子行业",
+      "revenue_yi": 32.39,
+      "revenue_ratio_pct": 93.13,
+      "cost_yi": 22.16,
+      "gross_margin_pct": 31.6,
+      "note": ""
+    },
+    {
+      "code": "002273",
+      "date": "2026-06-30",
+      "dim": "按行业",
+      "item": "反光材料行业",
+      "revenue_yi": 2.12,
+      "revenue_ratio_pct": 6.09,
+      "cost_yi": 1.35,
+      "gross_margin_pct": 36.09,
+      "note": ""
+    },
+    {
+      "code": "002273",
+      "date": "2026-06-30",
+      "dim": "按行业",
+      "item": "其他(补充)",
+      "revenue_yi": 0.27,
+      "revenue_ratio_pct": 0.78,
+      "cost_yi": 0.25,
+      "gross_margin_pct": 6.63,
+      "note": ""
+    }
+  ],
+  "overseas_revenue_ratio_pct": null,
+  "domestic_revenue_ratio_pct": null,
+  "blended_gross_margin_pct": 31.67,
+  "industry_gross_margin_pct": 31.68,
+  "margin_gap_pct": -0.01,
+  "margin_gap_ok": true,
+  "checks": [
+    {
+      "dim": "按产品",
+      "ratio_sum_pct": 100.0,
+      "ok": true
+    },
+    {
+      "dim": "按地区",
+      "ratio_sum_pct": 100.0,
+      "ok": true
+    },
+    {
+      "dim": "按行业",
+      "ratio_sum_pct": 100.0,
+      "ok": true
+    }
+  ],
+  "history_dates": [
+    "2026-06-30",
+    "2025-12-31",
+    "2025-06-30",
+    "2024-12-31",
+    "2024-06-30",
+    "2023-12-31",
+    "2023-06-30",
+    "2022-12-31",
+    "2022-06-30",
+    "2021-12-31",
+    "2021-06-30",
+    "2020-12-31",
+    "2020-06-30",
+    "2019-12-31",
+    "2019-06-30",
+    "2018-12-31",
+    "2018-06-30",
+    "2017-12-31"
+  ],
+  "caveats": [
+    "分部毛利率为公司披露口径，含分摊假设；不可与同业分部直接横比",
+    "「智能硬件」等合并口径可能跨年调整（如 AI 眼镜并入口径变化），趋势判断须回年报原文",
+    "占比合计与加权毛利率两项校验见 checks / margin_gap_pct，不通过则本摘要不可用于结论"
+  ]
+}

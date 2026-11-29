@@ -1,0 +1,39 @@
+{
+  "fetch_time": "2026-11-29T18:53:51+08:00",
+  "codes": [
+    "002281",
+    "688027",
+    "688048",
+    "300516",
+    "300620"
+  ],
+  "apis": {
+    "员工数": "https://emweb.securities.eastmoney.com/PC_HSF10/CompanySurvey/PageAjax → jbzl.EMP_NUM",
+    "营收/同比": "RPT_LICO_FN_CPD → TOTAL_OPERATE_INCOME/YSTZ"
+  },
+  "grading": {
+    "自动(一手接口)": [
+      "employee_num",
+      "revenue_yi",
+      "revenue_yoy_pct"
+    ],
+    "待人工(不臆造)": [
+      "employee 历史同比",
+      "comp_paid_cash_yi",
+      "comp_per_head_wan",
+      "rd_staff_num",
+      "招聘侧全部指标"
+    ]
+  },
+  "warnings": [
+    "YSTZ 接口已返回百分数，禁止再 ×100（+16.72% 错误即源于此，正确为 +0.17%）",
+    "F10 EMP_NUM 仅当前值，无历史序列 → 员工同比与剪刀差须人工补齐",
+    "支付给职工现金/研发人员数不在标准三表接口 → 必须回溯年报附注，不得估算",
+    "招聘侧 BOSS/51job 有 WAF，仅输出核对入口，不自动抓取"
+  ],
+  "outputs": [
+    "workforce.csv",
+    "hiring-checklist.csv"
+  ],
+  "compliance": "R1/R3 守；落 04-meta（AI R/W），不碰 05-resources 只读区"
+}

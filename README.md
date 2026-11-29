@@ -1,7 +1,10 @@
-# llm-wiki-health — 个人家庭健康知识库
+# llm-wiki-health — 家庭健康 + 投资知识库（双域）
 
-> 参照 `llm-wiki-dcs/kb-wiki` 的五分架构（01-05 + AGENTS.md 契约 + 模板 + shturl + scripts）建成的**家庭健康**知识库。
-> 定位：**只做记录、整理、溯源，不做诊断、不替代就医。**
+> 参照 `llm-wiki-dcs/kb-wiki` 的五分架构建成，单 vault 双域：
+> - 🩺 **健康域**（`wiki/01-05`）：只记录、整理、溯源，**不做诊断、不替代就医**
+> - 📈 **投资域**（`wiki/06-invest`）：L1-L5 分层编译，**不荐股、不预测、不代客决策**
+>
+> 两域共用 `AGENTS.md` 契约体系、`scripts/` 工具链与 `shturl` 操作日志。
 
 ## 目录
 
@@ -16,12 +19,25 @@ llm-wiki-health/
     ├── shturl             ← 操作日志（仅追加）
     ├── config/health-kb.yaml
     ├── scripts/           ← kb_lint / build_index / kb_search
+    ├── config/health-kb.yaml   健康域配置
+    ├── config/invest-kb.yaml   投资域配置
     └── wiki/
-        ├── 01-family/     成员域（self / spouse 六层：档案/慢病/用药/体检/化验/就诊）
-        ├── 02-clinical/   临床域（10 域：筛查/心血管代谢/内分泌/消化/呼吸/骨骼肌肉/神经心理/用药/眼耳鼻喉口腔/妇幼）
-        ├── 03-foundation/ 底座（glossary/rules/concepts/comparisons/topics/standards）
-        ├── 04-meta/       元信息（知识地图/关系/标签/查询/自动清单）
-        └── 05-resources/  imports（人类投喂区，只写不删）+ templates（12 个模板）
+        ├── 01-family/      🩺 成员域（self / spouse 六层：档案/慢病/用药/体检/化验/就诊）
+        ├── 02-clinical/    🩺 临床域（10 域）
+        ├── 03-foundation/  🩺 底座（glossary/rules/concepts/comparisons/topics/standards）
+        ├── 04-meta/        🩺 元信息（知识地图/关系/标签/查询/自动清单）
+        ├── 05-resources/  🩺 imports（人类投喂区，只写不删）+ templates（12 个模板）
+        └── 06-invest/      📈 投资域（L1-L5 分层，独立分契约 AGENTS.md）
+            ├── 00-dashboard.md  总览：验证锚点状态 + 资料缺口
+            ├── 01-portfolio/    L5 持仓/交易/决策日志
+            ├── 02-assets/       L2 标的（公司事实/驱动因子/订单/赛道映射）
+            ├── 03-foundation/   L2/L4 Schema/分类法/口径/检索与生成规则
+            ├── 04-meta/         L1/L3 来源登记/标签/版本/index.jsonl
+            ├── 05-resources/    L1 原始资料只读区（研报/公告/纪要/新闻）
+            ├── 06-themes/       L2 赛道（政策/验证锚点/节点/标的/反证）
+            ├── 07-events/       L2/L5 事件流（归并到赛道/标的）
+            ├── 08-reviews/      L5 周月复盘 + 判断日志
+            └── 09-templates/    theme/asset/event/review 模板
 ```
 
 ## 五分钟上手

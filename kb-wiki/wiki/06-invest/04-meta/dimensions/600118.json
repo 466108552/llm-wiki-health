@@ -1,0 +1,99 @@
+{
+ "code": "600118",
+ "name": "中国卫星",
+ "built_at": "2026-11-29T18:59:48+08:00",
+ "pool_size": 85,
+ "composite": 34.714963221060785,
+ "n_dims": 10,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 9.523809523809524,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.03590454999999981
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 26.587301587301585,
+   "confidence": "high",
+   "raw": {
+    "rev_cagr3": -9.531712967063566,
+    "np_cagr3": -50.04444654723876,
+    "rev_yoy_latest": 27.5178
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 20.238095238095237,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 10.834333333333333,
+    "nm_avg3": 0.7547,
+    "roe_avg3": 1.1666666666666667
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 38.492063492063494,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": -0.3333333333333333,
+    "deduct_avg3": 43.27,
+    "ar_gap_inv": 40.9678
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 50.0,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -58.13
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 57.14285714285714,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -42.19,
+    "net_debt_ratio_inv": 5.454030315908769
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 7.738095238095237,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": -14.530633333333338,
+    "growth_premium": -16.908168758288532
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 15.476190476190476,
+   "confidence": "low",
+   "raw": {
+    "pb_cheap": 30.900000000000006
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 71.95121951219512,
+   "confidence": "low",
+   "raw": {
+    "dividend_n": 3
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": 50.0,
+   "confidence": "high",
+   "raw": {
+    "anchor_n": 2,
+    "anchor_confirmed_ratio": 0.0
+   }
+  }
+ }
+}

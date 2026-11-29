@@ -1,0 +1,319 @@
+{
+  "code": "600118",
+  "name": "中国卫星",
+  "as_of": "2026-11-29T17:39:06+08:00",
+  "close_used": 49.69,
+  "years": [
+    {
+      "year": 2023,
+      "mark": "A",
+      "eps": 0.1332,
+      "bvps": 5.3587,
+      "roe_pct": 2.5,
+      "net_profit_yi": 1.58,
+      "implied_pe": 372.98,
+      "implied_pb": 9.27,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2024,
+      "mark": "A",
+      "eps": 0.0236,
+      "bvps": 5.3624,
+      "roe_pct": 0.44,
+      "net_profit_yi": 0.28,
+      "implied_pe": 2104.96,
+      "implied_pb": 9.27,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2025,
+      "mark": "A",
+      "eps": 0.0301,
+      "bvps": 5.3828,
+      "roe_pct": 0.56,
+      "net_profit_yi": 0.36,
+      "implied_pe": 1652.51,
+      "implied_pb": 9.23,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2026,
+      "mark": "E",
+      "eps": 0.06,
+      "bvps": 5.38,
+      "roe_pct": 1.07,
+      "net_profit_yi": 0.7,
+      "implied_pe": 828.17,
+      "implied_pb": 9.24,
+      "revision": {
+        "tag": "上修",
+        "delta_pct": 50.0,
+        "prev_eps": 0.04
+      }
+    },
+    {
+      "year": 2027,
+      "mark": "E",
+      "eps": 0.075,
+      "bvps": 5.44,
+      "roe_pct": 1.36,
+      "net_profit_yi": 0.9,
+      "implied_pe": 662.53,
+      "implied_pb": 9.13,
+      "revision": {
+        "tag": "上修",
+        "delta_pct": 25.0,
+        "prev_eps": 0.06
+      }
+    },
+    {
+      "year": 2028,
+      "mark": "E",
+      "eps": 0.12,
+      "bvps": 5.5,
+      "roe_pct": 2.16,
+      "net_profit_yi": 1.43,
+      "implied_pe": 414.08,
+      "implied_pb": 9.03,
+      "revision": {
+        "tag": "上修",
+        "delta_pct": 14.286,
+        "prev_eps": 0.105
+      }
+    }
+  ],
+  "rating": [
+    {
+      "window": "1月内",
+      "org_count": 5,
+      "rating": "买入"
+    },
+    {
+      "window": "2月内",
+      "org_count": 5,
+      "rating": "买入"
+    },
+    {
+      "window": "3月内",
+      "org_count": 5,
+      "rating": "买入"
+    },
+    {
+      "window": "6月内",
+      "org_count": 5,
+      "rating": "买入"
+    },
+    {
+      "window": "1年内",
+      "org_count": 4.75,
+      "rating": "买入"
+    }
+  ],
+  "progress": null,
+  "revision_summary": {
+    "count": 3,
+    "detail": [
+      {
+        "year": 2026,
+        "tag": "上修",
+        "delta_pct": 50.0,
+        "prev_eps": 0.04
+      },
+      {
+        "year": 2027,
+        "tag": "上修",
+        "delta_pct": 25.0,
+        "prev_eps": 0.06
+      },
+      {
+        "year": 2028,
+        "tag": "上修",
+        "delta_pct": 14.286,
+        "prev_eps": 0.105
+      }
+    ],
+    "rule": "|修正幅度| ≤ 0.5% 记持平（避免四舍五入被读成上修）"
+  },
+  "forecast_inst_count": 0,
+  "warnings": [
+    {
+      "notice_date": "2026-07-13",
+      "report_date": "2026-06-30",
+      "metric": "扣除非经常性损益后的净利润",
+      "amount_lower_yi": 0.27,
+      "amount_upper_yi": 0.32,
+      "yoy_lower_pct": 174.5,
+      "yoy_upper_pct": 189.28,
+      "content": "预计2026年1-6月扣除非经常性损益后的净利润盈利:2,670万元至3,200万元。"
+    },
+    {
+      "notice_date": "2026-07-13",
+      "report_date": "2026-06-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 0.3,
+      "amount_upper_yi": 0.36,
+      "yoy_lower_pct": 200.03,
+      "yoy_upper_pct": 219.71,
+      "content": "预计2026年1-6月归属于上市公司股东的净利润盈利:3,050万元至3,650万元。"
+    },
+    {
+      "notice_date": "2025-07-11",
+      "report_date": "2025-06-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": -0.41,
+      "amount_upper_yi": -0.21,
+      "yoy_lower_pct": -584.71,
+      "yoy_upper_pct": -349.41,
+      "content": "预计2025年1-6月归属于上市公司股东的净利润亏损:2,120万元至4,120万元。"
+    },
+    {
+      "notice_date": "2025-07-11",
+      "report_date": "2025-06-30",
+      "metric": "扣除非经常性损益后的净利润",
+      "amount_lower_yi": -0.47,
+      "amount_upper_yi": -0.25,
+      "yoy_lower_pct": -2147.62,
+      "yoy_upper_pct": -1195.24,
+      "content": "预计2025年1-6月扣除非经常性损益后的净利润亏损:2,530万元至4,730万元。"
+    },
+    {
+      "notice_date": "2025-01-18",
+      "report_date": "2024-12-31",
+      "metric": "扣除非经常性损益后的净利润",
+      "amount_lower_yi": 0.04,
+      "amount_upper_yi": 0.06,
+      "yoy_lower_pct": -97.35,
+      "yoy_upper_pct": -96.03,
+      "content": "预计2024年1-12月扣除非经常性损益后的净利润盈利:381万元至571万元,同比上年下降:96.03%至97.35%,同比上年降低13,817万元至14,007万元。"
+    },
+    {
+      "notice_date": "2025-01-18",
+      "report_date": "2024-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 0.23,
+      "amount_upper_yi": 0.34,
+      "yoy_lower_pct": -85.51,
+      "yoy_upper_pct": -78.33,
+      "content": "预计2024年1-12月归属于上市公司股东的净利润盈利:2,283万元至3,413万元,同比上年下降:78.33%至85.51%,同比上年降低12,341万元至13,471万元。"
+    },
+    {
+      "notice_date": "2024-07-09",
+      "report_date": "2024-06-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 0.07,
+      "amount_upper_yi": 0.1,
+      "yoy_lower_pct": -95.05,
+      "yoy_upper_pct": -92.69,
+      "content": "预计2024年1-6月归属于上市公司股东的净利润盈利:690万元至1,020万元,同比上年下降:92.69%至95.05%,同比上年降低12,924万元至13,254万元。"
+    },
+    {
+      "notice_date": "2024-07-09",
+      "report_date": "2024-06-30",
+      "metric": "扣除非经常性损益后的净利润",
+      "amount_lower_yi": 0.02,
+      "amount_upper_yi": 0.03,
+      "yoy_lower_pct": -98.69,
+      "yoy_upper_pct": -98.06,
+      "content": "预计2024年1-6月扣除非经常性损益后的净利润盈利:185万元至275万元,同比上年下降:98.06%至98.69%,同比上年降低13,884万元至13,974万元。"
+    },
+    {
+      "notice_date": "2009-01-21",
+      "report_date": "2008-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": null,
+      "amount_upper_yi": 1.73,
+      "yoy_lower_pct": null,
+      "yoy_upper_pct": 0,
+      "content": "公司2008年度归属于上市公司股东的净利润约为1.73亿元，业绩预增。"
+    },
+    {
+      "notice_date": "2008-04-02",
+      "report_date": "2008-03-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": null,
+      "amount_upper_yi": 0.0,
+      "yoy_lower_pct": null,
+      "yoy_upper_pct": 80,
+      "content": "预计2008年第一季度净利润比2007年第一季度报告中披露的净利润增长80%以上。"
+    },
+    {
+      "notice_date": "2008-01-22",
+      "report_date": "2007-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": null,
+      "amount_upper_yi": 0.88,
+      "yoy_lower_pct": null,
+      "yoy_upper_pct": 59,
+      "content": "预计2007年度公司净利润约为8,788万元，比2006年度已披露净利润（旧会计准则）增长约59%；按新会计准则调整后，预计2007年度净利润比2006年度净利润增长约39%。"
+    },
+    {
+      "notice_date": "2007-01-20",
+      "report_date": "2006-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": null,
+      "amount_upper_yi": 0.55,
+      "yoy_lower_pct": null,
+      "yoy_upper_pct": 0,
+      "content": "预计2006年度净利润将在5500万元左右(上年同期净利润为644万元)。"
+    },
+    {
+      "notice_date": "2006-04-12",
+      "report_date": "2006-06-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": null,
+      "amount_upper_yi": 0.0,
+      "yoy_lower_pct": null,
+      "yoy_upper_pct": 0,
+      "content": "预测年初至下一报告期期末，公司的累计净利润将较上年同期有大幅度增长，其中增长部分主要来自小卫星制造业务。主要原因是公司在研小卫星数量较上年同期有大幅增长，因此公司主营业务收入和净利润随之有较大幅度增加。\r\n"
+    },
+    {
+      "notice_date": "2005-10-28",
+      "report_date": "2005-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": null,
+      "amount_upper_yi": 0.0,
+      "yoy_lower_pct": null,
+      "yoy_upper_pct": 0,
+      "content": "预计2005年全年的业绩与2004年全年相比将会有较大幅度的增长。"
+    },
+    {
+      "notice_date": "2005-04-15",
+      "report_date": "2004-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": null,
+      "amount_upper_yi": 0.0,
+      "yoy_lower_pct": null,
+      "yoy_upper_pct": -50,
+      "content": "预计2004度净利润将比2003年大幅下滑,下降比例将超过50%,详细情况将在公司2004年年度报告中披露。本次所预计的业绩已经北京兴华会计师事务所有限公司初步审计,会计师事务所、以及公司与注册会计师在业绩预告方面不存在分歧。\r\n"
+    },
+    {
+      "notice_date": "2003-10-17",
+      "report_date": "2003-09-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": null,
+      "amount_upper_yi": 0.0,
+      "yoy_lower_pct": null,
+      "yoy_upper_pct": 50,
+      "content": "经初步估算,预计公司2003年前三季度实现净利润较上年同期(净利润422万元,每股收益0.02元)增长50%以上."
+    }
+  ],
+  "gates": {
+    "no_target_price": "R1：隐含 PE/PB 为现价÷预期值的客观换算，不是目标估值",
+    "no_direction": "R5：一致预期是市场看法的记录，不是本库判断"
+  },
+  "caveats": [
+    "一致预期为卖方覆盖机构均值，覆盖家数少的年份代表性弱（见 forecast_inst_count）",
+    "隐含 PE 用当前收盘价，价格变动后需重跑",
+    "业绩预告区间为公告原文，正式财报可能落在区间外（预告修正/审计调整）"
+  ]
+}

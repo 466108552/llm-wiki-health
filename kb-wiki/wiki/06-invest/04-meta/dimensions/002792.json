@@ -1,0 +1,100 @@
+{
+ "code": "002792",
+ "name": "通宇通讯",
+ "built_at": "2026-11-29T18:59:48+08:00",
+ "pool_size": 85,
+ "composite": 34.0432189761458,
+ "n_dims": 10,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 77.38095238095238,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.65477217
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 26.587301587301585,
+   "confidence": "high",
+   "raw": {
+    "rev_cagr3": -7.585662326136777,
+    "np_cagr3": -20.393764131063662,
+    "rev_yoy_latest": 8.8241
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 32.53968253968254,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 20.851966666666666,
+    "nm_avg3": 4.476533333333333,
+    "roe_avg3": 1.9533333333333334
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 25.396825396825395,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": -0.17,
+    "deduct_avg3": -23.776666666666667,
+    "ar_gap_inv": 6.9841
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 2.380952380952381,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -1227.78
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 78.57142857142857,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -20.31,
+    "net_debt_ratio_inv": 6.544943820224719
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 20.833333333333332,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": -4.513000000000005,
+    "growth_premium": -14.962118117361744
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 16.666666666666664,
+   "confidence": "low",
+   "raw": {
+    "pb_cheap": 32.3
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 29.305816135084427,
+   "confidence": "high",
+   "raw": {
+    "dividend_n": 2,
+    "buyback_incentive_n": 19
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": 30.76923076923077,
+   "confidence": "high",
+   "raw": {
+    "anchor_n": 2,
+    "anchor_confirmed_ratio": 0.0
+   }
+  }
+ }
+}

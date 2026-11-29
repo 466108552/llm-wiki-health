@@ -1,0 +1,182 @@
+{
+  "code": "002405",
+  "name": "四维图新",
+  "date": "2026-06-30",
+  "confidence": "medium",
+  "confidence_note": "东财 F10 转述年报/半年报「分部报告」，非一手 PDF；分部划分口径可能逐年调整，跨年比较须核年报原文",
+  "by_product": [
+    {
+      "code": "002405",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "智云",
+      "revenue_yi": 12.85,
+      "revenue_ratio_pct": 72.73,
+      "cost_yi": 9.89,
+      "gross_margin_pct": 23.04,
+      "note": ""
+    },
+    {
+      "code": "002405",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "智芯",
+      "revenue_yi": 2.44,
+      "revenue_ratio_pct": 13.81,
+      "cost_yi": 1.64,
+      "gross_margin_pct": 32.64,
+      "note": ""
+    },
+    {
+      "code": "002405",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "智舱",
+      "revenue_yi": 1.45,
+      "revenue_ratio_pct": 8.21,
+      "cost_yi": 1.37,
+      "gross_margin_pct": 5.9,
+      "note": ""
+    },
+    {
+      "code": "002405",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "智驾",
+      "revenue_yi": 0.78,
+      "revenue_ratio_pct": 4.41,
+      "cost_yi": 0.75,
+      "gross_margin_pct": 4.42,
+      "note": ""
+    },
+    {
+      "code": "002405",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "其他(补充)",
+      "revenue_yi": 0.15,
+      "revenue_ratio_pct": 0.84,
+      "cost_yi": 0.06,
+      "gross_margin_pct": 59.65,
+      "note": ""
+    }
+  ],
+  "by_region": [
+    {
+      "code": "002405",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "全部地区",
+      "revenue_yi": 17.67,
+      "revenue_ratio_pct": 100,
+      "cost_yi": 13.7,
+      "gross_margin_pct": 22.44,
+      "note": ""
+    }
+  ],
+  "by_industry": [
+    {
+      "code": "002405",
+      "date": "2026-06-30",
+      "dim": "按行业",
+      "item": "智云",
+      "revenue_yi": 12.85,
+      "revenue_ratio_pct": 72.73,
+      "cost_yi": 9.89,
+      "gross_margin_pct": 23.04,
+      "note": ""
+    },
+    {
+      "code": "002405",
+      "date": "2026-06-30",
+      "dim": "按行业",
+      "item": "智芯",
+      "revenue_yi": 2.44,
+      "revenue_ratio_pct": 13.81,
+      "cost_yi": 1.64,
+      "gross_margin_pct": 32.64,
+      "note": ""
+    },
+    {
+      "code": "002405",
+      "date": "2026-06-30",
+      "dim": "按行业",
+      "item": "智舱",
+      "revenue_yi": 1.45,
+      "revenue_ratio_pct": 8.21,
+      "cost_yi": 1.37,
+      "gross_margin_pct": 5.9,
+      "note": ""
+    },
+    {
+      "code": "002405",
+      "date": "2026-06-30",
+      "dim": "按行业",
+      "item": "智驾",
+      "revenue_yi": 0.78,
+      "revenue_ratio_pct": 4.41,
+      "cost_yi": 0.75,
+      "gross_margin_pct": 4.42,
+      "note": ""
+    },
+    {
+      "code": "002405",
+      "date": "2026-06-30",
+      "dim": "按行业",
+      "item": "其他(补充)",
+      "revenue_yi": 0.15,
+      "revenue_ratio_pct": 0.84,
+      "cost_yi": 0.06,
+      "gross_margin_pct": 59.65,
+      "note": ""
+    }
+  ],
+  "overseas_revenue_ratio_pct": null,
+  "domestic_revenue_ratio_pct": null,
+  "blended_gross_margin_pct": 22.44,
+  "industry_gross_margin_pct": 22.44,
+  "margin_gap_pct": 0.0,
+  "margin_gap_ok": true,
+  "checks": [
+    {
+      "dim": "按产品",
+      "ratio_sum_pct": 100.0,
+      "ok": true
+    },
+    {
+      "dim": "按地区",
+      "ratio_sum_pct": 100,
+      "ok": true
+    },
+    {
+      "dim": "按行业",
+      "ratio_sum_pct": 100.0,
+      "ok": true
+    }
+  ],
+  "history_dates": [
+    "2026-06-30",
+    "2025-12-31",
+    "2025-06-30",
+    "2024-12-31",
+    "2024-06-30",
+    "2023-12-31",
+    "2023-06-30",
+    "2022-12-31",
+    "2022-06-30",
+    "2021-12-31",
+    "2021-06-30",
+    "2020-12-31",
+    "2020-06-30",
+    "2019-12-31",
+    "2019-06-30",
+    "2018-12-31",
+    "2018-06-30",
+    "2017-12-31"
+  ],
+  "caveats": [
+    "分部毛利率为公司披露口径，含分摊假设；不可与同业分部直接横比",
+    "「智能硬件」等合并口径可能跨年调整（如 AI 眼镜并入口径变化），趋势判断须回年报原文",
+    "占比合计与加权毛利率两项校验见 checks / margin_gap_pct，不通过则本摘要不可用于结论"
+  ]
+}

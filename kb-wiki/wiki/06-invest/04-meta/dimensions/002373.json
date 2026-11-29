@@ -1,0 +1,100 @@
+{
+ "code": "002373",
+ "name": "千方科技",
+ "built_at": "2026-11-29T18:59:48+08:00",
+ "pool_size": 85,
+ "composite": 46.08969611178728,
+ "n_dims": 10,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 30.952380952380953,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.23772066000000003
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 38.69047619047619,
+   "confidence": "low",
+   "raw": {
+    "rev_cagr3": 5.471609725982107,
+    "rev_yoy_latest": 0.2268
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 35.31746031746032,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 32.26493333333333,
+    "nm_avg3": -1.905,
+    "roe_avg3": -1.0933333333333335
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 36.9047619047619,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 1.47,
+    "deduct_avg3": 58.94,
+    "ar_gap_inv": -5.4232000000000005
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 73.80952380952381,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -21.01
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 69.64285714285714,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -35.42,
+    "net_debt_ratio_inv": 10.653570079335097
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 55.35714285714286,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": 6.899966666666661,
+    "growth_premium": -1.90484606524286
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 49.19984387197502,
+   "confidence": "high",
+   "raw": {
+    "pe_cheap": 34.900000000000006,
+    "pb_cheap": 91.5
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 47.945590994371486,
+   "confidence": "high",
+   "raw": {
+    "dividend_n": 3,
+    "buyback_incentive_n": 25
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": 23.07692307692308,
+   "confidence": "high",
+   "raw": {
+    "anchor_n": 2,
+    "anchor_confirmed_ratio": 0.0
+   }
+  }
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "code": "002065",
+ "name": "东华软件",
+ "built_at": "2026-11-29T18:59:48+08:00",
+ "pool_size": 85,
+ "composite": 41.401837311473464,
+ "n_dims": 10,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 45.23809523809524,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.45950866
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 40.476190476190474,
+   "confidence": "high",
+   "raw": {
+    "rev_cagr3": 2.9941603761403757,
+    "np_cagr3": 6.089368411560225,
+    "rev_yoy_latest": 1.3959
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 37.3015873015873,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 21.7908,
+    "nm_avg3": 4.320166666666666,
+    "roe_avg3": 4.033333333333333
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 46.42857142857144,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 2.3866666666666667,
+    "deduct_avg3": 74.90333333333334,
+    "ar_gap_inv": -8.3041
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 83.33333333333334,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -6.6
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 23.214285714285715,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -49.24,
+    "net_debt_ratio_inv": -20.022180853170674
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 36.904761904761905,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": -3.5741666666666703,
+    "growth_premium": -4.382295415084592
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 46.00897736143638,
+   "confidence": "high",
+   "raw": {
+    "pe_cheap": 56.5,
+    "pb_cheap": 79.4
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 37.80487804878049,
+   "confidence": "low",
+   "raw": {
+    "dividend_n": 3
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": 17.307692307692307,
+   "confidence": "high",
+   "raw": {
+    "anchor_n": 2,
+    "anchor_confirmed_ratio": 0.0
+   }
+  }
+ }
+}

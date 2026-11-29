@@ -1,0 +1,731 @@
+{
+ "code": "399001",
+ "name": "深证成指",
+ "last_date": "2026-11-27",
+ "trend": {
+  "n": 429,
+  "bull_pct": 38.46153846153847,
+  "bear_pct": 25.174825174825177,
+  "mix_pct": 36.36363636363637,
+  "cur_tag": "空头排列",
+  "cur_note": "MA5 < MA12 < MA72，三线依次向下",
+  "cur_since": "2026-11-16",
+  "cur_days": 10,
+  "ma5": 10372.478000000008,
+  "ma12": 10571.455,
+  "ma72": 12468.127361111117,
+  "close": 10814.02,
+  "price_vs_ma72_pct": -13.266686433364349,
+  "price_vs_ma12_pct": 2.294528047463662,
+  "slope5": -1.828395007978667,
+  "slope12": -3.4707767257797673,
+  "slope72": -2.102471720051169,
+  "gold_5x12": 20,
+  "death_5x12": 20,
+  "gold_12x72": 3,
+  "death_12x72": 4,
+  "stage_hint": "下跌候选（5<12<72 三线空头）"
+ },
+ "today": {
+  "date": "2026-11-27",
+  "gap_pct": 0.37,
+  "open_pos": "开高",
+  "fb_dir": "十字",
+  "pattern": "开高十字",
+  "vol_tag": "量微缩",
+  "vol_ratio": 0.83,
+  "close_tag": "收红",
+  "day_pct": 7.24,
+  "fb_share_pct": 7.5559399953432855,
+  "hits": [
+   {
+    "result": "2 依然建仓",
+    "need": null,
+    "gate": "free",
+    "conflict": false
+   }
+  ],
+  "ma_t1_tag": "空头排列"
+ },
+ "seq": [
+  {
+   "date": "2026-10-21",
+   "gap_pct": 0.32,
+   "open_pos": "开高",
+   "fb_dir": "十字",
+   "pattern": "开高十字",
+   "vol_tag": "量微缩",
+   "vol_ratio": 1.04,
+   "close_tag": "收黑",
+   "day_pct": -0.82,
+   "fb_share_pct": 12.312306481114675,
+   "hits": [
+    {
+     "result": "2 依然建仓",
+     "need": null,
+     "gate": "free",
+     "conflict": false
+    }
+   ],
+   "ma_t1_tag": "空头排列"
+  },
+  {
+   "date": "2026-10-22",
+   "gap_pct": -0.12,
+   "open_pos": "开平",
+   "fb_dir": "黑",
+   "pattern": "开平黑",
+   "vol_tag": "量微缩",
+   "vol_ratio": 1.05,
+   "close_tag": "收黑",
+   "day_pct": -2.96,
+   "fb_share_pct": 11.219668000663491,
+   "hits": [
+    {
+     "result": "2 依然建仓",
+     "need": null,
+     "gate": "free",
+     "conflict": false
+    }
+   ],
+   "ma_t1_tag": "空头排列"
+  },
+  {
+   "date": "2026-10-23",
+   "gap_pct": -1.49,
+   "open_pos": "开低",
+   "fb_dir": "十字",
+   "pattern": "开低十字",
+   "vol_tag": "量微增",
+   "vol_ratio": 1.18,
+   "close_tag": "收红",
+   "day_pct": 2.79,
+   "fb_share_pct": 9.696653471604744,
+   "hits": [
+    {
+     "result": "4 主力洗盘",
+     "need": null,
+     "gate": "free",
+     "conflict": false
+    }
+   ],
+   "ma_t1_tag": "空头排列"
+  },
+  {
+   "date": "2026-10-26",
+   "gap_pct": -0.97,
+   "open_pos": "开低",
+   "fb_dir": "十字",
+   "pattern": "开低十字",
+   "vol_tag": "量微增",
+   "vol_ratio": 1.22,
+   "close_tag": "收黑",
+   "day_pct": -1.19,
+   "fb_share_pct": 13.179112889440269,
+   "hits": [
+    {
+     "result": "卖出",
+     "need": "下跌",
+     "gate": "support",
+     "conflict": false
+    }
+   ],
+   "ma_t1_tag": "空头排列"
+  },
+  {
+   "date": "2026-10-27",
+   "gap_pct": 0.49,
+   "open_pos": "开高",
+   "fb_dir": "十字",
+   "pattern": "开高十字",
+   "vol_tag": "量微缩",
+   "vol_ratio": 1.04,
+   "close_tag": "收黑",
+   "day_pct": -2.5,
+   "fb_share_pct": 12.172452638995246,
+   "hits": [
+    {
+     "result": "2 依然建仓",
+     "need": null,
+     "gate": "free",
+     "conflict": false
+    }
+   ],
+   "ma_t1_tag": "空头排列"
+  },
+  {
+   "date": "2026-10-28",
+   "gap_pct": 1.01,
+   "open_pos": "开高",
+   "fb_dir": "黑",
+   "pattern": "开高黑",
+   "vol_tag": "量微缩",
+   "vol_ratio": 0.9,
+   "close_tag": "收红",
+   "day_pct": 2.02,
+   "fb_share_pct": 10.660287534366612,
+   "hits": [
+    {
+     "result": "6 准备进攻",
+     "need": "上涨格局",
+     "gate": "against",
+     "conflict": false
+    }
+   ],
+   "ma_t1_tag": "空头排列"
+  },
+  {
+   "date": "2026-10-29",
+   "gap_pct": -0.82,
+   "open_pos": "开低",
+   "fb_dir": "黑",
+   "pattern": "开低黑",
+   "vol_tag": "量微缩",
+   "vol_ratio": 0.95,
+   "close_tag": "收黑",
+   "day_pct": -2.92,
+   "fb_share_pct": 11.191605124002562,
+   "hits": [
+    {
+     "result": "2 依然建仓",
+     "need": null,
+     "gate": "free",
+     "conflict": false
+    }
+   ],
+   "ma_t1_tag": "空头排列"
+  },
+  {
+   "date": "2026-10-30",
+   "gap_pct": -2.4,
+   "open_pos": "开低",
+   "fb_dir": "红",
+   "pattern": "开低红",
+   "vol_tag": "量微增",
+   "vol_ratio": 1.15,
+   "close_tag": "收黑",
+   "day_pct": -2.73,
+   "fb_share_pct": 12.124980979206121,
+   "hits": [
+    {
+     "result": "2 依然建仓 / 5 落底信号（速查版两处口径冲突）",
+     "need": null,
+     "gate": "free",
+     "conflict": true
+    }
+   ],
+   "ma_t1_tag": "空头排列"
+  },
+  {
+   "date": "2026-11-02",
+   "gap_pct": 0.59,
+   "open_pos": "开高",
+   "fb_dir": "黑",
+   "pattern": "开高黑",
+   "vol_tag": "量微增",
+   "vol_ratio": 1.1,
+   "close_tag": "收红",
+   "day_pct": 1.63,
+   "fb_share_pct": 11.429684930696633,
+   "hits": [
+    {
+     "result": "买入（市场乐观、主力洗盘结束、准备进攻）",
+     "need": "上涨格局",
+     "gate": "against",
+     "conflict": false
+    }
+   ],
+   "ma_t1_tag": "空头排列"
+  },
+  {
+   "date": "2026-11-03",
+   "gap_pct": -0.69,
+   "open_pos": "开低",
+   "fb_dir": "十字",
+   "pattern": "开低十字",
+   "vol_tag": "量微缩",
+   "vol_ratio": 0.93,
+   "close_tag": "收黑",
+   "day_pct": -1.21,
+   "fb_share_pct": 10.504879517646845,
+   "hits": [
+    {
+     "result": "2 依然建仓",
+     "need": null,
+     "gate": "free",
+     "conflict": false
+    }
+   ],
+   "ma_t1_tag": "空头排列"
+  },
+  {
+   "date": "2026-11-04",
+   "gap_pct": 0.17,
+   "open_pos": "开平",
+   "fb_dir": "红",
+   "pattern": "开平红",
+   "vol_tag": "量微缩",
+   "vol_ratio": 0.89,
+   "close_tag": "收红",
+   "day_pct": 4.22,
+   "fb_share_pct": 8.431846155580596,
+   "hits": [
+    {
+     "result": "8 起攻阶段",
+     "need": null,
+     "gate": "free",
+     "conflict": false
+    }
+   ],
+   "ma_t1_tag": "空头排列"
+  },
+  {
+   "date": "2026-11-05",
+   "gap_pct": -1.05,
+   "open_pos": "开低",
+   "fb_dir": "红",
+   "pattern": "开低红",
+   "vol_tag": "量微增",
+   "vol_ratio": 1.25,
+   "close_tag": "收红",
+   "day_pct": 1.19,
+   "fb_share_pct": 12.066960795698108,
+   "hits": [
+    {
+     "result": "4 主力洗盘",
+     "need": null,
+     "gate": "free",
+     "conflict": false
+    }
+   ],
+   "ma_t1_tag": "空头排列"
+  },
+  {
+   "date": "2026-11-06",
+   "gap_pct": -3.72,
+   "open_pos": "开低",
+   "fb_dir": "红",
+   "pattern": "开低红",
+   "vol_tag": "量微增",
+   "vol_ratio": 1.41,
+   "close_tag": "收黑",
+   "day_pct": -2.57,
+   "fb_share_pct": 17.062045111191786,
+   "hits": [
+    {
+     "result": "2 依然建仓 / 5 落底信号（速查版两处口径冲突）",
+     "need": null,
+     "gate": "free",
+     "conflict": true
+    }
+   ],
+   "ma_t1_tag": "空头排列"
+  },
+  {
+   "date": "2026-11-09",
+   "gap_pct": 0.87,
+   "open_pos": "开高",
+   "fb_dir": "黑",
+   "pattern": "开高黑",
+   "vol_tag": "量微缩",
+   "vol_ratio": 0.89,
+   "close_tag": "收黑",
+   "day_pct": -0.27,
+   "fb_share_pct": 12.78654883869671,
+   "hits": [
+    {
+     "result": "6 准备进攻",
+     "need": "上涨格局",
+     "gate": "against",
+     "conflict": false
+    }
+   ],
+   "ma_t1_tag": "空头排列"
+  },
+  {
+   "date": "2026-11-10",
+   "gap_pct": 1.51,
+   "open_pos": "开高",
+   "fb_dir": "黑",
+   "pattern": "开高黑",
+   "vol_tag": "量微缩",
+   "vol_ratio": 0.88,
+   "close_tag": "收红",
+   "day_pct": 0.86,
+   "fb_share_pct": 12.138060035106129,
+   "hits": [
+    {
+     "result": "6 准备进攻",
+     "need": "上涨格局",
+     "gate": "against",
+     "conflict": false
+    }
+   ],
+   "ma_t1_tag": "空头排列"
+  },
+  {
+   "date": "2026-11-11",
+   "gap_pct": -0.32,
+   "open_pos": "开低",
+   "fb_dir": "红",
+   "pattern": "开低红",
+   "vol_tag": "量微缩",
+   "vol_ratio": 0.83,
+   "close_tag": "收红",
+   "day_pct": 1.32,
+   "fb_share_pct": 10.65168904929766,
+   "hits": [
+    {
+     "result": "8 起攻阶段",
+     "need": null,
+     "gate": "free",
+     "conflict": false
+    }
+   ],
+   "ma_t1_tag": "交织转强"
+  },
+  {
+   "date": "2026-11-12",
+   "gap_pct": -0.25,
+   "open_pos": "开平",
+   "fb_dir": "红",
+   "pattern": "开平红",
+   "vol_tag": "量微缩",
+   "vol_ratio": 0.85,
+   "close_tag": "收黑",
+   "day_pct": -1.68,
+   "fb_share_pct": 9.957176670866133,
+   "hits": [
+    {
+     "result": "3 持续建仓",
+     "need": null,
+     "gate": "free",
+     "conflict": false
+    }
+   ],
+   "ma_t1_tag": "交织转强"
+  },
+  {
+   "date": "2026-11-13",
+   "gap_pct": 0.34,
+   "open_pos": "开高",
+   "fb_dir": "黑",
+   "pattern": "开高黑",
+   "vol_tag": "量微缩",
+   "vol_ratio": 0.87,
+   "close_tag": "收黑",
+   "day_pct": -2.05,
+   "fb_share_pct": 10.851128631778428,
+   "hits": [
+    {
+     "result": "6 准备进攻",
+     "need": "上涨格局",
+     "gate": "against",
+     "conflict": false
+    }
+   ],
+   "ma_t1_tag": "交织转强"
+  },
+  {
+   "date": "2026-11-16",
+   "gap_pct": -0.79,
+   "open_pos": "开低",
+   "fb_dir": "黑",
+   "pattern": "开低黑",
+   "vol_tag": "量微缩",
+   "vol_ratio": 1.01,
+   "close_tag": "收黑",
+   "day_pct": -2.53,
+   "fb_share_pct": 12.213913931446834,
+   "hits": [
+    {
+     "result": "2 依然建仓",
+     "need": null,
+     "gate": "free",
+     "conflict": false
+    }
+   ],
+   "ma_t1_tag": "交织转强"
+  },
+  {
+   "date": "2026-11-17",
+   "gap_pct": -0.8,
+   "open_pos": "开低",
+   "fb_dir": "十字",
+   "pattern": "开低十字",
+   "vol_tag": "量微缩",
+   "vol_ratio": 0.99,
+   "close_tag": "收黑",
+   "day_pct": -0.49,
+   "fb_share_pct": 11.446065604004843,
+   "hits": [
+    {
+     "result": "2 依然建仓",
+     "need": null,
+     "gate": "free",
+     "conflict": false
+    }
+   ],
+   "ma_t1_tag": "空头排列"
+  },
+  {
+   "date": "2026-11-18",
+   "gap_pct": 0.37,
+   "open_pos": "开高",
+   "fb_dir": "黑",
+   "pattern": "开高黑",
+   "vol_tag": "量微缩",
+   "vol_ratio": 0.82,
+   "close_tag": "收红",
+   "day_pct": 0.2,
+   "fb_share_pct": 10.056369911467227,
+   "hits": [
+    {
+     "result": "6 准备进攻",
+     "need": "上涨格局",
+     "gate": "against",
+     "conflict": false
+    }
+   ],
+   "ma_t1_tag": "空头排列"
+  },
+  {
+   "date": "2026-11-19",
+   "gap_pct": -0.63,
+   "open_pos": "开低",
+   "fb_dir": "黑",
+   "pattern": "开低黑",
+   "vol_tag": "量微缩",
+   "vol_ratio": 0.99,
+   "close_tag": "收黑",
+   "day_pct": -0.71,
+   "fb_share_pct": 12.03509520348641,
+   "hits": [
+    {
+     "result": "2 依然建仓",
+     "need": null,
+     "gate": "free",
+     "conflict": false
+    }
+   ],
+   "ma_t1_tag": "空头排列"
+  },
+  {
+   "date": "2026-11-20",
+   "gap_pct": -1.71,
+   "open_pos": "开低",
+   "fb_dir": "黑",
+   "pattern": "开低黑",
+   "vol_tag": "量微增",
+   "vol_ratio": 1.19,
+   "close_tag": "收黑",
+   "day_pct": -3.09,
+   "fb_share_pct": 12.31821507016945,
+   "hits": [
+    {
+     "result": "卖出",
+     "need": "下跌",
+     "gate": "support",
+     "conflict": false
+    }
+   ],
+   "ma_t1_tag": "空头排列"
+  },
+  {
+   "date": "2026-11-23",
+   "gap_pct": -0.98,
+   "open_pos": "开低",
+   "fb_dir": "红",
+   "pattern": "开低红",
+   "vol_tag": "量微增",
+   "vol_ratio": 1.12,
+   "close_tag": "收红",
+   "day_pct": 1.93,
+   "fb_share_pct": 11.254895660417983,
+   "hits": [
+    {
+     "result": "4 主力洗盘",
+     "need": null,
+     "gate": "free",
+     "conflict": false
+    }
+   ],
+   "ma_t1_tag": "空头排列"
+  },
+  {
+   "date": "2026-11-24",
+   "gap_pct": 2.43,
+   "open_pos": "开高",
+   "fb_dir": "红",
+   "pattern": "开高红",
+   "vol_tag": "量微增",
+   "vol_ratio": 1.36,
+   "close_tag": "收黑",
+   "day_pct": -0.29,
+   "fb_share_pct": 14.247967635349335,
+   "hits": [
+    {
+     "result": "卖出",
+     "need": "下跌",
+     "gate": "support",
+     "conflict": false
+    }
+   ],
+   "ma_t1_tag": "空头排列"
+  },
+  {
+   "date": "2026-11-25",
+   "gap_pct": -1.45,
+   "open_pos": "开低",
+   "fb_dir": "红",
+   "pattern": "开低红",
+   "vol_tag": "量微缩",
+   "vol_ratio": 0.92,
+   "close_tag": "收黑",
+   "day_pct": -3.24,
+   "fb_share_pct": 11.025062380970756,
+   "hits": [
+    {
+     "result": "3 持续建仓",
+     "need": null,
+     "gate": "free",
+     "conflict": false
+    }
+   ],
+   "ma_t1_tag": "空头排列"
+  },
+  {
+   "date": "2026-11-26",
+   "gap_pct": 0.98,
+   "open_pos": "开高",
+   "fb_dir": "黑",
+   "pattern": "开高黑",
+   "vol_tag": "量微缩",
+   "vol_ratio": 0.88,
+   "close_tag": "收十字",
+   "day_pct": -0.02,
+   "fb_share_pct": 11.072362798580443,
+   "hits": [],
+   "ma_t1_tag": "空头排列"
+  },
+  {
+   "date": "2026-11-27",
+   "gap_pct": 0.37,
+   "open_pos": "开高",
+   "fb_dir": "十字",
+   "pattern": "开高十字",
+   "vol_tag": "量微缩",
+   "vol_ratio": 0.83,
+   "close_tag": "收红",
+   "day_pct": 7.24,
+   "fb_share_pct": 7.5559399953432855,
+   "hits": [
+    {
+     "result": "2 依然建仓",
+     "need": null,
+     "gate": "free",
+     "conflict": false
+    }
+   ],
+   "ma_t1_tag": "空头排列"
+  }
+ ],
+ "grid": {
+  "开高十字": 3,
+  "开平黑": 1,
+  "开低十字": 4,
+  "开高黑": 7,
+  "开低黑": 4,
+  "开低红": 6,
+  "开平红": 2,
+  "开高红": 1
+ },
+ "vol_dist": {
+  "量微缩": 19,
+  "量微增": 9
+ },
+ "close_dist": {
+  "收黑": 17,
+  "收红": 10,
+  "收十字": 1
+ },
+ "fb_share_median_pct": 11.342290295557309,
+ "fb_share_min_pct": 7.5559399953432855,
+ "fb_share_max_pct": 17.062045111191786,
+ "threshold_diag": {
+  "gap_median_abs": 0.3289766301101782,
+  "gap_p33": 0.1839241531825353,
+  "gap_p67": 0.5225856752523406,
+  "open_flat_share_stock_thr": 46.292585170340686,
+  "n_days": 499,
+  "fb_chg_median_abs": 0.33611128682472513,
+  "cross_share_stock_thr": 22.58064516129032,
+  "n_fb": 31
+ },
+ "grid_alt": {
+  "gap_p50_dir_p50": {
+   "开高黑": 5,
+   "开低红": 5,
+   "开低十字": 7,
+   "开平十字": 2,
+   "开平黑": 1,
+   "开高十字": 6,
+   "开低黑": 3,
+   "开平红": 2
+  }
+ },
+ "edge": {
+  "base_pct": -0.26111111111111107,
+  "attack_avg": -0.245,
+  "attack_n": 2,
+  "attack_excess": 0.016111111111111076,
+  "sell_avg": -1.27,
+  "sell_n": 3,
+  "sell_excess": -1.008888888888889,
+  "edge": 1.025,
+  "buckets": {
+   "建仓": 12,
+   "洗盘": 3,
+   "卖出": 3,
+   "攻击": 2
+  }
+ },
+ "vol_sens": {
+  "pattern": "开高十字",
+  "close_tag": "收红",
+  "fb_tag": "量微缩",
+  "fb_ratio": 0.83,
+  "day_tag": "量微增",
+  "day_ratio": 1.33,
+  "fb_share_pct": 7.5559399953432855,
+  "hits_fb": [
+   {
+    "result": "2 依然建仓",
+    "need": null,
+    "gate": "free"
+   }
+  ],
+  "hits_day": [
+   {
+    "result": "91 持续攻击",
+    "need": "上涨格局",
+    "gate": "against"
+   }
+  ],
+  "prev_tag": "空头排列"
+ },
+ "levels": {
+  "close": 10814.02,
+  "high52": 16374.02,
+  "low52": 9979.06,
+  "high52_date": "2026-06-22",
+  "low52_date": "2026-11-26",
+  "vs_high_pct": -33.95623066296487,
+  "vs_low_pct": 8.367120750852287,
+  "ret5": 5.4369032378839055,
+  "ret10": -1.4110034014690798,
+  "ret20": -0.1823924798177612,
+  "ret60": -23.02575009538126
+ },
+ "built_at": "2026-11-30T07:39:54+08:00"
+}

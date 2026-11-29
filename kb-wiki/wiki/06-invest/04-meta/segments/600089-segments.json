@@ -1,0 +1,204 @@
+{
+  "code": "600089",
+  "name": "特变电工",
+  "date": "2026-06-30",
+  "confidence": "medium",
+  "confidence_note": "东财 F10 转述年报/半年报「分部报告」，非一手 PDF；分部划分口径可能逐年调整，跨年比较须核年报原文",
+  "by_product": [
+    {
+      "code": "600089",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "电气设备产品",
+      "revenue_yi": 149.68,
+      "revenue_ratio_pct": 26.47,
+      "cost_yi": 120.42,
+      "gross_margin_pct": 19.55,
+      "note": ""
+    },
+    {
+      "code": "600089",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "电线电缆产品",
+      "revenue_yi": 108.41,
+      "revenue_ratio_pct": 19.17,
+      "cost_yi": 98.87,
+      "gross_margin_pct": 8.8,
+      "note": ""
+    },
+    {
+      "code": "600089",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "新能源产品及工程",
+      "revenue_yi": 95.45,
+      "revenue_ratio_pct": 16.88,
+      "cost_yi": 86.16,
+      "gross_margin_pct": 9.73,
+      "note": ""
+    },
+    {
+      "code": "600089",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "煤炭产品",
+      "revenue_yi": 79.02,
+      "revenue_ratio_pct": 13.97,
+      "cost_yi": 58.75,
+      "gross_margin_pct": 25.65,
+      "note": ""
+    },
+    {
+      "code": "600089",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "铝电子新材料、铝及合金制品",
+      "revenue_yi": 35.09,
+      "revenue_ratio_pct": 6.2,
+      "cost_yi": 28.72,
+      "gross_margin_pct": 18.14,
+      "note": ""
+    },
+    {
+      "code": "600089",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "输变电成套工程",
+      "revenue_yi": 29.69,
+      "revenue_ratio_pct": 5.25,
+      "cost_yi": 26.75,
+      "gross_margin_pct": 9.91,
+      "note": ""
+    },
+    {
+      "code": "600089",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "发电业务",
+      "revenue_yi": 28.61,
+      "revenue_ratio_pct": 5.06,
+      "cost_yi": 16.74,
+      "gross_margin_pct": 41.49,
+      "note": ""
+    },
+    {
+      "code": "600089",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "黄金",
+      "revenue_yi": 17.63,
+      "revenue_ratio_pct": 3.12,
+      "cost_yi": 7.47,
+      "gross_margin_pct": 57.64,
+      "note": ""
+    },
+    {
+      "code": "600089",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "其他",
+      "revenue_yi": 11.54,
+      "revenue_ratio_pct": 2.04,
+      "cost_yi": 8.41,
+      "gross_margin_pct": 27.12,
+      "note": ""
+    },
+    {
+      "code": "600089",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "其他(补充)",
+      "revenue_yi": 8.92,
+      "revenue_ratio_pct": 1.58,
+      "cost_yi": 4.98,
+      "gross_margin_pct": 44.19,
+      "note": ""
+    },
+    {
+      "code": "600089",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "物流贸易",
+      "revenue_yi": 1.51,
+      "revenue_ratio_pct": 0.27,
+      "cost_yi": 1.38,
+      "gross_margin_pct": 8.44,
+      "note": ""
+    }
+  ],
+  "by_region": [
+    {
+      "code": "600089",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "境内",
+      "revenue_yi": 476.21,
+      "revenue_ratio_pct": 84.2,
+      "cost_yi": 387.33,
+      "gross_margin_pct": 18.66,
+      "note": ""
+    },
+    {
+      "code": "600089",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "境外",
+      "revenue_yi": 80.42,
+      "revenue_ratio_pct": 14.22,
+      "cost_yi": 66.35,
+      "gross_margin_pct": 17.49,
+      "note": ""
+    },
+    {
+      "code": "600089",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "其他(补充)",
+      "revenue_yi": 8.92,
+      "revenue_ratio_pct": 1.58,
+      "cost_yi": 4.98,
+      "gross_margin_pct": 44.19,
+      "note": ""
+    }
+  ],
+  "by_industry": [],
+  "overseas_revenue_ratio_pct": 14.22,
+  "domestic_revenue_ratio_pct": 84.2,
+  "blended_gross_margin_pct": 18.9,
+  "industry_gross_margin_pct": null,
+  "margin_gap_pct": null,
+  "margin_gap_ok": null,
+  "checks": [
+    {
+      "dim": "按产品",
+      "ratio_sum_pct": 100.01,
+      "ok": true
+    },
+    {
+      "dim": "按地区",
+      "ratio_sum_pct": 100.0,
+      "ok": true
+    }
+  ],
+  "history_dates": [
+    "2026-06-30",
+    "2025-12-31",
+    "2025-09-30",
+    "2025-06-30",
+    "2024-12-31",
+    "2024-06-30",
+    "2023-12-31",
+    "2023-06-30",
+    "2022-12-31",
+    "2022-06-30",
+    "2021-12-31",
+    "2021-06-30",
+    "2020-12-31"
+  ],
+  "caveats": [
+    "分部毛利率为公司披露口径，含分摊假设；不可与同业分部直接横比",
+    "「智能硬件」等合并口径可能跨年调整（如 AI 眼镜并入口径变化），趋势判断须回年报原文",
+    "占比合计与加权毛利率两项校验见 checks / margin_gap_pct，不通过则本摘要不可用于结论"
+  ]
+}

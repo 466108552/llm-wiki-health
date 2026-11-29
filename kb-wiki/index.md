@@ -11,10 +11,17 @@ member: family
 confidence: high
 ---
 
-# 🩺 家庭健康知识库（五分架构）
+# 🩺 家庭健康 + 📈 投资知识库（双域）
 
-> **维护模式**：人类投喂报告 → AI 结构化 → 自主生长 | 收件箱 → [[wiki/05-resources/imports/inbox/|📬 inbox]]
-> **红线**：本库只做记录、整理、溯源，**不做诊断、不替代就医**。详见 [[AGENTS]] §1.1。
+> **维护模式**：人类投喂原件 → AI 结构化 → 自主生长 | 健康收件箱 → [[wiki/05-resources/imports/inbox/|📬 inbox]]
+> **红线**：本库只做记录、整理、溯源。健康域**不诊断、不替代就医**（[[AGENTS]] §1.1）；投资域**不荐股、不预测**（[[wiki/06-invest/AGENTS|投资域契约]] §一）。
+
+## 双域入口
+
+| 域 | 入口 | 定位 |
+|----|------|------|
+| 🩺 **健康域** | 本页下方 01-05 | 家庭成员、临床、术语规则、元信息、原始资料 |
+| 📈 **投资域** | [[wiki/06-invest/00-dashboard\|投资总览仪表盘]] | 持仓、标的、赛道、事件、复盘；L1-L5 分层编译 |
 
 ---
 
@@ -81,5 +88,28 @@ confidence: high
 
 ---
 
-> 维护契约 → [[AGENTS]] | 目录规划 → [[schema]] | 操作日志 → `shturl`
-> 健康检查：`python3 scripts/kb_lint.py` | 重建索引：`python3 scripts/build_index.py`
+---
+
+## 📈 投资域 — 06-invest/
+
+> **入口**：[[wiki/06-invest/00-dashboard|总览仪表盘]]（当前判断 / 验证锚点状态 / 缺口） | 契约 → [[wiki/06-invest/AGENTS|投资域契约]]
+
+| 层级 | 目录 | 职责 |
+|:----:|------|------|
+| L5 | `00-dashboard.md` | 总览：锚点确认/削弱/推翻 + 资料缺口 |
+| L5 | `01-portfolio/` | 持仓、交易、决策日志（个人事实，与客观隔离） |
+| L2 | `02-assets/` | 公司事实、收入驱动、订单记录、赛道映射 |
+| L2/L4 | `03-foundation/` | Schema、分类法、口径、检索/生成规则 |
+| L1/L3 | `04-meta/` | 来源登记、标签表、版本日志、`index.jsonl`、**[[wiki/06-invest/04-meta/refresh-scope\|更新范围与刷新状态]]**、**[[wiki/06-invest/04-meta/depth-audit\|标的深度审计]]** |
+| L1 | `05-resources/` | 原始 PDF/公告/纪要/新闻（只读留存） |
+| L2 | `06-themes/` | 12 赛道：政策/验证锚点、关键节点、代表标的、反证条件 |
+| L2/L5 | `07-events/` | 事件结构化摘要 + 影响判断，归并到赛道/标的 |
+| L5 | `08-reviews/` | 周度对照、月度缺口、判断偏差复盘 |
+| — | `09-templates/` | theme / asset / event / review 模板 |
+
+---
+
+> 维护契约 → [[AGENTS]]（健康） · [[wiki/06-invest/AGENTS|投资域契约]] | 目录规划 → [[schema]] | 操作日志 → `shturl`
+> 健康检查：`python3 scripts/kb_lint.py` | 重建索引：`python3 scripts/build_index.py` | 检索：`python3 scripts/kb_search.py "问题"`
+> 深度审计：`/usr/bin/python3 scripts/audit_depth.py`（85 只 × 23 维度的覆盖与锚点，见 [[wiki/06-invest/04-meta/depth-audit|深度审计]]）
+> 数据刷新：`/usr/bin/python3 scripts/daily_refresh.py`（**每日 16:35 由 WorkBuddy 定时任务触发**，非系统 cron；范围与状态见 [[wiki/06-invest/04-meta/refresh-scope|更新范围总表]]）
