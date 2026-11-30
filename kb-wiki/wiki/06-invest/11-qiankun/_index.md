@@ -30,6 +30,7 @@ confidence: high
 - 入场点判定 → [[wiki/06-invest/11-qiankun/03-entry/_index|03-entry]]
 - 时机复盘 → [[wiki/06-invest/11-qiankun/04-reviews/_index|04-reviews]]
 - 模板 → [[wiki/06-invest/11-qiankun/05-templates/_index|05-templates]]
+- **全池判读（脚本日更）** → [[wiki/06-invest/04-meta/qiankun-gate|85 只 × 双闸门判读：价值闸门 6 只可谈时机 / 79 只仅行为观察]]
 - 大盘实测（脚本日更） → [[wiki/06-invest/13-market-views/index-qiankun|上证 / 深证 × 九法（价·向·量 + 势）]]
 
 ## 关联

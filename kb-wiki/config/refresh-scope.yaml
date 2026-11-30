@@ -590,6 +590,22 @@ items:
     source: "quotes/{code}-daily.csv（500 日，隔夜项）+ quotes/{code}-m5.csv（1488 根=31 日，日内项）；判读口径 import 自 build_qiankun_signals，不复制阈值"
     note: "Q 层与 M 层分开算：九法是日内择时，进综合分会把「经营烂但日内活跃」的票拉上去；Q3–Q6 仅 31 日样本一律 low，不做排名推荐"
 
+  - id: qk_gate
+    name: 85 只 × 乾坤九法双闸门判读（价值闸门 × 九法信号）
+    group: page
+    kind: global
+    script: build_qiankun_gate.py
+    args: []
+    cadence: daily
+    gate: trading_day
+    # 不重算九法数值，只读 qiankun-dim 的 Q1–Q7；必须等它先就位。
+    needs: [qiankun_dim]
+    min_hours: 6
+    slow: false
+    outputs: "wiki/06-invest/04-meta/qiankun-gate.md + qiankun-dim/gate-map.csv + 85 页 AUTO:QK_GATE 区"
+    source: "qiankun-dim/*.json（Q1–Q7）× 02-assets frontmatter tracking_anchors（价值闸门）"
+    note: "只判读不取数。R6.2：tracking_anchors 为空的标的只写「行为观察」，不得进 03-entry；正文 🔍 待确认 的机器假设不算价值闸门。画像阈值在脚本 profile() 中，改一处全池重算"
+
   # 大盘九法：上证 / 深证 × 三要素 + 势。取数已交给 index_quotes（数据层每日一跑），
   # 本项不再带 --fetch —— 一个脚本同时管取数与判读，结果就是「页面组不跑 = 数据也不更新」。
   # 指数 5min 接口硬上限 1488 根（31 个交易日），Q6 类统计永远样本不足，页面已标不解读。

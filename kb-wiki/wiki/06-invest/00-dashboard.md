@@ -96,6 +96,7 @@ acct: all
 - 时机 → [[wiki/06-invest/11-qiankun/_index|乾坤九法域]] · [[wiki/06-invest/11-qiankun/02-signals/signal-dictionary|信号辞典]] · [[wiki/06-invest/10-chan/_index|缠论复盘域]]
 - 深度审计 → [[wiki/06-invest/04-meta/depth-audit|85 只 × 23 维度的覆盖与锚点]]
 - 业绩与风险 → [[wiki/06-invest/04-meta/profit-quality|85 只 × 近三年净利/ROE + 业绩质变·持续下滑·财务风险三级标注]]（🔴 12 / 🟠 21 / 🟡 15 / 🟢 37）
+- 九法时机 → [[wiki/06-invest/04-meta/qiankun-gate|85 只 × 乾坤九法双闸门判读]]（✅ 过价值闸门 6 / ⛔ 仅行为观察 79 / 方向可检验 21）
 - 板块与行业基金 → [[wiki/06-invest/04-meta/sectors/_index|85 只 × 东财行业 × 行业 ETF 六位码]] · [[wiki/06-invest/04-meta/sectors/etf-code-audit|ETF 锚点代码核验（33 条外部方案对账）]]
 - 抽象维度 → [[wiki/06-invest/04-meta/dimension-matrix|85 只 × 10 维池内分位（M 层·生意）]] · [[wiki/06-invest/04-meta/qiankun-matrix|85 只 × 7 项日内行为+势（Q 层·九法，不入综合分）]]
 - 排序筛选 → [[wiki/06-invest/08-reviews/monthly/screen-2026-11|本期关注池榜单（L5·五维分档 A/B/C）]] · [[wiki/06-invest/04-meta/screen/history.csv|历史快照]]
