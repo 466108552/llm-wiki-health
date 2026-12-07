@@ -37,3 +37,5 @@ confidence: high
 ## 三、关联
 - [[wiki/06-invest/10-chan/01-concepts/fractal|分型]] · [[wiki/06-invest/10-chan/01-concepts/segment|线段]]
 - [[wiki/06-invest/10-chan/01-concepts/_index|概念索引]]
+
+- 🚨 **规则权威入口**：[[wiki/06-invest/10-chan/01-concepts/chan-rulebook|缠论规则手册（PL-RULEBOOK-002）]]——本页口径已固化为对应 QK-CH 规则卡，冲突以手册为准。

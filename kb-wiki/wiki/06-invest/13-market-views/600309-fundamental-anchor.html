@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>万华化学基本面锚定：能否收窄股价区间</title>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+<style>
+:root{--bg:#f7f8fa;--card:#fff;--ink:#1a2233;--sub:#5a6478;--line:#e3e7ee;--accent:#2b5cff;--warn:#e8901a;--up:#d93a3a;--down:#1a9c5b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.65}
+.wrap{max-width:1200px;margin:0 auto;padding:28px 22px 60px}
+h1{font-size:26px;margin:0 0 6px}h2{font-size:19px;margin:34px 0 14px;padding-left:11px;border-left:4px solid var(--accent)}
+h3{font-size:15px;margin:18px 0 10px}
+.sub{color:var(--sub);font-size:13px;margin-bottom:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin-bottom:16px;box-shadow:0 1px 3px rgba(20,30,50,.04)}
+.tldr{background:linear-gradient(135deg,#eef3ff,#f8faff);border:1px solid #cddcff}
+.tldr h3{margin:0 0 10px;color:var(--accent)}
+.boundary{background:#fff8f0;border:1px solid #ffd9a8;border-radius:10px;padding:14px 18px;font-size:13px;color:#8a5a12;margin-bottom:16px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:14px 0}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.kpi .v{font-size:22px;font-weight:700}.kpi .l{font-size:12px;color:var(--sub);margin-top:2px}
+.blue{color:var(--accent)}.red{color:var(--up)}.green{color:var(--down)}.warn{color:var(--warn)}
+table{width:100%;border-collapse:collapse;font-size:12px}th,td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:#f0f3f8;color:var(--sub);font-weight:600}td.num{text-align:right;font-variant-numeric:tabular-nums}
+.chart{width:100%;height:360px}
+.note{font-size:11.5px;color:var(--sub);margin-top:8px}
+.bad{color:var(--down);font-weight:700}.good{color:var(--up);font-weight:700}
+.tag{display:inline-block;font-size:10px;padding:1px 8px;border-radius:9px;margin-right:4px}
+.tag.ok{background:#e6f7ee;color:#117a46}.tag.no{background:#ffeaea;color:#c0392b}.tag.mid{background:#fff2e0;color:#b26a00}
+.disc{background:#fff8f0;border:1px solid #ffd9a8;border-radius:10px;padding:14px 18px;font-size:12px;color:#8a5a12;margin-top:26px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>万华化学（600309）基本面锚定：能否收窄股价区间？</h1>
+<div class="sub">用 84 季长样本检验「毛利率拐点能否替代波动率锚定、收窄预测区间」| 含区间宽度-命中率权衡 | 生成 <span id="gen"></span></div>
+
+<div class="boundary" id="boundary"></div>
+<div class="card tldr"><h3>一眼看懂：基本面锚定这条路走不通</h3><div id="tldr"></div></div>
+<div class="kpis" id="kpis"></div>
+
+<h2>① 先证伪：12 季的「毛利率领先股价 2 季」是伪相关</h2>
+<div class="card">
+<div id="s1"></div>
+<div class="chart" id="c_lag"></div>
+<div id="s1_yearly"></div>
+</div>
+
+<h2>② 六个基本面变量：预测力全弱、逐年翻转</h2>
+<div class="card"><div id="s2"></div><div class="note">r=基本面变量与未来 N 季股价收益的相关系数；正年占比=逐年「高组上涨占比−低组」为正的年份数。信号若稳健，应训练/验证同号且多数年份同向。</div></div>
+
+<h2>③ 条件σ 定区间：比周模型更宽</h2>
+<div class="card"><div id="s3"></div></div>
+
+<h2>④ 真正的答案：区间宽度 vs 命中率权衡</h2>
+<div class="card">
+<div id="w_intro"></div>
+<div id="w_table"></div>
+<div class="chart" id="c_width"></div>
+<div class="note">🚨「对称区间命中」=实际收益落在中心±宽度内；「单侧命中」是方向判断+单边界，不等价于对称区间，会显著虚高，不可当"窄区间高命中"宣传。2026 是下跌年，方向高命中含下跌年编码。</div>
+</div>
+
+<h2>⑤ 结论与守界</h2>
+<div class="card" id="verdict"></div>
+<div class="disc" id="disc"></div>
+</div>
+<script>
+const P={"anchor": {"meta": {"generated": "2026-12-03", "subject": "万华化学 600309 基本面锚定建模：毛利率能否收窄股价区间", "source": "东财F10利润表RPT_F10_FINANCE_GINCOME累计口径差分单季(99季2002Q1-2026Q3)；新浪日线scale240 datalen5000转季末价；口径与quarters/600309-single-quarter.csv交叉校验23季零偏差", "no_lookahead": "训练≤2020，验证2021-2026；毛利率分位只用过去8季", "boundary": "🚨基本面信号弱且逐年翻转，季度σ25.67%导致区间宽72-190pp，基本面锚定做不到窄区间；R1不荐股非买卖建议。"}, "data_span": {"obs": 84, "first": "2005Q3", "last": "2026Q3", "train_n": 61, "valid_n": 23}, "S1_gm_leadlag": {"full_sample_r": {"-3": -0.727, "-2": -0.664, "-1": -0.615, "0": -0.589, "1": -0.577, "2": -0.577, "3": -0.596}, "old_12q_claim": "毛利率领先股价2季 r=0.722（transmission_chain 12季样本）", "verdict": "🚨证伪：84季样本各阶全负相关(k=-3 r=-0.727最强，股价反而领先毛利率3季)；逐年r从+0.9到-0.95剧烈翻转，0.722是小样本伪相关", "yearly_r": {"2006": 0.807, "2007": -0.952, "2008": -0.862, "2009": 0.891, "2010": -0.382, "2011": 0.26, "2012": 0.657, "2013": 0.751, "2014": 0.263, "2015": 0.278, "2016": 0.88, "2018": -0.865, "2019": 0.314, "2020": 0.86, "2021": 0.675, "2022": -0.362, "2023": 0.873, "2024": -0.131, "2025": -0.888}}, "S2_predictive_power": {"毛利率水平": {"1": {"r_all": 0.022, "r_train": -0.131, "r_valid": -0.126, "n_all": 82, "year_consistency_pos": 4, "year_consistency_total": 20}, "2": {"r_all": 0.046, "r_train": -0.159, "r_valid": -0.214, "n_all": 80, "year_consistency_pos": 5, "year_consistency_total": 19}, "4": {"r_all": -0.078, "r_train": -0.415, "r_valid": -0.232, "n_all": 76, "year_consistency_pos": 3, "year_consistency_total": 19}}, "毛利率环比": {"1": {"r_all": 0.063, "r_train": 0.074, "r_valid": -0.061, "n_all": 81, "year_consistency_pos": 6, "year_consistency_total": 20}, "2": {"r_all": 0.178, "r_train": 0.206, "r_valid": -0.231, "n_all": 79, "year_consistency_pos": 5, "year_consistency_total": 19}, "4": {"r_all": -0.095, "r_train": -0.108, "r_valid": -0.161, "n_all": 75, "year_consistency_pos": 4, "year_consistency_total": 19}}, "净利同比": {"1": {"r_all": 0.086, "r_train": 0.097, "r_valid": 0.042, "n_all": 78, "year_consistency_pos": 4, "year_consistency_total": 19}, "2": {"r_all": 0.05, "r_train": 0.069, "r_valid": -0.072, "n_all": 76, "year_consistency_pos": 3, "year_consistency_total": 18}, "4": {"r_all": -0.04, "r_train": -0.014, "r_valid": -0.278, "n_all": 72, "year_consistency_pos": 2, "year_consistency_total": 18}}, "营收同比": {"1": {"r_all": -0.008, "r_train": 0.004, "r_valid": -0.041, "n_all": 78, "year_consistency_pos": 5, "year_consistency_total": 19}, "2": {"r_all": -0.068, "r_train": -0.043, "r_valid": -0.201, "n_all": 76, "year_consistency_pos": 3, "year_consistency_total": 18}, "4": {"r_all": -0.137, "r_train": -0.129, "r_valid": -0.3, "n_all": 72, "year_consistency_pos": 3, "year_consistency_total": 18}}, "毛利率同比": {"1": {"r_all": -0.136, "r_train": -0.154, "r_valid": -0.077, "n_all": 78, "year_consistency_pos": 4, "year_consistency_total": 19}, "2": {"r_all": -0.175, "r_train": -0.201, "r_valid": -0.117, "n_all": 76, "year_consistency_pos": 4, "year_consistency_total": 18}, "4": {"r_all": -0.384, "r_train": -0.432, "r_valid": -0.178, "n_all": 72, "year_consistency_pos": 4, "year_consistency_total": 18}}, "毛利率8季分位": {"1": {"r_all": -0.124, "r_train": -0.132, "r_valid": -0.198, "n_all": 74, "year_consistency_pos": 6, "year_consistency_total": 16}, "2": {"r_all": -0.206, "r_train": -0.242, "r_valid": -0.244, "n_all": 72, "year_consistency_pos": 6, "year_consistency_total": 16}, "4": {"r_all": -0.346, "r_train": -0.447, "r_valid": -0.077, "n_all": 68, "year_consistency_pos": 4, "year_consistency_total": 16}}}, "S3_conditional_sigma": {"global_quarterly_sigma_pct": 25.67, "states": {"gm_pctile_h2": {"train_groups": {"高": {"n": 27, "up_ratio": 0.593, "median_pct": 7.51, "std_pct": 32.89}, "低": {"n": 24, "up_ratio": 0.583, "median_pct": 7.65, "std_pct": 34.28}}, "cond_sigma_pct": {"高": 32.89, "低": 34.28}, "oos_dir": "7/21=33.3%", "always_up": "7/21=33.3%", "interval_width_pp": {"global_z1": 72.6, "cond_z1": 95.0}}, "gm_pctile_h4": {"train_groups": {"高": {"n": 25, "up_ratio": 0.44, "median_pct": -3.96, "std_pct": 44.1}, "低": {"n": 24, "up_ratio": 0.75, "median_pct": 24.96, "std_pct": 51.24}}, "cond_sigma_pct": {"高": 44.1, "低": 51.24}, "oos_dir": "8/19=42.1%", "always_up": "6/19=31.6%", "interval_width_pp": {"global_z1": 102.7, "cond_z1": 190.7}}, "gm_dev_h2": {"train_groups": {"高": {"n": 22, "up_ratio": 0.591, "median_pct": 8.46, "std_pct": 32.23}, "低": {"n": 29, "up_ratio": 0.586, "median_pct": 7.51, "std_pct": 34.92}}, "cond_sigma_pct": {"高": 32.23, "低": 34.92}, "oos_dir": "7/21=33.3%", "always_up": "7/21=33.3%", "interval_width_pp": {"global_z1": 72.6, "cond_z1": 95.0}}, "gm_dev_h4": {"train_groups": {"高": {"n": 20, "up_ratio": 0.45, "median_pct": -4.66, "std_pct": 46.76}, "低": {"n": 29, "up_ratio": 0.69, "median_pct": 20.62, "std_pct": 51.46}}, "cond_sigma_pct": {"高": 46.76, "低": 51.46}, "oos_dir": "8/19=42.1%", "always_up": "6/19=31.6%", "interval_width_pp": {"global_z1": 102.7, "cond_z1": 196.4}}}}, "verdict": "基本面锚定失败：①原12季'毛利率领先2季r0.722'在84季被证伪(各阶负相关、逐年翻转)；②6变量预测力|r|<0.25且训练/验证多反号；③条件σ季度区间宽72-190pp、样本外方向不如always-up。根因=季度σ25.67%(周3.99%放大)，基本面信息已反映在价格中。结论：守商品方向(13周88%)+波动率锚定；不因换锚点而幻想收窄区间。"}, "width": {"meta": {"generated": "2026-12-03", "subject": "区间宽度-命中率权衡（2026样本外）", "method": "中心=商品方向漂移(同build_price_model)；对称命中=落[中心±宽度]；单侧命中=方向正确+单边界", "boundary": "🚨单侧命中不等价对称区间、会虚高；2026下跌年方向高命中含下跌年编码；R1不荐股非买卖建议。"}, "widths": {"4": [{"w": 3, "hit0": 23.3, "hit1": 20.9, "hit_one_side": 72.1, "dir": 62.8, "n": 43}, {"w": 5, "hit0": 41.9, "hit1": 37.2, "hit_one_side": 83.7, "dir": 62.8, "n": 43}, {"w": 8, "hit0": 60.5, "hit1": 60.5, "hit_one_side": 93.0, "dir": 62.8, "n": 43}, {"w": 10, "hit0": 69.8, "hit1": 74.4, "hit_one_side": 95.3, "dir": 62.8, "n": 43}, {"w": 12, "hit0": 86.0, "hit1": 88.4, "hit_one_side": 95.3, "dir": 62.8, "n": 43}, {"w": 15, "hit0": 97.7, "hit1": 97.7, "hit_one_side": 100.0, "dir": 62.8, "n": 43}, {"w": 20, "hit0": 100.0, "hit1": 100.0, "hit_one_side": 100.0, "dir": 62.8, "n": 43}, {"w": 25, "hit0": 100.0, "hit1": 100.0, "hit_one_side": 100.0, "dir": 62.8, "n": 43}], "13": [{"w": 3, "hit0": 5.9, "hit1": 14.7, "hit_one_side": 88.2, "dir": 88.2, "n": 34}, {"w": 5, "hit0": 23.5, "hit1": 32.4, "hit_one_side": 91.2, "dir": 88.2, "n": 34}, {"w": 8, "hit0": 47.1, "hit1": 52.9, "hit_one_side": 97.1, "dir": 88.2, "n": 34}, {"w": 10, "hit0": 64.7, "hit1": 73.5, "hit_one_side": 100.0, "dir": 88.2, "n": 34}, {"w": 12, "hit0": 73.5, "hit1": 73.5, "hit_one_side": 100.0, "dir": 88.2, "n": 34}, {"w": 15, "hit0": 82.4, "hit1": 85.3, "hit_one_side": 100.0, "dir": 88.2, "n": 34}, {"w": 20, "hit0": 91.2, "hit1": 97.1, "hit_one_side": 100.0, "dir": 88.2, "n": 34}, {"w": 25, "hit0": 100.0, "hit1": 100.0, "hit_one_side": 100.0, "dir": 88.2, "n": 34}]}}}, A=P.anchor, W=P.width;
+const f=(x,n=1)=> x===null||x===undefined||x==='—'?'—':(typeof x==='number'?x.toFixed(n):x);
+document.getElementById('gen').textContent=A.meta.generated;
+document.getElementById('boundary').innerHTML='<b>方法</b>：'+A.meta.source+'<br><b>防前视</b>：'+A.meta.no_lookahead+'<br><b>守界</b>：'+A.meta.boundary;
+
+document.getElementById('tldr').innerHTML=
+ '<p>你问的是：<b>能不能用基本面（毛利率拐点）替代纯波动率，把区间收窄到有操作意义？</b></p>'+
+ '<p><b>答案：不能。</b>三层证据：</p><ol>'+
+ '<li>上一版那个"毛利率领先股价2季 r=0.722"是 <b>12 季小样本伪相关</b>——扩到 84 季后各阶全变负相关、逐年符号从 +0.9 翻到 -0.95。</li>'+
+ '<li>系统测了 6 个基本面变量，预测力 <b>|r| 全 &lt; 0.25</b>，训练/验证段多数反号，逐年方向一致性仅 3-6/19 年为正。</li>'+
+ '<li>用毛利率状态定条件σ，季度区间宽 <b>72-190pp</b>（季度σ25.67%），比周模型还宽，样本外方向甚至不如"always-up"。</li>'+
+ '</ol><p><b>根因</b>：基本面信息早已反映在价格里，且季度收益波动(σ25.67%×√周期)远大于周度——换锚点不会凭空消灭波动。'+
+ '真正能做的不是"收窄区间"，而是<b>按你的容错选宽度、接受对应命中率</b>（见 §④）。</p>';
+
+document.getElementById('kpis').innerHTML=
+ '<div class="kpi"><div class="v blue">'+A.data_span.obs+'</div><div class="l">长样本观测季('+A.data_span.first.slice(0,4)+'-'+A.data_span.last.slice(0,4)+')</div></div>'+
+ '<div class="kpi"><div class="v red">'+f(A.S3_conditional_sigma.global_quarterly_sigma_pct)+'%</div><div class="l">季度收益σ(周3.99%放大)</div></div>'+
+ '<div class="kpi"><div class="v bad">&lt;0.25</div><div class="l">6变量预测力|r|上限</div></div>'+
+ '<div class="kpi"><div class="v green">88.2%</div><div class="l">唯一可用:商品方向13周</div></div>';
+
+// S1
+const lag=A.S1_gm_leadlag.full_sample_r;
+document.getElementById('s1').innerHTML='<p><b>旧结论</b>：'+A.S1_gm_leadlag.old_12q_claim+'</p>'+
+ '<p><b class="bad">长样本证伪</b>：'+A.S1_gm_leadlag.verdict+'</p>'+
+ '<p class="note">k&gt;0=毛利率领先股价k季，k&lt;0=股价领先毛利率。全样本最强在 k=-3（股价领先毛利率3季），与旧结论方向相反。</p>';
+let lt='<table><tr><th>k</th>'+Object.keys(lag).map(k=>'<th>'+k+'</th>').join('')+'</tr><tr><td>r</td>'+
+ Object.values(lag).map(v=>'<td class="num '+(v<0?'bad':'good')+'">'+f(v,3)+'</td>').join('')+'</tr></table>';
+document.getElementById('s1').innerHTML+=lt;
+let yr=A.S1_gm_leadlag.yearly_r;
+let yt='<h3>逐年 r（毛利率 → 领先 2 季股价）：符号剧烈翻转</h3><table><tr><th>年</th>'+
+ Object.keys(yr).map(y=>'<th>'+y+'</th>').join('')+'</tr><tr><td>r</td>'+
+ Object.values(yr).map(v=>'<td class="num '+(v<0?'bad':'good')+'">'+f(v,2)+'</td>').join('')+'</tr></table>';
+document.getElementById('s1_yearly').innerHTML=yt;
+echarts.init(document.getElementById('c_lag')).setOption({
+ title:{text:'毛利率→股价 领先滞后相关（84季）',left:'center',textStyle:{fontSize:13}},
+ tooltip:{trigger:'axis'},grid:{left:50,right:20,bottom:30,top:40},
+ xAxis:{type:'category',data:Object.keys(lag),name:'k(季)'},yAxis:{type:'value',name:'r'},
+ series:[{type:'bar',data:Object.values(lag).map(v=>({value:v,itemStyle:{color:v<0?'#1a9c5b':'#d93a3a'}}))}]
+});
+
+// S2
+let s2='<table><tr><th>变量</th><th>h</th><th>r全样本</th><th>r训练(≤2020)</th><th>r验证(2021+)</th><th>逐年一致正年</th><th>判定</th></tr>';
+for(const [name,v] of Object.entries(A.S2_predictive_power)){
+  for(const [h,x] of Object.entries(v)){
+    const signOk=(x.r_train!==null&&x.r_valid!==null&&x.r_train*x.r_valid>0);
+    s2+=`<tr><td>${name}</td><td class="num">${h}</td><td class="num">${f(x.r_all,3)}</td><td class="num">${f(x.r_train,3)}</td><td class="num">${f(x.r_valid,3)}</td><td class="num">${x.year_consistency_pos}/${x.year_consistency_total}</td><td>${signOk?'<span class="tag mid">同号但弱</span>':'<span class="tag no">反号</span>'}</td></tr>`;
+  }
+}
+s2+='</table>';
+document.getElementById('s2').innerHTML=s2;
+
+// S3
+let s3='<p>全局季度σ=<b class="red">'+f(A.S3_conditional_sigma.global_quarterly_sigma_pct)+'%</b>（周σ3.99%按√13放大，实际因跳空更大）。用毛利率状态分组定条件σ后：</p>'+
+ '<table><tr><th>状态口径</th><th>分组训练std</th><th>条件σ</th><th>区间宽(全局z1)</th><th>区间宽(条件z1)</th><th>样本外方向</th><th>always-up</th></tr>';
+for(const [k,v] of Object.entries(A.S3_conditional_sigma.states)){
+  const gs=Object.entries(v.train_groups).map(([s,g])=>s+' '+f(g.std_pct)+'%').join(' / ');
+  const cs=Object.entries(v.cond_sigma_pct).map(([s,c])=>s+' '+f(c)+'%').join(' / ');
+  s3+=`<tr><td>${k}</td><td>${gs}</td><td>${cs}</td><td class="num">${f(v.interval_width_pp.global_z1,0)}pp</td><td class="num bad">${f(v.interval_width_pp.cond_z1,0)}pp</td><td class="num">${v.oos_dir}</td><td class="num">${v.always_up}</td></tr>`;
+}
+s3+='</table><div class="note">条件σ反而更宽（因高位组波动更大），且样本外方向 h2 与 always-up 持平、h4 仅略高——基本面锚定无任何净收益。</div>';
+document.getElementById('s3').innerHTML=s3;
+
+// Width tradeoff
+document.getElementById('w_intro').innerHTML='<p>既然换锚点无效，实用做法是<b>明确你的容错</b>：想要多窄的区间，就接受对应命中率。下表基于周模型（商品方向漂移），2026 样本外。</p>';
+let wt='<table><tr><th>horizon</th><th>区间宽度(±pp)</th><th>对称区间命中(无漂移)</th><th>对称区间命中(商品漂移)</th><th>单侧命中(方向+单边界)</th><th>方向准确率</th></tr>';
+for(const [h,rows] of Object.entries(W.widths)){
+  for(const x of rows){
+    wt+=`<tr><td>${h}周</td><td class="num">±${x.w}</td><td class="num">${f(x.hit0)}%</td><td class="num ${x.hit1>=x.hit0?'good':''}">${f(x.hit1)}%</td><td class="num">${f(x.hit_one_side)}%</td><td class="num">${f(x.dir)}%</td></tr>`;
+  }
+}
+wt+='</table>';
+document.getElementById('w_table').innerHTML=wt;
+// chart: 13周 对称命中 vs 宽度
+const w13=W.widths['13'];
+echarts.init(document.getElementById('c_width')).setOption({
+ title:{text:'13周：区间越窄命中越低（对称 vs 单侧）',left:'center',textStyle:{fontSize:13}},
+ tooltip:{trigger:'axis'},legend:{bottom:0,data:['对称(商品漂移)','单侧(方向+单边界)']},
+ grid:{left:50,right:20,bottom:40,top:40},
+ xAxis:{type:'category',data:w13.map(x=>'±'+x.w)},yAxis:{type:'value',name:'命中率%',max:100},
+ series:[
+  {name:'对称(商品漂移)',type:'line',data:w13.map(x=>x.hit1),smooth:true,itemStyle:{color:'#2b5cff'}},
+  {name:'单侧(方向+单边界)',type:'line',data:w13.map(x=>x.hit_one_side),smooth:true,itemStyle:{color:'#e8901a'}}
+ ]
+});
+
+document.getElementById('verdict').innerHTML=
+ '<p><b>能不能得到"区间不太夸张"的可用模型？——分层回答：</b></p><ol>'+
+ '<li><span class="tag no">证伪</span><b>基本面锚定</b>：毛利率信号在长样本是伪相关，6变量全弱，条件σ区间更宽。不要用它替代波动率锚定。</li>'+
+ '<li><span class="tag ok">可用</span><b>季度方向</b>（13周 88.2%）：商品方向信号仍有真实信息，用于"未来一季偏涨/偏跌"判断。</li>'+
+ '<li><span class="tag mid">权衡</span><b>窄区间</b>：13周 ±5% 对称命中仅 32%、±15% 才 85%；要窄就得接受低命中，这是 σ 决定的硬约束，不是模型能突破的。</li>'+
+ '<li><span class="tag no">警惕</span><b>单侧命中虚高</b>：方向+单边界看似 90%+，但那不是对称区间，且 2026 下跌年方向高命中含年份编码。</li>'+
+ '</ol><p><b>机制诚实</b>：股价年化σ28.7%，任何 13 周对称区间想同时"窄(&lt;10pp)"且"高命中(&gt;80%)"在数学上做不到——两者由同一波动率决定。'+
+ '降波动只能靠<b>更短周期</b>或<b>接受方向而非点位</b>，不是换基本面锚点。</p>'+
+ '<p><b>最终建议</b>：用商品方向判季度方向；需要区间时按 §④ 按容错选宽度；不做全年点位预测；任何输出非买卖建议。</p>';
+document.getElementById('disc').innerHTML='<b>守界</b>：'+A.meta.boundary+'；'+W.meta.boundary;
+</script>
+</body>
+</html>

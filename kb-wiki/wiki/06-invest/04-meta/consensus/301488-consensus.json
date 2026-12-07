@@ -1,8 +1,8 @@
 {
   "code": "301488",
   "name": "豪恩汽电",
-  "as_of": "2026-11-29T17:38:52+08:00",
-  "close_used": 86.49,
+  "as_of": "2026-12-06T16:56:13+08:00",
+  "close_used": 93.61,
   "years": [
     {
       "year": 2023,
@@ -11,8 +11,8 @@
       "bvps": 13.6235,
       "roe_pct": 15.16,
       "net_profit_yi": 1.14,
-      "implied_pe": 77.45,
-      "implied_pb": 6.35,
+      "implied_pe": 83.83,
+      "implied_pb": 6.87,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -25,8 +25,8 @@
       "bvps": 14.5439,
       "roe_pct": 7.68,
       "net_profit_yi": 1.0,
-      "implied_pe": 88.4,
-      "implied_pb": 5.95,
+      "implied_pe": 95.68,
+      "implied_pb": 6.44,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -39,8 +39,8 @@
       "bvps": 14.8124,
       "roe_pct": 5.54,
       "net_profit_yi": 0.75,
-      "implied_pe": 117.37,
-      "implied_pb": 5.84,
+      "implied_pe": 127.03,
+      "implied_pb": 6.32,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -53,11 +53,12 @@
       "bvps": 23.62,
       "roe_pct": 2,
       "net_profit_yi": 0.5,
-      "implied_pe": 172.98,
-      "implied_pb": 3.66,
+      "implied_pe": 187.22,
+      "implied_pb": 3.96,
       "revision": {
-        "tag": "无历史预测",
-        "delta_pct": null
+        "tag": "持平",
+        "delta_pct": 0.0,
+        "prev_eps": 0.5
       }
     },
     {
@@ -67,11 +68,12 @@
       "bvps": 24.84,
       "roe_pct": 6,
       "net_profit_yi": 1.55,
-      "implied_pe": 56.53,
-      "implied_pb": 3.48,
+      "implied_pe": 61.18,
+      "implied_pb": 3.77,
       "revision": {
-        "tag": "无历史预测",
-        "delta_pct": null
+        "tag": "持平",
+        "delta_pct": 0.0,
+        "prev_eps": 1.53
       }
     },
     {
@@ -81,19 +83,20 @@
       "bvps": 26.93,
       "roe_pct": 10,
       "net_profit_yi": 2.66,
-      "implied_pe": 33.14,
-      "implied_pb": 3.21,
+      "implied_pe": 35.87,
+      "implied_pb": 3.48,
       "revision": {
-        "tag": "无历史预测",
-        "delta_pct": null
+        "tag": "持平",
+        "delta_pct": 0.0,
+        "prev_eps": 2.61
       }
     }
   ],
   "rating": [
     {
       "window": "1月内",
-      "org_count": 4,
-      "rating": "增持"
+      "org_count": null,
+      "rating": null
     },
     {
       "window": "2月内",
@@ -116,7 +119,14 @@
       "rating": "增持"
     }
   ],
-  "progress": null,
+  "progress": {
+    "year": 2026,
+    "as_of_report": "2026-09-30",
+    "realized_cum_yi": 0.39,
+    "full_year_forecast_yi": 0.5,
+    "completion_pct": 78.0,
+    "note": "已实现为年初至今累计，与全年预测同口径比较；季度间不均衡时完成度不代表线性进度"
+  },
   "revision_summary": {
     "count": 0,
     "detail": [],

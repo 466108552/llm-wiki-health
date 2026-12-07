@@ -1,0 +1,97 @@
+{
+ "code": "002050",
+ "name": "三花智控",
+ "built_at": "2026-12-02T22:50:05+08:00",
+ "pool_size": 131,
+ "composite": 62.311679481110396,
+ "n_dims": 9,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 46.15384615384615,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.472152
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 59.05448717948718,
+   "confidence": "high",
+   "raw": {
+    "rev_cagr3": 13.255516479695185,
+    "np_cagr3": 16.442797634297435,
+    "rev_yoy_latest": 5.1778
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 73.58974358974359,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 27.95743333333333,
+    "nm_avg3": 12.107633333333332,
+    "roe_avg3": 17.25
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 67.94871794871794,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 1.3099999999999998,
+    "deduct_avg3": 99.3,
+    "ar_gap_inv": 5.8478
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 46.15384615384615,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -61.92
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 73.46153846153845,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -35.29,
+    "net_debt_ratio_inv": 19.229342030740387
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 63.46153846153847,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": 2.0159333333333294,
+    "growth_premium": 5.884449490100364
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 45.132340777502066,
+   "confidence": "high",
+   "raw": {
+    "pe_cheap": 37.6,
+    "pb_cheap": 72.0
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 85.84905660377359,
+   "confidence": "low",
+   "raw": {
+    "buyback_incentive_n": 46
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": null,
+   "confidence": "none",
+   "raw": {}
+  }
+ }
+}

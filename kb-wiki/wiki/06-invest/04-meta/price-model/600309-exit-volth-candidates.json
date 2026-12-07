@@ -1,0 +1,275 @@
+{
+ "symbol": "600309",
+ "sort_by": "calmar_mtm",
+ "rows": [
+  {
+   "label": "1.8",
+   "kw": {
+    "exit_vol_th": 1.8
+   },
+   "n": 28,
+   "win": 46.4,
+   "ret": 1066.18,
+   "mdd_real": 31.83,
+   "mdd_mtm": 52.87,
+   "calmar_mtm": 20.17,
+   "two_side": 1033.81,
+   "t1_close": 941.67,
+   "t1_open": 1035.33,
+   "adj_pairs": 27,
+   "seg": [
+    {
+     "n": 13,
+     "ret": 558.03
+    },
+    {
+     "n": 15,
+     "ret": 77.2
+    }
+   ]
+  },
+  {
+   "label": "1.88",
+   "kw": {
+    "exit_vol_th": 1.88
+   },
+   "n": 27,
+   "win": 48.1,
+   "ret": 1051.31,
+   "mdd_real": 31.83,
+   "mdd_mtm": 52.87,
+   "calmar_mtm": 19.89,
+   "two_side": 1020.44,
+   "t1_close": 915.53,
+   "t1_open": 1010.91,
+   "adj_pairs": 26,
+   "seg": [
+    {
+     "n": 12,
+     "ret": 549.61
+    },
+    {
+     "n": 15,
+     "ret": 77.2
+    }
+   ]
+  },
+  {
+   "label": "2.0",
+   "kw": {
+    "exit_vol_th": 2.0
+   },
+   "n": 27,
+   "win": 48.1,
+   "ret": 1051.31,
+   "mdd_real": 31.83,
+   "mdd_mtm": 52.87,
+   "calmar_mtm": 19.89,
+   "two_side": 1020.44,
+   "t1_close": 915.53,
+   "t1_open": 1010.91,
+   "adj_pairs": 26,
+   "seg": [
+    {
+     "n": 12,
+     "ret": 549.61
+    },
+    {
+     "n": 15,
+     "ret": 77.2
+    }
+   ]
+  },
+  {
+   "label": "p90r250",
+   "kw": {
+    "exit_vol_pctl": [
+     0.9,
+     250
+    ]
+   },
+   "n": 31,
+   "win": 41.9,
+   "ret": 816.51,
+   "mdd_real": 23.2,
+   "mdd_mtm": 41.13,
+   "calmar_mtm": 19.85,
+   "two_side": 788.34,
+   "t1_close": 767.86,
+   "t1_open": 835.31,
+   "adj_pairs": 30,
+   "seg": [
+    {
+     "n": 15,
+     "ret": 426.63
+    },
+    {
+     "n": 16,
+     "ret": 74.0
+    }
+   ]
+  },
+  {
+   "label": "2.5",
+   "kw": {
+    "exit_vol_th": 2.5
+   },
+   "n": 26,
+   "win": 50.0,
+   "ret": 1017.29,
+   "mdd_real": 31.83,
+   "mdd_mtm": 52.87,
+   "calmar_mtm": 19.24,
+   "two_side": 988.33,
+   "t1_close": 854.11,
+   "t1_open": 972.78,
+   "adj_pairs": 25,
+   "seg": [
+    {
+     "n": 11,
+     "ret": 530.37
+    },
+    {
+     "n": 15,
+     "ret": 77.2
+    }
+   ]
+  },
+  {
+   "label": "3.0",
+   "kw": {
+    "exit_vol_th": 3.0
+   },
+   "n": 26,
+   "win": 50.0,
+   "ret": 1017.29,
+   "mdd_real": 31.83,
+   "mdd_mtm": 52.87,
+   "calmar_mtm": 19.24,
+   "two_side": 988.33,
+   "t1_close": 854.11,
+   "t1_open": 972.78,
+   "adj_pairs": 25,
+   "seg": [
+    {
+     "n": 11,
+     "ret": 530.37
+    },
+    {
+     "n": 15,
+     "ret": 77.2
+    }
+   ]
+  },
+  {
+   "label": "1.7",
+   "kw": {
+    "exit_vol_th": 1.7
+   },
+   "n": 28,
+   "win": 46.4,
+   "ret": 770.23,
+   "mdd_real": 31.83,
+   "mdd_mtm": 41.13,
+   "calmar_mtm": 18.73,
+   "two_side": 746.09,
+   "t1_close": 701.78,
+   "t1_open": 769.92,
+   "adj_pairs": 27,
+   "seg": [
+    {
+     "n": 13,
+     "ret": 463.37
+    },
+    {
+     "n": 15,
+     "ret": 54.45
+    }
+   ]
+  },
+  {
+   "label": "p95r500",
+   "kw": {
+    "exit_vol_pctl": [
+     0.95,
+     500
+    ]
+   },
+   "n": 29,
+   "win": 44.8,
+   "ret": 976.35,
+   "mdd_real": 31.83,
+   "mdd_mtm": 52.87,
+   "calmar_mtm": 18.47,
+   "two_side": 945.29,
+   "t1_close": 856.79,
+   "t1_open": 948.81,
+   "adj_pairs": 28,
+   "seg": [
+    {
+     "n": 14,
+     "ret": 507.26
+    },
+    {
+     "n": 15,
+     "ret": 77.2
+    }
+   ]
+  },
+  {
+   "label": "p95r250",
+   "kw": {
+    "exit_vol_pctl": [
+     0.95,
+     250
+    ]
+   },
+   "n": 28,
+   "win": 46.4,
+   "ret": 944.54,
+   "mdd_real": 31.83,
+   "mdd_mtm": 52.87,
+   "calmar_mtm": 17.87,
+   "two_side": 915.33,
+   "t1_close": 798.92,
+   "t1_open": 912.82,
+   "adj_pairs": 27,
+   "seg": [
+    {
+     "n": 13,
+     "ret": 489.26
+    },
+    {
+     "n": 15,
+     "ret": 77.2
+    }
+   ]
+  },
+  {
+   "label": "1.5",
+   "kw": {
+    "exit_vol_th": 1.5
+   },
+   "n": 31,
+   "win": 45.2,
+   "ret": 679.55,
+   "mdd_real": 31.83,
+   "mdd_mtm": 41.13,
+   "calmar_mtm": 16.52,
+   "two_side": 655.57,
+   "t1_close": 619.89,
+   "t1_open": 687.88,
+   "adj_pairs": 30,
+   "seg": [
+    {
+     "n": 16,
+     "ret": 404.61
+    },
+    {
+     "n": 15,
+     "ret": 54.45
+    }
+   ]
+  }
+ ]
+}

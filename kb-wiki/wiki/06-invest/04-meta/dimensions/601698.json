@@ -1,14 +1,14 @@
 {
  "code": "601698",
  "name": "中国卫通",
- "built_at": "2026-11-29T18:59:48+08:00",
- "pool_size": 85,
- "composite": 47.04250574902314,
- "n_dims": 9,
+ "built_at": "2026-12-02T22:50:05+08:00",
+ "pool_size": 131,
+ "composite": 45.43598923341501,
+ "n_dims": 10,
  "dims": {
   "m1": {
    "name": "生意结构",
-   "score": 1.1904761904761905,
+   "score": 0.7692307692307693,
    "confidence": "low",
    "raw": {
     "seg_hhi_inv": 0.0
@@ -16,7 +16,7 @@
   },
   "m2": {
    "name": "成长性",
-   "score": 20.634920634920633,
+   "score": 20.924145299145298,
    "confidence": "high",
    "raw": {
     "rev_cagr3": -1.0918759048833437,
@@ -26,7 +26,7 @@
   },
   "m3": {
    "name": "盈利能力",
-   "score": 59.92063492063492,
+   "score": 60.0,
    "confidence": "high",
    "raw": {
     "gm_avg3": 30.951333333333334,
@@ -36,17 +36,17 @@
   },
   "m4": {
    "name": "盈利质量",
-   "score": 55.15873015873016,
+   "score": 55.897435897435905,
    "confidence": "high",
    "raw": {
     "ocf_np_avg3": 4.04,
-    "deduct_avg3": 72.33666666666667,
+    "deduct_avg3": 72.33666666666666,
     "ar_gap_inv": -0.49829999999999997
    }
   },
   "m5": {
    "name": "资产效率",
-   "score": 36.904761904761905,
+   "score": 33.84615384615385,
    "confidence": "low",
    "raw": {
     "capex_ocf_inv": -85.64
@@ -54,7 +54,7 @@
   },
   "m6": {
    "name": "财务安全",
-   "score": 95.23809523809524,
+   "score": 95.38461538461539,
    "confidence": "high",
    "raw": {
     "debt_ratio_inv": -9.61,
@@ -63,25 +63,25 @@
   },
   "m7": {
    "name": "相对竞争",
-   "score": 41.07142857142857,
+   "score": 42.30769230769231,
    "confidence": "high",
    "raw": {
-    "gm_premium": 5.586366666666663,
-    "growth_premium": -8.468331696108311
+    "gm_premium": 5.009833333333333,
+    "growth_premium": -8.462942894478164
    }
   },
   "m8": {
    "name": "估值位置",
-   "score": 25.458626073380174,
+   "score": 21.76178660049628,
    "confidence": "high",
    "raw": {
-    "pe_cheap": 16.0,
-    "pb_cheap": 55.4
+    "pe_cheap": 11.599999999999994,
+    "pb_cheap": 46.4
    }
   },
   "m9": {
    "name": "资本行为",
-   "score": 87.8048780487805,
+   "score": 83.17757009345794,
    "confidence": "low",
    "raw": {
     "dividend_n": 3
@@ -89,9 +89,12 @@
   },
   "m10": {
    "name": "证伪强度",
-   "score": null,
-   "confidence": "none",
-   "raw": {}
+   "score": 40.29126213592233,
+   "confidence": "high",
+   "raw": {
+    "anchor_n": 1,
+    "anchor_confirmed_ratio": 0.0
+   }
   }
  }
 }

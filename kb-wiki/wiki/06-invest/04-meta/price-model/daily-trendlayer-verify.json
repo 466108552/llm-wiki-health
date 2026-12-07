@@ -1,0 +1,96 @@
+{
+ "generated": "2026-12-05",
+ "spec": "PL-CHWIDTH-001 rule layer / PL-DAILY-001 §二④",
+ "tol": 0.011,
+ "symbols": {
+  "600406": {
+   "code": "600406",
+   "ok": true,
+   "info": {
+    "poolAll": 160,
+    "poolTop": 77,
+    "poolBottom": 83,
+    "poolCalc": 124,
+    "validCalc": 54,
+    "days": 3959,
+    "covered": 2905,
+    "days12": 3479,
+    "covered12": 2905,
+    "gapDays": 1054,
+    "firstDate": "2013-06-25",
+    "lastDate": "2026-12-03"
+   },
+   "checks": {
+    "A1_endpointExact_violations": 0,
+    "A1_sample": [],
+    "A2_usedBeforeBirth": 0,
+    "A2_sample": [],
+    "A3_argminMismatch_vsIndependent": 0,
+    "A3_sample": [],
+    "A4_invalidLineUsed": 0,
+    "A4_sample": [],
+    "A5_gapDays": 1054
+   },
+   "contrast": {
+    "note": "旧写法（对出生索引 bisect 前缀裁切）与正确写法的逐日差异 —— >0 即证明旧写法切错",
+    "diffDays_vs_bisect": 2570,
+    "covered_correct": 2905,
+    "covered_bisect": 2571
+   },
+   "last": {
+    "date": "2026-12-03",
+    "resTag": "T14-T15",
+    "supTag": "B15-B16",
+    "u1": 26.09,
+    "l1": 21.58,
+    "shape": "收敛三角",
+    "dw": -0.00995
+   }
+  },
+  "600309": {
+   "code": "600309",
+   "ok": true,
+   "info": {
+    "poolAll": 126,
+    "poolTop": 63,
+    "poolBottom": 63,
+    "poolCalc": 100,
+    "validCalc": 47,
+    "days": 3970,
+    "covered": 2843,
+    "days12": 3488,
+    "covered12": 2843,
+    "gapDays": 1127,
+    "firstDate": "2012-03-12",
+    "lastDate": "2026-12-04"
+   },
+   "checks": {
+    "A1_endpointExact_violations": 0,
+    "A1_sample": [],
+    "A2_usedBeforeBirth": 0,
+    "A2_sample": [],
+    "A3_argminMismatch_vsIndependent": 0,
+    "A3_sample": [],
+    "A4_invalidLineUsed": 0,
+    "A4_sample": [],
+    "A5_gapDays": 1127
+   },
+   "contrast": {
+    "note": "旧写法（对出生索引 bisect 前缀裁切）与正确写法的逐日差异 —— >0 即证明旧写法切错",
+    "diffDays_vs_bisect": 2516,
+    "covered_correct": 2843,
+    "covered_bisect": 1998
+   },
+   "last": {
+    "date": "2026-12-04",
+    "resTag": "T12-T13",
+    "supTag": "B11-B13",
+    "u1": 82.3,
+    "l1": 59.64,
+    "shape": "扩张三角",
+    "dw": 0.06159
+   }
+  }
+ },
+ "allOk": true
+}

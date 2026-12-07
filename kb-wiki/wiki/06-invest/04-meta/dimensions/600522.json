@@ -1,22 +1,22 @@
 {
  "code": "600522",
  "name": "中天科技",
- "built_at": "2026-11-29T18:59:48+08:00",
- "pool_size": 85,
- "composite": 59.49295115761863,
+ "built_at": "2026-12-02T22:50:05+08:00",
+ "pool_size": 131,
+ "composite": 59.08113415495105,
  "n_dims": 9,
  "dims": {
   "m1": {
    "name": "生意结构",
-   "score": 90.47619047619048,
+   "score": 93.07692307692308,
    "confidence": "low",
    "raw": {
-    "seg_hhi_inv": 0.74091859
+    "seg_hhi_inv": 0.7409185899999999
    }
   },
   "m2": {
    "name": "成长性",
-   "score": 54.76190476190476,
+   "score": 55.138888888888886,
    "confidence": "high",
    "raw": {
     "rev_cagr3": 9.241976123506014,
@@ -26,17 +26,17 @@
   },
   "m3": {
    "name": "盈利能力",
-   "score": 40.07936507936508,
+   "score": 41.53846153846154,
    "confidence": "high",
    "raw": {
     "gm_avg3": 14.828033333333332,
-    "nm_avg3": 6.221733333333334,
+    "nm_avg3": 6.221733333333333,
     "roe_avg3": 8.733333333333333
    }
   },
   "m4": {
    "name": "盈利质量",
-   "score": 68.65079365079366,
+   "score": 68.46153846153845,
    "confidence": "high",
    "raw": {
     "ocf_np_avg3": 1.5199999999999998,
@@ -46,7 +46,7 @@
   },
   "m5": {
    "name": "资产效率",
-   "score": 66.66666666666666,
+   "score": 63.84615384615384,
    "confidence": "low",
    "raw": {
     "capex_ocf_inv": -34.2
@@ -54,7 +54,7 @@
   },
   "m6": {
    "name": "财务安全",
-   "score": 70.23809523809524,
+   "score": 65.76923076923077,
    "confidence": "high",
    "raw": {
     "debt_ratio_inv": -42.42,
@@ -63,29 +63,29 @@
   },
   "m7": {
    "name": "相对竞争",
-   "score": 34.52380952380952,
+   "score": 33.84615384615385,
    "confidence": "high",
    "raw": {
-    "gm_premium": -10.536933333333339,
-    "growth_premium": 1.8655203322810463
+    "gm_premium": -11.11346666666667,
+    "growth_premium": 1.8709091339111925
    }
   },
   "m8": {
    "name": "估值位置",
-   "score": 22.872755659640905,
+   "score": 25.508684863523573,
    "confidence": "high",
    "raw": {
-    "pe_cheap": 62.5,
-    "pb_cheap": 25.700000000000003
+    "pe_cheap": 47.1,
+    "pb_cheap": 23.700000000000003
    }
   },
   "m9": {
    "name": "资本行为",
-   "score": 87.16697936210132,
+   "score": 84.54417210368541,
    "confidence": "high",
    "raw": {
     "dividend_n": 3,
-    "buyback_incentive_n": 57
+    "buyback_incentive_n": 58
    }
   },
   "m10": {

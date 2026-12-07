@@ -1,14 +1,14 @@
 {
  "code": "000969",
  "name": "安泰科技",
- "built_at": "2026-11-29T18:59:48+08:00",
- "pool_size": 85,
- "composite": 50.3300933594816,
+ "built_at": "2026-12-02T22:50:05+08:00",
+ "pool_size": 131,
+ "composite": 49.071212510014966,
  "n_dims": 10,
  "dims": {
   "m1": {
    "name": "生意结构",
-   "score": 82.73809523809524,
+   "score": 84.6853146853147,
    "confidence": "high",
    "raw": {
     "seg_hhi_inv": 0.65131991,
@@ -17,7 +17,7 @@
   },
   "m2": {
    "name": "成长性",
-   "score": 60.31746031746031,
+   "score": 61.81623931623932,
    "confidence": "high",
    "raw": {
     "rev_cagr3": 2.3114467005896033,
@@ -27,17 +27,17 @@
   },
   "m3": {
    "name": "盈利能力",
-   "score": 35.31746031746031,
+   "score": 36.410256410256416,
    "confidence": "high",
    "raw": {
-    "gm_avg3": 17.431866666666664,
+    "gm_avg3": 17.431866666666668,
     "nm_avg3": 5.014566666666667,
     "roe_avg3": 6.13
    }
   },
   "m4": {
    "name": "盈利质量",
-   "score": 55.15873015873015,
+   "score": 54.35897435897436,
    "confidence": "high",
    "raw": {
     "ocf_np_avg3": 2.47,
@@ -47,7 +47,7 @@
   },
   "m5": {
    "name": "资产效率",
-   "score": 70.83333333333333,
+   "score": 70.13986013986015,
    "confidence": "high",
    "raw": {
     "inv_days_inv": -108.2,
@@ -56,7 +56,7 @@
   },
   "m6": {
    "name": "财务安全",
-   "score": 57.73809523809524,
+   "score": 54.61538461538462,
    "confidence": "high",
    "raw": {
     "debt_ratio_inv": -49.07,
@@ -65,25 +65,25 @@
   },
   "m7": {
    "name": "相对竞争",
-   "score": 25.0,
+   "score": 25.384615384615387,
    "confidence": "high",
    "raw": {
-    "gm_premium": -7.933100000000007,
-    "growth_premium": -5.065009090635364
+    "gm_premium": -8.509633333333333,
+    "growth_premium": -5.059620289005218
    }
   },
   "m8": {
    "name": "估值位置",
-   "score": 46.84816549570648,
+   "score": 45.79818031430935,
    "confidence": "high",
    "raw": {
-    "pe_cheap": 85.7,
-    "pb_cheap": 49.5
+    "pe_cheap": 76.7,
+    "pb_cheap": 40.5
    }
   },
   "m9": {
    "name": "资本行为",
-   "score": 54.60600375234522,
+   "score": 53.134367836360425,
    "confidence": "high",
    "raw": {
     "dividend_n": 3,
@@ -92,10 +92,10 @@
   },
   "m10": {
    "name": "证伪强度",
-   "score": 14.743589743589743,
+   "score": 4.368932038834951,
    "confidence": "high",
    "raw": {
-    "anchor_n": 2,
+    "anchor_n": 1,
     "anchor_confirmed_ratio": 0.0
    }
   }

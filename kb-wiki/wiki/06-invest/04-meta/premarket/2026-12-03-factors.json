@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "code": "600309",
+    "name": "万华化学",
+    "as_of": "2026-12-03",
+    "fetched_at": "2026-12-03T11:56:01+08:00",
+    "window_days": 3,
+    "sources": [
+      "https://search-api-web.eastmoney.com/search/jsonp",
+      "https://np-anotice-stock.eastmoney.com/api/security/ann"
+    ],
+    "item_count": 2,
+    "disclaimer": "线索≠事件成立；标题事实需核验原文，方向票不构成买卖建议（R1/R5/R6）"
+  },
+  "rule_hits": {
+    "E03": 1,
+    "E11": 1
+  },
+  "items": [
+    {
+      "date": "2026-12-03",
+      "title": "万华化学旗下四川公司增资至32亿 增幅约45%",
+      "rule_id": "",
+      "source": "东财新闻搜索",
+      "url": "http://finance.eastmoney.com/a/202612033946388168.html",
+      "channel": "news",
+      "channels": [
+        "news"
+      ],
+      "recall_hits": [
+        "E05",
+        "E06",
+        "E07",
+        "E08",
+        "E09",
+        "E15",
+        "E20"
+      ],
+      "rule_ids": [],
+      "price_signal": false,
+      "needs_verify": true,
+      "raw_rule_ids": []
+    },
+    {
+      "date": "2026-12-03",
+      "title": "纯苯主力合约日内涨超3.00%",
+      "rule_id": "E03+E11",
+      "source": "东财新闻搜索",
+      "url": "http://futures.eastmoney.com/a/202612033946221218.html",
+      "channel": "news",
+      "channels": [
+        "news"
+      ],
+      "recall_hits": [
+        "E11"
+      ],
+      "rule_ids": [
+        "E03",
+        "E11"
+      ],
+      "price_signal": true,
+      "needs_verify": false
+    }
+  ]
+}

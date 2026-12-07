@@ -157,6 +157,21 @@ items:
     source: "东财板块行情 + 指数"
     note: ""
 
+  - id: weekly_direction
+    name: 个股/指数周线方向（低点周→当前周 红绿K+量能）
+    group: data
+    kind: global
+    script: build_weekly_direction_batch.py
+    args: []
+    cadence: daily
+    gate: trading_day
+    needs: [quotes]
+    min_hours: 6
+    slow: false
+    outputs: "wiki/06-invest/04-meta/weekly-direction/ranking.csv, wiki/06-invest/13-market-views/stock-weekly-direction.md"
+    source: "本地日K聚合周K（个股 quotes/{code}-daily.csv + 指数 indexes/{code}-ohlcv.csv），复用 build_weekly_direction.compute"
+    note: "纯本地派生，169 只一次算完；判据与单码脚本同源，只判方向不荐股（R1/R6）。板块/全球指数周线因需 MCP 拉数，走独立 automation，不在此项"
+
   - id: market_stage
     name: 阶段判定（五阶段）
     group: data

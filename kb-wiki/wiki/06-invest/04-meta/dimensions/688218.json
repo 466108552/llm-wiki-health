@@ -1,0 +1,99 @@
+{
+ "code": "688218",
+ "name": "江苏北人",
+ "built_at": "2026-12-02T22:50:06+08:00",
+ "pool_size": 131,
+ "composite": 43.74718660645528,
+ "n_dims": 10,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 36.92307692307693,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.39903382
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 31.53846153846154,
+   "confidence": "low",
+   "raw": {
+    "rev_cagr3": -11.586235664771316,
+    "rev_yoy_latest": 15.5588
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 29.48717948717949,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 23.480500000000003,
+    "nm_avg3": -2.3554333333333326,
+    "roe_avg3": 1.6233333333333333
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 51.53846153846154,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 0.15,
+    "deduct_avg3": 89.3,
+    "ar_gap_inv": 23.4388
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 90.76923076923077,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": 107.47
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 36.15384615384615,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -56.47,
+    "net_debt_ratio_inv": 2.534791252485089
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 25.769230769230774,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": -2.4609999999999985,
+    "growth_premium": -18.95730265436614
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 9.230769230769232,
+   "confidence": "low",
+   "raw": {
+    "pb_cheap": 19.799999999999997
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 72.66355140186916,
+   "confidence": "high",
+   "raw": {
+    "dividend_n": 3,
+    "buyback_incentive_n": 22
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": 53.39805825242718,
+   "confidence": "high",
+   "raw": {
+    "anchor_n": 1,
+    "anchor_confirmed_ratio": 0.0
+   }
+  }
+ }
+}

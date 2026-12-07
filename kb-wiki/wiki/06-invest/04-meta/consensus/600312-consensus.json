@@ -1,8 +1,8 @@
 {
   "code": "600312",
   "name": "平高电气",
-  "as_of": "2026-11-29T16:04:36+08:00",
-  "close_used": 22.56,
+  "as_of": "2026-12-06T16:56:34+08:00",
+  "close_used": 22.5,
   "years": [
     {
       "year": 2023,
@@ -11,7 +11,7 @@
       "bvps": 7.3887,
       "roe_pct": 8.43,
       "net_profit_yi": 8.16,
-      "implied_pe": 37.53,
+      "implied_pe": 37.43,
       "implied_pb": 3.05,
       "revision": {
         "tag": "实际值",
@@ -25,7 +25,7 @@
       "bvps": 7.717,
       "roe_pct": 9.98,
       "net_profit_yi": 10.23,
-      "implied_pe": 29.92,
+      "implied_pe": 29.84,
       "implied_pb": 2.92,
       "revision": {
         "tag": "实际值",
@@ -39,8 +39,8 @@
       "bvps": 8.2889,
       "roe_pct": 10.28,
       "net_profit_yi": 11.2,
-      "implied_pe": 27.34,
-      "implied_pb": 2.72,
+      "implied_pe": 27.26,
+      "implied_pb": 2.71,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -53,12 +53,12 @@
       "bvps": 9.0575,
       "roe_pct": 11.67,
       "net_profit_yi": 14.08,
-      "implied_pe": 21.77,
-      "implied_pb": 2.49,
+      "implied_pe": 21.71,
+      "implied_pb": 2.48,
       "revision": {
-        "tag": "持平",
-        "delta_pct": 0.444,
-        "prev_eps": 1.0316875
+        "tag": "上修",
+        "delta_pct": 0.677,
+        "prev_eps": 1.029294117647
       }
     },
     {
@@ -68,12 +68,12 @@
       "bvps": 10.0646,
       "roe_pct": 12.86,
       "net_profit_yi": 17.08,
-      "implied_pe": 17.89,
+      "implied_pe": 17.84,
       "implied_pb": 2.24,
       "revision": {
         "tag": "持平",
-        "delta_pct": -0.317,
-        "prev_eps": 1.2650625
+        "delta_pct": 0.233,
+        "prev_eps": 1.258117647059
       }
     },
     {
@@ -83,12 +83,12 @@
       "bvps": 11.2613,
       "roe_pct": 13.3,
       "net_profit_yi": 19.7,
-      "implied_pe": 15.54,
+      "implied_pe": 15.5,
       "implied_pb": 2.0,
       "revision": {
         "tag": "持平",
-        "delta_pct": -0.224,
-        "prev_eps": 1.455142857143
+        "delta_pct": 0.139,
+        "prev_eps": 1.449866666667
       }
     }
   ],
@@ -128,8 +128,15 @@
     "note": "已实现为年初至今累计，与全年预测同口径比较；季度间不均衡时完成度不代表线性进度"
   },
   "revision_summary": {
-    "count": 0,
-    "detail": [],
+    "count": 1,
+    "detail": [
+      {
+        "year": 2026,
+        "tag": "上修",
+        "delta_pct": 0.677,
+        "prev_eps": 1.029294117647
+      }
+    ],
     "rule": "|修正幅度| ≤ 0.5% 记持平（避免四舍五入被读成上修）"
   },
   "forecast_inst_count": 12,

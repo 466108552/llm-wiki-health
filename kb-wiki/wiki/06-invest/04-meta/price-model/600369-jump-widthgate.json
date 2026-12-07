@@ -1,0 +1,277 @@
+{
+ "V0_base": {
+  "n": 106,
+  "win": 31.1,
+  "ret": -29.6,
+  "mdd": 58.83,
+  "expo": 79.6,
+  "calmar": -0.5,
+  "switch": 1189,
+  "jumpDays": 3134,
+  "days": 3465
+ },
+ "V1_gate": {
+  "tau0.00": {
+   "n": 106,
+   "win": 31.1,
+   "ret": -29.6,
+   "mdd": 58.83,
+   "expo": 79.6,
+   "calmar": -0.5,
+   "switch": 1189,
+   "jumpDays": 3134,
+   "gateRej": 0
+  },
+  "tau0.10": {
+   "n": 106,
+   "win": 31.1,
+   "ret": -29.6,
+   "mdd": 58.83,
+   "expo": 79.6,
+   "calmar": -0.5,
+   "switch": 1188,
+   "jumpDays": 3000,
+   "gateRej": 134
+  },
+  "tau0.15": {
+   "n": 106,
+   "win": 31.1,
+   "ret": -29.6,
+   "mdd": 58.83,
+   "expo": 79.6,
+   "calmar": -0.5,
+   "switch": 1189,
+   "jumpDays": 2921,
+   "gateRej": 213
+  },
+  "tau0.20": {
+   "n": 106,
+   "win": 31.1,
+   "ret": -29.6,
+   "mdd": 58.83,
+   "expo": 79.6,
+   "calmar": -0.5,
+   "switch": 1187,
+   "jumpDays": 2849,
+   "gateRej": 285
+  },
+  "tau0.30": {
+   "n": 106,
+   "win": 31.1,
+   "ret": -29.6,
+   "mdd": 58.83,
+   "expo": 79.6,
+   "calmar": -0.5,
+   "switch": 1180,
+   "jumpDays": 2754,
+   "gateRej": 380
+  },
+  "tau0.50": {
+   "n": 105,
+   "win": 31.4,
+   "ret": -26.38,
+   "mdd": 56.95,
+   "expo": 79.4,
+   "calmar": -0.46,
+   "switch": 1167,
+   "jumpDays": 2472,
+   "gateRej": 662
+  }
+ },
+ "V2_sticky": {
+  "tau0.10": {
+   "n": 106,
+   "win": 31.1,
+   "ret": -29.6,
+   "mdd": 58.83,
+   "expo": 79.6,
+   "calmar": -0.5,
+   "switch": 1142,
+   "jumpDays": 3214,
+   "stickyKeep": 1998
+  },
+  "tau0.15": {
+   "n": 106,
+   "win": 31.1,
+   "ret": -29.6,
+   "mdd": 58.83,
+   "expo": 79.6,
+   "calmar": -0.5,
+   "switch": 1124,
+   "jumpDays": 3215,
+   "stickyKeep": 2016
+  },
+  "tau0.20": {
+   "n": 106,
+   "win": 31.1,
+   "ret": -29.6,
+   "mdd": 58.83,
+   "expo": 79.6,
+   "calmar": -0.5,
+   "switch": 1097,
+   "jumpDays": 3216,
+   "stickyKeep": 2043
+  },
+  "tau0.30": {
+   "n": 106,
+   "win": 31.1,
+   "ret": -29.6,
+   "mdd": 58.83,
+   "expo": 79.6,
+   "calmar": -0.5,
+   "switch": 1006,
+   "jumpDays": 3210,
+   "stickyKeep": 2135
+  },
+  "tau0.50": {
+   "n": 106,
+   "win": 31.1,
+   "ret": -35.29,
+   "mdd": 58.83,
+   "expo": 79.4,
+   "calmar": -0.6,
+   "switch": 842,
+   "jumpDays": 3255,
+   "stickyKeep": 2299
+  }
+ },
+ "V3_gate_sticky": {
+  "tau0.15": {
+   "n": 106,
+   "win": 31.1,
+   "ret": -29.6,
+   "mdd": 58.83,
+   "expo": 79.6,
+   "calmar": -0.5,
+   "switch": 1135,
+   "jumpDays": 2921,
+   "gateRej": 294
+  },
+  "tau0.30": {
+   "n": 106,
+   "win": 31.1,
+   "ret": -29.6,
+   "mdd": 58.83,
+   "expo": 79.6,
+   "calmar": -0.5,
+   "switch": 1028,
+   "jumpDays": 2713,
+   "gateRej": 497
+  },
+  "tau0.50": {
+   "n": 105,
+   "win": 31.4,
+   "ret": -26.38,
+   "mdd": 56.95,
+   "expo": 79.4,
+   "calmar": -0.46,
+   "switch": 890,
+   "jumpDays": 2366,
+   "gateRej": 889
+  }
+ },
+ "V3_finegrid": {
+  "tau0.30": {
+   "n": 106,
+   "win": 31.1,
+   "ret": -29.6,
+   "mdd": 58.83,
+   "expo": 79.6,
+   "calmar": -0.5
+  },
+  "tau0.35": {
+   "n": 106,
+   "win": 31.1,
+   "ret": -29.6,
+   "mdd": 58.83,
+   "expo": 79.6,
+   "calmar": -0.5
+  },
+  "tau0.40": {
+   "n": 106,
+   "win": 31.1,
+   "ret": -29.6,
+   "mdd": 58.83,
+   "expo": 79.6,
+   "calmar": -0.5
+  },
+  "tau0.45": {
+   "n": 106,
+   "win": 31.1,
+   "ret": -29.6,
+   "mdd": 58.83,
+   "expo": 79.6,
+   "calmar": -0.5
+  },
+  "tau0.48": {
+   "n": 106,
+   "win": 31.1,
+   "ret": -29.6,
+   "mdd": 58.83,
+   "expo": 79.6,
+   "calmar": -0.5
+  },
+  "tau0.50": {
+   "n": 105,
+   "win": 31.4,
+   "ret": -26.38,
+   "mdd": 56.95,
+   "expo": 79.4,
+   "calmar": -0.46
+  },
+  "tau0.52": {
+   "n": 104,
+   "win": 31.7,
+   "ret": -25.2,
+   "mdd": 56.26,
+   "expo": 79.2,
+   "calmar": -0.45
+  },
+  "tau0.55": {
+   "n": 104,
+   "win": 31.7,
+   "ret": -24.48,
+   "mdd": 55.84,
+   "expo": 78.7,
+   "calmar": -0.44
+  },
+  "tau0.60": {
+   "n": 99,
+   "win": 32.3,
+   "ret": -14.32,
+   "mdd": 54.91,
+   "expo": 76.1,
+   "calmar": -0.26
+  }
+ },
+ "V3_trade_check": {
+  "diffTrades": 1,
+  "moved": [
+   "2018-12-11"
+  ],
+  "note": "V3 τ0.50 相对基线仅 2 笔入场日期位移（各换一笔），+22.25pp 全来自这 4 条记录"
+ },
+ "diag": {
+  "goldDays": 599,
+  "supChanged": 14,
+  "dsupMedianPct": 0.0,
+  "dsupMaxPct": 3.0931,
+  "nearFlip": 0,
+  "jumpShareBasePct": 90.4
+ },
+ "meta": {
+  "sym": "600369",
+  "scope": "跳线（skip>=1）学 widthgap 宽度准入，skip0 基线不动",
+  "entry": "ENTRY_017（三条OR，①=M1×M4）+ near=12",
+  "exit": "009a",
+  "assert_base": {
+   "n": 106,
+   "win": 31.1,
+   "ret": -29.6,
+   "mdd": 58.83
+  },
+  "created": "2026-12-05",
+  "rule": "gate：某日 tight 线对含 skip>=1 时，须相对纯 skip0 线对把通道宽度收窄 >= tau，否则退回 skip0 线对（在 tight 线对之上做事后准入，闸门关闭时逐日等于基线）",
+  "verdict": "跳线闸门：收益层零变化（全部 tau 与 base 逐笔全等）；画布层有效（跳线在场日、换线次数下降）"
+ }
+}

@@ -1,23 +1,23 @@
 {
  "code": "002273",
  "name": "水晶光电",
- "built_at": "2026-11-29T18:59:48+08:00",
- "pool_size": 85,
- "composite": 59.62534745971372,
+ "built_at": "2026-12-02T22:50:05+08:00",
+ "pool_size": 131,
+ "composite": 61.58974265937301,
  "n_dims": 10,
  "dims": {
   "m1": {
    "name": "生意结构",
-   "score": 45.238095238095234,
+   "score": 42.272727272727266,
    "confidence": "high",
    "raw": {
-    "seg_hhi_inv": 0.2839393800000001,
+    "seg_hhi_inv": 0.28393937999999996,
     "cust_top1_inv": 0.3942
    }
   },
   "m2": {
    "name": "成长性",
-   "score": 70.50264550264549,
+   "score": 71.24465811965811,
    "confidence": "high",
    "raw": {
     "rev_cagr3": 16.556425449648216,
@@ -27,7 +27,7 @@
   },
   "m3": {
    "name": "盈利能力",
-   "score": 69.84126984126983,
+   "score": 70.76923076923077,
    "confidence": "high",
    "raw": {
     "gm_avg3": 30.063599999999997,
@@ -37,7 +37,7 @@
   },
   "m4": {
    "name": "盈利质量",
-   "score": 45.23809523809524,
+   "score": 44.87179487179487,
    "confidence": "high",
    "raw": {
     "ocf_np_avg3": 1.6466666666666665,
@@ -47,7 +47,7 @@
   },
   "m5": {
    "name": "资产效率",
-   "score": 75.0,
+   "score": 73.88111888111888,
    "confidence": "high",
    "raw": {
     "inv_days_inv": -60.2,
@@ -56,7 +56,7 @@
   },
   "m6": {
    "name": "财务安全",
-   "score": 70.23809523809524,
+   "score": 69.23076923076923,
    "confidence": "high",
    "raw": {
     "debt_ratio_inv": -25.97,
@@ -65,34 +65,34 @@
   },
   "m7": {
    "name": "相对竞争",
-   "score": 65.47619047619047,
+   "score": 67.3076923076923,
    "confidence": "high",
    "raw": {
-    "gm_premium": 4.698633333333326,
-    "growth_premium": 9.17996965842325
+    "gm_premium": 4.122099999999996,
+    "growth_premium": 9.185358460053395
    }
   },
   "m8": {
    "name": "估值位置",
-   "score": 53.249414519906324,
+   "score": 61.712158808933,
    "confidence": "high",
    "raw": {
-    "pe_cheap": 86.1,
-    "pb_cheap": 59.1
+    "pe_cheap": 87.3,
+    "pb_cheap": 60.3
    }
   },
   "m9": {
    "name": "资本行为",
-   "score": 44.41838649155722,
+   "score": 58.29659672015518,
    "confidence": "high",
    "raw": {
     "dividend_n": 3,
-    "buyback_incentive_n": 22
+    "buyback_incentive_n": 33
    }
   },
   "m10": {
    "name": "证伪强度",
-   "score": 57.05128205128206,
+   "score": 56.310679611650485,
    "confidence": "high",
    "raw": {
     "anchor_n": 14,

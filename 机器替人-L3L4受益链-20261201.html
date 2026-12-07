@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>机器替人 · 机器 L3/L4 化受益链梳理（2026-12-01）</title>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+<style>
+  :root{
+    --bg:#f5f7fa; --card:#ffffff; --ink:#1f2329; --sub:#5f6b7a; --faint:#8a95a5;
+    --line:#e3e8ef; --red:#d9363e; --green:#2e9e5b; --blue:#2b6cb0; --amber:#b8860b;
+    --tintRed:#fdf0f0; --tintGreen:#eef8f1; --tintBlue:#eef4fb; --tintAmber:#fdf7e8;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Segoe UI","Microsoft YaHei",sans-serif;line-height:1.7;font-size:15px}
+  .wrap{max-width:1180px;margin:0 auto;padding:28px 22px 60px}
+  h1{font-size:26px;margin:0 0 6px;letter-spacing:.3px}
+  h2{font-size:19px;margin:34px 0 14px;padding-left:11px;border-left:4px solid var(--blue)}
+  h3{font-size:16px;margin:18px 0 10px;color:var(--ink)}
+  p{margin:8px 0}
+  .meta{color:var(--faint);font-size:12.5px;margin-bottom:20px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:14px 0;box-shadow:0 1px 3px rgba(20,30,50,.04)}
+  .tldr{background:linear-gradient(135deg,#fff 0%,#f0f5fb 100%);border-left:5px solid var(--blue)}
+  .tldr .lead{font-size:16px;font-weight:600;line-height:1.8}
+  .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(168px,1fr));gap:12px;margin:16px 0}
+  .kpi{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+  .kpi .v{font-size:23px;font-weight:700;color:var(--blue)}
+  .kpi .v.red{color:var(--red)} .kpi .v.green{color:var(--green)}
+  .kpi .l{font-size:12.5px;color:var(--sub);margin-top:3px}
+  .kpi .s{font-size:11px;color:var(--faint);margin-top:5px}
+  table{width:100%;border-collapse:collapse;font-size:13.5px;margin:10px 0}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+  th{background:#f0f3f8;font-weight:600;color:#33405a}
+  tr:nth-child(even) td{background:#fafbfd}
+  .up{color:var(--red);font-weight:600} .down{color:var(--green);font-weight:600}
+  .tag{display:inline-block;padding:1px 8px;border-radius:20px;font-size:11.5px;margin:1px 3px 1px 0;white-space:nowrap}
+  .tag.core{background:var(--tintRed);color:var(--red);border:1px solid #f3c9cb}
+  .tag.mid{background:var(--tintBlue);color:var(--blue);border:1px solid #c7daf0}
+  .tag.elastic{background:var(--tintAmber);color:var(--amber);border:1px solid #ead7a4}
+  .tag.obs{background:#f0f2f5;color:var(--sub);border:1px solid #dfe3e9}
+  .tag.dual{background:#f3eefb;color:#7b3fa0;border:1px solid #dcc9ee}
+  .layers{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0}
+  .layer{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;position:relative}
+  .layer .hn{font-size:12px;color:#fff;background:var(--blue);border-radius:6px;padding:2px 9px;display:inline-block;margin-bottom:9px}
+  .layer.exec .hn{background:var(--red)} .layer.perc .hn{background:var(--green)}
+  .layer.chain .hn{background:var(--amber)} .layer.data .hn{background:#7b3fa0}
+  .layer ul{margin:0;padding-left:17px;font-size:12.8px;color:var(--sub)}
+  .layer li{margin:5px 0}
+  .layer b{color:var(--ink)}
+  .arrow{text-align:center;color:var(--faint);font-size:20px;margin:-4px 0}
+  .callout{border-radius:10px;padding:14px 18px;margin:14px 0;font-size:14px}
+  .callout.key{background:var(--tintBlue);border:1px solid #c7daf0}
+  .callout.warn{background:var(--tintAmber);border:1px solid #ead7a4}
+  .callout.risk{background:var(--tintRed);border:1px solid #f3c9cb}
+  .callout b{display:block;margin-bottom:4px}
+  .src{color:var(--faint);font-size:11.5px}
+  .chartbox{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0}
+  .chart{width:100%;height:430px}
+  .chart.sm{height:360px}
+  .note{font-size:12.5px;color:var(--sub)}
+  .foot{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);font-size:12px;color:var(--faint)}
+  .disc{background:#f0f2f5;border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin-top:18px;font-size:12.5px;color:var(--sub)}
+  @media(max-width:820px){.layers{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>机器替人 · 机器 L3/L4 化受益链梳理</h1>
+  <div class="meta">主题投资研究 · 数据截至 2026-12-01 收盘 · 财报为 2026 前三季 · 政策为一手文件 · 券商测算已标注 ⚠️ · 不构成买卖建议（R1）</div>
+
+  <div class="card tldr">
+    <div class="lead">"机器替人"在 A 股落在两条共用同一套硬件的产业链：<b>L3/L4 自动驾驶</b>（把人从驾驶任务拿掉）与<b>具身智能/人形机器人</b>（把人从工位拿掉）。真正的卡点不是"全链受益"，而是<b>责任转移倒逼的硬件冗余</b>——由法规强制、增量确定；但 2027 年 L3 车型基数仍是两位数，这些标的相关收入大概率不足以单独拆分披露，当下是<b>订单与定点的故事，不是利润的故事</b>。</div>
+  </div>
+
+  <div class="kpis">
+    <div class="kpi"><div class="v">+1.5~3万</div><div class="l">L3 单车硬件价值增量（元）</div><div class="s">⚠️ 卖方测算，非本库数字</div></div>
+    <div class="kpi"><div class="v">3~6 颗</div><div class="l">L3 激光雷达需求（L2 为 0~1 颗）</div><div class="s">行业预期，国标未规定颗数</div></div>
+    <div class="kpi"><div class="v">500+ TOPS</div><div class="l">L3 域控算力门槛（L2 约 100~200）</div><div class="s">需双芯片/双域控热备</div></div>
+    <div class="kpi"><div class="v red">9 → 2</div><div class="l">L3 试点联合体 → 实际准入车型</div><div class="s">通道产能本身即瓶颈</div></div>
+    <div class="kpi"><div class="v">+432%</div><div class="l">2026H1 全球人形机器人出货同比</div><div class="s">近 2.5 万台，中国超 1.9 万台</div></div>
+  </div>
+
+  <h2>一、驱动来源与政策锚点：哪部分是一手，哪部分是叙事</h2>
+  <div class="card">
+    <p><b>驱动力 = 技术演进（具身智能量产）+ 政策强制（L3 责任切换）</b>。后者确定性更高，因为增量来自法规而非终端需求。</p>
+    <table>
+      <tr><th style="width:38%">政策 / 标准</th><th style="width:24%">机构 / 时间</th><th>可操作含义（本库从原文推出）</th><th>级别</th></tr>
+      <tr><td>GB 44721—2026《智能网联汽车 自动驾驶系统安全要求》</td><td>市场监管总局/国标委<br>2026-07-30 批准<br><b>2027-07-01 实施</b></td><td>适用 L3/L4；<b>L3 必须具备"驾驶人接管能力监测"</b>→ DMS 从竞争配置变<b>准入前置条件</b>，是全链唯一由国标原文直接点名的零部件</td><td><span class="tag core">一手·强制</span></td></tr>
+      <tr><td>首批 L3 附条件准入</td><td>工信部第 401 批<br>2025-12-15</td><td>长安深蓝 SL03、北汽极狐阿尔法 S；限重庆/北京指定路段。第二批准入截至 2026-10 仍在推进、名单未披露</td><td><span class="tag core">一手</span></td></tr>
+      <tr><td>智能网联汽车准入和上路通行试点管理办法</td><td>四部门<br>2026-07-01 施行</td><td>系统激活期事故由<b>生产企业</b>承担 → 不冗余就不敢认责、不认责就拿不到准入</td><td><span class="tag core">一手</span></td></tr>
+      <tr><td>DSSAD 强制记录 / 线控转向放开</td><td>GB 44497-2024（2026-01 起）<br>GB 17675-2025</td><td>自动驾驶数据记录成责任认定取证基础；线控转向获量产资格</td><td><span class="tag core">一手</span></td></tr>
+      <tr><td>2030 年 L3+ 渗透率 &gt;35%、芯片市场 289 亿、线控转向 376 亿</td><td>中国科协 / 行业测算</td><td class="src">⚠️ 卖方/协会预测，口径之间曾出现一倍以上分歧，本库不采信具体数值</td><td><span class="tag obs">预测·需核实</span></td></tr>
+    </table>
+    <p class="src">来源：知识库 [[autonomous-driving]] 政策锚点（工信部/国标委原文）· 本次检索的政策媒体转述（顶端新闻 2026、电子工程专辑 2026-11）。</p>
+  </div>
+
+  <h2>二、产业链全景：两条链，一套硬件底座</h2>
+  <div class="layers">
+    <div class="layer perc">
+      <span class="hn">感知层</span>
+      <ul>
+        <li><b>车：</b>车载 CIS、镜头、超声波/毫米波雷达、激光雷达</li>
+        <li><b>机器人：</b>3D 视觉、力/触觉、电子皮肤</li>
+        <li><b>逻辑：</b>数量冗余 + 精度提升</li>
+      </ul>
+    </div>
+    <div class="layer">
+      <span class="hn">决策层</span>
+      <ul>
+        <li><b>车：</b>智驾域控 500+TOPS、双芯片热备</li>
+        <li><b>机器人：</b>运动控制、具身大脑/世界动作模型</li>
+        <li><b>逻辑：</b>算力冗余，单车价值量最大增量</li>
+      </ul>
+    </div>
+    <div class="layer exec">
+      <span class="hn">执行层 ← 卡点</span>
+      <ul>
+        <li><b>车：</b>线控制动（WCBS/EMB）、线控转向（SBW）</li>
+        <li><b>机器人：</b>减速器、丝杠、电机、灵巧手、执行器总成</li>
+        <li><b>逻辑：</b>单点失效须安全停车 → 强制冗余</li>
+      </ul>
+    </div>
+    <div class="layer data">
+      <span class="hn">数据与安全</span>
+      <ul>
+        <li><b>车：</b>DMS 接管监测、DSSAD 记录、检测认证</li>
+        <li><b>机器人：</b>数据采集、训练场、安全评测</li>
+        <li><b>逻辑：</b>合规义务触发，与销量无关</li>
+      </ul>
+    </div>
+  </div>
+  <p class="note">传导方向：感知 → 决策 → 执行 → 数据与安全。车的"责任转移"与机器人的"量产验证"是两种不同确定性的驱动，不可混为一谈。</p>
+
+  <h2>三、卡点识别：先看"按款收 vs 按辆收"这一列</h2>
+  <div class="callout key">
+    <b>本库原创判断（[[autonomous-driving]]）：按款收 vs 按辆收，决定 2027 年谁能真拿到钱</b>
+    检测认证/合规支出按<b>车型款数</b>计（款数从 2 到 20 就是 10 倍，但绝对额极小）；执行层/感知层按<b>装车量</b>计（弹性大，但 2027 年几乎没有量）。
+    2027 年 L3 车型基数只有个位到十位数、渗透率极低——<b>两者都不是 2027 年的利润故事，只是订单与定点的故事</b>。
+  </div>
+  <div class="card">
+    <table>
+      <tr><th>环节</th><th>增量性质</th><th>强制/竞争</th><th>单车价值增量</th><th>2027 可观测先行指标</th></tr>
+      <tr><td><b>检测认证</b></td><td>合规支出</td><td><span class="tag core">强制·每款必送检</span></td><td>按"款"收，不按"辆"</td><td>工信部准入公告 L3 车型数；检测业务收入增速</td></tr>
+      <tr><td><b>执行层·线控底盘</b></td><td>硬件冗余</td><td><span class="tag core">强制</span></td><td>数千元级</td><td>L3 车型 BOM 披露；冗余版本定点数</td></tr>
+      <tr><td><b>监测层·DMS+DSSAD</b></td><td>硬件+算法</td><td><span class="tag core">强制·国标点名</span></td><td>百元级</td><td>DMS 前装率月度数据；DSSAD 强制清单</td></tr>
+      <tr><td>决策层·域控</td><td>算力冗余</td><td><span class="tag mid">竞争性</span></td><td>最大</td><td>定点公告、量产节点（均胜 2027 年中为唯一公开时点）</td></tr>
+      <tr><td>感知层·激光雷达/CIS</td><td>数量冗余</td><td><span class="tag obs">半强制</span></td><td>较大</td><td>单车传感器配置拆解、前装颗数</td></tr>
+      <tr><td>整车</td><td>责任承担者</td><td><span class="tag obs">合规成本项</span></td><td class="down">负向（早期压制单车利润）</td><td>L3 车型交付量、首例事故责任判例</td></tr>
+    </table>
+  </div>
+
+  <h2>四、受益标的分层（含代码 / 估值 / 年初至今表现）</h2>
+  <div class="card">
+    <p class="note">分层依据：受益逻辑直接度 + 收入可验证性 + 法规强制程度（<b>定性排序</b>，非量化打分）。价格/PE/涨跌为 2026-12-01 收盘，来源 westock 行情接口；财报为 2026 前三季公司公告/研报转述。</p>
+    <table>
+      <tr><th style="width:11%">层级</th><th style="width:20%">标的（代码）</th><th style="width:16%">环节</th><th style="width:10%">PE(TTM)</th><th style="width:10%">年初至今</th><th>受益逻辑 / 量化看点</th></tr>
+      <tr><td><span class="tag core">核心龙头</span></td><td>伯特利 <b>603596</b></td><td>线控制动/转向</td><td>16.4x</td><td class="down">−23.1%</td><td>线控底盘布局最完整；WCBS One-Box 量产、全球率先全干式 EMB 量产并获 ASIL-D，2026-06 控股豫北补全 EPS。<b>链内估值最低、法规冗余主标的</b></td></tr>
+      <tr><td><span class="tag core">核心龙头</span></td><td>德赛西威 <b>002920</b></td><td>智驾域控</td><td>18.8x</td><td class="down">−33.9%</td><td>域控覆盖 L2–L4；2026 前三季营收 244.20 亿(+9.33%)、归母 18.35 亿(+2.67%)，<b>全链少数仍正增长</b>，但增速较 2025 同期明显走弱</td></tr>
+      <tr><td><span class="tag core">核心龙头</span></td><td>中国汽研 <b>601965</b></td><td>检测认证</td><td class="src">见页</td><td class="src">见页</td><td>L3/L4 每款强制送检，<b>最先产生确定性收入</b>的环节，早于零部件放量；按款收费、与销量解耦</td></tr>
+      <tr><td><span class="tag mid">容量中军</span></td><td>拓普集团 <b>601689</b></td><td>线控底盘+执行器</td><td>37.1x</td><td class="down">−31.1%</td><td>特斯拉 Tier0.5；轻量化底盘单车价值超 5000 元，墨西哥工厂就近配套；<b>双链交叉</b></td></tr>
+      <tr><td><span class="tag mid">容量中军</span></td><td>三花智控 <b>002050</b></td><td>热管理+执行器总成</td><td>38.1x</td><td class="down">−35.8%</td><td>特斯拉机器人链总成核心；市值约 1481 亿，<b>双链交叉</b></td></tr>
+      <tr><td><span class="tag mid">容量中军</span></td><td>均胜电子 <b>600699</b></td><td>域控+灵巧手/电子皮肤</td><td>25.8x</td><td class="down">−37.3%</td><td>L3/L4 域控计划 2027 年中量产（唯一公开时点）；前三季定点全生命周期订单约 615 亿；但营收 −8.63%、归母 −14.51%。<b>双链交叉，预期强于报表</b></td></tr>
+      <tr><td><span class="tag mid">容量中军</span></td><td>汇川技术 <b>300124</b></td><td>伺服/运动控制</td><td>28.9x</td><td class="down">−26.0%</td><td>工控与伺服龙头，机器人运动控制核心；市值约 1503 亿</td></tr>
+      <tr><td><span class="tag mid">容量中军</span></td><td>豪威集团 <b>603501</b></td><td>车载 CIS</td><td>33.9x</td><td class="down">−32.9%</td><td>全球车载 CIS 龙头（原韦尔），供特斯拉、比亚迪；感知冗余数量提升受益</td></tr>
+      <tr><td><span class="tag elastic">高弹性小票</span></td><td>浙江世宝 <b>002703</b></td><td>线控转向 SBW</td><td>66.8x</td><td class="down">−28.0%</td><td>唯一进入工信部目录的本土 SBW 方案，定点奇瑞/吉利/蔚来/理想，首个项目 2026H2 量产；弹性大、波动亦大</td></tr>
+      <tr><td><span class="tag elastic">高弹性小票</span></td><td>双环传动 <b>002472</b></td><td>减速器</td><td>27.3x</td><td class="down">−12.2%</td><td>机器人减速器，国产减速器产量同比 +44.4%（统计局首次单独点名该零部件）；链内跌幅最小</td></tr>
+      <tr><td><span class="tag elastic">高弹性小票</span></td><td>豪恩汽电 <b>301488</b></td><td>超声波/毫米波雷达</td><td class="up">186.1x</td><td class="down">−40.1%</td><td>超声波雷达本土市占率居前，4D 成像毫米波已定点，向低算力域控与机器人感知延伸；<b>估值极高、业绩体量小</b></td></tr>
+      <tr><td><span class="tag obs">观察·概念映射</span></td><td>万集科技 <b>300552</b> / 联创电子 <b>002036</b> / 经纬恒润 <b>688326</b> / 机器人(新松) <b>300024</b></td><td>激光雷达 / 车载光学 / 域控 / 本体</td><td class="down">均亏损</td><td class="down">−41~−53%</td><td>逻辑相关但报表未兑现：万集/联创/经纬恒润 PE 为负，新松 2026 前三季归母 −3.18 亿且亏损同比扩大近一倍（增收不增利）</td></tr>
+      <tr><td><span class="tag obs">观察·高估值</span></td><td>奥比中光-W <b>688322</b></td><td>3D 视觉/机器人感知</td><td class="up">484.2x</td><td class="up">+22.6%</td><td>全链唯一 YTD 上涨标的，估值 484x；感知层叙事强、盈利支撑弱</td></tr>
+    </table>
+  </div>
+
+  <div class="callout key">
+    <b>两条链的交叉点 = 双重受益（值得优先研究）</b>
+    <span class="tag dual">均胜电子 600699</span><span class="tag dual">拓普集团 601689</span><span class="tag dual">三花智控 002050</span><span class="tag dual">浙江荣泰 300688</span><span class="tag dual">豪恩汽电 301488</span>
+    <br>同一套"感知—决策—执行"硬件同时供给车与机器人，估值锚可从单一链切到两链合计的订单池。
+  </div>
+
+  <h2>五、估值与股价状态（数据图）</h2>
+  <div class="chartbox">
+    <h3>年初至今涨跌幅：全链普跌，唯一上涨的是高估值感知标的</h3>
+    <div id="chartYtd" class="chart"></div>
+    <p class="src">来源：westock 行情接口，2026-12-01 收盘。A 股语境红涨绿跌。</p>
+  </div>
+  <div class="chartbox">
+    <h3>PE(TTM) 分化：执行层估值最低，感知/概念端溢价最高</h3>
+    <div id="chartPe" class="chart sm"></div>
+    <p class="src">来源：westock 行情接口，2026-12-01 收盘。亏损标的（经纬恒润/联创/万集/新松/机器人）不纳入 PE 图——空值不入图。</p>
+  </div>
+
+  <h2>六、风险与伪受益识别（不回避）</h2>
+  <div class="callout risk">
+    <b>反向声音：现在把这个主题当"当下业绩驱动"来买，是错误归因</b>
+    整条链 2026 年 YTD 普跌 23%–53%，同时基本面在恶化——均胜归母 −14.51%、经纬恒润亏损 3.93 亿、德赛西威增速从 +27% 降到 +2.67%。
+    存储芯片/PCB 涨价与整车端降价双向挤压毛利。<b>L3 逻辑目前更多是订单与定点层面的预期实现，尚未在利润表体现</b>。
+  </div>
+  <div class="card">
+    <table>
+      <tr><th style="width:24%">风险 / 伪受益</th><th>具体表现与反证</th></tr>
+      <tr><td>政策节奏风险</td><td>准入漏斗 9→2 走了两年多；第二批准入截至 2026-10 名单未出。若 2027 年底名单仍为空 → 车型基数停在个位数，"单车价值增量 × 极小销量"对报表无意义，链条退化为概念。新《道路交通安全法》修订草案仍在审议、未生效。</td></tr>
+      <tr><td>国标延期风险</td><td>GB 44721—2026 原文用"拟"2027-07-01 实施；延期或过渡期放宽 → 合规增量时点整体后移，六环节排序作废重排。</td></tr>
+      <tr><td>盈利能力承压</td><td>2026 前三季：均胜毛利率 17.5%(−0.8pct)、经纬恒润 17.84%(−4.95pct)、华阳集团 16.16%(−2.77pct)；整车降价向上游传导。</td></tr>
+      <tr><td>人形机器人量产风险</td><td>价格已从百万元级降至十万元级，但灵巧手寿命/散热/触觉覆盖率仍是硬约束，供应链兑现可能慢于预期。整机厂新松已"增收不增利"。</td></tr>
+      <tr><td>A 股标的不完整</td><td>芯片（地平线 09660、黑芝麻 02533）、激光雷达（禾赛 HSAI、速腾 02498）、Robotaxi 运营（小马 PONY、文远 WRD）核心标的均在港股/美股，A 股只能通过域控、线控、光学等间接参与。</td></tr>
+      <tr><td>伪受益识别</td><td>整车是合规成本项（利润负向）；激光雷达"3–6 颗"是行业预期、国标未规定颗数；"L3 收入占比"在 2027 年不可观测，不能作为锚点。</td></tr>
+    </table>
+  </div>
+
+  <h2>七、优先研究顺序与验证指标</h2>
+  <div class="card">
+    <p><b>顺序：卡点先动 → 扩散后到下游/跟风。</b>先看法规强制、按款收费、且已有量产时点的环节；再看按辆收费、依赖放量的环节；最后才是概念映射。</p>
+    <table>
+      <tr><th style="width:8%">次序</th><th style="width:24%">环节</th><th style="width:26%">验证指标（先行，早于收入 12–24 个月）</th><th>证伪信号</th></tr>
+      <tr><td>①</td><td>检测认证 + 线控底盘（强制冗余）</td><td>工信部准入公告 L3 车型数；线控制动/转向冗余版本定点数</td><td>第二批准入到 2027 年底仍为空</td></tr>
+      <tr><td>②</td><td>DMS 监测（国标点名）</td><td>DMS 前装率月度数据（2025 年前装 472.61 万辆、搭载率 20.58%）</td><td>DSSAD 未进强制配置清单</td></tr>
+      <tr><td>③</td><td>域控（放量弹性最大）</td><td>定点公告、量产节点（均胜 2027 年中为唯一公开时点）</td><td>均胜量产节点从 2027 年中推后</td></tr>
+      <tr><td>④</td><td>感知层（数量冗余）</td><td>单车传感器配置公开拆解、激光雷达前装颗数</td><td>配置未升级、颗数停留 L2 水平</td></tr>
+      <tr><td>⑤</td><td>机器人执行器/减速器/丝杠</td><td>特斯拉链订单与产能爬坡（Q4 为关键验证期）；国产减速器产量增速</td><td>量产与部署进度不及预期</td></tr>
+    </table>
+    <p class="note">一句话：股价对 L3 的反应会领先报表确收，锚点的作用是在叙事和现实之间留一道可回溯的校验线，而不是提前替报表下结论（R4 不追噪音）。</p>
+  </div>
+
+  <div class="foot">
+    数据来源层级：一手（工信部/国标委/公司公告/知识库 [[autonomous-driving]] 政策锚点）· 非一手（券商研报、财经媒体转述，已标 ⚠️/需核实原文）· 行情（westock 接口 2026-12-01 收盘）· 财报（2026 前三季）。
+  </div>
+
+  <div class="disc">
+    <b>免责声明</b>：以上内容基于公开数据和量化分析，仅供参考，不构成投资建议。市场有风险，投资需谨慎。任何投资决策应结合个人风险承受能力、资金状况和投资目标独立判断，必要时咨询持牌专业机构。过往表现不预示未来收益。
+    <br><br>本库契约：R1 不荐股、不给目标价与买卖指令 · R5 卖方测算不作本库数字 · R6 九法只定时机不改价值。
+  </div>
+
+</div>
+
+<script>
+(function(){
+  var ink = '#1f2329', sub = '#5f6b7a', line = '#e3e8ef', red = '#d9363e', green = '#2e9e5b';
+
+  var ytd = [
+    {name:'经纬恒润 688326', value:-53.0},
+    {name:'联创电子 002036', value:-50.8},
+    {name:'万集科技 300552', value:-41.5},
+    {name:'豪恩汽电 301488', value:-40.1},
+    {name:'均胜电子 600699', value:-37.3},
+    {name:'三花智控 002050', value:-35.8},
+    {name:'德赛西威 002920', value:-33.9},
+    {name:'豪威集团 603501', value:-32.9},
+    {name:'拓普集团 601689', value:-31.1},
+    {name:'机器人 300024', value:-28.2},
+    {name:'汇川技术 300124', value:-26.0},
+    {name:'伯特利 603596', value:-23.1},
+    {name:'双环传动 002472', value:-12.2},
+    {name:'奥比中光 688322', value:22.6}
+  ];
+  var ytdData = ytd.map(function(d){
+    return {value: d.value, itemStyle: {color: d.value >= 0 ? red : green}};
+  });
+
+  var c1 = echarts.init(document.getElementById('chartYtd'));
+  c1.setOption({
+    tooltip: {trigger:'axis', axisPointer:{type:'shadow'}, formatter:'{b}<br/>年初至今：{c}%'},
+    grid: {left:115, right:45, top:10, bottom:30},
+    xAxis: {type:'value', name:'%', axisLabel:{color:sub}, splitLine:{lineStyle:{color:line}}},
+    yAxis: {type:'category', data:ytd.map(function(d){return d.name;}), axisLabel:{color:ink, fontSize:11.5}, axisLine:{lineStyle:{color:line}}},
+    series: [{
+      name:'年初至今', type:'bar', data:ytdData, barWidth:'62%',
+      label:{show:true, position:'right', color:sub, fontSize:11, formatter:'{c}%'}
+    }]
+  });
+
+  var pe = [
+    {name:'伯特利 603596', value:16.4},
+    {name:'德赛西威 002920', value:18.8},
+    {name:'均胜电子 600699', value:25.8},
+    {name:'双环传动 002472', value:27.3},
+    {name:'汇川技术 300124', value:28.9},
+    {name:'豪威集团 603501', value:33.9},
+    {name:'拓普集团 601689', value:37.1},
+    {name:'三花智控 002050', value:38.1},
+    {name:'浙江世宝 002703', value:66.8},
+    {name:'豪恩汽电 301488', value:186.1},
+    {name:'奥比中光 688322', value:484.2}
+  ];
+  var c2 = echarts.init(document.getElementById('chartPe'));
+  c2.setOption({
+    tooltip: {trigger:'axis', axisPointer:{type:'shadow'}, formatter:'{b}<br/>PE(TTM)：{c}x'},
+    grid: {left:115, right:50, top:10, bottom:30},
+    xAxis: {type:'value', name:'倍', axisLabel:{color:sub}, splitLine:{lineStyle:{color:line}}},
+    yAxis: {type:'category', data:pe.map(function(d){return d.name;}), axisLabel:{color:ink, fontSize:11.5}, axisLine:{lineStyle:{color:line}}},
+    series: [{
+      name:'PE(TTM)', type:'bar', data:pe.map(function(d){return d.value;}), barWidth:'62%',
+      itemStyle:{color:'#2b6cb0'},
+      label:{show:true, position:'right', color:sub, fontSize:11, formatter:'{c}x'}
+    }]
+  });
+
+  window.addEventListener('resize', function(){ c1.resize(); c2.resize(); });
+})();
+</script>
+</body>
+</html>

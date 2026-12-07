@@ -1,0 +1,29 @@
+/* ============================================================
+   sticky-table-header.css
+   作用：宽表滚动时固定表头（标题行），解决列名滚出视野的问题。
+   生效范围：仅带 frontmatter `cssclasses: [sticky-table]` 的页面，
+             避免影响全库其他笔记。
+   原理：Obsidian 把宽表包在 .table-wrapper（overflow-x:auto）里，
+         单纯给 th 加 sticky 会失效；让 wrapper 自身成为滚动容器并在
+         内部滚动，表头 sticky 才可靠生效。
+   ============================================================ */
+
+.sticky-table .table-wrapper {
+  max-height: 78vh;   /* 表格超过约 78% 视口高度时在表内滚动 */
+  overflow: auto;     /* 同时具备横向 + 纵向滚动，激活 sticky 链 */
+}
+
+.sticky-table .table-wrapper table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background-color: var(--background-secondary);
+  border-bottom: 2px solid var(--interactive-accent);
+  /* 防止滚动时下方单元格文字从表头透上来 */
+  box-shadow: inset 0 -1px 0 var(--background-modifier-border);
+}
+
+/* 悬停行高亮，长表横向对齐更易读 */
+.sticky-table .table-wrapper tbody tr:hover {
+  background-color: var(--background-modifier-hover);
+}

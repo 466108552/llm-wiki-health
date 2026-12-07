@@ -2,17 +2,17 @@
   "code": "300552",
   "name": "万集科技",
   "secid": "0.300552",
-  "fetch_time": "2026-11-29T17:27:36+08:00",
+  "fetch_time": "2026-11-30T21:32:14+08:00",
   "snapshot": {
     "name": "万集科技",
-    "last": 17.59,
-    "high": 17.6,
-    "low": 15.81,
-    "open": 15.9,
-    "prev_close": 15.83,
-    "pct": 11.12,
-    "volume_lots": 58199.0,
-    "amount_cny": 98037904.0,
+    "last": 18.25,
+    "high": 18.48,
+    "low": 17.44,
+    "open": 17.61,
+    "prev_close": 17.59,
+    "pct": 3.75,
+    "volume_lots": 56602.0,
+    "amount_cny": 102090000.0,
     "mkt_cap_cny": 3749011440.08,
     "float_cap_cny": 2426676400.34,
     "pe_ttm": -63.53,
@@ -124,6 +124,12 @@
     "note": "东财行业板块口径（≈496 个），与申万 124 行业排名不可直接比较"
   },
   "units": "价格 元CNY / 量 手 / 额 元 / 涨幅 %",
-  "data_point": "2026-11-27",
-  "date_fixes": []
+  "data_point": "2026-11-30",
+  "date_fixes": [],
+  "source": "fallback/tencent+sina（东财 push2 沙盒代理拦截）",
+  "stale_fields": {
+    "fund_flow_recent": "保留 11-27 值，东财对应接口未恢复",
+    "indexes": "保留 11-27 值，东财对应接口未恢复",
+    "sector_rank": "保留 11-27 值，东财对应接口未恢复"
+  }
 }

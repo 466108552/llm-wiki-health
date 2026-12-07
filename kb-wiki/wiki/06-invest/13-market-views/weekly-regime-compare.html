@@ -1,0 +1,67 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>同一规则 · 周线级别两用法对比（个股 vs 板块）</title>
+<style>
+body{font-family:-apple-system,"PingFang SC",sans-serif;margin:0;background:#f6f7fb;color:#222}
+.wrap{max-width:1200px;margin:0 auto;padding:24px}
+h1{font-size:23px;margin:0 0 6px}h2{font-size:17px;margin:26px 0 10px;border-left:4px solid #2b5cff;padding-left:9px}
+.card{background:#fff;border:1px solid #e3e6ef;border-radius:8px;padding:14px 16px;margin:10px 0;overflow-x:auto}
+.boundary{background:#fff8e6;border:1px solid #f0d79a;border-radius:6px;padding:10px 13px;font-size:13px;line-height:1.75}
+table{border-collapse:collapse;width:100%;font-size:12.5px}th,td{border:1px solid #dfe3ee;padding:6px 8px;text-align:right;white-space:nowrap}
+th{background:#f0f3fa;font-weight:600}td.l,th.l{text-align:left}
+.up{color:#c0392b;font-weight:600}.dn{color:#1a7a3c;font-weight:600}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:12px 0}
+.kpi{background:#fff;border:1px solid #e3e6ef;border-radius:8px;padding:11px}
+.kpi .v{font-size:19px;font-weight:700;color:#2b5cff}.kpi .l{font-size:11px;color:#666;line-height:1.5}
+.note{font-size:12px;color:#666;margin-top:7px;line-height:1.6}
+.hl{background:#f0f4ff;font-weight:600}.scroll{max-height:480px;overflow:auto}
+</style></head>
+<body><div class="wrap">
+<h1>同一规则 · 周线级别两用法对比</h1>
+<div class="boundary"><b>规则不变，只换数据周期</b>：入场＝周K金叉(MA5上穿MA72)且M72向上(Δ=MA72[t]−MA72[t−10]>0)；离场＝周K死叉(MA5下穿MA12)时 M12向下出、M12向上且放量(量比≥1.5)出、缩量持有。周线收盘确认无前视，成本单边0.1%，只做多，期末强平。<br>
+<b>对比对象</b>：<b>个股周K</b>（179只A股）× <b>申万一级板块周K</b>（31个）。2024-01-01 起。板块指数用周K（库内无板块日K，已与用户确认）。非买卖建议。</div>
+<div class="kpis" id="kpis"></div>
+
+<h2>① 两种用法总览</h2>
+<div class="card"><table id="sum"></table>
+<div class="note">「每笔平均/中位」＝全部回合逐笔收益的均值/中位数（已扣双边成本）。「单标的收益中位」＝每个标的期末策略收益的中位数（比均值稳健，避免少数牛股拉高）。「超额中位」＝各标的策略收益减买入持有的中位数。</div></div>
+
+<h2>② 与日线级别的对照</h2>
+<div class="card"><table id="daily"></table>
+<div class="note">日线数据来自已登记批量回测 UNI-001（165只A股，377笔）。周线频率低、持有期长，夏普/年化需按持有周数折算，不能直接比总收益。</div></div>
+
+<h2>③ 分板块明细（申万一级31个）</h2>
+<div class="card"><div class="scroll"><table id="sectors"></table></div>
+<div class="note">按每笔平均收益降序。n=0 表示 2024 起该板块周K未触发合格金叉（M72向上过滤）。</div></div>
+
+<h2>④ 参数敏感性（周线，W × 放量阈值）</h2>
+<div class="card"><table id="sens"></table>
+<div class="note">每笔平均收益%（回合数）。周线样本 n 小，参数跳变属正常，谨慎解读。</div></div>
+
+<h2>⑤ 结论</h2><div class="card" id="final"></div>
+<div class="note">数据源：westock data_kline 周K（stock-week 179只 / sector-week 414个，取sw1一级31个）。成本单边0.1%。非投资建议。</div>
+</div><script>
+const D={"meta":{"purpose":"同一规则周线级别两用法对比（个股vs板块）","primary":"westock周K前复权","start":"2024-01-01","w":10,"th":1.5,"cost":0.001,"note":"非买卖建议 R1/R5/R6"},"stock":{"key":"stock","label":"个股周K（179只A股）","n_stocks":164,"n_trade":90,"n":104,"wins":42,"win":40.4,"avg":15.69,"med":-7.83,"med_ret":0.0,"med_excess":-21.86,"med_mdd":18.62,"avg_hold":38.1},"sector":{"key":"sector","label":"申万一级板块周K（31个）","n_stocks":31,"n_trade":9,"n":10,"wins":4,"win":40.0,"avg":-4.13,"med":-5.88,"med_ret":0.0,"med_excess":-4.78,"med_mdd":0.0,"avg_hold":33.1},"daily":[{"label":"日线 · 165只A股（UNI-001）","n_stocks":165,"n":377,"win":46.2,"avg":10.16,"med":-1.09,"med_excess":-8.31,"hold":"—","hl":true},{"label":"周线 · 个股（本页）","n_stocks":164,"n":104,"win":40.4,"avg":15.69,"med":-7.83,"med_excess":-21.86,"hold":"38.1周","hl":false},{"label":"周线 · 申万一级板块（本页）","n_stocks":31,"n":10,"win":40.0,"avg":-4.13,"med":-5.88,"med_excess":-4.78,"hold":"33.1周","hl":false}],"sector_rows":[{"code":"pt01801960","name":"石油石化","n":1,"win":100.0,"avg":12.19,"med":12.19,"ret":12.3,"bench":15.22,"excess":-2.92},{"code":"pt01801780","name":"银行","n":1,"win":100.0,"avg":7.37,"med":7.37,"ret":7.47,"bench":51.7,"excess":-44.23},{"code":"pt01801160","name":"公用事业","n":1,"win":100.0,"avg":2.46,"med":2.46,"ret":2.57,"bench":8.59,"excess":-6.02},{"code":"pt01801110","name":"家用电器","n":2,"win":50.0,"avg":-1.04,"med":-1.04,"ret":-2.2,"bench":31.1,"excess":-33.3},{"code":"pt01801030","name":"基础化工","n":1,"win":0.0,"avg":-5.1,"med":-5.1,"ret":-5.0,"bench":5.59,"excess":-10.6},{"code":"pt01801770","name":"通信","n":1,"win":0.0,"avg":-8.94,"med":-8.94,"ret":-8.85,"bench":125.03,"excess":-133.88},{"code":"pt01801750","name":"计算机","n":1,"win":0.0,"avg":-13.55,"med":-13.55,"ret":-13.46,"bench":3.34,"excess":-16.81},{"code":"pt01801950","name":"煤炭","n":1,"win":0.0,"avg":-14.36,"med":-14.36,"ret":-14.27,"bench":8.01,"excess":-22.29},{"code":"pt01801210","name":"社会服务","n":1,"win":0.0,"avg":-19.25,"med":-19.25,"ret":-19.17,"bench":-19.47,"excess":0.3},{"code":"pt01801890","name":"机械设备","n":0,"win":null,"avg":null,"med":null,"ret":0.0,"bench":31.01,"excess":-31.01},{"code":"pt01801880","name":"汽车","n":0,"win":null,"avg":null,"med":null,"ret":0.0,"bench":6.69,"excess":-6.69},{"code":"pt01801050","name":"有色金属","n":0,"win":null,"avg":null,"med":null,"ret":0.0,"bench":48.89,"excess":-48.89},{"code":"pt01801740","name":"国防军工","n":0,"win":null,"avg":null,"med":null,"ret":0.0,"bench":11.0,"excess":-11.0},{"code":"pt01801710","name":"建筑材料","n":0,"win":null,"avg":null,"med":null,"ret":0.0,"bench":5.37,"excess":-5.37},{"code":"pt01801180","name":"房地产","n":0,"win":null,"avg":null,"med":null,"ret":0.0,"bench":-23.33,"excess":23.33},{"code":"pt01801140","name":"轻工制造","n":0,"win":null,"avg":null,"med":null,"ret":0.0,"bench":-14.46,"excess":14.46},{"code":"pt01801200","name":"商贸零售","n":0,"win":null,"avg":null,"med":null,"ret":0.0,"bench":-16.44,"excess":16.44},{"code":"pt01801760","name":"传媒","n":0,"win":null,"avg":null,"med":null,"ret":0.0,"bench":4.78,"excess":-4.78},{"code":"pt01801120","name":"食品饮料","n":0,"win":null,"avg":null,"med":null,"ret":0.0,"bench":-19.32,"excess":19.32},{"code":"pt01801150","name":"医药生物","n":0,"win":null,"avg":null,"med":null,"ret":0.0,"bench":-12.14,"excess":12.14},{"code":"pt01801790","name":"非银金融","n":0,"win":null,"avg":null,"med":null,"ret":0.0,"bench":17.48,"excess":-17.48},{"code":"pt01801980","name":"美容护理","n":0,"win":null,"avg":null,"med":null,"ret":0.0,"bench":-34.58,"excess":34.58},{"code":"pt01801080","name":"电子","n":0,"win":null,"avg":null,"med":null,"ret":0.0,"bench":95.39,"excess":-95.39},{"code":"pt01801010","name":"农林牧渔","n":0,"win":null,"avg":null,"med":null,"ret":0.0,"bench":-11.92,"excess":11.92},{"code":"pt01801230","name":"综合","n":0,"win":null,"avg":null,"med":null,"ret":0.0,"bench":23.32,"excess":-23.32},{"code":"pt01801720","name":"建筑装饰","n":0,"win":null,"avg":null,"med":null,"ret":0.0,"bench":-8.55,"excess":8.55},{"code":"pt01801970","name":"环保","n":0,"win":null,"avg":null,"med":null,"ret":0.0,"bench":-4.11,"excess":4.11},{"code":"pt01801040","name":"钢铁","n":0,"win":null,"avg":null,"med":null,"ret":0.0,"bench":-10.01,"excess":10.01},{"code":"pt01801130","name":"纺织服饰","n":0,"win":null,"avg":null,"med":null,"ret":0.0,"bench":-9.39,"excess":9.39},{"code":"pt01801730","name":"电力设备","n":0,"win":null,"avg":null,"med":null,"ret":0.0,"bench":3.93,"excess":-3.93},{"code":"pt01801170","name":"交通运输","n":0,"win":null,"avg":null,"med":null,"ret":0.0,"bench":2.59,"excess":-2.59}],"ws":[5,10,20],"ths":[1.5,1.1,1.0,0.9],"sens":{"5":{"1.5":{"savg":27.3,"sn":129,"bavg":12.29,"bn":11},"1.1":{"savg":28.75,"sn":135,"bavg":13.14,"bn":13},"1.0":{"savg":25.82,"sn":137,"bavg":12.31,"bn":14},"0.9":{"savg":24.7,"sn":142,"bavg":2.13,"bn":14}},"10":{"1.5":{"savg":15.69,"sn":104,"bavg":-4.13,"bn":10},"1.1":{"savg":19.72,"sn":109,"bavg":-3.21,"bn":11},"1.0":{"savg":17.84,"sn":110,"bavg":-2.82,"bn":12},"0.9":{"savg":19.15,"sn":111,"bavg":-1.27,"bn":12}},"20":{"1.5":{"savg":22.14,"sn":121,"bavg":8.0,"bn":12},"1.1":{"savg":24.48,"sn":123,"bavg":12.2,"bn":13},"1.0":{"savg":25.59,"sn":124,"bavg":12.2,"bn":13},"0.9":{"savg":22.42,"sn":129,"bavg":-2.04,"bn":14}}},"final":"<p><b>先说结论：两种周线用法都不理想，个股周K略优于板块周K，但都跑输买入持有。</b>个股周K 104 笔/胜率 40.4%（每笔均值 +15.69%、中位 -7.83%、超额中位 -21.86pp）；板块周K 10 笔/胜率 40.0%（均值 -4.13%、中位 -5.88%、超额中位 -4.78pp）。两者每笔中位数都为负——均值被少数大赢家拉高，多数交易亏钱。</p><p><b>为什么板块周K不适合这套规则：</b>31 个申万一级板块里只有 9 个触发过合格金叉，共 10 笔（每个板块仅 1-2 笔）。根因是 MA5×MA72 在周线上太慢：板块指数波动平滑、均线缠绕时间长，M72向上过滤后再叠加「缩量死叉持有」，三年只够踩中极少数入场点。样本小到无法做任何统计推断，表中板块逐笔仅供参考。</p><p><b>周线 vs 日线（关键）：周线更差，不是更好。</b>日线 165 只 377 笔、胜率 46.2%、超额中位 -8.31pp；周线个股 104 笔、胜率 40.4%、超额中位 -21.86pp——胜率降约 6pp、超额中位恶化约 13pp。周线虽然把交易频率降到日线约 1/3、平均持有拉长到 38.1 周，但「少交易」没换来「更精准」：MA72 周线慢到入场时波段往往已走完大半，平均持有 38 周却只换来负中位数。日线池样本也更大、统计更可信。</p><p><b>参数敏感：</b>周线 W10 阈值 1.5→0.9，个股每笔均值 +15.69%→+19.15%（始终为正但靠少数赢家），板块 -4.13%→-1.27%（始终为负）。板块方向稳定为负，进一步说明它不适合这套规则。</p><p><b>明确回答你的二选一</b>：如果一定要在「周级别操作」与「板块级别日分析」里选，<b>两者都不支持把这套规则当主力策略</b>；相对而言，个股周线（低频、少盯盘）比板块周线（信号太少、方向为负）更值得保留作观察窗口，但仍需扩样本+样本外检验。板块层面更适合用已有的「板块周线方向排名」做中期方向判断，而不是套这套 MA5×MA72 择时。非买卖建议。</p>"};
+function sgn(x,c){return '<span class="'+(x>0?'up':(x<0?'dn':''))+'">'+(x>0?'+':'')+x+(c||'')+'</span>'}
+const A=D.stock, B=D.sector;
+document.getElementById('kpis').innerHTML=[
+ ['个股周K · 回合',A.n+' 笔','胜率 '+A.win+'%'],
+ ['个股周K · 每笔均值',sgn(A.avg,'%'),'中位 '+sgn(A.med,'%')],
+ ['板块周K · 回合',B.n+' 笔','胜率 '+B.win+'%'],
+ ['板块周K · 每笔均值',sgn(B.avg,'%'),'中位 '+sgn(B.med,'%')]
+].map(x=>'<div class="kpi"><div class="v">'+x[1]+'</div><div class="l">'+x[0]+'<br>'+x[2]+'</div></div>').join('');
+
+document.getElementById('sum').innerHTML='<tr><th class="l">对象</th><th>标的数</th><th>有交易</th><th>回合</th><th>胜率</th><th>每笔均值</th><th>每笔中位</th><th>单标的收益中位</th><th>超额中位</th><th>回撤中位</th></tr>'+
+ [A,B].map(x=>'<tr'+(x.key==='stock'?' class="hl"':'')+'><td class="l">'+x.label+'</td><td>'+x.n_stocks+'</td><td>'+x.n_trade+'</td><td>'+x.n+'</td><td>'+x.win+'%</td><td>'+sgn(x.avg,'%')+'</td><td>'+sgn(x.med,'%')+'</td><td>'+sgn(x.med_ret,'%')+'</td><td>'+sgn(x.med_excess,'pp')+'</td><td>'+x.med_mdd+'%</td></tr>').join('');
+
+document.getElementById('daily').innerHTML='<tr><th class="l">层级/周期</th><th>标的数</th><th>回合</th><th>胜率</th><th>每笔均值</th><th>每笔中位</th><th>超额中位</th><th>平均持有</th></tr>'+
+ D.daily.map(x=>'<tr'+(x.hl?' class="hl"':'')+'><td class="l">'+x.label+'</td><td>'+x.n_stocks+'</td><td>'+x.n+'</td><td>'+x.win+'%</td><td>'+sgn(x.avg,'%')+'</td><td>'+sgn(x.med,'%')+'</td><td>'+sgn(x.med_excess,'pp')+'</td><td>'+x.hold+'</td></tr>').join('');
+
+document.getElementById('sectors').innerHTML='<tr><th class="l">板块</th><th>代码</th><th>回合</th><th>胜率</th><th>每笔均值</th><th>每笔中位</th><th>策略收益</th><th>买入持有</th><th>超额</th></tr>'+
+ D.sector_rows.map(x=>'<tr><td class="l">'+x.name+'</td><td class="l">'+x.code+'</td><td>'+x.n+'</td><td>'+(x.win==null?'—':x.win+'%')+'</td><td>'+sgn(x.avg,'%')+'</td><td>'+sgn(x.med,'%')+'</td><td>'+sgn(x.ret,'%')+'</td><td>'+sgn(x.bench,'%')+'</td><td>'+sgn(x.excess,'pp')+'</td></tr>').join('');
+
+let sh='<tr><th class="l">W \\ 阈值</th>'+D.ths.map(t=>'<th>'+t.toFixed(1)+'</th>').join('')+'</tr>';
+D.ws.forEach(w=>{sh+='<tr><td class="l">W='+w+(w===10?'（主）':'')+'</td>'+D.ths.map(t=>{const c=D.sens[String(w)][t.toFixed(1)];return '<td'+(w===10&&t===1.5?' class="hl"':'')+'>'+sgn(c.savg,'%')+'<span style="color:#888">/'+sgn(c.bavg,'%')+'</span> <span style="color:#999">('+c.sn+'/'+c.bn+')</span></td>'}).join('')+'</tr>'});
+document.getElementById('sens').innerHTML=sh;
+document.getElementById('final').innerHTML=D.final;
+</script></body></html>

@@ -1,0 +1,72 @@
+{
+ "symbol": "000792",
+ "name": "盐湖股份",
+ "chosen": {
+  "key": "tight|只做①|near10|009a",
+  "near": 10,
+  "exit": "009a",
+  "entry": "只做①",
+  "n": 30,
+  "win": 30.0,
+  "ret": 0.06,
+  "mdd": 53.76,
+  "calmar": 0,
+  "expo": 62.6,
+  "hold": 68.4,
+  "conc_ex_top1_year": -56.6,
+  "max_year_share": 1.474,
+  "nyears": 10,
+  "neighbor_spread_pp": 14.8,
+  "J1_platform": true,
+  "J2_concentration": false,
+  "J3_not_boundary": true,
+  "pass": false
+ },
+ "reason": "只做① 稳健最优（状态型可用）",
+ "only1_best": {
+  "key": "tight|只做①|near10|009a",
+  "n": 30,
+  "win": 30.0,
+  "ret": 0.06,
+  "mdd": 53.76,
+  "calmar": 0,
+  "pass": false
+ },
+ "or3_best": {
+  "key": "tight|三条OR|near2|006",
+  "n": 15,
+  "win": 33.3,
+  "ret": 3.62,
+  "mdd": 57.46,
+  "calmar": 0.06,
+  "pass": false
+ },
+ "ret_champion": {
+  "key": "tight|只做①|near3|009a",
+  "n": 23,
+  "win": 47.8,
+  "ret": 162.05,
+  "mdd": 34.23,
+  "calmar": 4.73,
+  "conc_ex_top1_year": 21.5,
+  "neighbor_spread_pp": 102.5,
+  "pass": false
+ },
+ "main_cfg": {
+  "near": 10,
+  "exit": "009a",
+  "pair": [
+   1,
+   4
+  ],
+  "entry": "only1",
+  "label": "只做① · near10 · 009a",
+  "expect": [
+   30,
+   0.06
+  ],
+  "expect_mdd": 53.76,
+  "expect_calmar": 0
+ },
+ "disclosure": "机器定档（非用户指定）：只做① 稳健最优（状态型可用）；收益冠军 tight|只做①|near3|009a +162.05% 因 邻域极差 102.5pp>50 悬崖；剔最大年 21.5pp 集中度 未选。"
+}

@@ -1,0 +1,110 @@
+{
+  "name": "比亚迪",
+  "as_of": "2026-12-02",
+  "built_at": "2026-12-02T19:18:33+08:00",
+  "current_week": {
+    "week": "2026W49",
+    "close": 73.85,
+    "open": 76.13,
+    "body_pct": -2.99,
+    "note": "进行中（未收盘）"
+  },
+  "anchor": {
+    "week": "2026W43",
+    "date": "2026-10-23",
+    "low": 78.49,
+    "kind": "swing_low",
+    "weeks_back": 6
+  },
+  "window": {
+    "start": "2026W43",
+    "end": "2026W49",
+    "closed_weeks": 6,
+    "red": 2,
+    "green": 4,
+    "doji": 0,
+    "red_share": 0.333,
+    "green_share": 0.667,
+    "share_diff_pct": -33.3
+  },
+  "volume": {
+    "red_avg": 1305723.5,
+    "green_avg": 1362292.0,
+    "ratio": 0.958,
+    "vol_unit": "手(lots)或接口原单位，同标的内部可比",
+    "zero_volume_red": 0,
+    "zero_volume_green": 0,
+    "ignore_zero_volume": false
+  },
+  "score": {
+    "quantity": -1,
+    "volume": 0,
+    "total": -1,
+    "label": "偏空",
+    "thresholds": {
+      "share_diff": 0.1,
+      "vol_ratio_up": 1.2,
+      "vol_ratio_dn": 0.83
+    }
+  },
+  "compliance": "R1 不荐股：仅为方向参考指标，不进九法/价值闸门，不输出买卖指令",
+  "weekly_rows": [
+    {
+      "week": "2026W43",
+      "date": "2026-10-23",
+      "color": "绿",
+      "body_pct": -1.31,
+      "close": 81.42,
+      "volume": 1344262.0
+    },
+    {
+      "week": "2026W44",
+      "date": "2026-10-30",
+      "color": "红",
+      "body_pct": 0.84,
+      "close": 81.65,
+      "volume": 1071516.0
+    },
+    {
+      "week": "2026W45",
+      "date": "2026-11-06",
+      "color": "红",
+      "body_pct": 4.22,
+      "close": 85.23,
+      "volume": 1539931.0
+    },
+    {
+      "week": "2026W46",
+      "date": "2026-11-13",
+      "color": "绿",
+      "body_pct": -6.61,
+      "close": 79.99,
+      "volume": 1319363.0
+    },
+    {
+      "week": "2026W47",
+      "date": "2026-11-20",
+      "color": "绿",
+      "body_pct": -0.4,
+      "close": 79.68,
+      "volume": 1097490.0
+    },
+    {
+      "week": "2026W48",
+      "date": "2026-11-27",
+      "color": "绿",
+      "body_pct": -3.02,
+      "close": 76.13,
+      "volume": 1688053.0
+    },
+    {
+      "week": "2026W49",
+      "date": "2026-12-02",
+      "color": "绿",
+      "body_pct": -2.99,
+      "close": 73.85,
+      "volume": 1233527.0
+    }
+  ],
+  "kind": "stock"
+}

@@ -1,0 +1,100 @@
+{
+ "code": "688017",
+ "name": "绿的谐波",
+ "built_at": "2026-12-02T22:50:06+08:00",
+ "pool_size": 131,
+ "composite": 53.342982025079706,
+ "n_dims": 10,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 30.76923076923077,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.29165242
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 56.82692307692307,
+   "confidence": "high",
+   "raw": {
+    "rev_cagr3": 8.586218754437812,
+    "np_cagr3": -7.135856070280866,
+    "rev_yoy_latest": 45.3035
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 68.2051282051282,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 38.527,
+    "nm_avg3": 20.092233333333336,
+    "roe_avg3": 3.543333333333333
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 44.87179487179487,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 1.1633333333333333,
+    "deduct_avg3": 83.62666666666667,
+    "ar_gap_inv": -0.8765000000000001
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 44.61538461538462,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -65.62
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 81.92307692307693,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -14.08,
+    "net_debt_ratio_inv": 9.282500591996213
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 69.61538461538461,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": 12.5855,
+    "growth_premium": 1.2151517648429913
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 2.307692307692308,
+   "confidence": "low",
+   "raw": {
+    "pb_cheap": 10.299999999999997
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 57.110738846764235,
+   "confidence": "high",
+   "raw": {
+    "dividend_n": 3,
+    "buyback_incentive_n": 9
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": 77.18446601941747,
+   "confidence": "high",
+   "raw": {
+    "anchor_n": 4,
+    "anchor_confirmed_ratio": 0.0
+   }
+  }
+ }
+}

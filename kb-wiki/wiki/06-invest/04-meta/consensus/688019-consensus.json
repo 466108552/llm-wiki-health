@@ -1,8 +1,8 @@
 {
   "code": "688019",
   "name": "安集科技",
-  "as_of": "2026-11-29T18:31:02+08:00",
-  "close_used": 228.85,
+  "as_of": "2026-12-06T16:56:16+08:00",
+  "close_used": 240.1,
   "years": [
     {
       "year": 2023,
@@ -11,8 +11,8 @@
       "bvps": 21.4397,
       "roe_pct": 21.47,
       "net_profit_yi": 4.03,
-      "implied_pe": 129.76,
-      "implied_pb": 10.67,
+      "implied_pe": 136.14,
+      "implied_pb": 11.2,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -25,8 +25,8 @@
       "bvps": 20.9031,
       "roe_pct": 22.18,
       "net_profit_yi": 5.34,
-      "implied_pe": 97.93,
-      "implied_pb": 10.95,
+      "implied_pe": 102.74,
+      "implied_pb": 11.49,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -39,8 +39,8 @@
       "bvps": 20.8629,
       "roe_pct": 25.18,
       "net_profit_yi": 7.84,
-      "implied_pe": 66.69,
-      "implied_pb": 10.97,
+      "implied_pe": 69.97,
+      "implied_pb": 11.51,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -53,12 +53,12 @@
       "bvps": 20.112,
       "roe_pct": 30.27,
       "net_profit_yi": 14.06,
-      "implied_pe": 37.14,
-      "implied_pb": 11.38,
+      "implied_pe": 38.97,
+      "implied_pb": 11.94,
       "revision": {
         "tag": "上修",
-        "delta_pct": 21.575,
-        "prev_eps": 5.068
+        "delta_pct": 6.815,
+        "prev_eps": 5.768333333333
       }
     },
     {
@@ -68,12 +68,12 @@
       "bvps": 25.174,
       "roe_pct": 26.39,
       "net_profit_yi": 14.77,
-      "implied_pe": 35.39,
-      "implied_pb": 9.09,
+      "implied_pe": 37.13,
+      "implied_pb": 9.54,
       "revision": {
-        "tag": "下修",
-        "delta_pct": -0.924,
-        "prev_eps": 6.526
+        "tag": "上修",
+        "delta_pct": 1.185,
+        "prev_eps": 6.39
       }
     },
     {
@@ -83,19 +83,19 @@
       "bvps": 31.28,
       "roe_pct": 26.52,
       "net_profit_yi": 18.51,
-      "implied_pe": 28.25,
-      "implied_pb": 7.32,
+      "implied_pe": 29.64,
+      "implied_pb": 7.68,
       "revision": {
-        "tag": "下修",
-        "delta_pct": -2.732,
-        "prev_eps": 8.3275
+        "tag": "持平",
+        "delta_pct": -0.271,
+        "prev_eps": 8.122
       }
     }
   ],
   "rating": [
     {
       "window": "1月内",
-      "org_count": 4.25,
+      "org_count": 4.5,
       "rating": "增持"
     },
     {
@@ -105,7 +105,7 @@
     },
     {
       "window": "3月内",
-      "org_count": 4.5,
+      "org_count": 4.25,
       "rating": "增持"
     },
     {
@@ -119,27 +119,28 @@
       "rating": "增持"
     }
   ],
-  "progress": null,
+  "progress": {
+    "year": 2026,
+    "as_of_report": "2026-09-30",
+    "realized_cum_yi": 13.74,
+    "full_year_forecast_yi": 14.06,
+    "completion_pct": 97.7,
+    "note": "已实现为年初至今累计，与全年预测同口径比较；季度间不均衡时完成度不代表线性进度"
+  },
   "revision_summary": {
-    "count": 3,
+    "count": 2,
     "detail": [
       {
         "year": 2026,
         "tag": "上修",
-        "delta_pct": 21.575,
-        "prev_eps": 5.068
+        "delta_pct": 6.815,
+        "prev_eps": 5.768333333333
       },
       {
         "year": 2027,
-        "tag": "下修",
-        "delta_pct": -0.924,
-        "prev_eps": 6.526
-      },
-      {
-        "year": 2028,
-        "tag": "下修",
-        "delta_pct": -2.732,
-        "prev_eps": 8.3275
+        "tag": "上修",
+        "delta_pct": 1.185,
+        "prev_eps": 6.39
       }
     ],
     "rule": "|修正幅度| ≤ 0.5% 记持平（避免四舍五入被读成上修）"

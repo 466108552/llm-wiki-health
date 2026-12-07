@@ -1,0 +1,111 @@
+{
+  "code": "pt01801736",
+  "name": "风电设备",
+  "level": "sw2",
+  "sector_code": "sw2_pt01801736",
+  "source": {
+    "provider": "westock MCP data_kline",
+    "period": "week",
+    "limit": 600,
+    "segments": [
+      "end=2026-12-02 limit=260",
+      "end=2021-12-01 limit=260",
+      "end=2016-12-01 limit=90"
+    ],
+    "universe_fetch": "2026-12-02T15:58:42+08:00",
+    "raw": "04-meta/quotes/sector-week/all-week.json"
+  },
+  "data_quality": {
+    "bars": 600,
+    "volume_zero_bars": 356,
+    "volume_valid_from": "2022W10",
+    "volume_note": "2021-12-03 之前板块指数接口 volume=0；量能比只用 volume>0 的周",
+    "low_imputed": [],
+    "low_imputed_note": "low<=0 按 min(open, close, high) 回填，避免假摆动低点"
+  },
+  "as_of": "2026-12-03",
+  "built_at": "2026-12-04T17:10:27+08:00",
+  "current_week": {
+    "week": "2026W49",
+    "close": 1591.84,
+    "open": 1554.08,
+    "body_pct": 2.43,
+    "note": "进行中（未收盘）"
+  },
+  "anchor": {
+    "week": "2026W48",
+    "date": "2026-11-27",
+    "low": 1429.17,
+    "kind": "swing_low",
+    "weeks_back": 2
+  },
+  "window": {
+    "start": "2026W48",
+    "end": "2026W49",
+    "closed_weeks": 2,
+    "red": 2,
+    "green": 0,
+    "doji": 0,
+    "red_share": 1.0,
+    "green_share": 0.0,
+    "share_diff_pct": 100.0
+  },
+  "volume": {
+    "red_avg": 18775536.5,
+    "green_avg": 0.0,
+    "ratio": null,
+    "vol_unit": "手(lots)或接口原单位，同标的内部可比",
+    "zero_volume_red": 0,
+    "zero_volume_green": 0,
+    "ignore_zero_volume": true
+  },
+  "score": {
+    "quantity": 1,
+    "volume": 1,
+    "total": 2,
+    "label": "多方强势",
+    "thresholds": {
+      "share_diff": 0.1,
+      "vol_ratio_up": 1.2,
+      "vol_ratio_dn": 0.83
+    }
+  },
+  "doji": {
+    "threshold_body_pct": 0.5,
+    "vol_ratio_shrink": 0.8,
+    "vol_ratio_expand": 1.2,
+    "vol_lookback_weeks": 5,
+    "count": 0,
+    "items": [],
+    "latest": null,
+    "direction_hint": "窗口内无十字星",
+    "note": "十字星（实体≤0.5%）+ 是否缩量 + 窗口内位置 → 方向参考标签；SELF-DEFINED 机械近似，须人工看图确认，不进数量/量能投票、不判买卖点"
+  },
+  "compliance": "R1 不荐股：仅为方向参考指标，不进九法/价值闸门，不输出买卖指令",
+  "weekly_rows": [
+    {
+      "week": "2026W48",
+      "date": "2026-11-27",
+      "color": "红",
+      "body_pct": 3.46,
+      "close": 1543.5,
+      "volume": 23593400.0
+    },
+    {
+      "week": "2026W49",
+      "date": "2026-12-02",
+      "color": "红",
+      "body_pct": 2.23,
+      "close": 1588.66,
+      "volume": 13957673.0
+    },
+    {
+      "week": "2026W49",
+      "date": "2026-12-03",
+      "color": "红",
+      "body_pct": 2.43,
+      "close": 1591.84,
+      "volume": 17406699.0
+    }
+  ]
+}

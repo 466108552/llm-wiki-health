@@ -1,0 +1,2285 @@
+{
+  "meta": {
+    "n_weeks": 100,
+    "window": [
+      "2025-01-03",
+      "2026-12-02"
+    ],
+    "sigma_2024_pct": 3.91,
+    "note": "段标识取t-1周末状态无前视，预测t周(base_prev→actual)；σ=2024基准无前视；落点复用candle-combo。"
+  },
+  "power": {
+    "九法tier": {
+      "hit_all": 41.5,
+      "reverse_hit_all": 58.5,
+      "reverse_stable": true,
+      "n_all": 65,
+      "hit_2025": 44.1,
+      "n_2025": 34,
+      "reverse_hit_2025": 55.9,
+      "reverse_hit_2026": 61.3,
+      "hit_2026": 38.7,
+      "n_2026": 31,
+      "seg": {
+        "涨": 54,
+        "跌": 11,
+        "无": 35
+      },
+      "seg_2025": {
+        "涨": 25,
+        "跌": 9,
+        "无": 19
+      },
+      "seg_2026": {
+        "涨": 29,
+        "跌": 2,
+        "无": 16
+      }
+    },
+    "九法label": {
+      "hit_all": 42.0,
+      "reverse_hit_all": 58.0,
+      "reverse_stable": true,
+      "n_all": 69,
+      "hit_2025": 44.4,
+      "n_2025": 36,
+      "reverse_hit_2025": 55.6,
+      "reverse_hit_2026": 60.6,
+      "hit_2026": 39.4,
+      "n_2026": 33,
+      "seg": {
+        "涨": 49,
+        "跌": 20,
+        "无": 31
+      },
+      "seg_2025": {
+        "涨": 25,
+        "跌": 11,
+        "无": 17
+      },
+      "seg_2026": {
+        "涨": 24,
+        "跌": 9,
+        "无": 14
+      }
+    },
+    "均线排列": {
+      "hit_all": 44.1,
+      "reverse_hit_all": 55.9,
+      "reverse_stable": true,
+      "n_all": 59,
+      "hit_2025": 44.1,
+      "n_2025": 34,
+      "reverse_hit_2025": 55.9,
+      "reverse_hit_2026": 56.0,
+      "hit_2026": 44.0,
+      "n_2026": 25,
+      "seg": {
+        "涨": 24,
+        "跌": 35,
+        "无": 41
+      },
+      "seg_2025": {
+        "涨": 0,
+        "跌": 34,
+        "无": 19
+      },
+      "seg_2026": {
+        "涨": 24,
+        "跌": 1,
+        "无": 22
+      }
+    },
+    "缠论chan_vote": {
+      "hit_all": 49.0,
+      "reverse_hit_all": 51.0,
+      "reverse_stable": false,
+      "n_all": 100,
+      "hit_2025": 54.7,
+      "n_2025": 53,
+      "reverse_hit_2025": 45.3,
+      "reverse_hit_2026": 57.4,
+      "hit_2026": 42.6,
+      "n_2026": 47,
+      "seg": {
+        "涨": 95,
+        "跌": 5,
+        "无": 0
+      },
+      "seg_2025": {
+        "涨": 53,
+        "跌": 0,
+        "无": 0
+      },
+      "seg_2026": {
+        "涨": 42,
+        "跌": 5,
+        "无": 0
+      }
+    },
+    "缠论center_pos": {
+      "hit_all": 40.0,
+      "reverse_hit_all": 60.0,
+      "reverse_stable": false,
+      "n_all": 30,
+      "hit_2025": 40.0,
+      "n_2025": 30,
+      "reverse_hit_2025": 60.0,
+      "reverse_hit_2026": null,
+      "hit_2026": null,
+      "n_2026": 0,
+      "seg": {
+        "涨": 0,
+        "跌": 30,
+        "无": 70
+      },
+      "seg_2025": {
+        "涨": 0,
+        "跌": 30,
+        "无": 23
+      },
+      "seg_2026": {
+        "涨": 0,
+        "跌": 0,
+        "无": 47
+      }
+    },
+    "九法score": {
+      "hit_all": 42.3,
+      "reverse_hit_all": 57.7,
+      "reverse_stable": true,
+      "n_all": 78,
+      "hit_2025": 44.7,
+      "n_2025": 38,
+      "reverse_hit_2025": 55.3,
+      "reverse_hit_2026": 60.0,
+      "hit_2026": 40.0,
+      "n_2026": 40,
+      "seg": {
+        "涨": 66,
+        "跌": 12,
+        "无": 22
+      },
+      "seg_2025": {
+        "涨": 29,
+        "跌": 9,
+        "无": 15
+      },
+      "seg_2026": {
+        "涨": 37,
+        "跌": 3,
+        "无": 7
+      }
+    }
+  },
+  "cond": {
+    "九法tier": {
+      "统一A基线": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 92.0,
+          "loss_pct": 8.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "涨B跌A": {
+        "all": {
+          "n": 100,
+          "core_pct": 66.0,
+          "frame_pct": 92.0,
+          "loss_pct": 8.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 66.0,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 66.0,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "涨A跌D": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 92.0,
+          "loss_pct": 8.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "涨B跌D": {
+        "all": {
+          "n": 100,
+          "core_pct": 66.0,
+          "frame_pct": 92.0,
+          "loss_pct": 8.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 66.0,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 66.0,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "涨E跌A": {
+        "all": {
+          "n": 100,
+          "core_pct": 66.0,
+          "frame_pct": 94.0,
+          "loss_pct": 6.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 66.0,
+          "frame_pct": 90.6,
+          "loss_pct": 9.4
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 66.0,
+          "frame_pct": 97.9,
+          "loss_pct": 2.1
+        }
+      },
+      "涨E跌D": {
+        "all": {
+          "n": 100,
+          "core_pct": 66.0,
+          "frame_pct": 94.0,
+          "loss_pct": 6.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 66.0,
+          "frame_pct": 90.6,
+          "loss_pct": 9.4
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 66.0,
+          "frame_pct": 97.9,
+          "loss_pct": 2.1
+        }
+      },
+      "统一E融合": {
+        "all": {
+          "n": 100,
+          "core_pct": 66.0,
+          "frame_pct": 94.0,
+          "loss_pct": 6.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 67.9,
+          "frame_pct": 90.6,
+          "loss_pct": 9.4
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 97.9,
+          "loss_pct": 2.1
+        }
+      },
+      "统一D动态": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 94.0,
+          "loss_pct": 6.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 90.6,
+          "loss_pct": 9.4
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 97.9,
+          "loss_pct": 2.1
+        }
+      }
+    },
+    "九法label": {
+      "统一A基线": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 92.0,
+          "loss_pct": 8.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "涨B跌A": {
+        "all": {
+          "n": 100,
+          "core_pct": 65.0,
+          "frame_pct": 92.0,
+          "loss_pct": 8.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 66.0,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "涨A跌D": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 93.0,
+          "loss_pct": 7.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 94.3,
+          "loss_pct": 5.7
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "涨B跌D": {
+        "all": {
+          "n": 100,
+          "core_pct": 65.0,
+          "frame_pct": 93.0,
+          "loss_pct": 7.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 66.0,
+          "frame_pct": 94.3,
+          "loss_pct": 5.7
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "涨E跌A": {
+        "all": {
+          "n": 100,
+          "core_pct": 65.0,
+          "frame_pct": 94.0,
+          "loss_pct": 6.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 66.0,
+          "frame_pct": 90.6,
+          "loss_pct": 9.4
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 97.9,
+          "loss_pct": 2.1
+        }
+      },
+      "涨E跌D": {
+        "all": {
+          "n": 100,
+          "core_pct": 65.0,
+          "frame_pct": 95.0,
+          "loss_pct": 5.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 66.0,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 97.9,
+          "loss_pct": 2.1
+        }
+      },
+      "统一E融合": {
+        "all": {
+          "n": 100,
+          "core_pct": 65.0,
+          "frame_pct": 95.0,
+          "loss_pct": 5.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 67.9,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 61.7,
+          "frame_pct": 97.9,
+          "loss_pct": 2.1
+        }
+      },
+      "统一D动态": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 95.0,
+          "loss_pct": 5.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 97.9,
+          "loss_pct": 2.1
+        }
+      }
+    },
+    "均线排列": {
+      "统一A基线": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 92.0,
+          "loss_pct": 8.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "涨B跌A": {
+        "all": {
+          "n": 100,
+          "core_pct": 68.0,
+          "frame_pct": 92.0,
+          "loss_pct": 8.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 66.0,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "涨A跌D": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 90.0,
+          "loss_pct": 10.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 88.7,
+          "loss_pct": 11.3
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "涨B跌D": {
+        "all": {
+          "n": 100,
+          "core_pct": 68.0,
+          "frame_pct": 90.0,
+          "loss_pct": 10.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 88.7,
+          "loss_pct": 11.3
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 66.0,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "涨E跌A": {
+        "all": {
+          "n": 100,
+          "core_pct": 68.0,
+          "frame_pct": 95.0,
+          "loss_pct": 5.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 66.0,
+          "frame_pct": 97.9,
+          "loss_pct": 2.1
+        }
+      },
+      "涨E跌D": {
+        "all": {
+          "n": 100,
+          "core_pct": 68.0,
+          "frame_pct": 93.0,
+          "loss_pct": 7.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 88.7,
+          "loss_pct": 11.3
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 66.0,
+          "frame_pct": 97.9,
+          "loss_pct": 2.1
+        }
+      },
+      "统一E融合": {
+        "all": {
+          "n": 100,
+          "core_pct": 69.0,
+          "frame_pct": 93.0,
+          "loss_pct": 7.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 71.7,
+          "frame_pct": 88.7,
+          "loss_pct": 11.3
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 66.0,
+          "frame_pct": 97.9,
+          "loss_pct": 2.1
+        }
+      },
+      "统一D动态": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 93.0,
+          "loss_pct": 7.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 88.7,
+          "loss_pct": 11.3
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 97.9,
+          "loss_pct": 2.1
+        }
+      }
+    },
+    "缠论chan_vote": {
+      "统一A基线": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 92.0,
+          "loss_pct": 8.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "涨B跌A": {
+        "all": {
+          "n": 100,
+          "core_pct": 69.0,
+          "frame_pct": 92.0,
+          "loss_pct": 8.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 71.7,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 66.0,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "涨A跌D": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 92.0,
+          "loss_pct": 8.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "涨B跌D": {
+        "all": {
+          "n": 100,
+          "core_pct": 69.0,
+          "frame_pct": 92.0,
+          "loss_pct": 8.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 71.7,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 66.0,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "涨E跌A": {
+        "all": {
+          "n": 100,
+          "core_pct": 69.0,
+          "frame_pct": 95.0,
+          "loss_pct": 5.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 71.7,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 66.0,
+          "frame_pct": 97.9,
+          "loss_pct": 2.1
+        }
+      },
+      "涨E跌D": {
+        "all": {
+          "n": 100,
+          "core_pct": 69.0,
+          "frame_pct": 95.0,
+          "loss_pct": 5.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 71.7,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 66.0,
+          "frame_pct": 97.9,
+          "loss_pct": 2.1
+        }
+      },
+      "统一E融合": {
+        "all": {
+          "n": 100,
+          "core_pct": 68.0,
+          "frame_pct": 95.0,
+          "loss_pct": 5.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 71.7,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 97.9,
+          "loss_pct": 2.1
+        }
+      },
+      "统一D动态": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 95.0,
+          "loss_pct": 5.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 97.9,
+          "loss_pct": 2.1
+        }
+      }
+    },
+    "缠论center_pos": {
+      "统一A基线": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 92.0,
+          "loss_pct": 8.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "涨B跌A": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 92.0,
+          "loss_pct": 8.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "涨A跌D": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 91.0,
+          "loss_pct": 9.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 90.6,
+          "loss_pct": 9.4
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "涨B跌D": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 91.0,
+          "loss_pct": 9.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 90.6,
+          "loss_pct": 9.4
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "涨E跌A": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 92.0,
+          "loss_pct": 8.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "涨E跌D": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 91.0,
+          "loss_pct": 9.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 90.6,
+          "loss_pct": 9.4
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "统一E融合": {
+        "all": {
+          "n": 100,
+          "core_pct": 65.0,
+          "frame_pct": 91.0,
+          "loss_pct": 9.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 66.0,
+          "frame_pct": 90.6,
+          "loss_pct": 9.4
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "统一D动态": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 91.0,
+          "loss_pct": 9.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 90.6,
+          "loss_pct": 9.4
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      }
+    },
+    "九法score": {
+      "统一A基线": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 92.0,
+          "loss_pct": 8.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "涨B跌A": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 92.0,
+          "loss_pct": 8.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 67.9,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 66.0,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "涨A跌D": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 92.0,
+          "loss_pct": 8.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "涨B跌D": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 92.0,
+          "loss_pct": 8.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 67.9,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 66.0,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "涨E跌A": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 94.0,
+          "loss_pct": 6.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 67.9,
+          "frame_pct": 90.6,
+          "loss_pct": 9.4
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 66.0,
+          "frame_pct": 97.9,
+          "loss_pct": 2.1
+        }
+      },
+      "涨E跌D": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 94.0,
+          "loss_pct": 6.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 67.9,
+          "frame_pct": 90.6,
+          "loss_pct": 9.4
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 66.0,
+          "frame_pct": 97.9,
+          "loss_pct": 2.1
+        }
+      },
+      "统一E融合": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 94.0,
+          "loss_pct": 6.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 90.6,
+          "loss_pct": 9.4
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 97.9,
+          "loss_pct": 2.1
+        }
+      },
+      "统一D动态": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 94.0,
+          "loss_pct": 6.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 90.6,
+          "loss_pct": 9.4
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 97.9,
+          "loss_pct": 2.1
+        }
+      }
+    }
+  },
+  "cond_rev": {
+    "九法tier": {
+      "统一A基线": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 92.0,
+          "loss_pct": 8.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "涨B跌A": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 92.0,
+          "loss_pct": 8.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 71.7,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 61.7,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "涨A跌D": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 94.0,
+          "loss_pct": 6.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 90.6,
+          "loss_pct": 9.4
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 97.9,
+          "loss_pct": 2.1
+        }
+      },
+      "涨B跌D": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 94.0,
+          "loss_pct": 6.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 71.7,
+          "frame_pct": 90.6,
+          "loss_pct": 9.4
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 61.7,
+          "frame_pct": 97.9,
+          "loss_pct": 2.1
+        }
+      },
+      "涨E跌A": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 92.0,
+          "loss_pct": 8.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 71.7,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 61.7,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "涨E跌D": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 94.0,
+          "loss_pct": 6.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 71.7,
+          "frame_pct": 90.6,
+          "loss_pct": 9.4
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 61.7,
+          "frame_pct": 97.9,
+          "loss_pct": 2.1
+        }
+      },
+      "统一E融合": {
+        "all": {
+          "n": 100,
+          "core_pct": 66.0,
+          "frame_pct": 94.0,
+          "loss_pct": 6.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 67.9,
+          "frame_pct": 90.6,
+          "loss_pct": 9.4
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 97.9,
+          "loss_pct": 2.1
+        }
+      },
+      "统一D动态": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 94.0,
+          "loss_pct": 6.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 90.6,
+          "loss_pct": 9.4
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 97.9,
+          "loss_pct": 2.1
+        }
+      }
+    },
+    "九法label": {
+      "统一A基线": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 92.0,
+          "loss_pct": 8.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "涨B跌A": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 92.0,
+          "loss_pct": 8.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 71.7,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 61.7,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "涨A跌D": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 94.0,
+          "loss_pct": 6.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 90.6,
+          "loss_pct": 9.4
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 97.9,
+          "loss_pct": 2.1
+        }
+      },
+      "涨B跌D": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 94.0,
+          "loss_pct": 6.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 71.7,
+          "frame_pct": 90.6,
+          "loss_pct": 9.4
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 61.7,
+          "frame_pct": 97.9,
+          "loss_pct": 2.1
+        }
+      },
+      "涨E跌A": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 93.0,
+          "loss_pct": 7.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 71.7,
+          "frame_pct": 94.3,
+          "loss_pct": 5.7
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 61.7,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "涨E跌D": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 95.0,
+          "loss_pct": 5.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 71.7,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 61.7,
+          "frame_pct": 97.9,
+          "loss_pct": 2.1
+        }
+      },
+      "统一E融合": {
+        "all": {
+          "n": 100,
+          "core_pct": 65.0,
+          "frame_pct": 95.0,
+          "loss_pct": 5.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 67.9,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 61.7,
+          "frame_pct": 97.9,
+          "loss_pct": 2.1
+        }
+      },
+      "统一D动态": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 95.0,
+          "loss_pct": 5.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 97.9,
+          "loss_pct": 2.1
+        }
+      }
+    },
+    "均线排列": {
+      "统一A基线": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 92.0,
+          "loss_pct": 8.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "涨B跌A": {
+        "all": {
+          "n": 100,
+          "core_pct": 68.0,
+          "frame_pct": 92.0,
+          "loss_pct": 8.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 71.7,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "涨A跌D": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 95.0,
+          "loss_pct": 5.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 97.9,
+          "loss_pct": 2.1
+        }
+      },
+      "涨B跌D": {
+        "all": {
+          "n": 100,
+          "core_pct": 68.0,
+          "frame_pct": 95.0,
+          "loss_pct": 5.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 71.7,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 97.9,
+          "loss_pct": 2.1
+        }
+      },
+      "涨E跌A": {
+        "all": {
+          "n": 100,
+          "core_pct": 68.0,
+          "frame_pct": 90.0,
+          "loss_pct": 10.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 71.7,
+          "frame_pct": 88.7,
+          "loss_pct": 11.3
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "涨E跌D": {
+        "all": {
+          "n": 100,
+          "core_pct": 68.0,
+          "frame_pct": 93.0,
+          "loss_pct": 7.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 71.7,
+          "frame_pct": 88.7,
+          "loss_pct": 11.3
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 97.9,
+          "loss_pct": 2.1
+        }
+      },
+      "统一E融合": {
+        "all": {
+          "n": 100,
+          "core_pct": 69.0,
+          "frame_pct": 93.0,
+          "loss_pct": 7.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 71.7,
+          "frame_pct": 88.7,
+          "loss_pct": 11.3
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 66.0,
+          "frame_pct": 97.9,
+          "loss_pct": 2.1
+        }
+      },
+      "统一D动态": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 93.0,
+          "loss_pct": 7.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 88.7,
+          "loss_pct": 11.3
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 97.9,
+          "loss_pct": 2.1
+        }
+      }
+    },
+    "缠论chan_vote": {
+      "统一A基线": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 92.0,
+          "loss_pct": 8.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "涨B跌A": {
+        "all": {
+          "n": 100,
+          "core_pct": 66.0,
+          "frame_pct": 92.0,
+          "loss_pct": 8.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 61.7,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "涨A跌D": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 95.0,
+          "loss_pct": 5.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 97.9,
+          "loss_pct": 2.1
+        }
+      },
+      "涨B跌D": {
+        "all": {
+          "n": 100,
+          "core_pct": 66.0,
+          "frame_pct": 95.0,
+          "loss_pct": 5.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 61.7,
+          "frame_pct": 97.9,
+          "loss_pct": 2.1
+        }
+      },
+      "涨E跌A": {
+        "all": {
+          "n": 100,
+          "core_pct": 66.0,
+          "frame_pct": 92.0,
+          "loss_pct": 8.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 61.7,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "涨E跌D": {
+        "all": {
+          "n": 100,
+          "core_pct": 66.0,
+          "frame_pct": 95.0,
+          "loss_pct": 5.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 61.7,
+          "frame_pct": 97.9,
+          "loss_pct": 2.1
+        }
+      },
+      "统一E融合": {
+        "all": {
+          "n": 100,
+          "core_pct": 68.0,
+          "frame_pct": 95.0,
+          "loss_pct": 5.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 71.7,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 97.9,
+          "loss_pct": 2.1
+        }
+      },
+      "统一D动态": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 95.0,
+          "loss_pct": 5.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 97.9,
+          "loss_pct": 2.1
+        }
+      }
+    },
+    "缠论center_pos": {
+      "统一A基线": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 92.0,
+          "loss_pct": 8.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "涨B跌A": {
+        "all": {
+          "n": 100,
+          "core_pct": 65.0,
+          "frame_pct": 92.0,
+          "loss_pct": 8.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 66.0,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "涨A跌D": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 92.0,
+          "loss_pct": 8.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "涨B跌D": {
+        "all": {
+          "n": 100,
+          "core_pct": 65.0,
+          "frame_pct": 92.0,
+          "loss_pct": 8.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 66.0,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "涨E跌A": {
+        "all": {
+          "n": 100,
+          "core_pct": 65.0,
+          "frame_pct": 91.0,
+          "loss_pct": 9.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 66.0,
+          "frame_pct": 90.6,
+          "loss_pct": 9.4
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "涨E跌D": {
+        "all": {
+          "n": 100,
+          "core_pct": 65.0,
+          "frame_pct": 91.0,
+          "loss_pct": 9.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 66.0,
+          "frame_pct": 90.6,
+          "loss_pct": 9.4
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "统一E融合": {
+        "all": {
+          "n": 100,
+          "core_pct": 65.0,
+          "frame_pct": 91.0,
+          "loss_pct": 9.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 66.0,
+          "frame_pct": 90.6,
+          "loss_pct": 9.4
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "统一D动态": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 91.0,
+          "loss_pct": 9.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 90.6,
+          "loss_pct": 9.4
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      }
+    },
+    "九法score": {
+      "统一A基线": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 92.0,
+          "loss_pct": 8.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "涨B跌A": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 92.0,
+          "loss_pct": 8.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 71.7,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 61.7,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "涨A跌D": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 94.0,
+          "loss_pct": 6.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 90.6,
+          "loss_pct": 9.4
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 97.9,
+          "loss_pct": 2.1
+        }
+      },
+      "涨B跌D": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 94.0,
+          "loss_pct": 6.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 71.7,
+          "frame_pct": 90.6,
+          "loss_pct": 9.4
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 61.7,
+          "frame_pct": 97.9,
+          "loss_pct": 2.1
+        }
+      },
+      "涨E跌A": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 92.0,
+          "loss_pct": 8.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 71.7,
+          "frame_pct": 92.5,
+          "loss_pct": 7.5
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 61.7,
+          "frame_pct": 91.5,
+          "loss_pct": 8.5
+        }
+      },
+      "涨E跌D": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 94.0,
+          "loss_pct": 6.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 71.7,
+          "frame_pct": 90.6,
+          "loss_pct": 9.4
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 61.7,
+          "frame_pct": 97.9,
+          "loss_pct": 2.1
+        }
+      },
+      "统一E融合": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 94.0,
+          "loss_pct": 6.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 90.6,
+          "loss_pct": 9.4
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 97.9,
+          "loss_pct": 2.1
+        }
+      },
+      "统一D动态": {
+        "all": {
+          "n": 100,
+          "core_pct": 67.0,
+          "frame_pct": 94.0,
+          "loss_pct": 6.0
+        },
+        "2025": {
+          "n": 53,
+          "core_pct": 69.8,
+          "frame_pct": 90.6,
+          "loss_pct": 9.4
+        },
+        "2026": {
+          "n": 47,
+          "core_pct": 63.8,
+          "frame_pct": 97.9,
+          "loss_pct": 2.1
+        }
+      }
+    }
+  },
+  "perfect": {
+    "统一A基线": {
+      "all": {
+        "n": 100,
+        "core_pct": 67.0,
+        "frame_pct": 92.0,
+        "loss_pct": 8.0
+      },
+      "2025": {
+        "n": 53,
+        "core_pct": 69.8,
+        "frame_pct": 92.5,
+        "loss_pct": 7.5
+      },
+      "2026": {
+        "n": 47,
+        "core_pct": 63.8,
+        "frame_pct": 91.5,
+        "loss_pct": 8.5
+      }
+    },
+    "涨B跌A": {
+      "all": {
+        "n": 100,
+        "core_pct": 65.0,
+        "frame_pct": 92.0,
+        "loss_pct": 8.0
+      },
+      "2025": {
+        "n": 53,
+        "core_pct": 67.9,
+        "frame_pct": 92.5,
+        "loss_pct": 7.5
+      },
+      "2026": {
+        "n": 47,
+        "core_pct": 61.7,
+        "frame_pct": 91.5,
+        "loss_pct": 8.5
+      }
+    },
+    "涨A跌D": {
+      "all": {
+        "n": 100,
+        "core_pct": 67.0,
+        "frame_pct": 94.0,
+        "loss_pct": 6.0
+      },
+      "2025": {
+        "n": 53,
+        "core_pct": 69.8,
+        "frame_pct": 94.3,
+        "loss_pct": 5.7
+      },
+      "2026": {
+        "n": 47,
+        "core_pct": 63.8,
+        "frame_pct": 93.6,
+        "loss_pct": 6.4
+      }
+    },
+    "涨B跌D": {
+      "all": {
+        "n": 100,
+        "core_pct": 65.0,
+        "frame_pct": 94.0,
+        "loss_pct": 6.0
+      },
+      "2025": {
+        "n": 53,
+        "core_pct": 67.9,
+        "frame_pct": 94.3,
+        "loss_pct": 5.7
+      },
+      "2026": {
+        "n": 47,
+        "core_pct": 61.7,
+        "frame_pct": 93.6,
+        "loss_pct": 6.4
+      }
+    },
+    "涨E跌A": {
+      "all": {
+        "n": 100,
+        "core_pct": 65.0,
+        "frame_pct": 93.0,
+        "loss_pct": 7.0
+      },
+      "2025": {
+        "n": 53,
+        "core_pct": 67.9,
+        "frame_pct": 90.6,
+        "loss_pct": 9.4
+      },
+      "2026": {
+        "n": 47,
+        "core_pct": 61.7,
+        "frame_pct": 95.7,
+        "loss_pct": 4.3
+      }
+    },
+    "涨E跌D": {
+      "all": {
+        "n": 100,
+        "core_pct": 65.0,
+        "frame_pct": 95.0,
+        "loss_pct": 5.0
+      },
+      "2025": {
+        "n": 53,
+        "core_pct": 67.9,
+        "frame_pct": 92.5,
+        "loss_pct": 7.5
+      },
+      "2026": {
+        "n": 47,
+        "core_pct": 61.7,
+        "frame_pct": 97.9,
+        "loss_pct": 2.1
+      }
+    },
+    "统一E融合": {
+      "all": {
+        "n": 100,
+        "core_pct": 68.0,
+        "frame_pct": 95.0,
+        "loss_pct": 5.0
+      },
+      "2025": {
+        "n": 53,
+        "core_pct": 71.7,
+        "frame_pct": 92.5,
+        "loss_pct": 7.5
+      },
+      "2026": {
+        "n": 47,
+        "core_pct": 63.8,
+        "frame_pct": 97.9,
+        "loss_pct": 2.1
+      }
+    },
+    "统一D动态": {
+      "all": {
+        "n": 100,
+        "core_pct": 67.0,
+        "frame_pct": 95.0,
+        "loss_pct": 5.0
+      },
+      "2025": {
+        "n": 53,
+        "core_pct": 69.8,
+        "frame_pct": 92.5,
+        "loss_pct": 7.5
+      },
+      "2026": {
+        "n": 47,
+        "core_pct": 63.8,
+        "frame_pct": 97.9,
+        "loss_pct": 2.1
+      }
+    }
+  }
+}

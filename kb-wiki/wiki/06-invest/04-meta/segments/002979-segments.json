@@ -1,0 +1,169 @@
+{
+  "code": "002979",
+  "name": "002979",
+  "date": "2026-06-30",
+  "confidence": "medium",
+  "confidence_note": "东财 F10 转述年报/半年报「分部报告」，非一手 PDF；分部划分口径可能逐年调整，跨年比较须核年报原文",
+  "by_product": [
+    {
+      "code": "002979",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "伺服系统类",
+      "revenue_yi": 6.61,
+      "revenue_ratio_pct": 53.02,
+      "cost_yi": 4.7,
+      "gross_margin_pct": 28.97,
+      "note": ""
+    },
+    {
+      "code": "002979",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "步进系统类",
+      "revenue_yi": 3.82,
+      "revenue_ratio_pct": 30.59,
+      "cost_yi": 2.14,
+      "gross_margin_pct": 43.85,
+      "note": ""
+    },
+    {
+      "code": "002979",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "控制技术类",
+      "revenue_yi": 1.98,
+      "revenue_ratio_pct": 15.85,
+      "cost_yi": 0.72,
+      "gross_margin_pct": 63.8,
+      "note": ""
+    },
+    {
+      "code": "002979",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "其他",
+      "revenue_yi": 0.07,
+      "revenue_ratio_pct": 0.54,
+      "cost_yi": 0.03,
+      "gross_margin_pct": 50.12,
+      "note": ""
+    }
+  ],
+  "by_region": [
+    {
+      "code": "002979",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "华南",
+      "revenue_yi": 6.96,
+      "revenue_ratio_pct": 55.79,
+      "cost_yi": 4.18,
+      "gross_margin_pct": 39.9,
+      "note": ""
+    },
+    {
+      "code": "002979",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "华东",
+      "revenue_yi": 3.84,
+      "revenue_ratio_pct": 30.78,
+      "cost_yi": 2.42,
+      "gross_margin_pct": 36.99,
+      "note": ""
+    },
+    {
+      "code": "002979",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "华北",
+      "revenue_yi": 1.33,
+      "revenue_ratio_pct": 10.63,
+      "cost_yi": 0.83,
+      "gross_margin_pct": 37.43,
+      "note": ""
+    },
+    {
+      "code": "002979",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "海外地区",
+      "revenue_yi": 0.35,
+      "revenue_ratio_pct": 2.8,
+      "cost_yi": 0.16,
+      "gross_margin_pct": 54.51,
+      "note": ""
+    }
+  ],
+  "by_industry": [
+    {
+      "code": "002979",
+      "date": "2026-06-30",
+      "dim": "按行业",
+      "item": "工业自动化",
+      "revenue_yi": 12.46,
+      "revenue_ratio_pct": 99.89,
+      "cost_yi": 7.58,
+      "gross_margin_pct": 39.14,
+      "note": ""
+    },
+    {
+      "code": "002979",
+      "date": "2026-06-30",
+      "dim": "按行业",
+      "item": "其他(补充)",
+      "revenue_yi": 0.01,
+      "revenue_ratio_pct": 0.11,
+      "cost_yi": 0.01,
+      "gross_margin_pct": 55.61,
+      "note": ""
+    }
+  ],
+  "overseas_revenue_ratio_pct": 2.8,
+  "domestic_revenue_ratio_pct": null,
+  "blended_gross_margin_pct": 39.16,
+  "industry_gross_margin_pct": 39.16,
+  "margin_gap_pct": 0.0,
+  "margin_gap_ok": true,
+  "checks": [
+    {
+      "dim": "按产品",
+      "ratio_sum_pct": 100.0,
+      "ok": true
+    },
+    {
+      "dim": "按地区",
+      "ratio_sum_pct": 100.0,
+      "ok": true
+    },
+    {
+      "dim": "按行业",
+      "ratio_sum_pct": 100.0,
+      "ok": true
+    }
+  ],
+  "history_dates": [
+    "2026-06-30",
+    "2025-12-31",
+    "2025-06-30",
+    "2024-12-31",
+    "2024-06-30",
+    "2023-12-31",
+    "2023-06-30",
+    "2022-12-31",
+    "2022-06-30",
+    "2021-12-31",
+    "2021-06-30",
+    "2020-12-31",
+    "2020-06-30",
+    "2019-12-31",
+    "2018-12-31",
+    "2017-12-31"
+  ],
+  "caveats": [
+    "分部毛利率为公司披露口径，含分摊假设；不可与同业分部直接横比",
+    "「智能硬件」等合并口径可能跨年调整（如 AI 眼镜并入口径变化），趋势判断须回年报原文",
+    "占比合计与加权毛利率两项校验见 checks / margin_gap_pct，不通过则本摘要不可用于结论"
+  ]
+}

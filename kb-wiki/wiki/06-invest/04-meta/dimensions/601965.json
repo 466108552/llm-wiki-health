@@ -1,14 +1,14 @@
 {
  "code": "601965",
  "name": "中国汽研",
- "built_at": "2026-11-29T18:59:48+08:00",
- "pool_size": 85,
- "composite": 59.46323603240836,
+ "built_at": "2026-12-02T22:50:05+08:00",
+ "pool_size": 131,
+ "composite": 57.83062946865836,
  "n_dims": 10,
  "dims": {
   "m1": {
    "name": "生意结构",
-   "score": 25.0,
+   "score": 20.0,
    "confidence": "low",
    "raw": {
     "seg_hhi_inv": 0.15705955000000016
@@ -16,7 +16,7 @@
   },
   "m2": {
    "name": "成长性",
-   "score": 59.25925925925926,
+   "score": 61.18055555555555,
    "confidence": "high",
    "raw": {
     "rev_cagr3": 14.70887718416467,
@@ -26,7 +26,7 @@
   },
   "m3": {
    "name": "盈利能力",
-   "score": 86.5079365079365,
+   "score": 88.20512820512819,
    "confidence": "high",
    "raw": {
     "gm_avg3": 44.3304,
@@ -36,7 +36,7 @@
   },
   "m4": {
    "name": "盈利质量",
-   "score": 50.0,
+   "score": 51.02564102564103,
    "confidence": "high",
    "raw": {
     "ocf_np_avg3": 0.9266666666666667,
@@ -46,7 +46,7 @@
   },
   "m5": {
    "name": "资产效率",
-   "score": 41.66666666666667,
+   "score": 39.23076923076923,
    "confidence": "low",
    "raw": {
     "capex_ocf_inv": -79.21
@@ -54,7 +54,7 @@
   },
   "m6": {
    "name": "财务安全",
-   "score": 61.30952380952381,
+   "score": 58.84615384615385,
    "confidence": "high",
    "raw": {
     "debt_ratio_inv": -30.19,
@@ -63,25 +63,25 @@
   },
   "m7": {
    "name": "相对竞争",
-   "score": 78.57142857142858,
+   "score": 82.30769230769229,
    "confidence": "high",
    "raw": {
-    "gm_premium": 18.965433333333326,
-    "growth_premium": 7.332421392939703
+    "gm_premium": 18.388899999999996,
+    "growth_premium": 7.337810194569849
    }
   },
   "m8": {
    "name": "估值位置",
-   "score": 67.16432474629195,
+   "score": 72.02233250620347,
    "confidence": "high",
    "raw": {
-    "pe_cheap": 86.3,
-    "pb_cheap": 87.4
+    "pe_cheap": 84.7,
+    "pb_cheap": 85.3
    }
   },
   "m9": {
    "name": "资本行为",
-   "score": 66.81988742964353,
+   "score": 64.22588608710986,
    "confidence": "high",
    "raw": {
     "dividend_n": 3,
@@ -90,10 +90,10 @@
   },
   "m10": {
    "name": "证伪强度",
-   "score": 58.333333333333336,
+   "score": 41.2621359223301,
    "confidence": "high",
    "raw": {
-    "anchor_n": 2,
+    "anchor_n": 1,
     "anchor_confirmed_ratio": 0.0
    }
   }

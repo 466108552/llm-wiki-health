@@ -1,0 +1,44 @@
+{
+  "source": "腾讯自选股 data_quote/data_score (会话内 MCP 直取，2026-12-04 收盘)",
+  "captured": "2026-12-06",
+  "benchmark": {
+    "code": "600309",
+    "name": "万华化学",
+    "price": 66.91,
+    "pe_ttm": 11.01,
+    "pb": 1.8,
+    "div_yield": 3.08,
+    "growth": 71.0,
+    "CompScore": 78.45,
+    "FunmScore": 93.6,
+    "RiskScore": 86.26,
+    "TecScore": 47.94,
+    "CapScore": 53.51
+  },
+  "candidates": [
+    {
+      "code": "002648",
+      "name": "卫星化学",
+      "pe_ttm": 7.64,
+      "growth": 141.24,
+      "CompScore": 82.97,
+      "FunmScore": 94.26,
+      "RiskScore": 84.95,
+      "TecScore": 69.0,
+      "CapScore": 57.69
+    },
+    {
+      "code": "000792",
+      "name": "盐湖股份",
+      "pe_ttm": 9.37,
+      "growth": 90.09,
+      "CompScore": 81.98,
+      "FunmScore": 95.19,
+      "RiskScore": 83.14,
+      "TecScore": 67.1,
+      "CapScore": 52.36
+    }
+  ],
+  "formula": "intersect([PE_TTM>0, PE_TTM<11.31, NPParentCompanyYOY>71, NPParentCompanyYOY<200]) ∩ CompScore>78.45；<200 上限剔扭亏失真",
+  "boundary": "全A评分池 5581 只评分字段与库内128主表九法/缠论/回测字段不可跨空间横比；强周期股非万华同类替代；仅描述器、非投资建议"
+}

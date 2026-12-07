@@ -1,0 +1,110 @@
+{
+  "name": "浙江荣泰",
+  "as_of": "2026-12-02",
+  "built_at": "2026-12-02T19:18:34+08:00",
+  "current_week": {
+    "week": "2026W49",
+    "close": 58.72,
+    "open": 55.0,
+    "body_pct": 6.76,
+    "note": "进行中（未收盘）"
+  },
+  "anchor": {
+    "week": "2026W43",
+    "date": "2026-10-23",
+    "low": 40.7,
+    "kind": "swing_low",
+    "weeks_back": 6
+  },
+  "window": {
+    "start": "2026W43",
+    "end": "2026W49",
+    "closed_weeks": 6,
+    "red": 4,
+    "green": 2,
+    "doji": 0,
+    "red_share": 0.667,
+    "green_share": 0.333,
+    "share_diff_pct": 33.3
+  },
+  "volume": {
+    "red_avg": 941118.5,
+    "green_avg": 698350.0,
+    "ratio": 1.348,
+    "vol_unit": "手(lots)或接口原单位，同标的内部可比",
+    "zero_volume_red": 0,
+    "zero_volume_green": 0,
+    "ignore_zero_volume": false
+  },
+  "score": {
+    "quantity": 1,
+    "volume": 1,
+    "total": 2,
+    "label": "多方强势",
+    "thresholds": {
+      "share_diff": 0.1,
+      "vol_ratio_up": 1.2,
+      "vol_ratio_dn": 0.83
+    }
+  },
+  "compliance": "R1 不荐股：仅为方向参考指标，不进九法/价值闸门，不输出买卖指令",
+  "weekly_rows": [
+    {
+      "week": "2026W43",
+      "date": "2026-10-23",
+      "color": "红",
+      "body_pct": 37.59,
+      "close": 56.77,
+      "volume": 1082197.0
+    },
+    {
+      "week": "2026W44",
+      "date": "2026-10-30",
+      "color": "红",
+      "body_pct": 4.22,
+      "close": 58.58,
+      "volume": 999156.0
+    },
+    {
+      "week": "2026W45",
+      "date": "2026-11-06",
+      "color": "红",
+      "body_pct": 6.11,
+      "close": 61.65,
+      "volume": 864874.0
+    },
+    {
+      "week": "2026W46",
+      "date": "2026-11-13",
+      "color": "绿",
+      "body_pct": -4.41,
+      "close": 60.22,
+      "volume": 793384.0
+    },
+    {
+      "week": "2026W47",
+      "date": "2026-11-20",
+      "color": "绿",
+      "body_pct": -23.0,
+      "close": 46.2,
+      "volume": 603316.0
+    },
+    {
+      "week": "2026W48",
+      "date": "2026-11-27",
+      "color": "红",
+      "body_pct": 15.95,
+      "close": 52.99,
+      "volume": 818247.0
+    },
+    {
+      "week": "2026W49",
+      "date": "2026-12-02",
+      "color": "红",
+      "body_pct": 6.76,
+      "close": 58.72,
+      "volume": 624102.0
+    }
+  ],
+  "kind": "stock"
+}

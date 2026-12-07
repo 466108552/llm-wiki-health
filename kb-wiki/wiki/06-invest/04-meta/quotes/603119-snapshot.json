@@ -1,0 +1,33 @@
+{
+ "code": "603119",
+ "name": "浙江荣泰",
+ "secid": "sh603119",
+ "fetch_time": null,
+ "snapshot": {
+  "name": "浙江荣泰",
+  "last": 59.9,
+  "high": 62.2,
+  "low": 57.11,
+  "open": 58.0,
+  "prev_close": 58.29,
+  "pct": 2.76,
+  "volume_lots": 224366,
+  "amount_cny": 1359250000.0,
+  "mkt_cap_cny": 28324000000.0,
+  "float_cap_cny": 28324000000.0,
+  "pe_ttm": 88.48,
+  "pb": 12.91
+ },
+ "fund_flow_recent": null,
+ "indexes": null,
+ "sector_rank": null,
+ "units": "价格元；成交量为手；金额为元；市值为元",
+ "data_point": "2026-12-01",
+ "date_fixes": [],
+ "source": "sina_day+sina_min+tencent_qt（东财push2被沙盒代理挡，降级通道）",
+ "stale_fields": [
+  "fund_flow_recent",
+  "indexes",
+  "sector_rank"
+ ]
+}

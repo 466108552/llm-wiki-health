@@ -1,0 +1,33 @@
+{
+ "code": "002698",
+ "name": "博实股份",
+ "secid": "sz002698",
+ "fetch_time": null,
+ "snapshot": {
+  "name": "博实股份",
+  "last": 10.01,
+  "high": 10.15,
+  "low": 9.93,
+  "open": 10.12,
+  "prev_close": 10.25,
+  "pct": -2.34,
+  "volume_lots": 84731,
+  "amount_cny": 84870000.0,
+  "mkt_cap_cny": 10236000000.0,
+  "float_cap_cny": 8450000000.0,
+  "pe_ttm": 20.16,
+  "pb": 2.4
+ },
+ "fund_flow_recent": null,
+ "indexes": null,
+ "sector_rank": null,
+ "units": "价格元；成交量为手；金额为元；市值为元",
+ "data_point": "2026-12-01",
+ "date_fixes": [],
+ "source": "sina_day+sina_min+tencent_qt（东财push2被沙盒代理挡，降级通道）",
+ "stale_fields": [
+  "fund_flow_recent",
+  "indexes",
+  "sector_rank"
+ ]
+}

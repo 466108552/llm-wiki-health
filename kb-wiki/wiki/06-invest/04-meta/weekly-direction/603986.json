@@ -1,0 +1,198 @@
+{
+  "name": "兆易创新",
+  "as_of": "2026-12-02",
+  "built_at": "2026-12-02T19:18:34+08:00",
+  "current_week": {
+    "week": "2026W49",
+    "close": 245.95,
+    "open": 224.0,
+    "body_pct": 9.8,
+    "note": "进行中（未收盘）"
+  },
+  "anchor": {
+    "week": "2026W32",
+    "date": "2026-08-07",
+    "low": 337.1,
+    "kind": "swing_low",
+    "weeks_back": 17
+  },
+  "window": {
+    "start": "2026W32",
+    "end": "2026W49",
+    "closed_weeks": 17,
+    "red": 6,
+    "green": 11,
+    "doji": 0,
+    "red_share": 0.353,
+    "green_share": 0.647,
+    "share_diff_pct": -29.4
+  },
+  "volume": {
+    "red_avg": 2085606.17,
+    "green_avg": 1512963.82,
+    "ratio": 1.378,
+    "vol_unit": "手(lots)或接口原单位，同标的内部可比",
+    "zero_volume_red": 0,
+    "zero_volume_green": 0,
+    "ignore_zero_volume": false
+  },
+  "score": {
+    "quantity": -1,
+    "volume": 1,
+    "total": 0,
+    "label": "中性",
+    "thresholds": {
+      "share_diff": 0.1,
+      "vol_ratio_up": 1.2,
+      "vol_ratio_dn": 0.83
+    }
+  },
+  "compliance": "R1 不荐股：仅为方向参考指标，不进九法/价值闸门，不输出买卖指令",
+  "weekly_rows": [
+    {
+      "week": "2026W32",
+      "date": "2026-08-07",
+      "color": "红",
+      "body_pct": 14.09,
+      "close": 417.05,
+      "volume": 3350059.0
+    },
+    {
+      "week": "2026W33",
+      "date": "2026-08-14",
+      "color": "红",
+      "body_pct": 0.49,
+      "close": 417.48,
+      "volume": 2548070.0
+    },
+    {
+      "week": "2026W34",
+      "date": "2026-08-21",
+      "color": "绿",
+      "body_pct": -3.51,
+      "close": 409.06,
+      "volume": 2561733.0
+    },
+    {
+      "week": "2026W35",
+      "date": "2026-08-28",
+      "color": "绿",
+      "body_pct": -2.01,
+      "close": 396.82,
+      "volume": 1889699.0
+    },
+    {
+      "week": "2026W36",
+      "date": "2026-09-04",
+      "color": "绿",
+      "body_pct": -3.92,
+      "close": 371.88,
+      "volume": 1321538.0
+    },
+    {
+      "week": "2026W37",
+      "date": "2026-09-11",
+      "color": "绿",
+      "body_pct": -3.0,
+      "close": 371.32,
+      "volume": 1460914.0
+    },
+    {
+      "week": "2026W38",
+      "date": "2026-09-18",
+      "color": "红",
+      "body_pct": 7.83,
+      "close": 388.18,
+      "volume": 1471629.0
+    },
+    {
+      "week": "2026W39",
+      "date": "2026-09-24",
+      "color": "绿",
+      "body_pct": -3.09,
+      "close": 383.77,
+      "volume": 1326687.0
+    },
+    {
+      "week": "2026W40",
+      "date": "2026-09-30",
+      "color": "绿",
+      "body_pct": -6.87,
+      "close": 353.9,
+      "volume": 736394.0
+    },
+    {
+      "week": "2026W41",
+      "date": "2026-10-09",
+      "color": "绿",
+      "body_pct": -7.26,
+      "close": 326.46,
+      "volume": 628827.0
+    },
+    {
+      "week": "2026W42",
+      "date": "2026-10-16",
+      "color": "绿",
+      "body_pct": -12.19,
+      "close": 281.86,
+      "volume": 1512617.0
+    },
+    {
+      "week": "2026W43",
+      "date": "2026-10-23",
+      "color": "红",
+      "body_pct": 4.1,
+      "close": 292.0,
+      "volume": 1639465.0
+    },
+    {
+      "week": "2026W44",
+      "date": "2026-10-30",
+      "color": "绿",
+      "body_pct": -10.47,
+      "close": 257.8,
+      "volume": 1711678.0
+    },
+    {
+      "week": "2026W45",
+      "date": "2026-11-06",
+      "color": "绿",
+      "body_pct": -8.93,
+      "close": 239.49,
+      "volume": 1992533.0
+    },
+    {
+      "week": "2026W46",
+      "date": "2026-11-13",
+      "color": "红",
+      "body_pct": 1.66,
+      "close": 246.02,
+      "volume": 1840538.0
+    },
+    {
+      "week": "2026W47",
+      "date": "2026-11-20",
+      "color": "绿",
+      "body_pct": -13.86,
+      "close": 205.88,
+      "volume": 1499982.0
+    },
+    {
+      "week": "2026W48",
+      "date": "2026-11-27",
+      "color": "红",
+      "body_pct": 8.67,
+      "close": 217.34,
+      "volume": 1663876.0
+    },
+    {
+      "week": "2026W49",
+      "date": "2026-12-02",
+      "color": "红",
+      "body_pct": 9.8,
+      "close": 245.95,
+      "volume": 1579318.0
+    }
+  ],
+  "kind": "stock"
+}

@@ -1,0 +1,702 @@
+{
+  "meta": {
+    "window": [
+      "2025-01-03",
+      "2026-12-02"
+    ],
+    "n_weeks": 100,
+    "method": "信号取t-1周末，预测t-1→t涨跌；纯方向无σ；无前视",
+    "baseline": {
+      "all": 50.0,
+      "2025": 54.716981132075475,
+      "2026": 44.680851063829785
+    },
+    "baseline_note": "永远看涨基准：全样本50.5%、2025 55.8%、2026 43.5%。信号须超过它才算有用。"
+  },
+  "single": {
+    "动量1周": {
+      "all": {
+        "hit": 48.0,
+        "n": 100,
+        "excess": -2.0
+      },
+      "2025": {
+        "hit": 43.4,
+        "n": 53,
+        "excess": -11.3
+      },
+      "2026": {
+        "hit": 53.2,
+        "n": 47,
+        "excess": 8.5
+      },
+      "coverage": 100.0,
+      "beat_base_all": false,
+      "beat_base_both_years": false
+    },
+    "动量2周": {
+      "all": {
+        "hit": 45.0,
+        "n": 100,
+        "excess": -5.0
+      },
+      "2025": {
+        "hit": 49.1,
+        "n": 53,
+        "excess": -5.7
+      },
+      "2026": {
+        "hit": 40.4,
+        "n": 47,
+        "excess": -4.3
+      },
+      "coverage": 100.0,
+      "beat_base_all": false,
+      "beat_base_both_years": false
+    },
+    "动量3周": {
+      "all": {
+        "hit": 46.0,
+        "n": 100,
+        "excess": -4.0
+      },
+      "2025": {
+        "hit": 47.2,
+        "n": 53,
+        "excess": -7.5
+      },
+      "2026": {
+        "hit": 44.7,
+        "n": 47,
+        "excess": 0.0
+      },
+      "coverage": 100.0,
+      "beat_base_all": false,
+      "beat_base_both_years": false
+    },
+    "动量4周": {
+      "all": {
+        "hit": 52.0,
+        "n": 100,
+        "excess": 2.0
+      },
+      "2025": {
+        "hit": 49.1,
+        "n": 53,
+        "excess": -5.7
+      },
+      "2026": {
+        "hit": 55.3,
+        "n": 47,
+        "excess": 10.6
+      },
+      "coverage": 100.0,
+      "beat_base_all": true,
+      "beat_base_both_years": false
+    },
+    "动量8周": {
+      "all": {
+        "hit": 46.0,
+        "n": 100,
+        "excess": -4.0
+      },
+      "2025": {
+        "hit": 45.3,
+        "n": 53,
+        "excess": -9.4
+      },
+      "2026": {
+        "hit": 46.8,
+        "n": 47,
+        "excess": 2.1
+      },
+      "coverage": 100.0,
+      "beat_base_all": false,
+      "beat_base_both_years": false
+    },
+    "动量13周": {
+      "all": {
+        "hit": 46.0,
+        "n": 100,
+        "excess": -4.0
+      },
+      "2025": {
+        "hit": 47.2,
+        "n": 53,
+        "excess": -7.5
+      },
+      "2026": {
+        "hit": 44.7,
+        "n": 47,
+        "excess": 0.0
+      },
+      "coverage": 100.0,
+      "beat_base_all": false,
+      "beat_base_both_years": false
+    },
+    "动量26周": {
+      "all": {
+        "hit": 45.0,
+        "n": 100,
+        "excess": -5.0
+      },
+      "2025": {
+        "hit": 47.2,
+        "n": 53,
+        "excess": -7.5
+      },
+      "2026": {
+        "hit": 42.6,
+        "n": 47,
+        "excess": -2.1
+      },
+      "coverage": 100.0,
+      "beat_base_all": false,
+      "beat_base_both_years": false
+    },
+    "动量52周": {
+      "all": {
+        "hit": 46.0,
+        "n": 100,
+        "excess": -4.0
+      },
+      "2025": {
+        "hit": 47.2,
+        "n": 53,
+        "excess": -7.5
+      },
+      "2026": {
+        "hit": 44.7,
+        "n": 47,
+        "excess": 0.0
+      },
+      "coverage": 100.0,
+      "beat_base_all": false,
+      "beat_base_both_years": false
+    },
+    "MA5": {
+      "all": {
+        "hit": 48.0,
+        "n": 100,
+        "excess": -2.0
+      },
+      "2025": {
+        "hit": 49.1,
+        "n": 53,
+        "excess": -5.7
+      },
+      "2026": {
+        "hit": 46.8,
+        "n": 47,
+        "excess": 2.1
+      },
+      "coverage": 100.0,
+      "beat_base_all": false,
+      "beat_base_both_years": false
+    },
+    "MA12": {
+      "all": {
+        "hit": 46.0,
+        "n": 100,
+        "excess": -4.0
+      },
+      "2025": {
+        "hit": 47.2,
+        "n": 53,
+        "excess": -7.5
+      },
+      "2026": {
+        "hit": 44.7,
+        "n": 47,
+        "excess": 0.0
+      },
+      "coverage": 100.0,
+      "beat_base_all": false,
+      "beat_base_both_years": false
+    },
+    "MA20": {
+      "all": {
+        "hit": 46.0,
+        "n": 100,
+        "excess": -4.0
+      },
+      "2025": {
+        "hit": 49.1,
+        "n": 53,
+        "excess": -5.7
+      },
+      "2026": {
+        "hit": 42.6,
+        "n": 47,
+        "excess": -2.1
+      },
+      "coverage": 100.0,
+      "beat_base_all": false,
+      "beat_base_both_years": false
+    },
+    "MA72": {
+      "all": {
+        "hit": 41.0,
+        "n": 100,
+        "excess": -9.0
+      },
+      "2025": {
+        "hit": 47.2,
+        "n": 53,
+        "excess": -7.5
+      },
+      "2026": {
+        "hit": 34.0,
+        "n": 47,
+        "excess": -10.6
+      },
+      "coverage": 100.0,
+      "beat_base_all": false,
+      "beat_base_both_years": false
+    },
+    "状态_tier": {
+      "all": {
+        "hit": 41.5,
+        "n": 65,
+        "excess": -8.5
+      },
+      "2025": {
+        "hit": 44.1,
+        "n": 34,
+        "excess": -10.6
+      },
+      "2026": {
+        "hit": 38.7,
+        "n": 31,
+        "excess": -6.0
+      },
+      "coverage": 65.0,
+      "beat_base_all": false,
+      "beat_base_both_years": false
+    },
+    "状态_jiufa_label": {
+      "all": {
+        "hit": 42.0,
+        "n": 69,
+        "excess": -8.0
+      },
+      "2025": {
+        "hit": 44.4,
+        "n": 36,
+        "excess": -10.3
+      },
+      "2026": {
+        "hit": 39.4,
+        "n": 33,
+        "excess": -5.3
+      },
+      "coverage": 69.0,
+      "beat_base_all": false,
+      "beat_base_both_years": false
+    },
+    "状态_ma_vote": {
+      "all": {
+        "hit": 44.1,
+        "n": 59,
+        "excess": -5.9
+      },
+      "2025": {
+        "hit": 44.1,
+        "n": 34,
+        "excess": -10.6
+      },
+      "2026": {
+        "hit": 44.0,
+        "n": 25,
+        "excess": -0.7
+      },
+      "coverage": 59.0,
+      "beat_base_all": false,
+      "beat_base_both_years": false
+    },
+    "状态_chan_vote": {
+      "all": {
+        "hit": 49.0,
+        "n": 100,
+        "excess": -1.0
+      },
+      "2025": {
+        "hit": 54.7,
+        "n": 53,
+        "excess": 0.0
+      },
+      "2026": {
+        "hit": 42.6,
+        "n": 47,
+        "excess": -2.1
+      },
+      "coverage": 100.0,
+      "beat_base_all": false,
+      "beat_base_both_years": false
+    },
+    "状态_center_pos": {
+      "all": {
+        "hit": 40.0,
+        "n": 30,
+        "excess": -10.0
+      },
+      "2025": {
+        "hit": 40.0,
+        "n": 30,
+        "excess": -14.7
+      },
+      "2026": {
+        "hit": null,
+        "n": 0,
+        "excess": null
+      },
+      "coverage": 30.0,
+      "beat_base_all": false,
+      "beat_base_both_years": false
+    },
+    "状态_score": {
+      "all": {
+        "hit": 42.3,
+        "n": 78,
+        "excess": -7.7
+      },
+      "2025": {
+        "hit": 44.7,
+        "n": 38,
+        "excess": -10.0
+      },
+      "2026": {
+        "hit": 40.0,
+        "n": 40,
+        "excess": -4.7
+      },
+      "coverage": 78.0,
+      "beat_base_all": false,
+      "beat_base_both_years": false
+    }
+  },
+  "combo": {
+    "投票_动量1+4": {
+      "all": {
+        "hit": 50.0,
+        "n": 64,
+        "excess": 0.0
+      },
+      "2025": {
+        "hit": 44.1,
+        "n": 34,
+        "excess": -10.6
+      },
+      "2026": {
+        "hit": 56.7,
+        "n": 30,
+        "excess": 12.0
+      },
+      "coverage": 64.0,
+      "beat_base_all": false,
+      "beat_base_both_years": false
+    },
+    "投票_动量1+13": {
+      "all": {
+        "hit": 44.4,
+        "n": 54,
+        "excess": -5.6
+      },
+      "2025": {
+        "hit": 41.9,
+        "n": 31,
+        "excess": -12.8
+      },
+      "2026": {
+        "hit": 47.8,
+        "n": 23,
+        "excess": 3.1
+      },
+      "coverage": 54.0,
+      "beat_base_all": false,
+      "beat_base_both_years": false
+    },
+    "投票_动量4+13": {
+      "all": {
+        "hit": 48.5,
+        "n": 66,
+        "excess": -1.5
+      },
+      "2025": {
+        "hit": 47.2,
+        "n": 36,
+        "excess": -7.5
+      },
+      "2026": {
+        "hit": 50.0,
+        "n": 30,
+        "excess": 5.3
+      },
+      "coverage": 66.0,
+      "beat_base_all": false,
+      "beat_base_both_years": false
+    },
+    "投票_动量1+4+13": {
+      "all": {
+        "hit": 50.0,
+        "n": 100,
+        "excess": 0.0
+      },
+      "2025": {
+        "hit": 47.2,
+        "n": 53,
+        "excess": -7.5
+      },
+      "2026": {
+        "hit": 53.2,
+        "n": 47,
+        "excess": 8.5
+      },
+      "coverage": 100.0,
+      "beat_base_all": false,
+      "beat_base_both_years": false
+    },
+    "投票_动量4+13+26": {
+      "all": {
+        "hit": 48.0,
+        "n": 100,
+        "excess": -2.0
+      },
+      "2025": {
+        "hit": 49.1,
+        "n": 53,
+        "excess": -5.7
+      },
+      "2026": {
+        "hit": 46.8,
+        "n": 47,
+        "excess": 2.1
+      },
+      "coverage": 100.0,
+      "beat_base_all": false,
+      "beat_base_both_years": false
+    },
+    "投票_全动量6": {
+      "all": {
+        "hit": 47.1,
+        "n": 85,
+        "excess": -2.9
+      },
+      "2025": {
+        "hit": 46.8,
+        "n": 47,
+        "excess": -7.9
+      },
+      "2026": {
+        "hit": 47.4,
+        "n": 38,
+        "excess": 2.7
+      },
+      "coverage": 85.0,
+      "beat_base_all": false,
+      "beat_base_both_years": false
+    },
+    "投票_MA5+12": {
+      "all": {
+        "hit": 46.4,
+        "n": 84,
+        "excess": -3.6
+      },
+      "2025": {
+        "hit": 47.7,
+        "n": 44,
+        "excess": -7.0
+      },
+      "2026": {
+        "hit": 45.0,
+        "n": 40,
+        "excess": 0.3
+      },
+      "coverage": 84.0,
+      "beat_base_all": false,
+      "beat_base_both_years": false
+    },
+    "投票_MA12+72": {
+      "all": {
+        "hit": 40.3,
+        "n": 67,
+        "excess": -9.7
+      },
+      "2025": {
+        "hit": 45.9,
+        "n": 37,
+        "excess": -8.8
+      },
+      "2026": {
+        "hit": 33.3,
+        "n": 30,
+        "excess": -11.3
+      },
+      "coverage": 67.0,
+      "beat_base_all": false,
+      "beat_base_both_years": false
+    },
+    "投票_价量状态": {
+      "all": {
+        "hit": 46.0,
+        "n": 100,
+        "excess": -4.0
+      },
+      "2025": {
+        "hit": 45.3,
+        "n": 53,
+        "excess": -9.4
+      },
+      "2026": {
+        "hit": 46.8,
+        "n": 47,
+        "excess": 2.1
+      },
+      "coverage": 100.0,
+      "beat_base_all": false,
+      "beat_base_both_years": false
+    },
+    "投票_六状态": {
+      "all": {
+        "hit": 42.2,
+        "n": 83,
+        "excess": -7.8
+      },
+      "2025": {
+        "hit": 44.2,
+        "n": 43,
+        "excess": -10.5
+      },
+      "2026": {
+        "hit": 40.0,
+        "n": 40,
+        "excess": -4.7
+      },
+      "coverage": 83.0,
+      "beat_base_all": false,
+      "beat_base_both_years": false
+    }
+  },
+  "reverse": {
+    "动量1周": {
+      "all": {
+        "hit": 52.0,
+        "n": 100,
+        "excess": 2.0
+      },
+      "2025": {
+        "hit": 56.6,
+        "n": 53,
+        "excess": 1.9
+      },
+      "2026": {
+        "hit": 46.8,
+        "n": 47,
+        "excess": 2.1
+      },
+      "coverage": 100.0,
+      "beat_base_all": true,
+      "beat_base_both_years": true
+    },
+    "动量2周": {
+      "all": {
+        "hit": 55.0,
+        "n": 100,
+        "excess": 5.0
+      },
+      "2025": {
+        "hit": 50.9,
+        "n": 53,
+        "excess": -3.8
+      },
+      "2026": {
+        "hit": 59.6,
+        "n": 47,
+        "excess": 14.9
+      },
+      "coverage": 100.0,
+      "beat_base_all": true,
+      "beat_base_both_years": false
+    },
+    "状态_tier": {
+      "all": {
+        "hit": 58.5,
+        "n": 65,
+        "excess": 8.5
+      },
+      "2025": {
+        "hit": 55.9,
+        "n": 34,
+        "excess": 1.2
+      },
+      "2026": {
+        "hit": 61.3,
+        "n": 31,
+        "excess": 16.6
+      },
+      "coverage": 65.0,
+      "beat_base_all": true,
+      "beat_base_both_years": true
+    },
+    "状态_jiufa_label": {
+      "all": {
+        "hit": 58.0,
+        "n": 69,
+        "excess": 8.0
+      },
+      "2025": {
+        "hit": 55.6,
+        "n": 36,
+        "excess": 0.8
+      },
+      "2026": {
+        "hit": 60.6,
+        "n": 33,
+        "excess": 15.9
+      },
+      "coverage": 69.0,
+      "beat_base_all": true,
+      "beat_base_both_years": true
+    },
+    "状态_center_pos": {
+      "all": {
+        "hit": 60.0,
+        "n": 30,
+        "excess": 10.0
+      },
+      "2025": {
+        "hit": 60.0,
+        "n": 30,
+        "excess": 5.3
+      },
+      "2026": {
+        "hit": null,
+        "n": 0,
+        "excess": null
+      },
+      "coverage": 30.0,
+      "beat_base_all": true,
+      "beat_base_both_years": false
+    },
+    "投票_六状态": {
+      "all": {
+        "hit": 57.8,
+        "n": 83,
+        "excess": 7.8
+      },
+      "2025": {
+        "hit": 55.8,
+        "n": 43,
+        "excess": 1.1
+      },
+      "2026": {
+        "hit": 60.0,
+        "n": 40,
+        "excess": 15.3
+      },
+      "coverage": 83.0,
+      "beat_base_all": true,
+      "beat_base_both_years": true
+    }
+  }
+}

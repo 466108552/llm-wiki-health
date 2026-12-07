@@ -1,0 +1,33 @@
+{
+ "code": "603686",
+ "name": "福龙马",
+ "secid": "sh603686",
+ "fetch_time": null,
+ "snapshot": {
+  "name": "福龙马",
+  "last": 12.48,
+  "high": 13.09,
+  "low": 12.4,
+  "open": 12.84,
+  "prev_close": 12.87,
+  "pct": -3.03,
+  "volume_lots": 373874,
+  "amount_cny": 475660000.0,
+  "mkt_cap_cny": 5185000000.0,
+  "float_cap_cny": 5185000000.0,
+  "pe_ttm": 30.69,
+  "pb": 1.47
+ },
+ "fund_flow_recent": null,
+ "indexes": null,
+ "sector_rank": null,
+ "units": "价格元；成交量为手；金额为元；市值为元",
+ "data_point": "2026-12-01",
+ "date_fixes": [],
+ "source": "sina_day+sina_min+tencent_qt（东财push2被沙盒代理挡，降级通道）",
+ "stale_fields": [
+  "fund_flow_recent",
+  "indexes",
+  "sector_rank"
+ ]
+}

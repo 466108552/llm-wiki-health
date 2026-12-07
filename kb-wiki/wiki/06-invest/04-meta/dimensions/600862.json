@@ -1,22 +1,22 @@
 {
  "code": "600862",
  "name": "中航高科",
- "built_at": "2026-11-29T18:59:48+08:00",
- "pool_size": 85,
- "composite": 58.64247162347922,
+ "built_at": "2026-12-02T22:50:05+08:00",
+ "pool_size": 131,
+ "composite": 58.04634121638658,
  "n_dims": 10,
  "dims": {
   "m1": {
    "name": "生意结构",
-   "score": 10.714285714285714,
+   "score": 9.230769230769232,
    "confidence": "low",
    "raw": {
-    "seg_hhi_inv": 0.0460264600000001
+    "seg_hhi_inv": 0.04602646000000021
    }
   },
   "m2": {
    "name": "成长性",
-   "score": 37.56613756613756,
+   "score": 39.26282051282052,
    "confidence": "high",
    "raw": {
     "rev_cagr3": 4.045526892122808,
@@ -26,7 +26,7 @@
   },
   "m3": {
    "name": "盈利能力",
-   "score": 87.3015873015873,
+   "score": 88.20512820512822,
    "confidence": "high",
    "raw": {
     "gm_avg3": 37.7252,
@@ -36,7 +36,7 @@
   },
   "m4": {
    "name": "盈利质量",
-   "score": 43.25396825396825,
+   "score": 41.794871794871796,
    "confidence": "high",
    "raw": {
     "ocf_np_avg3": 0.6666666666666666,
@@ -46,7 +46,7 @@
   },
   "m5": {
    "name": "资产效率",
-   "score": 75.0,
+   "score": 75.38461538461539,
    "confidence": "low",
    "raw": {
     "capex_ocf_inv": -20.74
@@ -54,7 +54,7 @@
   },
   "m6": {
    "name": "财务安全",
-   "score": 85.11904761904762,
+   "score": 85.0,
    "confidence": "high",
    "raw": {
     "debt_ratio_inv": -26.29,
@@ -63,25 +63,25 @@
   },
   "m7": {
    "name": "相对竞争",
-   "score": 60.11904761904762,
+   "score": 60.769230769230774,
    "confidence": "high",
    "raw": {
-    "gm_premium": 12.36023333333333,
-    "growth_premium": -3.330928899102159
+    "gm_premium": 11.7837,
+    "growth_premium": -3.325540097472013
    }
   },
   "m8": {
    "name": "估值位置",
-   "score": 86.14363778298204,
+   "score": 84.863523573201,
    "confidence": "high",
    "raw": {
-    "pe_cheap": 92.0,
-    "pb_cheap": 99.2
+    "pe_cheap": 88.4,
+    "pb_cheap": 97.7
    }
   },
   "m9": {
    "name": "资本行为",
-   "score": 61.46341463414634,
+   "score": 59.05924880973373,
    "confidence": "high",
    "raw": {
     "dividend_n": 3,
@@ -90,7 +90,7 @@
   },
   "m10": {
    "name": "证伪强度",
-   "score": 39.74358974358974,
+   "score": 36.89320388349515,
    "confidence": "high",
    "raw": {
     "anchor_n": 1,

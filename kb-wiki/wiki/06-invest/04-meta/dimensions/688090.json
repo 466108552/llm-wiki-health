@@ -1,0 +1,100 @@
+{
+ "code": "688090",
+ "name": "瑞松科技",
+ "built_at": "2026-12-02T22:50:06+08:00",
+ "pool_size": 131,
+ "composite": 43.27298073126131,
+ "n_dims": 10,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 26.153846153846157,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.26120195
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 56.53846153846154,
+   "confidence": "low",
+   "raw": {
+    "rev_cagr3": -2.0646763537035207,
+    "rev_yoy_latest": 61.4839
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 28.71794871794872,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 19.363666666666667,
+    "nm_avg3": 2.7718000000000003,
+    "roe_avg3": 2.6966666666666668
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 67.6923076923077,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 3.953333333333333,
+    "deduct_avg3": 38.85666666666666,
+    "ar_gap_inv": 44.5539
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 72.3076923076923,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -21.81
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 56.92307692307693,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -53.39,
+    "net_debt_ratio_inv": 22.392344497607656
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 22.307692307692307,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": -6.577833333333334,
+    "growth_premium": -9.435743343298341
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 11.985111662531018,
+   "confidence": "high",
+   "raw": {
+    "pe_cheap": 30.200000000000003,
+    "pb_cheap": 16.0
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 39.61823311585258,
+   "confidence": "high",
+   "raw": {
+    "dividend_n": 0,
+    "buyback_incentive_n": 34
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": 50.48543689320388,
+   "confidence": "high",
+   "raw": {
+    "anchor_n": 1,
+    "anchor_confirmed_ratio": 0.0
+   }
+  }
+ }
+}

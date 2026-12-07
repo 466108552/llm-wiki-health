@@ -133,6 +133,12 @@ def build(code: str, target: str | None) -> dict:
         (i for i, d in enumerate(dates) if d == target), -1)
     if idx < 0:
         sys.exit(f"日K中找不到 {target}")
+    if not target and dates[idx] == datetime.now(CST).strftime("%Y-%m-%d") \
+            and datetime.now(CST).hour < 15:
+        # 🚨 2026-12-07：盘中默认取末根会拿「未完成K线的收盘价（=实时价）」算均线，
+        # 产出假收盘均线并覆盖主快照（{code}-ma.json）。默认回退到上一根最近已收盘日；
+        # 确需当日盘中均线请显式 --date 指定（该路径只写 asof 归档，不覆盖主快照）。
+        idx -= 1
 
     def slope(series: list[float | None], back: int = 5) -> float | None:
         if idx - back < 0:

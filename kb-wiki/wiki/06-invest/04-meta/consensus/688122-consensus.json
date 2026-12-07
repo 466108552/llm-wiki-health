@@ -1,8 +1,8 @@
 {
   "code": "688122",
   "name": "西部超导",
-  "as_of": "2026-11-29T16:04:38+08:00",
-  "close_used": 41.2,
+  "as_of": "2026-12-06T16:56:37+08:00",
+  "close_used": 41.72,
   "years": [
     {
       "year": 2023,
@@ -11,8 +11,8 @@
       "bvps": 9.7354,
       "roe_pct": 12.37,
       "net_profit_yi": 7.52,
-      "implied_pe": 35.58,
-      "implied_pb": 4.23,
+      "implied_pe": 36.02,
+      "implied_pb": 4.29,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -25,8 +25,8 @@
       "bvps": 10.2885,
       "roe_pct": 12.22,
       "net_profit_yi": 8.01,
-      "implied_pe": 33.42,
-      "implied_pb": 4.0,
+      "implied_pe": 33.85,
+      "implied_pb": 4.06,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -39,8 +39,8 @@
       "bvps": 10.9719,
       "roe_pct": 12.16,
       "net_profit_yi": 8.39,
-      "implied_pe": 31.89,
-      "implied_pb": 3.76,
+      "implied_pe": 32.29,
+      "implied_pb": 3.8,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -49,45 +49,45 @@
     {
       "year": 2026,
       "mark": "E",
-      "eps": 1.018,
-      "bvps": 11.82,
-      "roe_pct": 8.84,
-      "net_profit_yi": 6.63,
-      "implied_pe": 40.47,
-      "implied_pb": 3.49,
+      "eps": 0.9683,
+      "bvps": 11.58,
+      "roe_pct": 8.46,
+      "net_profit_yi": 6.3,
+      "implied_pe": 43.08,
+      "implied_pb": 3.6,
       "revision": {
         "tag": "下修",
-        "delta_pct": -17.348,
+        "delta_pct": -21.38,
         "prev_eps": 1.231666666667
       }
     },
     {
       "year": 2027,
       "mark": "E",
-      "eps": 1.32,
-      "bvps": 12.75,
-      "roe_pct": 10.61,
-      "net_profit_yi": 8.56,
-      "implied_pe": 31.21,
-      "implied_pb": 3.23,
+      "eps": 1.275,
+      "bvps": 12.4767,
+      "roe_pct": 10.36,
+      "net_profit_yi": 8.27,
+      "implied_pe": 32.72,
+      "implied_pb": 3.34,
       "revision": {
         "tag": "下修",
-        "delta_pct": -9.278,
+        "delta_pct": -12.371,
         "prev_eps": 1.455
       }
     },
     {
       "year": 2028,
       "mark": "E",
-      "eps": 1.592,
-      "bvps": 13.915,
-      "roe_pct": 11.78,
-      "net_profit_yi": 10.35,
-      "implied_pe": 25.88,
-      "implied_pb": 2.96,
+      "eps": 1.5433,
+      "bvps": 13.5833,
+      "roe_pct": 11.57,
+      "net_profit_yi": 10.03,
+      "implied_pe": 27.03,
+      "implied_pb": 3.07,
       "revision": {
         "tag": "下修",
-        "delta_pct": -7.352,
+        "delta_pct": -10.184,
         "prev_eps": 1.718333333333
       }
     }
@@ -95,27 +95,27 @@
   "rating": [
     {
       "window": "1月内",
-      "org_count": 5,
+      "org_count": 4.75,
       "rating": "买入"
     },
     {
       "window": "2月内",
-      "org_count": 5,
+      "org_count": 4.75,
       "rating": "买入"
     },
     {
       "window": "3月内",
-      "org_count": 5,
+      "org_count": 4.75,
       "rating": "买入"
     },
     {
       "window": "6月内",
-      "org_count": 5,
+      "org_count": 4.86,
       "rating": "买入"
     },
     {
       "window": "1年内",
-      "org_count": 4.89,
+      "org_count": 4.88,
       "rating": "买入"
     }
   ],
@@ -123,8 +123,8 @@
     "year": 2026,
     "as_of_report": "2026-09-30",
     "realized_cum_yi": 2.62,
-    "full_year_forecast_yi": 6.63,
-    "completion_pct": 39.5,
+    "full_year_forecast_yi": 6.3,
+    "completion_pct": 41.6,
     "note": "已实现为年初至今累计，与全年预测同口径比较；季度间不均衡时完成度不代表线性进度"
   },
   "revision_summary": {
@@ -133,25 +133,25 @@
       {
         "year": 2026,
         "tag": "下修",
-        "delta_pct": -17.348,
+        "delta_pct": -21.38,
         "prev_eps": 1.231666666667
       },
       {
         "year": 2027,
         "tag": "下修",
-        "delta_pct": -9.278,
+        "delta_pct": -12.371,
         "prev_eps": 1.455
       },
       {
         "year": 2028,
         "tag": "下修",
-        "delta_pct": -7.352,
+        "delta_pct": -10.184,
         "prev_eps": 1.718333333333
       }
     ],
     "rule": "|修正幅度| ≤ 0.5% 记持平（避免四舍五入被读成上修）"
   },
-  "forecast_inst_count": 3,
+  "forecast_inst_count": 4,
   "warnings": [
     {
       "notice_date": "2022-10-21",

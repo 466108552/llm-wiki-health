@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 替代压力 × 上海 2028 智造目标 · 岗位迁移地图（2026-12-01）</title>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+<style>
+  :root{
+    --bg:#f5f7fa; --card:#ffffff; --ink:#1f2329; --sub:#5f6b7a; --faint:#8a95a5;
+    --line:#e3e8ef; --red:#d9363e; --green:#2e9e5b; --blue:#2b6cb0; --amber:#b8860b;
+    --tintRed:#fdf0f0; --tintGreen:#eef8f1; --tintBlue:#eef4fb; --tintAmber:#fdf7e8;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Segoe UI","Microsoft YaHei",sans-serif;line-height:1.7;font-size:15px}
+  .wrap{max-width:1180px;margin:0 auto;padding:28px 22px 60px}
+  h1{font-size:26px;margin:0 0 6px;letter-spacing:.3px}
+  h2{font-size:19px;margin:34px 0 14px;padding-left:11px;border-left:4px solid var(--blue)}
+  h3{font-size:16px;margin:18px 0 10px;color:var(--ink)}
+  p{margin:8px 0}
+  .meta{color:var(--faint);font-size:12.5px;margin-bottom:20px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:14px 0;box-shadow:0 1px 3px rgba(20,30,50,.04)}
+  .tldr{background:linear-gradient(135deg,#fff 0%,#f0f5fb 100%);border-left:5px solid var(--blue)}
+  .tldr .lead{font-size:16px;font-weight:600;line-height:1.8}
+  .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(168px,1fr));gap:12px;margin:16px 0}
+  .kpi{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+  .kpi .v{font-size:23px;font-weight:700;color:var(--blue)}
+  .kpi .v.red{color:var(--red)} .kpi .v.green{color:var(--green)} .kpi .v.amber{color:var(--amber)}
+  .kpi .l{font-size:12.5px;color:var(--sub);margin-top:3px}
+  .kpi .s{font-size:11px;color:var(--faint);margin-top:5px}
+  table{width:100%;border-collapse:collapse;font-size:13.5px;margin:10px 0}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+  th{background:#f0f3f8;font-weight:600;color:#33405a}
+  tr:nth-child(even) td{background:#fafbfd}
+  .up{color:var(--red);font-weight:600} .down{color:var(--green);font-weight:600}
+  .tag{display:inline-block;padding:1px 8px;border-radius:20px;font-size:11.5px;margin:1px 3px 1px 0;white-space:nowrap}
+  .tag.ok{background:var(--tintGreen);color:var(--green);border:1px solid #b9e0c9}
+  .tag.mid{background:var(--tintAmber);color:var(--amber);border:1px solid #ead7a4}
+  .tag.obs{background:#f0f2f5;color:var(--sub);border:1px solid #dfe3e9}
+  .tag.core{background:var(--tintRed);color:var(--red);border:1px solid #f3c9cb}
+  .quads{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+  .quad{border-radius:10px;padding:15px 17px;border:1px solid var(--line)}
+  .quad.pressure{background:var(--tintRed);border-color:#f3c9cb}
+  .quad.upgrade{background:var(--tintBlue);border-color:#c7daf0}
+  .quad.safe{background:var(--tintGreen);border-color:#b9e0c9}
+  .quad.stall{background:#f0f2f5}
+  .quad h4{margin:0 0 8px;font-size:15px}
+  .quad ul{margin:6px 0;padding-left:18px;font-size:13px;color:var(--sub)}
+  .quad li{margin:3px 0}
+  .quad b{color:var(--ink)}
+  .quad .policy{font-size:12.5px;margin-top:9px;padding-top:9px;border-top:1px dashed var(--line)}
+  .callout{border-radius:10px;padding:14px 18px;margin:14px 0;font-size:14px}
+  .callout.key{background:var(--tintBlue);border:1px solid #c7daf0}
+  .callout.warn{background:var(--tintAmber);border:1px solid #ead7a4}
+  .callout.risk{background:var(--tintRed);border:1px solid #f3c9cb}
+  .callout b{display:block;margin-bottom:4px}
+  .src{color:var(--faint);font-size:11.5px}
+  .chartbox{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0}
+  .chart{width:100%;height:380px}
+  .note{font-size:12.5px;color:var(--sub)}
+  .foot{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);font-size:12px;color:var(--faint)}
+  .disc{background:#f0f2f5;border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin-top:18px;font-size:12.5px;color:var(--sub)}
+  .steps{counter-reset:step;list-style:none;padding:0;margin:12px 0}
+  .steps li{counter-increment:step;position:relative;padding:10px 14px 10px 46px;margin:8px 0;background:var(--card);border:1px solid var(--line);border-radius:10px;font-size:13.5px}
+  .steps li::before{content:counter(step);position:absolute;left:14px;top:11px;width:22px;height:22px;border-radius:50%;background:var(--blue);color:#fff;font-size:12px;display:flex;align-items:center;justify-content:center}
+  @media(max-width:820px){.quads{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>AI 替代压力 × 上海 2028 智造目标 · 岗位迁移地图</h1>
+  <div class="meta">劳动力市场专题研究 · 数据底座：上科大 CEISD《AI 时代的中国劳动力市场》（2026 WAIC，7.43 亿条招聘，2022–2026.7）· 政策：沪经信制〔2026〕662 号 + 上海「十五五」新型工业化规划 · 核对于 2026-12-01 · 职业/政策分析，非投资建议</div>
+
+  <div class="card tldr">
+    <div class="lead">把 CEISD 的「任务重组」和上海 2028 双目标交叉后，真正的矛盾不在"哪些岗位被替"，而在<b>「政策补机器、市场补不了人」</b>的断层——被替的是高暴露·低互补的 5–8k 入门岗，政策加码创造的却是高互补的现场工程岗（具身运维、经验数字化、闭环优化）。中间隔着一条被报告称作<b>「入口陷阱」</b>的断链：企业不再设低薪练手岗，1–3 年新人失去训练场，三年后 8000 台机器反而缺人调。上海不是全面抗跌，而是<b>「后台文职抗跌、产线不抗跌」</b>——这是材料里最该被强调却没说破的一层。</div>
+  </div>
+
+  <div class="kpis">
+    <div class="kpi"><div class="v red">26.6%</div><div class="l">高暴露—低互补岗位</div><div class="s">2026 M1–4，4001 万条样本</div></div>
+    <div class="kpi"><div class="v green">2100 万</div><div class="l">任务重组新增岗位</div><div class="s">占全部招聘岗位 18.6%</div></div>
+    <div class="kpi"><div class="v red">5–8k / 1–3y</div><div class="l">承压最深人群</div><div class="s">经验斜率 −0.25、薪资 −0.31</div></div>
+    <div class="kpi"><div class="v">600 台/万人</div><div class="l">2028 上海工业机器人密度目标</div><div class="s">政策设备侧指标</div></div>
+    <div class="kpi"><div class="v">8000 台</div><div class="l">2028 人形机器人进厂</div><div class="s">隐含调试/运维岗位链</div></div>
+    <div class="kpi"><div class="v amber">81.3%</div><div class="l">上海三产占 GDP 比重</div><div class="s">2026Q1，非 75.2%（旧数）</div></div>
+  </div>
+
+  <h2>一、先做数据体检：材料哪里对、哪里要更新</h2>
+  <div class="card">
+    <table>
+      <tr><th style="width:32%">材料数据</th><th style="width:15%">核实结果</th><th>修正 / 说明</th></tr>
+      <tr><td>7.43 亿条招聘（2022–2026.7）</td><td><span class="tag ok">✅ 一手核实</span></td><td>上科大 CEISD 官网、新华社、文汇报一致；底座为 65200 条任务 / 1267 个细分职业的 C-O*NET</td></tr>
+      <tr><td>26.6% 高暴露—低互补</td><td><span class="tag ok">✅ 一手核实</span></td><td>口径为 2026 M1–4 的 4001 万条线上需求，33.2% 为高暴露、其中 26.6% 落入低互补。<b>报告明确提示：不等于 AI 实际替代岗位比重</b></td></tr>
+      <tr><td>5–8k / 1–3 年经验承压</td><td><span class="tag ok">✅ 一手核实</span></td><td>回归斜率 −0.31（中端薪资）、−0.25（1–3 年）；12k 以上全部回暖，50k 以上占比正增长</td></tr>
+      <tr><td>2100 万重构岗 / 18.6%</td><td><span class="tag ok">✅ 一手核实</span></td><td>"制造优化+质量闭环"组合超 17 万次、覆盖 465 类职业，为第一高增长组合</td></tr>
+      <tr><td>六大难替代能力</td><td><span class="tag ok">✅ 一手核实</span></td><td>情境判断、责任承担、跨角色协调、伦理权衡、现场适应、证据链表达</td></tr>
+      <tr><td>上海二产就业 −64 万 / 三产 +203 万</td><td><span class="tag mid">✅ 数字对·时点要标</span></td><td>实为<b>第五次全国经济普查 2018→2023</b>：二产 285.7 万（−64.2 万 / −18.3%）、三产 1024.3 万（+203.3 万 / +24.8%），不是"2021–2025"</td></tr>
+      <tr><td>服务业占比升至 75.2%</td><td><span class="tag obs">⚠️ 需更新</span></td><td>75.2% 是 <b>2023</b> 年 GDP 口径；2024 78.2%、2025 79.3%、2026Q1 <b>81.3%</b>。用旧数会低估迁移烈度</td></tr>
+      <tr><td>「2+3+6+6」体系</td><td><span class="tag ok">✅ 核实并补全</span></td><td>2=传统产业数智化/绿色化两个转型；3=集成电路、生物医药、AI 三大先导；6=六大新兴支柱；6=六大未来产业（低空、6G、核聚变、脑机接口等）</td></tr>
+      <tr><td>案例级数字（1 小时=3 天 / 30 秒 5 组 / 90% 常规业务等）</td><td><span class="tag obs">🔄 需核实原文</span></td><td>多为厂商或媒体案例披露，非 CEISD 报告原文口径，<b>本文只作场景注脚不作量化依据</b></td></tr>
+    </table>
+    <p class="src">来源：上科大 CEISD 官网（一手，2026-07-29）、新华网（2026-07-21）、上海市第五次全国经济普查公报（一手，2023 时点）、上海市政府"2+3+6+6"说明（2026-08-11）。</p>
+  </div>
+
+  <h2>二、核心交叉：CEISD 四象限 × 上海政策加成</h2>
+  <p class="note">下图把报告的四象限评价体系，叠加上海 2028 政策的作用方向。<b>政策加速替代</b> = 政策直接推动机器换人；<b>政策创造需求</b> = 新政直接产生岗位；<b>仅 AI 驱动</b> = 与制造政策无关，由软件侧驱动。</p>
+  <div class="quads">
+    <div class="quad pressure">
+      <h4>替代压力区 · 高暴露 · 低互补</h4>
+      <ul>
+        <li>电话客服、基础会计/核算、图文文案、数据录入/行政、收银柜员</li>
+        <li><b>产线装配焊接、仓储分拣、目视质检</b></li>
+      </ul>
+      <div class="policy"><b>政策作用：</b><span class="tag core">政策加速替代</span>仅作用于后四类（产线/仓储/质检），因为有 600 台/万人密度 + 8000 台进厂的直接推力；<span class="tag obs">仅 AI 驱动</span>作用于客服/会计/文案——它们被替与制造政策无关，<b>别把两份材料混为一谈</b>。</div>
+    </div>
+    <div class="quad upgrade">
+      <h4>协同升级区 · 高暴露 · 高互补</h4>
+      <ul>
+        <li>初级程序员、工厂老师傅/技工、销售、测试开发、Java/Python 资深岗</li>
+      </ul>
+      <div class="policy"><b>政策作用：</b><span class="tag ok">政策放大价值</span>老师傅的手感、耳感被传感器+模型沉淀为算法（上汽通用、上海核工院已在做），人转向"经验数字化/设备运维"；程序员基础代码被替但架构、故障处置、跨系统协调留在人手里，资深薪资仍上行。<b>这是政策红利最集中的一象限。</b></div>
+    </div>
+    <div class="quad safe">
+      <h4>人类保护区 · 低暴露 · 高互补</h4>
+      <ul>
+        <li>临床协调、护理、药品生产质量、医疗器械质量、法务、供应链产品</li>
+        <li>具身智能/机器人工程师、AI 训练、数据治理、模型安全</li>
+      </ul>
+      <div class="policy"><b>政策作用：</b><span class="tag ok">政策直接创造</span>8000 台人形进厂需要调试、运维、训练、安全的完整岗位链；国内 AI 核心人才缺口口径为 500 万+（业界常引，<span class="tag obs">需核实原文</span>）。高端线下服务、医疗照护在一线城市有额外缓释。</div>
+    </div>
+    <div class="quad stall">
+      <h4>低冲击低成长区 · 低暴露 · 低互补</h4>
+      <ul>
+        <li>常规线下服务、简单重复事务</li>
+      </ul>
+      <div class="policy">不会快速增长，也不会被快速替代。<b>风险不在冲击，在长期停滞</b>——上海这类岗位的机会成本随三产占比升至 81.3% 而持续走高。</div>
+    </div>
+  </div>
+
+  <h3>上海政策与 CEISD 结论的三处张力（本库判断）</h3>
+  <div class="card">
+    <table>
+      <tr><th style="width:20%">张力</th><th style="width:26%">政策逻辑</th><th style="width:30%">市场逻辑（CEISD）</th><th>结论</th></tr>
+      <tr><td><b>① 补机器 vs 补人</b></td><td>密度 600、8000 台进厂、500 家先进级工厂——全部是<b>设备侧指标</b></td><td>收缩核心驱动是"AI 可独立完成任务占比"，扩张核心是"现场依赖+具身实操"</td><td>设备指标不等于就业指标。若不同步设计转岗通道，会出现<b>"有机器没人调"的产能闲置</b></td></tr>
+      <tr><td><b>② 入口陷阱</b></td><td>政策需要大批能操作/维护机器人的中初级工程人员</td><td>企业不再设 5–8k 练手岗，1–3 年经验岗位收缩斜率 −0.25，<b>训练链条断裂</b></td><td>三年后资深技工供给缺口会被放大。<b>这是政策执行最该补的一环</b></td></tr>
+      <tr><td><b>③ 上海"抗跌"的另一面</b></td><td>2+3+6+6 中"2"=化工/钢铁/轻工传统产业数智化转型</td><td>一线城市缓释来自高端服务业+医疗占比高，但产线/仓储/质检属高暴露低互补</td><td><b>后台文职抗跌、产线不抗跌。</b>把"上海相对安全"套到产线工人身上是误读</td></tr>
+    </table>
+  </div>
+
+  <h2>三、两张时序图：替代节奏与上海的迁移烈度</h2>
+  <div class="chartbox">
+    <h3>线上招聘当期缺口 · 三年复盘</h3>
+    <p class="note">口径：相对对照组的线上新增招聘需求变化幅度，<b>非实际替代岗位比例</b>。2024 试点期 −2.6% → 2025 恐慌超调 −30.1% → 2026 理性回稳 −16.9%，累计缺口 −15.1%。</p>
+    <div id="chartGap" class="chart"></div>
+    <p class="src">来源：CEISD 报告（2026-07）。</p>
+  </div>
+  <div class="chartbox">
+    <h3>上海第三产业占 GDP 比重 · 迁移烈度</h3>
+    <p class="note">2021 75.5% → 2023 75.2%（五经普口径）→ 2025 79.3% → 2026Q1 <b>81.3%</b>。就业侧的 −64.2 万 / +203.3 万发生在 2018→2023 区间，与图中 2023 节点对应。</p>
+    <div id="chartService" class="chart"></div>
+    <p class="src">来源：上海市统计局 / 市政府发布会。</p>
+  </div>
+
+  <h2>四、分层行动建议（不是投资建议，是能力配置）</h2>
+  <div class="callout key">
+    <b>对个人：别学"AI"，往高互补迁移</b>
+    核心公式：<b>抗替代能力 = 现场依赖 + 具身实操 + 责任承担</b>。报告十三维度赛马显示，扩张端最强相关是具身手艺 <span class="up">+0.55</span>、现场依赖 <span class="up">+0.53</span>、制度门槛 <span class="up">+0.36</span>；收缩端最强是 LLM 暴露 <span class="down">−0.47</span>。<b>方向比努力重要。</b>
+  </div>
+  <ol class="steps">
+    <li><b>老师傅/技工 → 经验数字化、设备运维</b>；把隐性手感转成可训练的数据集，这是政策点名的"经验沉淀"方向</li>
+    <li><b>初级程序员 → 架构设计、线上故障处置、跨系统协调</b>；AI 生成基础代码后，这些高责任任务反而溢价</li>
+    <li><b>文职/内容/客服 → 往"复合闭环岗"转</b>；"制造优化+质量闭环"全网 17 万次是最明确的迁移靶心</li>
+    <li><b>新人 → 警惕入口陷阱</b>：优先选能提供"AI 辅助下完整闭环训练"的岗位，而非纯执行岗</li>
+  </ol>
+  <div class="callout warn">
+    <b>对企业与政策执行方</b>
+    <span class="tag core">企业</span>采购 8000 台机器之前，先算"谁调机器"的账。只买设备不建转岗通道，ROI 会被人力瓶颈吃掉。<br>
+    <span class="tag mid">企业</span>招聘逻辑已从"单一专业技能"转向"能独立走完需求—执行—校验—汇报闭环"，JD 与考核要同步改。<br>
+    <span class="tag ok">政策执行</span>建议把<b>"转岗完成率"写进 500 家先进级工厂的考核</b>，与设备密度指标并列——否则设备指标会漂亮，就业指标会难看。<br>
+    <span class="tag obs">教育端</span>报告发现本科招生热度与四年后招聘需求相关系数仅 <b>0.23</b>，培养周期 4 年 vs AI 重构 3 年，错配是结构性的；通用 AI 通识课无效，要分专业嵌入真实工作场景。
+  </div>
+
+  <h2>五、后续可验证的四个指标</h2>
+  <div class="card">
+    <ol class="steps">
+      <li><b>上海 500 家先进级智能工厂与 600 台/万人密度的年度进度</b>——判断政策是"目标"还是"在途订单"</li>
+      <li><b>10 家 AI+制造样板企业名单及人形机器人采购/运维岗位招聘量</b>——判断 8000 台是否真的落地、是否产生对应岗位</li>
+      <li><b>5–8k / 1–3 年经验岗位招聘占比是否继续下滑</b>——入口陷阱有没有被政策对冲</li>
+      <li><b>"制造优化+质量闭环"等复合职责包出现频次（当前 17 万+）</b>——判断任务重组是否持续加速</li>
+    </ol>
+  </div>
+
+  <h2>六、谁在真正收钱：企业实证与回款确定性分层</h2>
+  <div class="card tldr">
+    <div class="lead">前五章讲"岗位怎么迁移"，这一章回答"企业怎么收钱"——企业视角与股票视角不同：股票看估值和涨跌，企业看<b>谁能把被替的任务封装成可售产品、拿到订单和回款</b>。下面按<b>回款确定性</b>排序，而非按题材热度。</div>
+  </div>
+
+  <div class="callout key">
+    <b>判定顺序：框架协议 &lt; 意向订单 &lt; 正式合同 &lt; 已验收 &lt; 已回款</b>
+    确定性递减：① 已兑现层（零部件/本体，现金流最确定）→ ② 订单先行层（工业软件/工业 AI，收入高增利润滞后）→ ③ 买单方（需求侧链主，降本真实但业绩不可单独归因）→ ④ 三笔对冲账（订单≠收入 / 卖铲子先于用铲子 / 兑现分层）。
+  </div>
+
+  <h3>1. 已兑现层：零部件与本体 <span class="tag ok">现金流最确定</span></h3>
+  <div class="card">
+    <table>
+      <thead><tr><th>企业</th><th>硬证据（2026 三季报 / 中报）</th></tr></thead>
+      <tbody>
+        <tr><td>汇川技术 300124</td><td>营收 379.56 亿（<span class="up">+19.88%</span>）、归母 43.98 亿（<span class="up">+3.38%</span>）；<b>智能机器人&amp;数字能源 21 亿（<span class="up">+88%</span>）</b>；通用自动化 159 亿（<span class="up">+33%</span>）。伺服/变频/PLC 市占 30.95% / 20.87% / 10.70%</td></tr>
+        <tr><td>拓斯达 300607</td><td>归母 1.46 亿（<span class="up">+196.38%</span>）；工业机器人收入 10.28 亿（<span class="up">+88.83%</span>），签单约 1 万台 / 出货 8600 台</td></tr>
+        <tr><td>雷赛智能</td><td>无框力矩电机在手订单破 <b>100 万台</b>，年产 300 万台产线筹建；关节模组 / 灵巧手批量供货</td></tr>
+        <tr><td>天准科技 688003</td><td>具身大脑方案收入 1.58 亿（<span class="up">+141.6%</span>），在手订单 23.75 亿（<span class="up">+49.61%</span>）</td></tr>
+        <tr><td>绿的谐波 688017</td><td>H1 营收 3.49 亿（<span class="up">+38.64%</span>）、归母 7011 万（<span class="up">+31.25%</span>）；谐波减速器产能紧张、大货周期 6–8 周</td></tr>
+      </tbody>
+    </table>
+    <p class="note">CEISD 说扩张靠"现场依赖 + 具身实操"，这层卖的正是把人手任务迁到机器上必需的物理执行部件——<b>订单直接对应出货，不依赖"AI 叙事"</b>。</p>
+  </div>
+
+  <h3>2. 订单先行层：工业软件与工业 AI <span class="tag mid">收入高增 / 利润滞后</span></h3>
+  <div class="card">
+    <table>
+      <thead><tr><th>企业</th><th>订单 / 收入</th><th>但利润</th></tr></thead>
+      <tbody>
+        <tr><td>鼎捷数智 300378</td><td>AI 方案签约额 <span class="up">+200% 以上</span>、EIOSpace 订阅客户超 200 家、AIoT 收入 5.82 亿（<span class="up">+49.33%</span>）</td><td>归母 1.99 亿（<span class="up">+289%</span>）含投资收益，<b>扣非 0.35 亿（<span class="down">−13.44%</span>）</b></td></tr>
+        <tr><td>中控技术 688777</td><td>工业 AI 收入 3.85 亿（<span class="up">+229%</span>），TPT 时序大模型落地中石化 / 万华化学，转 MaaS / RaaS 订阅</td><td>归母 1.46 亿（<span class="down">−66.26%</span>）、经营现金流 <span class="down">−1.07 元/股</span></td></tr>
+        <tr><td>宝信软件 600845</td><td>宝武大模型过评测、智能体平台上架 <b>2500 个</b></td><td>归母 9.86 亿（<span class="down">−10.17%</span>），Q3 毛利率 <span class="down">−9.5pct</span></td></tr>
+        <tr><td>能科科技</td><td>2025 AI 收入 4.60 亿（<span class="up">+68.52%</span>）、毛利 49.95%；25 个工业智能体落地 70+ 龙头</td><td>本批 AI 收入占比最高，但<span class="tag obs">未取到统一行情快照</span></td></tr>
+        <tr><td>赛意信息 300687</td><td>签 <b>64.5 亿算力服务合同</b>（相当于 2025 营收 311%）</td><td>H1 归母 5602 万（<span class="up">+207.7%</span>）</td></tr>
+      </tbody>
+    </table>
+    <p class="note">这层对应"制造优化 + 质量闭环"17 万次的高频组合——<b>卖的是把老师傅经验变成软件智能体的工具</b>。但"订单先行、利润滞后"是共性，看点要放在<b>续费率和毛利率拐点</b>，不是签约金额。</p>
+  </div>
+
+  <h3>3. 买单方（需求侧链主）：降本真实，但业绩不可单独归因 <span class="tag obs">非 AI 收入标的</span></h3>
+  <div class="card">
+    <p>上海"工业老师傅"经验数据集 <b>13 家共建方</b>：8 家制造企业（上海电气、<b>宝钢股份</b>、外高桥造船、振华重工、上汽通用动力、上海核工院、上飞公司、六联智能）+ 5 家服务商（库帕思、联通上海、信通院上海工创中心、品见智能、金珵科技）。</p>
+    <p>已兑现场景：上海核工院"坤灵 / 智汇星"——PSAR 审查有效率 85%+、周期<b>缩短 80%</b>、单项目省千万级，支撑 8 个核电项目；振华重工焊接缺陷识别 98%+、响应从焊后 24–48 小时缩到<b>数十毫秒</b>；华院计算钢铁配比年省单客户 3000–6000 万元。</p>
+    <div class="callout warn">
+      <b>但别把买单方当受益标的</b>
+      宝钢 PE-TTM 约 14.6 倍、股息 5.07%，AI 投入对整体业绩<b>无法单独拆出</b>——它们是买单方，不是 AI 收入标的。5 家服务商多为非上市，A 股没有"老师傅经验数据集"直接映射。
+    </div>
+  </div>
+
+  <h3>4. 三笔必须对冲的账 <span class="tag core">反证</span></h3>
+  <div class="card">
+    <ol class="steps">
+      <li><b>订单 ≠ 收入。</b>某具身项目 BP 列数亿元订单，剔除框架协议与地方储备意向后，正式合同缩水<b>超八成</b>；优必选 U1 订单 13361 台 vs 年内交付指引 1500–2000 台；特斯拉 Optimus Gen3 首批全部留内部测试，外部交付推迟至 2027 年底。</li>
+      <li><b>"卖铲子"先于"用铲子"。</b>2026H1 工业制造占具身订单约 <b>75%</b>，是唯一规模收入场景；但大摩调研 94 位高管，<b>72% 认为单台低于 10 万元才有经济性</b>，对现状满意率仅 18%——超两年回本的自动化设备老板不批。</li>
+      <li><b>兑现是分层的。</b>机器人本体与零部件订单收入双升（拓斯达 <span class="up">+196%</span>、汇川新兴 <span class="up">+88%</span>）；工业软件订单高增利润滞后；人形整机叙事强、交付弱。宇树 2026H1 营收 11.52 亿（<span class="up">+48.5%</span>）、归母 2.74 亿扭亏，但 <b>90% 以上收入来自科研教育</b>，工业应用不足一成。</li>
+    </ol>
+    <p class="src">契约声明：R1 不荐股、无买卖指令。以上为公开财报 / 政策 / 媒体披露的企业实证梳理，非评级；数据截至 2026-12-01，部分非上市公司数据为媒体口径未经统一行情核验。5 家数据服务商的"获利"目前主要是政策补贴与项目收入，尚无公开利润表可核。</p>
+  </div>
+
+  <div class="callout risk">
+    <b>反向声音与样本局限</b>
+    CEISD 明确提示线上样本对<b>县域、蓝领覆盖有局限</b>，不可直接外推至宏观就业。本文的"岗位迁移"判断适用于线上招聘池反映的结构性方向，<b>不等于全社会就业预测</b>。文中案例级数字（1 小时=3 天 / 30 秒 5 组 / 90% 常规业务）已标注需核实原文，不作量化依据。
+  </div>
+
+  <div class="foot">
+    <b>数据来源：</b>上科大 CEISD《AI 时代的中国劳动力市场：从职业消失论到任务重组论》（一手，2026-07-20 发布 / 07-29 官网稿）｜新华网、文汇报（2026-07）｜上海市第五次全国经济普查公报（一手）｜上海市政府"2+3+6+6"产业体系说明｜上海"十五五"新型工业化规划（央广网，2026-08-27）｜第六章企业实证：各公司 2026 三季报 / 中报、上海"工业老师傅"经验数据集 13 家共建方名单（政策披露）、大摩 94 位高管调研（媒体转述，🔄 未回溯原文）。
+  </div>
+
+  <div class="disc">
+    <b>免责声明：</b>本报告为公开数据核实与结构性分析，不构成投资建议或职业决策的唯一依据。案例级数字已标注需核实原文，预测性判断为基于公开数据的分析观点，不预示未来结果。市场有风险，决策需结合个人情况独立判断，必要时咨询持牌专业机构。
+  </div>
+
+</div>
+<script>
+(function(){
+  if (typeof echarts === 'undefined') return;
+  var gapChart = echarts.init(document.getElementById('chartGap'));
+  gapChart.setOption({
+    tooltip:{trigger:'axis',formatter:function(p){return p[0].name+'<br/>招聘缺口：'+p[0].value+'%';}},
+    grid:{left:60,right:30,top:30,bottom:46},
+    xAxis:{type:'category',data:['2024 试点期','2025 恐慌超调','2026 理性回稳'],axisLabel:{color:'#5f6b7a'}},
+    yAxis:{type:'value',name:'相对缺口 (%)',min:-35,max:5,axisLabel:{formatter:'{value}%',color:'#5f6b7a'},splitLine:{lineStyle:{color:'#eef1f5'}}},
+    series:[{
+      type:'bar',barWidth:'42%',
+      data:[
+        {value:-2.6,itemStyle:{color:'#e8a0a3'}},
+        {value:-30.1,itemStyle:{color:'#d9363e'}},
+        {value:-16.9,itemStyle:{color:'#e8a0a3'}}
+      ],
+      label:{show:true,position:'bottom',formatter:'{c}%',color:'#1f2329',fontWeight:600},
+      markLine:{silent:true,symbol:'none',data:[{type:'average',name:'均值',label:{formatter:'累计缺口 -15.1%',position:'insideEndTop',color:'#8a95a5'}}],lineStyle:{color:'#8a95a5',type:'dashed'}}
+    }]
+  });
+  var svcChart = echarts.init(document.getElementById('chartService'));
+  svcChart.setOption({
+    tooltip:{trigger:'axis',formatter:function(p){return p[0].name+'<br/>三产占 GDP：'+p[0].value+'%';}},
+    grid:{left:60,right:30,top:30,bottom:46},
+    xAxis:{type:'category',data:['2021','2023 (五经普)','2025','2026Q1'],axisLabel:{color:'#5f6b7a'}},
+    yAxis:{type:'value',name:'占比 (%)',min:73,max:83,axisLabel:{formatter:'{value}%',color:'#5f6b7a'},splitLine:{lineStyle:{color:'#eef1f5'}}},
+    series:[{
+      type:'line',smooth:false,
+      data:[75.5,75.2,79.3,81.3],
+      symbol:'circle',symbolSize:9,
+      lineStyle:{color:'#2b6cb0',width:3},
+      itemStyle:{color:'#2b6cb0'},
+      areaStyle:{color:'rgba(43,108,176,0.08)'},
+      label:{show:true,position:'top',formatter:'{c}%',color:'#1f2329',fontWeight:600}
+    }]
+  });
+  window.addEventListener('resize',function(){gapChart.resize();svcChart.resize();});
+})();
+</script>
+</body>
+</html>

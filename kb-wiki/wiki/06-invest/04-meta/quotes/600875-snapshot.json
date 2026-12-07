@@ -2,17 +2,17 @@
   "code": "600875",
   "name": "东方电气",
   "secid": "1.600875",
-  "fetch_time": "2026-11-29T16:01:50+08:00",
+  "fetch_time": "2026-11-30T21:33:40+08:00",
   "snapshot": {
     "name": "东方电气",
-    "last": 20.33,
-    "high": 20.34,
-    "low": 19.11,
-    "open": 19.42,
-    "prev_close": 19.35,
-    "pct": 5.06,
-    "volume_lots": 367305.0,
-    "amount_cny": 729160324.0,
+    "last": 20.84,
+    "high": 20.89,
+    "low": 20.13,
+    "open": 20.34,
+    "prev_close": 20.33,
+    "pct": 2.51,
+    "volume_lots": 417915.0,
+    "amount_cny": 859080000.0,
     "mkt_cap_cny": 70308465427.58,
     "float_cap_cny": 46014242876.35,
     "pe_ttm": 13.74,
@@ -124,6 +124,12 @@
     "note": "东财行业板块口径（≈496 个），与申万 124 行业排名不可直接比较"
   },
   "units": "价格 元CNY / 量 手 / 额 元 / 涨幅 %",
-  "data_point": "2026-11-27",
-  "date_fixes": []
+  "data_point": "2026-11-30",
+  "date_fixes": [],
+  "source": "fallback/tencent+sina（东财 push2 沙盒代理拦截）",
+  "stale_fields": {
+    "fund_flow_recent": "保留 11-27 值，东财对应接口未恢复",
+    "indexes": "保留 11-27 值，东财对应接口未恢复",
+    "sector_rank": "保留 11-27 值，东财对应接口未恢复"
+  }
 }

@@ -1,0 +1,69 @@
+{
+  "method": "开盘首根横截面广度（描述器，非预测器）",
+  "n_common_days": 29,
+  "per_index": [
+    {
+      "symbol": "000001",
+      "n_days": 29,
+      "n_stocks_avg": 135.0,
+      "span": [
+        "2026-10-20",
+        "2026-11-27"
+      ],
+      "A_same_sign_mean": 0.6105,
+      "A_same_sign_median": 0.6172,
+      "A_days_gt_half": 21,
+      "A_range": [
+        0.3043,
+        0.8846
+      ],
+      "B_corr_am1_fw": -0.1071,
+      "B_same_sign_rate": 0.4828,
+      "C_rank_ic_mean": -0.0117,
+      "C_rank_ic_std": 0.2262,
+      "C_t": -0.28,
+      "C_days_pos": 13,
+      "D_hi_vol_rate": 0.6111,
+      "D_hi_n": 7,
+      "D_lo_vol_rate": 0.6025,
+      "D_lo_n": 12,
+      "E_confirm": 12,
+      "E_reverse": 15,
+      "E_corr_gap_am1": -0.3002,
+      "E_corr_gap_fw": -0.0965,
+      "F_corr_breadth_fw": -0.0958
+    },
+    {
+      "symbol": "399001",
+      "n_days": 29,
+      "n_stocks_avg": 135.0,
+      "span": [
+        "2026-10-20",
+        "2026-11-27"
+      ],
+      "A_same_sign_mean": 0.6221,
+      "A_same_sign_median": 0.6454,
+      "A_days_gt_half": 20,
+      "A_range": [
+        0.3228,
+        0.8846
+      ],
+      "B_corr_am1_fw": 0.1953,
+      "B_same_sign_rate": 0.5172,
+      "C_rank_ic_mean": -0.0117,
+      "C_rank_ic_std": 0.2262,
+      "C_t": -0.28,
+      "C_days_pos": 13,
+      "D_hi_vol_rate": 0.7327,
+      "D_hi_n": 5,
+      "D_lo_vol_rate": 0.5997,
+      "D_lo_n": 13,
+      "E_confirm": 12,
+      "E_reverse": 16,
+      "E_corr_gap_am1": -0.562,
+      "E_corr_gap_fw": -0.1473,
+      "F_corr_breadth_fw": -0.0813
+    }
+  ],
+  "boundary": "样本仅 29 日、2026-10~12 单一年份；不可跨年检验，不可升级为 gate"
+}

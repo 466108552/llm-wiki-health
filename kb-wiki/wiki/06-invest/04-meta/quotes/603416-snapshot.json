@@ -1,0 +1,33 @@
+{
+ "code": "603416",
+ "name": "信捷电气",
+ "secid": "sh603416",
+ "fetch_time": null,
+ "snapshot": {
+  "name": "信捷电气",
+  "last": 40.03,
+  "high": 40.99,
+  "low": 39.57,
+  "open": 40.55,
+  "prev_close": 41.25,
+  "pct": -2.96,
+  "volume_lots": 29299,
+  "amount_cny": 117950000.0,
+  "mkt_cap_cny": 6284000000.0,
+  "float_cap_cny": 5586000000.0,
+  "pe_ttm": 21.78,
+  "pb": 2.29
+ },
+ "fund_flow_recent": null,
+ "indexes": null,
+ "sector_rank": null,
+ "units": "价格元；成交量为手；金额为元；市值为元",
+ "data_point": "2026-12-01",
+ "date_fixes": [],
+ "source": "sina_day+sina_min+tencent_qt（东财push2被沙盒代理挡，降级通道）",
+ "stale_fields": [
+  "fund_flow_recent",
+  "indexes",
+  "sector_rank"
+ ]
+}

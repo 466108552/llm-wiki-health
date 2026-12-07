@@ -18,6 +18,7 @@ confidence: high
 > 供事后复盘「当时结构如何」，**不参与任何买卖判断，不修改基本面锚点**。见 [[wiki/06-invest/10-chan/00-principles|定位声明]] 与 [[wiki/06-invest/10-chan/AGENTS|缠论域契约]]。
 
 ## 目录
+- 🚨 **规则权威入口** → [[wiki/06-invest/10-chan/01-concepts/chan-rulebook|缠论规则手册（PL-RULEBOOK-002）]]：把已确定的概念固化为规则卡（QK-CH-01~15，每条=编号/一句话定义/锁定值/判据/验证/复用入口，与合成K线同范式）；覆盖 元规则(R5定位/三面框架/数值三件套)·结构(分型/笔/线段/中枢)·判读(走势类型/背驰/三类买卖点/级别/走势必完美)·实现(脚本口径/端点价)·⚑定档(缠论实证三则)。**本手册是唯一权威入口，其余页为演进底稿**
 - 三面框架 → [[wiki/06-invest/10-chan/00-three-systems|00-three-systems]]（技术面/比价/基本面里子 + 乘法原则）
 - 定位声明 → [[wiki/06-invest/10-chan/00-principles|00-principles]]
 - 核心概念 → [[wiki/06-invest/10-chan/01-concepts/_index|01-concepts]]

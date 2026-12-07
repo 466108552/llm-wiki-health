@@ -1,0 +1,307 @@
+{
+  "asof": "2026-12-03",
+  "unit": "量=万吨(单季差分); 价差=聚合MDI或纯MDI价-纯苯价(元/吨); 毛利代理=价差×销量(亿元); 股价=季末周收盘",
+  "boundary": "价差=聚合MDI-纯苯是简化代理，未含动力煤/乙烷/石脑油成本，不等于真实单吨毛利；公告量含系列间内部使用、收入含贸易；样本12-16季，相关仅方向性观察不作因果或买卖信号",
+  "rows": [
+    {
+      "quarter": "2023Q1",
+      "prod_wt": null,
+      "sell_wt": null,
+      "mdip_yuan_t": null,
+      "benz_yuan_t": 7038.0,
+      "spread_yuan_t": null,
+      "gross_proxy_yi": null,
+      "gross_profit_yi": 73.52,
+      "np_yi": 40.53,
+      "gm_pct": 17.53,
+      "price_qend": 95.88,
+      "ann_date": "2023-04-15"
+    },
+    {
+      "quarter": "2023Q2",
+      "prod_wt": null,
+      "sell_wt": null,
+      "mdip_yuan_t": null,
+      "benz_yuan_t": 6958.0,
+      "spread_yuan_t": null,
+      "gross_proxy_yi": null,
+      "gross_profit_yi": 70.36,
+      "np_yi": 45.15,
+      "gm_pct": 15.4,
+      "price_qend": 87.84,
+      "ann_date": "2023-07-28"
+    },
+    {
+      "quarter": "2023Q3",
+      "prod_wt": 119.0,
+      "sell_wt": 124.0,
+      "mdip_yuan_t": null,
+      "benz_yuan_t": 7467.0,
+      "spread_yuan_t": null,
+      "gross_proxy_yi": null,
+      "gross_profit_yi": 78.3,
+      "np_yi": 41.35,
+      "gm_pct": 17.43,
+      "price_qend": 88.32,
+      "ann_date": "2023-10-14"
+    },
+    {
+      "quarter": "2024Q1",
+      "prod_wt": 136.0,
+      "sell_wt": 131.0,
+      "mdip_yuan_t": 17000.0,
+      "benz_yuan_t": null,
+      "spread_yuan_t": null,
+      "gross_proxy_yi": null,
+      "gross_profit_yi": 81.37,
+      "np_yi": 41.57,
+      "gm_pct": 17.63,
+      "price_qend": 82.8,
+      "ann_date": "2024-04-19"
+    },
+    {
+      "quarter": "2024Q2",
+      "prod_wt": 147.0,
+      "sell_wt": 138.0,
+      "mdip_yuan_t": 16500.0,
+      "benz_yuan_t": 8652.0,
+      "spread_yuan_t": 7848.0,
+      "gross_proxy_yi": 108.3,
+      "gross_profit_yi": 77.95,
+      "np_yi": 40.17,
+      "gm_pct": 15.31,
+      "price_qend": 80.86,
+      "ann_date": "2024-08-13"
+    },
+    {
+      "quarter": "2024Q3",
+      "prod_wt": 138.0,
+      "sell_wt": 141.0,
+      "mdip_yuan_t": 17800.0,
+      "benz_yuan_t": 8442.0,
+      "spread_yuan_t": 9358.0,
+      "gross_proxy_yi": 131.95,
+      "gross_profit_yi": 67.7,
+      "np_yi": 29.19,
+      "gm_pct": 13.4,
+      "price_qend": 85.41,
+      "ann_date": "2024-10-29"
+    },
+    {
+      "quarter": "2025Q1",
+      "prod_wt": 147.0,
+      "sell_wt": 145.0,
+      "mdip_yuan_t": 17000.0,
+      "benz_yuan_t": 7438.0,
+      "spread_yuan_t": 9562.0,
+      "gross_proxy_yi": 138.65,
+      "gross_profit_yi": 67.64,
+      "np_yi": 30.82,
+      "gm_pct": 15.7,
+      "price_qend": 67.71,
+      "ann_date": "2025-04-15"
+    },
+    {
+      "quarter": "2025Q2",
+      "prod_wt": 151.0,
+      "sell_wt": 158.0,
+      "mdip_yuan_t": 16700.0,
+      "benz_yuan_t": 6789.0,
+      "spread_yuan_t": 9911.0,
+      "gross_proxy_yi": 156.59,
+      "gross_profit_yi": 58.18,
+      "np_yi": 30.41,
+      "gm_pct": 12.16,
+      "price_qend": 53.39,
+      "ann_date": "2025-08-12"
+    },
+    {
+      "quarter": "2025Q3",
+      "prod_wt": 156.0,
+      "sell_wt": 155.0,
+      "mdip_yuan_t": 15200.0,
+      "benz_yuan_t": 5905.0,
+      "spread_yuan_t": 9295.0,
+      "gross_proxy_yi": 144.07,
+      "gross_profit_yi": 68.07,
+      "np_yi": 30.35,
+      "gm_pct": 12.77,
+      "price_qend": 64.01,
+      "ann_date": "2025-10-25"
+    },
+    {
+      "quarter": "2026Q1",
+      "prod_wt": 168.0,
+      "sell_wt": 165.0,
+      "mdip_yuan_t": 15500.0,
+      "benz_yuan_t": 6416.0,
+      "spread_yuan_t": 9084.0,
+      "gross_proxy_yi": 149.89,
+      "gross_profit_yi": 79.61,
+      "np_yi": 37.18,
+      "gm_pct": 14.73,
+      "price_qend": 79.98,
+      "ann_date": "2026-04-21"
+    },
+    {
+      "quarter": "2026Q2",
+      "prod_wt": 172.0,
+      "sell_wt": 161.0,
+      "mdip_yuan_t": 16500.0,
+      "benz_yuan_t": 8282.0,
+      "spread_yuan_t": 8218.0,
+      "gross_proxy_yi": 132.31,
+      "gross_profit_yi": 124.23,
+      "np_yi": 63.45,
+      "gm_pct": 19.04,
+      "price_qend": 71.79,
+      "ann_date": "2026-08-25"
+    },
+    {
+      "quarter": "2026Q3",
+      "prod_wt": 180.0,
+      "sell_wt": 184.0,
+      "mdip_yuan_t": 17000.0,
+      "benz_yuan_t": 8358.0,
+      "spread_yuan_t": 8642.0,
+      "gross_proxy_yi": 159.01,
+      "gross_profit_yi": 102.49,
+      "np_yi": 55.95,
+      "gm_pct": 15.4,
+      "price_qend": 69.45,
+      "ann_date": "2026-10-27"
+    }
+  ],
+  "links": {
+    "纯苯价→MDI制品价": {
+      "lags": {
+        "-1": {
+          "r": -0.299,
+          "n": 6
+        },
+        "0": {
+          "r": 0.749,
+          "n": 8
+        }
+      },
+      "best_k": 0,
+      "best_r": 0.749,
+      "n_a": 11,
+      "n_b": 9,
+      "reading": "同步"
+    },
+    "制品价→价差": {
+      "lags": {
+        "0": {
+          "r": 0.069,
+          "n": 8
+        },
+        "1": {
+          "r": 0.346,
+          "n": 6
+        }
+      },
+      "best_k": 1,
+      "best_r": 0.346,
+      "n_a": 9,
+      "n_b": 8,
+      "reading": "spread_yuan_t领先mdip_yuan_t 1季"
+    },
+    "价差→毛利代理": {
+      "lags": {
+        "0": {
+          "r": 0.613,
+          "n": 8
+        }
+      },
+      "best_k": 0,
+      "best_r": 0.613,
+      "n_a": 8,
+      "n_b": 8,
+      "reading": "同步"
+    },
+    "毛利代理→归母净利": {
+      "lags": {
+        "-1": {
+          "r": 0.201,
+          "n": 6
+        },
+        "0": {
+          "r": -0.006,
+          "n": 8
+        }
+      },
+      "best_k": -1,
+      "best_r": 0.201,
+      "n_a": 8,
+      "n_b": 12,
+      "reading": "gross_proxy_yi领先np_yi 1季"
+    },
+    "归母净利→季末股价": {
+      "lags": {
+        "-2": {
+          "r": 0.197,
+          "n": 7
+        },
+        "-1": {
+          "r": 0.318,
+          "n": 8
+        },
+        "0": {
+          "r": 0.13,
+          "n": 12
+        },
+        "1": {
+          "r": 0.293,
+          "n": 8
+        },
+        "2": {
+          "r": 0.728,
+          "n": 7
+        }
+      },
+      "best_k": 2,
+      "best_r": 0.728,
+      "n_a": 12,
+      "n_b": 12,
+      "reading": "price_qend领先np_yi 2季"
+    },
+    "毛利率→季末股价": {
+      "lags": {
+        "-2": {
+          "r": 0.722,
+          "n": 7
+        },
+        "-1": {
+          "r": 0.552,
+          "n": 8
+        },
+        "0": {
+          "r": 0.517,
+          "n": 12
+        },
+        "1": {
+          "r": 0.267,
+          "n": 8
+        },
+        "2": {
+          "r": 0.57,
+          "n": 7
+        }
+      },
+      "best_k": -2,
+      "best_r": 0.722,
+      "n_a": 12,
+      "n_b": 12,
+      "reading": "gm_pct领先price_qend 2季"
+    }
+  },
+  "current_stage": {
+    "spread_latest": 8642.0,
+    "spread_pos_pct": 38.5,
+    "np_latest": 55.95,
+    "np_yoy_pct": 84.3,
+    "reading": "价差低位但净利同比大增→非MDI价差驱动（石化/新材料贡献为主），价差代理解释力有限",
+    "key_caveat": "2026年前三季归母156.6亿(同比+70%左右)但MDI-纯苯价差处38.5%低位(8642 vs 高点9911)，说明净利改善主要非MDI价差驱动；价差代理解释力有限，须看石化/新材料分板块毛利率。"
+  }
+}

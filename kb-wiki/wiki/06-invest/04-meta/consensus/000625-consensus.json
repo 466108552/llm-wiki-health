@@ -1,8 +1,8 @@
 {
   "code": "000625",
   "name": "长安汽车",
-  "as_of": "2026-11-29T17:38:57+08:00",
-  "close_used": 6.48,
+  "as_of": "2026-12-06T16:56:09+08:00",
+  "close_used": 6.36,
   "years": [
     {
       "year": 2023,
@@ -11,8 +11,8 @@
       "bvps": 7.2452,
       "roe_pct": 16.55,
       "net_profit_yi": 113.27,
-      "implied_pe": 5.67,
-      "implied_pb": 0.89,
+      "implied_pe": 5.57,
+      "implied_pb": 0.88,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -25,8 +25,8 @@
       "bvps": 7.724,
       "roe_pct": 9.69,
       "net_profit_yi": 73.21,
-      "implied_pe": 8.77,
-      "implied_pb": 0.84,
+      "implied_pe": 8.61,
+      "implied_pb": 0.82,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -39,8 +39,8 @@
       "bvps": 7.8006,
       "roe_pct": 5.3,
       "net_profit_yi": 40.75,
-      "implied_pe": 15.76,
-      "implied_pb": 0.83,
+      "implied_pe": 15.47,
+      "implied_pb": 0.82,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -53,12 +53,12 @@
       "bvps": 7.9267,
       "roe_pct": 3.02,
       "net_profit_yi": 24.71,
-      "implied_pe": 26.23,
-      "implied_pb": 0.82,
+      "implied_pe": 25.75,
+      "implied_pb": 0.8,
       "revision": {
         "tag": "下修",
-        "delta_pct": -39.387,
-        "prev_eps": 0.4075
+        "delta_pct": -6.987,
+        "prev_eps": 0.265555555556
       }
     },
     {
@@ -68,12 +68,12 @@
       "bvps": 8.2556,
       "roe_pct": 5.23,
       "net_profit_yi": 43.47,
-      "implied_pe": 14.79,
-      "implied_pb": 0.78,
+      "implied_pe": 14.52,
+      "implied_pb": 0.77,
       "revision": {
         "tag": "下修",
-        "delta_pct": -26.541,
-        "prev_eps": 0.59625
+        "delta_pct": -2.426,
+        "prev_eps": 0.448888888889
       }
     },
     {
@@ -83,20 +83,20 @@
       "bvps": 8.72,
       "roe_pct": 6.91,
       "net_profit_yi": 60.05,
-      "implied_pe": 10.66,
-      "implied_pb": 0.74,
+      "implied_pe": 10.46,
+      "implied_pb": 0.73,
       "revision": {
         "tag": "下修",
-        "delta_pct": -18.963,
-        "prev_eps": 0.75
+        "delta_pct": -1.574,
+        "prev_eps": 0.6175
       }
     }
   ],
   "rating": [
     {
       "window": "1月内",
-      "org_count": 4.83,
-      "rating": "买入"
+      "org_count": 4,
+      "rating": "增持"
     },
     {
       "window": "2月内",
@@ -105,7 +105,7 @@
     },
     {
       "window": "3月内",
-      "org_count": 4.8,
+      "org_count": 4.86,
       "rating": "买入"
     },
     {
@@ -119,27 +119,34 @@
       "rating": "买入"
     }
   ],
-  "progress": null,
+  "progress": {
+    "year": 2026,
+    "as_of_report": "2026-09-30",
+    "realized_cum_yi": 0.59,
+    "full_year_forecast_yi": 24.71,
+    "completion_pct": 2.4,
+    "note": "已实现为年初至今累计，与全年预测同口径比较；季度间不均衡时完成度不代表线性进度"
+  },
   "revision_summary": {
     "count": 3,
     "detail": [
       {
         "year": 2026,
         "tag": "下修",
-        "delta_pct": -39.387,
-        "prev_eps": 0.4075
+        "delta_pct": -6.987,
+        "prev_eps": 0.265555555556
       },
       {
         "year": 2027,
         "tag": "下修",
-        "delta_pct": -26.541,
-        "prev_eps": 0.59625
+        "delta_pct": -2.426,
+        "prev_eps": 0.448888888889
       },
       {
         "year": 2028,
         "tag": "下修",
-        "delta_pct": -18.963,
-        "prev_eps": 0.75
+        "delta_pct": -1.574,
+        "prev_eps": 0.6175
       }
     ],
     "rule": "|修正幅度| ≤ 0.5% 记持平（避免四舍五入被读成上修）"

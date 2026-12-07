@@ -98,3 +98,5 @@ confidence: high
 - 契约 → [[wiki/06-invest/10-chan/AGENTS|缠论域契约 R5]]
 - 人事锚点 → [[wiki/06-invest/02-assets/_watchlist|关注池]]
 - 事件规则 → [[wiki/06-invest/03-foundation/schema/event|事件卡 Schema]]
+
+- 🚨 **规则权威入口**：[[wiki/06-invest/10-chan/01-concepts/chan-rulebook|缠论规则手册（PL-RULEBOOK-002）]]——本页口径已固化为对应 QK-CH 规则卡，冲突以手册为准。

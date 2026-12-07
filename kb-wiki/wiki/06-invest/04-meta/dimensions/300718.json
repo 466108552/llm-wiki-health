@@ -1,0 +1,97 @@
+{
+ "code": "300718",
+ "name": "长盛轴承",
+ "built_at": "2026-12-02T22:50:05+08:00",
+ "pool_size": 131,
+ "composite": 60.3146883032509,
+ "n_dims": 9,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 7.6923076923076925,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.039224859999999806
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 66.51175213675215,
+   "confidence": "high",
+   "raw": {
+    "rev_cagr3": 5.770713967187602,
+    "np_cagr3": 35.38328740359822,
+    "rev_yoy_latest": 22.6814
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 83.07692307692308,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 35.32716666666666,
+    "nm_avg3": 21.1953,
+    "roe_avg3": 15.356666666666667
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 55.38461538461539,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 1.1233333333333333,
+    "deduct_avg3": 91.63333333333333,
+    "ar_gap_inv": 5.381399999999999
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 76.92307692307693,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -17.27
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 68.07692307692308,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -16.31,
+    "net_debt_ratio_inv": -1.0443864229765014
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 58.84615384615384,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": 9.385666666666662,
+    "growth_premium": -1.6003530224072193
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 48.961952026468154,
+   "confidence": "high",
+   "raw": {
+    "pe_cheap": 59.2,
+    "pb_cheap": 59.0
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 77.35849056603774,
+   "confidence": "low",
+   "raw": {
+    "buyback_incentive_n": 34
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": null,
+   "confidence": "none",
+   "raw": {}
+  }
+ }
+}

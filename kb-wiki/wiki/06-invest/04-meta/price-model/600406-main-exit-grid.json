@@ -1,0 +1,544 @@
+{
+ "meta": {
+  "sym": "600406",
+  "scope": "主图整套照搬主推档①②：换线 × 离场 × near 网格",
+  "entry": "ENTRY_OR3（三条OR，①=M1×M4）+ entry_near_pair=(1,4)",
+  "assert_base": {
+   "n": 77,
+   "win": 45.5,
+   "ret": 72.38,
+   "mdd": 42.85
+  },
+  "created": "2026-12-05"
+ },
+ "base": {
+  "combo": "tight|009a|near12",
+  "n": 40,
+  "win": 47.5,
+  "ret": 104.98,
+  "mdd": 46.75,
+  "expo": 82.0,
+  "calmar": 2.25,
+  "switch": 994
+ },
+ "grid": {
+  "tight|009a|near12": {
+   "n": 40,
+   "win": 47.5,
+   "ret": 104.98,
+   "mdd": 46.75,
+   "expo": 82.0,
+   "calmar": 2.25,
+   "switch": 994
+  },
+  "tight|009a|near4": {
+   "n": 39,
+   "win": 53.8,
+   "ret": 86.94,
+   "mdd": 52.68,
+   "expo": 77.4,
+   "calmar": 1.65,
+   "switch": 994
+  },
+  "tight|008|near12": {
+   "n": 122,
+   "win": 41.8,
+   "ret": 5.23,
+   "mdd": 38.46,
+   "expo": 69.8,
+   "calmar": 0.14,
+   "switch": 994
+  },
+  "tight|008|near4": {
+   "n": 85,
+   "win": 44.7,
+   "ret": 67.89,
+   "mdd": 38.83,
+   "expo": 65.1,
+   "calmar": 1.75,
+   "switch": 994
+  },
+  "tight|009|near12": {
+   "n": 77,
+   "win": 45.5,
+   "ret": 72.38,
+   "mdd": 42.85,
+   "expo": 75.5,
+   "calmar": 1.69,
+   "switch": 994
+  },
+  "tight|009|near4": {
+   "n": 68,
+   "win": 45.6,
+   "ret": 121.32,
+   "mdd": 43.19,
+   "expo": 66.8,
+   "calmar": 2.81,
+   "switch": 994
+  },
+  "tight|006|near12": {
+   "n": 93,
+   "win": 49.5,
+   "ret": 115.41,
+   "mdd": 31.97,
+   "expo": 82.5,
+   "calmar": 3.61,
+   "switch": 994
+  },
+  "tight|006|near4": {
+   "n": 51,
+   "win": 56.9,
+   "ret": 107.82,
+   "mdd": 18.96,
+   "expo": 83.8,
+   "calmar": 5.69,
+   "switch": 994
+  },
+  "wg15|009a|near12": {
+   "n": 40,
+   "win": 47.5,
+   "ret": 96.05,
+   "mdd": 49.07,
+   "expo": 81.7,
+   "calmar": 1.96,
+   "switch": 921
+  },
+  "wg15|009a|near4": {
+   "n": 39,
+   "win": 53.8,
+   "ret": 70.02,
+   "mdd": 55.77,
+   "expo": 77.4,
+   "calmar": 1.26,
+   "switch": 921
+  },
+  "wg15|008|near12": {
+   "n": 122,
+   "win": 41.8,
+   "ret": 2.52,
+   "mdd": 38.46,
+   "expo": 69.2,
+   "calmar": 0.07,
+   "switch": 921
+  },
+  "wg15|008|near4": {
+   "n": 85,
+   "win": 44.7,
+   "ret": 44.21,
+   "mdd": 38.83,
+   "expo": 64.7,
+   "calmar": 1.14,
+   "switch": 921
+  },
+  "wg15|009|near12": {
+   "n": 77,
+   "win": 44.2,
+   "ret": 60.63,
+   "mdd": 42.85,
+   "expo": 74.7,
+   "calmar": 1.41,
+   "switch": 921
+  },
+  "wg15|009|near4": {
+   "n": 68,
+   "win": 44.1,
+   "ret": 72.9,
+   "mdd": 43.19,
+   "expo": 66.3,
+   "calmar": 1.69,
+   "switch": 921
+  },
+  "wg15|006|near12": {
+   "n": 93,
+   "win": 49.5,
+   "ret": 115.41,
+   "mdd": 31.97,
+   "expo": 82.5,
+   "calmar": 3.61,
+   "switch": 921
+  },
+  "wg15|006|near4": {
+   "n": 51,
+   "win": 56.9,
+   "ret": 107.82,
+   "mdd": 18.96,
+   "expo": 83.8,
+   "calmar": 5.69,
+   "switch": 921
+  },
+  "wg30|009a|near12": {
+   "n": 40,
+   "win": 47.5,
+   "ret": 96.05,
+   "mdd": 49.07,
+   "expo": 81.7,
+   "calmar": 1.96,
+   "switch": 810
+  },
+  "wg30|009a|near4": {
+   "n": 38,
+   "win": 55.3,
+   "ret": 83.46,
+   "mdd": 55.77,
+   "expo": 76.8,
+   "calmar": 1.5,
+   "switch": 810
+  },
+  "wg30|008|near12": {
+   "n": 122,
+   "win": 41.0,
+   "ret": -15.32,
+   "mdd": 38.46,
+   "expo": 68.0,
+   "calmar": -0.4,
+   "switch": 810
+  },
+  "wg30|008|near4": {
+   "n": 84,
+   "win": 44.0,
+   "ret": 13.39,
+   "mdd": 38.83,
+   "expo": 64.2,
+   "calmar": 0.34,
+   "switch": 810
+  },
+  "wg30|009|near12": {
+   "n": 76,
+   "win": 44.7,
+   "ret": 59.73,
+   "mdd": 42.85,
+   "expo": 73.2,
+   "calmar": 1.39,
+   "switch": 810
+  },
+  "wg30|009|near4": {
+   "n": 66,
+   "win": 45.5,
+   "ret": 70.37,
+   "mdd": 43.98,
+   "expo": 65.4,
+   "calmar": 1.6,
+   "switch": 810
+  },
+  "wg30|006|near12": {
+   "n": 93,
+   "win": 48.4,
+   "ret": 97.66,
+   "mdd": 31.97,
+   "expo": 83.6,
+   "calmar": 3.05,
+   "switch": 810
+  },
+  "wg30|006|near4": {
+   "n": 51,
+   "win": 54.9,
+   "ret": 87.37,
+   "mdd": 18.96,
+   "expo": 84.9,
+   "calmar": 4.61,
+   "switch": 810
+  }
+ },
+ "rank": [
+  {
+   "combo": "tight|009|near4",
+   "n": 68,
+   "win": 45.6,
+   "ret": 121.32,
+   "mdd": 43.19,
+   "expo": 66.8,
+   "calmar": 2.81,
+   "switch": 994,
+   "dRet": 16.34,
+   "dMdd": -3.56
+  },
+  {
+   "combo": "tight|006|near12",
+   "n": 93,
+   "win": 49.5,
+   "ret": 115.41,
+   "mdd": 31.97,
+   "expo": 82.5,
+   "calmar": 3.61,
+   "switch": 994,
+   "dRet": 10.43,
+   "dMdd": -14.78
+  },
+  {
+   "combo": "wg15|006|near12",
+   "n": 93,
+   "win": 49.5,
+   "ret": 115.41,
+   "mdd": 31.97,
+   "expo": 82.5,
+   "calmar": 3.61,
+   "switch": 921,
+   "dRet": 10.43,
+   "dMdd": -14.78
+  },
+  {
+   "combo": "tight|006|near4",
+   "n": 51,
+   "win": 56.9,
+   "ret": 107.82,
+   "mdd": 18.96,
+   "expo": 83.8,
+   "calmar": 5.69,
+   "switch": 994,
+   "dRet": 2.84,
+   "dMdd": -27.79
+  },
+  {
+   "combo": "wg15|006|near4",
+   "n": 51,
+   "win": 56.9,
+   "ret": 107.82,
+   "mdd": 18.96,
+   "expo": 83.8,
+   "calmar": 5.69,
+   "switch": 921,
+   "dRet": 2.84,
+   "dMdd": -27.79
+  },
+  {
+   "combo": "tight|009a|near12",
+   "n": 40,
+   "win": 47.5,
+   "ret": 104.98,
+   "mdd": 46.75,
+   "expo": 82.0,
+   "calmar": 2.25,
+   "switch": 994,
+   "dRet": 0.0,
+   "dMdd": 0.0
+  },
+  {
+   "combo": "wg30|006|near12",
+   "n": 93,
+   "win": 48.4,
+   "ret": 97.66,
+   "mdd": 31.97,
+   "expo": 83.6,
+   "calmar": 3.05,
+   "switch": 810,
+   "dRet": -7.32,
+   "dMdd": -14.78
+  },
+  {
+   "combo": "wg15|009a|near12",
+   "n": 40,
+   "win": 47.5,
+   "ret": 96.05,
+   "mdd": 49.07,
+   "expo": 81.7,
+   "calmar": 1.96,
+   "switch": 921,
+   "dRet": -8.93,
+   "dMdd": 2.32
+  },
+  {
+   "combo": "wg30|009a|near12",
+   "n": 40,
+   "win": 47.5,
+   "ret": 96.05,
+   "mdd": 49.07,
+   "expo": 81.7,
+   "calmar": 1.96,
+   "switch": 810,
+   "dRet": -8.93,
+   "dMdd": 2.32
+  },
+  {
+   "combo": "wg30|006|near4",
+   "n": 51,
+   "win": 54.9,
+   "ret": 87.37,
+   "mdd": 18.96,
+   "expo": 84.9,
+   "calmar": 4.61,
+   "switch": 810,
+   "dRet": -17.61,
+   "dMdd": -27.79
+  },
+  {
+   "combo": "tight|009a|near4",
+   "n": 39,
+   "win": 53.8,
+   "ret": 86.94,
+   "mdd": 52.68,
+   "expo": 77.4,
+   "calmar": 1.65,
+   "switch": 994,
+   "dRet": -18.04,
+   "dMdd": 5.93
+  },
+  {
+   "combo": "wg30|009a|near4",
+   "n": 38,
+   "win": 55.3,
+   "ret": 83.46,
+   "mdd": 55.77,
+   "expo": 76.8,
+   "calmar": 1.5,
+   "switch": 810,
+   "dRet": -21.52,
+   "dMdd": 9.02
+  },
+  {
+   "combo": "wg15|009|near4",
+   "n": 68,
+   "win": 44.1,
+   "ret": 72.9,
+   "mdd": 43.19,
+   "expo": 66.3,
+   "calmar": 1.69,
+   "switch": 921,
+   "dRet": -32.08,
+   "dMdd": -3.56
+  },
+  {
+   "combo": "tight|009|near12",
+   "n": 77,
+   "win": 45.5,
+   "ret": 72.38,
+   "mdd": 42.85,
+   "expo": 75.5,
+   "calmar": 1.69,
+   "switch": 994,
+   "dRet": -32.6,
+   "dMdd": -3.9
+  },
+  {
+   "combo": "wg30|009|near4",
+   "n": 66,
+   "win": 45.5,
+   "ret": 70.37,
+   "mdd": 43.98,
+   "expo": 65.4,
+   "calmar": 1.6,
+   "switch": 810,
+   "dRet": -34.61,
+   "dMdd": -2.77
+  },
+  {
+   "combo": "wg15|009a|near4",
+   "n": 39,
+   "win": 53.8,
+   "ret": 70.02,
+   "mdd": 55.77,
+   "expo": 77.4,
+   "calmar": 1.26,
+   "switch": 921,
+   "dRet": -34.96,
+   "dMdd": 9.02
+  },
+  {
+   "combo": "tight|008|near4",
+   "n": 85,
+   "win": 44.7,
+   "ret": 67.89,
+   "mdd": 38.83,
+   "expo": 65.1,
+   "calmar": 1.75,
+   "switch": 994,
+   "dRet": -37.09,
+   "dMdd": -7.92
+  },
+  {
+   "combo": "wg15|009|near12",
+   "n": 77,
+   "win": 44.2,
+   "ret": 60.63,
+   "mdd": 42.85,
+   "expo": 74.7,
+   "calmar": 1.41,
+   "switch": 921,
+   "dRet": -44.35,
+   "dMdd": -3.9
+  },
+  {
+   "combo": "wg30|009|near12",
+   "n": 76,
+   "win": 44.7,
+   "ret": 59.73,
+   "mdd": 42.85,
+   "expo": 73.2,
+   "calmar": 1.39,
+   "switch": 810,
+   "dRet": -45.25,
+   "dMdd": -3.9
+  },
+  {
+   "combo": "wg15|008|near4",
+   "n": 85,
+   "win": 44.7,
+   "ret": 44.21,
+   "mdd": 38.83,
+   "expo": 64.7,
+   "calmar": 1.14,
+   "switch": 921,
+   "dRet": -60.77,
+   "dMdd": -7.92
+  },
+  {
+   "combo": "wg30|008|near4",
+   "n": 84,
+   "win": 44.0,
+   "ret": 13.39,
+   "mdd": 38.83,
+   "expo": 64.2,
+   "calmar": 0.34,
+   "switch": 810,
+   "dRet": -91.59,
+   "dMdd": -7.92
+  },
+  {
+   "combo": "tight|008|near12",
+   "n": 122,
+   "win": 41.8,
+   "ret": 5.23,
+   "mdd": 38.46,
+   "expo": 69.8,
+   "calmar": 0.14,
+   "switch": 994,
+   "dRet": -99.75,
+   "dMdd": -8.29
+  },
+  {
+   "combo": "wg15|008|near12",
+   "n": 122,
+   "win": 41.8,
+   "ret": 2.52,
+   "mdd": 38.46,
+   "expo": 69.2,
+   "calmar": 0.07,
+   "switch": 921,
+   "dRet": -102.46,
+   "dMdd": -8.29
+  },
+  {
+   "combo": "wg30|008|near12",
+   "n": 122,
+   "win": 41.0,
+   "ret": -15.32,
+   "mdd": 38.46,
+   "expo": 68.0,
+   "calmar": -0.4,
+   "switch": 810,
+   "dRet": -120.3,
+   "dMdd": -8.29
+  }
+ ],
+ "best": {
+  "combo": "tight|009|near4",
+  "n": 68,
+  "win": 45.6,
+  "ret": 121.32,
+  "mdd": 43.19,
+  "expo": 66.8,
+  "calmar": 2.81,
+  "switch": 994,
+  "dRet": 16.34,
+  "dMdd": -3.56
+ }
+}

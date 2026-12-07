@@ -1,8 +1,8 @@
 {
   "code": "300760",
   "name": "迈瑞医疗",
-  "as_of": "2026-11-29T16:04:32+08:00",
-  "close_used": 182,
+  "as_of": "2026-12-06T16:56:26+08:00",
+  "close_used": 177.92,
   "years": [
     {
       "year": 2023,
@@ -11,8 +11,8 @@
       "bvps": 27.2882,
       "roe_pct": 33.64,
       "net_profit_yi": 115.82,
-      "implied_pe": 19.04,
-      "implied_pb": 6.67,
+      "implied_pe": 18.62,
+      "implied_pb": 6.52,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -25,8 +25,8 @@
       "bvps": 29.5737,
       "roe_pct": 32.58,
       "net_profit_yi": 116.68,
-      "implied_pe": 18.9,
-      "implied_pb": 6.15,
+      "implied_pe": 18.48,
+      "implied_pb": 6.02,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -39,8 +39,8 @@
       "bvps": 31.4187,
       "roe_pct": 21.58,
       "net_profit_yi": 81.36,
-      "implied_pe": 27.11,
-      "implied_pb": 5.79,
+      "implied_pe": 26.5,
+      "implied_pb": 5.66,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -53,12 +53,12 @@
       "bvps": 34.7418,
       "roe_pct": 19.9,
       "net_profit_yi": 83.99,
-      "implied_pe": 26.26,
-      "implied_pb": 5.24,
+      "implied_pe": 25.68,
+      "implied_pb": 5.12,
       "revision": {
         "tag": "下修",
-        "delta_pct": -1.464,
-        "prev_eps": 7.03237037037
+        "delta_pct": -0.51,
+        "prev_eps": 6.964965517241
       }
     },
     {
@@ -68,12 +68,12 @@
       "bvps": 38.9944,
       "roe_pct": 20.77,
       "net_profit_yi": 97.75,
-      "implied_pe": 22.57,
-      "implied_pb": 4.67,
+      "implied_pe": 22.06,
+      "implied_pb": 4.56,
       "revision": {
         "tag": "持平",
-        "delta_pct": 0.081,
-        "prev_eps": 8.058296296296
+        "delta_pct": -0.169,
+        "prev_eps": 8.078413793103
       }
     },
     {
@@ -83,19 +83,19 @@
       "bvps": 43.9286,
       "roe_pct": 21.17,
       "net_profit_yi": 111.32,
-      "implied_pe": 19.81,
-      "implied_pb": 4.14,
+      "implied_pe": 19.37,
+      "implied_pb": 4.05,
       "revision": {
         "tag": "持平",
-        "delta_pct": 0.338,
-        "prev_eps": 9.154346153846
+        "delta_pct": -0.134,
+        "prev_eps": 9.197607142857
       }
     }
   ],
   "rating": [
     {
       "window": "1月内",
-      "org_count": 4.73,
+      "org_count": 4.6,
       "rating": "买入"
     },
     {
@@ -105,7 +105,7 @@
     },
     {
       "window": "3月内",
-      "org_count": 4.79,
+      "org_count": 4.76,
       "rating": "买入"
     },
     {
@@ -133,8 +133,8 @@
       {
         "year": 2026,
         "tag": "下修",
-        "delta_pct": -1.464,
-        "prev_eps": 7.03237037037
+        "delta_pct": -0.51,
+        "prev_eps": 6.964965517241
       }
     ],
     "rule": "|修正幅度| ≤ 0.5% 记持平（避免四舍五入被读成上修）"

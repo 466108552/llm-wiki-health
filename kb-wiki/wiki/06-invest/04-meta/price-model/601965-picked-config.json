@@ -1,0 +1,72 @@
+{
+ "symbol": "601965",
+ "name": "中国汽研",
+ "chosen": {
+  "key": "tight|三条OR|near10|009a",
+  "near": 10,
+  "exit": "009a",
+  "entry": "三条OR",
+  "n": 41,
+  "win": 46.3,
+  "ret": 256.31,
+  "mdd": 33.95,
+  "calmar": 7.55,
+  "expo": 85.0,
+  "hold": 72.8,
+  "conc_ex_top1_year": 117.1,
+  "max_year_share": 0.307,
+  "nyears": 15,
+  "neighbor_spread_pp": 38.0,
+  "J1_platform": true,
+  "J2_concentration": true,
+  "J3_not_boundary": true,
+  "pass": true
+ },
+ "reason": "三条OR Calmar 7.55 显著高于只做① 4.17（>1.2×）且过三判据",
+ "only1_best": {
+  "key": "tight|只做①|near10|006",
+  "n": 67,
+  "win": 53.7,
+  "ret": 136.44,
+  "mdd": 32.69,
+  "calmar": 4.17,
+  "pass": true
+ },
+ "or3_best": {
+  "key": "tight|三条OR|near10|009a",
+  "n": 41,
+  "win": 46.3,
+  "ret": 256.31,
+  "mdd": 33.95,
+  "calmar": 7.55,
+  "pass": true
+ },
+ "ret_champion": {
+  "key": "tight|三条OR|near5|006",
+  "n": 32,
+  "win": 59.4,
+  "ret": 752.01,
+  "mdd": 27.14,
+  "calmar": 27.71,
+  "conc_ex_top1_year": 160.9,
+  "neighbor_spread_pp": 188.2,
+  "pass": false
+ },
+ "main_cfg": {
+  "near": 10,
+  "exit": "009a",
+  "pair": [
+   1,
+   4
+  ],
+  "entry": "or3",
+  "label": "三条OR · near10 · 009a",
+  "expect": [
+   41,
+   256.31
+  ],
+  "expect_mdd": 33.95,
+  "expect_calmar": 7.55
+ },
+ "disclosure": "机器定档（非用户指定）：三条OR Calmar 7.55 显著高于只做① 4.17（>1.2×）且过三判据；收益冠军 tight|三条OR|near5|006 +752.01% 因 邻域极差 188.2pp>50 悬崖 未选。"
+}

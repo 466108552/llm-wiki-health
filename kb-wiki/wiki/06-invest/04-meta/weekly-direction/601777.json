@@ -1,0 +1,142 @@
+{
+  "name": "千里科技",
+  "as_of": "2026-12-02",
+  "built_at": "2026-12-02T19:18:33+08:00",
+  "current_week": {
+    "week": "2026W49",
+    "close": 5.95,
+    "open": 6.0,
+    "body_pct": -0.83,
+    "note": "进行中（未收盘）"
+  },
+  "anchor": {
+    "week": "2026W39",
+    "date": "2026-09-24",
+    "low": 7.66,
+    "kind": "swing_low",
+    "weeks_back": 10
+  },
+  "window": {
+    "start": "2026W39",
+    "end": "2026W49",
+    "closed_weeks": 10,
+    "red": 3,
+    "green": 7,
+    "doji": 0,
+    "red_share": 0.3,
+    "green_share": 0.7,
+    "share_diff_pct": -40.0
+  },
+  "volume": {
+    "red_avg": 1154671.67,
+    "green_avg": 1281963.29,
+    "ratio": 0.901,
+    "vol_unit": "手(lots)或接口原单位，同标的内部可比",
+    "zero_volume_red": 0,
+    "zero_volume_green": 0,
+    "ignore_zero_volume": false
+  },
+  "score": {
+    "quantity": -1,
+    "volume": 0,
+    "total": -1,
+    "label": "偏空",
+    "thresholds": {
+      "share_diff": 0.1,
+      "vol_ratio_up": 1.2,
+      "vol_ratio_dn": 0.83
+    }
+  },
+  "compliance": "R1 不荐股：仅为方向参考指标，不进九法/价值闸门，不输出买卖指令",
+  "weekly_rows": [
+    {
+      "week": "2026W39",
+      "date": "2026-09-24",
+      "color": "红",
+      "body_pct": 6.15,
+      "close": 8.28,
+      "volume": 1054292.0
+    },
+    {
+      "week": "2026W40",
+      "date": "2026-09-30",
+      "color": "绿",
+      "body_pct": -1.45,
+      "close": 8.18,
+      "volume": 1414424.0
+    },
+    {
+      "week": "2026W41",
+      "date": "2026-10-09",
+      "color": "绿",
+      "body_pct": -0.36,
+      "close": 8.27,
+      "volume": 746615.0
+    },
+    {
+      "week": "2026W42",
+      "date": "2026-10-16",
+      "color": "绿",
+      "body_pct": -4.01,
+      "close": 7.89,
+      "volume": 1218599.0
+    },
+    {
+      "week": "2026W43",
+      "date": "2026-10-23",
+      "color": "红",
+      "body_pct": 0.38,
+      "close": 7.92,
+      "volume": 854440.0
+    },
+    {
+      "week": "2026W44",
+      "date": "2026-10-30",
+      "color": "绿",
+      "body_pct": -7.16,
+      "close": 7.39,
+      "volume": 1074290.0
+    },
+    {
+      "week": "2026W45",
+      "date": "2026-11-06",
+      "color": "绿",
+      "body_pct": -1.89,
+      "close": 7.28,
+      "volume": 1306216.0
+    },
+    {
+      "week": "2026W46",
+      "date": "2026-11-13",
+      "color": "绿",
+      "body_pct": -4.5,
+      "close": 7.01,
+      "volume": 1577285.0
+    },
+    {
+      "week": "2026W47",
+      "date": "2026-11-20",
+      "color": "绿",
+      "body_pct": -15.54,
+      "close": 5.87,
+      "volume": 1636314.0
+    },
+    {
+      "week": "2026W48",
+      "date": "2026-11-27",
+      "color": "红",
+      "body_pct": 3.28,
+      "close": 5.99,
+      "volume": 1555283.0
+    },
+    {
+      "week": "2026W49",
+      "date": "2026-12-02",
+      "color": "绿",
+      "body_pct": -0.83,
+      "close": 5.95,
+      "volume": 861111.0
+    }
+  ],
+  "kind": "stock"
+}

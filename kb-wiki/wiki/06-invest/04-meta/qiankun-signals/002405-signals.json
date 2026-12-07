@@ -1,78 +1,78 @@
 {
   "code": "002405",
-  "date": "2026-11-27",
-  "built_at": "2026-11-29T19:12:19+08:00",
+  "date": "2026-12-02",
+  "built_at": "2026-12-02T19:30:04+08:00",
   "units": "价格 元CNY / 量 手 / 幅度 %",
   "facts": {
     "prev_close": {
-      "value": 5.19,
-      "date": "2026-11-26"
+      "value": 5.49,
+      "date": "2026-12-01"
     },
     "open": {
-      "value": 5.2,
-      "gap_vs_prev_close_pct": 0.19,
+      "value": 5.5,
+      "gap_vs_prev_close_pct": 0.18,
       "position": "开平"
     },
     "first_bar_5min": {
-      "dt": "2026-11-27 09:35",
-      "open": 5.2,
-      "close": 5.25,
+      "dt": "2026-12-02 09:35",
+      "open": 5.5,
+      "close": 5.58,
       "direction": "红",
-      "volume_lots": 18633.0,
-      "volume_vs_5d_avg_ratio": 0.6,
-      "volume_tag": "量萎缩",
-      "avg_5d_first_bar_volume": 31027.0,
+      "volume_lots": 32384.0,
+      "volume_vs_5d_avg_ratio": 1.19,
+      "volume_tag": "量微增",
+      "avg_5d_first_bar_volume": 27235.0,
       "compare_days": [
-        "2026-11-20",
-        "2026-11-23",
         "2026-11-24",
         "2026-11-25",
-        "2026-11-26"
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-30"
       ]
     },
     "close": {
-      "value": 5.64,
-      "vs_prev_close_pct": 8.67,
+      "value": 5.61,
+      "vs_prev_close_pct": 2.19,
       "tag": "收红"
     },
     "high": 5.66,
-    "low": 5.2,
-    "volume_lots": 594569.0
+    "low": 5.5,
+    "volume_lots": 368773.0
   },
   "pattern": {
     "grid": "开平红",
-    "volume": "量萎缩",
+    "volume": "量微增",
     "close": "收红",
-    "composite": "开平红 · 量萎缩 · 收红"
+    "composite": "开平红 · 量微增 · 收红"
   },
   "ma_structure": {
-    "date": "2026-11-27",
+    "date": "2026-12-02",
     "as_of_match": true,
     "lines": {
       "ma5": {
-        "value": 5.484,
-        "slope_5d_pct": -7.49,
-        "price_vs_pct": 2.84
+        "value": 5.526,
+        "slope_5d_pct": -0.9,
+        "price_vs_pct": 1.52
       },
       "ma12": {
-        "value": 5.8083,
-        "slope_5d_pct": -5.2,
-        "price_vs_pct": -2.9
+        "value": 5.635,
+        "slope_5d_pct": -5.53,
+        "price_vs_pct": -0.44
       },
       "ma72": {
-        "value": 6.131,
-        "slope_5d_pct": -1.37,
-        "price_vs_pct": -8.01
+        "value": 6.0899,
+        "slope_5d_pct": -1.22,
+        "price_vs_pct": -7.88
       },
       "ma20": {
-        "value": 5.9685,
-        "slope_5d_pct": -2.94,
-        "price_vs_pct": -5.5
+        "value": 5.887,
+        "slope_5d_pct": -2.31,
+        "price_vs_pct": -4.71
       },
       "ma60": {
-        "value": 6.0735,
-        "slope_5d_pct": -1.19,
-        "price_vs_pct": -7.14
+        "value": 6.033,
+        "slope_5d_pct": -1.18,
+        "price_vs_pct": -7.01
       }
     },
     "alignment": {
@@ -85,12 +85,12 @@
       "ma5_ma12": {
         "type": "死叉",
         "date": "2026-11-18",
-        "bars_ago": 7
+        "bars_ago": 10
       },
       "ma12_ma72": {
         "type": "死叉",
         "date": "2026-04-01",
-        "bars_ago": 161
+        "bars_ago": 164
       }
     },
     "stage_hint": "下跌候选（5<12<72 三线空头）",
@@ -100,20 +100,19 @@
   "matched_rules": [
     {
       "opens": [
+        "开低黑",
         "开低红",
         "开平红",
         "开平十字",
-        "开低十字",
-        "开低黑",
-        "开平黑"
+        "开低十字"
       ],
       "vols": [
-        "量萎缩"
+        "量微增"
       ],
       "closes": [
         "收红"
       ],
-      "result": "1 主力建仓",
+      "result": "4 主力洗盘",
       "need": null,
       "gate": "free"
     }

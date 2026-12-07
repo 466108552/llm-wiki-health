@@ -1,0 +1,110 @@
+{
+  "name": "长鑫科技",
+  "as_of": "2026-12-02",
+  "built_at": "2026-12-02T19:18:33+08:00",
+  "current_week": {
+    "week": "2026W49",
+    "close": 39.45,
+    "open": 37.0,
+    "body_pct": 6.62,
+    "note": "进行中（未收盘）"
+  },
+  "anchor": {
+    "week": "2026W43",
+    "date": "2026-10-23",
+    "low": 38.75,
+    "kind": "swing_low",
+    "weeks_back": 6
+  },
+  "window": {
+    "start": "2026W43",
+    "end": "2026W49",
+    "closed_weeks": 6,
+    "red": 2,
+    "green": 4,
+    "doji": 0,
+    "red_share": 0.333,
+    "green_share": 0.667,
+    "share_diff_pct": -33.3
+  },
+  "volume": {
+    "red_avg": 17547516.5,
+    "green_avg": 16039417.75,
+    "ratio": 1.094,
+    "vol_unit": "手(lots)或接口原单位，同标的内部可比",
+    "zero_volume_red": 0,
+    "zero_volume_green": 0,
+    "ignore_zero_volume": false
+  },
+  "score": {
+    "quantity": -1,
+    "volume": 0,
+    "total": -1,
+    "label": "偏空",
+    "thresholds": {
+      "share_diff": 0.1,
+      "vol_ratio_up": 1.2,
+      "vol_ratio_dn": 0.83
+    }
+  },
+  "compliance": "R1 不荐股：仅为方向参考指标，不进九法/价值闸门，不输出买卖指令",
+  "weekly_rows": [
+    {
+      "week": "2026W43",
+      "date": "2026-10-23",
+      "color": "红",
+      "body_pct": 0.14,
+      "close": 42.85,
+      "volume": 18030324.0
+    },
+    {
+      "week": "2026W44",
+      "date": "2026-10-30",
+      "color": "绿",
+      "body_pct": -0.21,
+      "close": 41.8,
+      "volume": 15972781.0
+    },
+    {
+      "week": "2026W45",
+      "date": "2026-11-06",
+      "color": "绿",
+      "body_pct": -4.9,
+      "close": 40.41,
+      "volume": 19642504.0
+    },
+    {
+      "week": "2026W46",
+      "date": "2026-11-13",
+      "color": "绿",
+      "body_pct": -2.46,
+      "close": 39.98,
+      "volume": 15319709.0
+    },
+    {
+      "week": "2026W47",
+      "date": "2026-11-20",
+      "color": "绿",
+      "body_pct": -10.49,
+      "close": 35.16,
+      "volume": 13222677.0
+    },
+    {
+      "week": "2026W48",
+      "date": "2026-11-27",
+      "color": "红",
+      "body_pct": 7.35,
+      "close": 36.93,
+      "volume": 17064709.0
+    },
+    {
+      "week": "2026W49",
+      "date": "2026-12-02",
+      "color": "红",
+      "body_pct": 6.62,
+      "close": 39.45,
+      "volume": 1297695791.0
+    }
+  ],
+  "kind": "stock"
+}

@@ -1,0 +1,72 @@
+{
+ "symbol": "688981",
+ "name": "中芯国际",
+ "chosen": {
+  "key": "tight|只做①|near8|009a",
+  "near": 8,
+  "exit": "009a",
+  "entry": "只做①",
+  "n": 8,
+  "win": 50.0,
+  "ret": 132.35,
+  "mdd": 16.14,
+  "calmar": 8.2,
+  "expo": 26.7,
+  "hold": 51.5,
+  "conc_ex_top1_year": 12.0,
+  "max_year_share": 0.901,
+  "nyears": 4,
+  "neighbor_spread_pp": 13.1,
+  "J1_platform": true,
+  "J2_concentration": false,
+  "J3_not_boundary": true,
+  "pass": false
+ },
+ "reason": "只做① 稳健最优（状态型可用）",
+ "only1_best": {
+  "key": "tight|只做①|near8|009a",
+  "n": 8,
+  "win": 50.0,
+  "ret": 132.35,
+  "mdd": 16.14,
+  "calmar": 8.2,
+  "pass": false
+ },
+ "or3_best": {
+  "key": "tight|三条OR|near12|008",
+  "n": 19,
+  "win": 31.6,
+  "ret": 34.89,
+  "mdd": 49.27,
+  "calmar": 0.71,
+  "pass": false
+ },
+ "ret_champion": {
+  "key": "tight|只做①|near2|006",
+  "n": 3,
+  "win": 100.0,
+  "ret": 259.81,
+  "mdd": 0.0,
+  "calmar": 0,
+  "conc_ex_top1_year": 64.5,
+  "neighbor_spread_pp": 101.2,
+  "pass": false
+ },
+ "main_cfg": {
+  "near": 8,
+  "exit": "009a",
+  "pair": [
+   1,
+   4
+  ],
+  "entry": "only1",
+  "label": "只做① · near8 · 009a",
+  "expect": [
+   8,
+   132.35
+  ],
+  "expect_mdd": 16.14,
+  "expect_calmar": 8.2
+ },
+ "disclosure": "机器定档（非用户指定）：只做① 稳健最优（状态型可用）；收益冠军 tight|只做①|near2|006 +259.81% 因 邻域极差 101.2pp>50 悬崖；剔最大年 64.5pp 集中度 未选。"
+}

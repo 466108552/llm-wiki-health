@@ -64,3 +64,5 @@ evidence_src: SRC-20261129-QK-006
 
 ## 关联
 - [[wiki/06-invest/11-qiankun/00-principles|定位声明]] · [[wiki/06-invest/11-qiankun/02-signals/signal-dictionary|判读信号辞典]] · [[wiki/06-invest/03-foundation/stock-analysis-framework|价值检查清单]]
+- [[wiki/06-invest/11-qiankun/01-concepts/relative-strength-ratio|个股/大盘、个股/板块 比率偏离规律]]（相对强弱的结构背景，同样不产买卖指令）
+- [[wiki/06-invest/11-qiankun/01-concepts/lead-lag-rotation|抢跑与接力轮动]]（低位落后补涨的横截面规律）

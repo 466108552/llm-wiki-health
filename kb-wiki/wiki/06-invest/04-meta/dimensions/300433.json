@@ -1,0 +1,97 @@
+{
+ "code": "300433",
+ "name": "蓝思科技",
+ "built_at": "2026-12-02T22:50:05+08:00",
+ "pool_size": 131,
+ "composite": 45.96471822962998,
+ "n_dims": 9,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 36.15384615384615,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.38020849999999984
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 53.17307692307693,
+   "confidence": "high",
+   "raw": {
+    "rev_cagr3": 16.799803180394402,
+    "np_cagr3": 17.957171259853855,
+    "rev_yoy_latest": -10.7351
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 38.205128205128204,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 16.1594,
+    "nm_avg3": 5.424366666666667,
+    "roe_avg3": 7.383333333333333
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 62.82051282051282,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 2.9766666666666666,
+    "deduct_avg3": 86.80666666666666,
+    "ar_gap_inv": 0.004900000000001015
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 36.92307692307693,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -82.36
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 40.38461538461539,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -41.66,
+    "net_debt_ratio_inv": -6.187681676081829
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 45.0,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": -9.7821,
+    "growth_premium": 9.428736190799581
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 24.607113316790738,
+   "confidence": "high",
+   "raw": {
+    "pe_cheap": 13.900000000000006,
+    "pb_cheap": 49.7
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 76.41509433962264,
+   "confidence": "low",
+   "raw": {
+    "buyback_incentive_n": 34
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": null,
+   "confidence": "none",
+   "raw": {}
+  }
+ }
+}

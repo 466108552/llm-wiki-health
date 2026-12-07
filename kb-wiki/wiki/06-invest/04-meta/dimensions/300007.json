@@ -1,0 +1,97 @@
+{
+ "code": "300007",
+ "name": "汉威科技",
+ "built_at": "2026-12-02T22:50:05+08:00",
+ "pool_size": 131,
+ "composite": 32.35931458910258,
+ "n_dims": 9,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 63.84615384615384,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.58517815
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 22.238247863247864,
+   "confidence": "high",
+   "raw": {
+    "rev_cagr3": 0.2583373848072501,
+    "np_cagr3": -16.843952404221042,
+    "rev_yoy_latest": -7.1051
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 47.6923076923077,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 30.443299999999997,
+    "nm_avg3": 4.834066666666667,
+    "roe_avg3": 4.246666666666667
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 18.205128205128208,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 0.8833333333333333,
+    "deduct_avg3": 24.853333333333335,
+    "ar_gap_inv": -19.1451
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 16.153846153846153,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -135.28
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 38.46153846153847,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -38.07,
+    "net_debt_ratio_inv": -12.348860257680872
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 43.84615384615385,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": 4.501799999999996,
+    "growth_premium": -7.112729604787571
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 31.3564929693962,
+   "confidence": "high",
+   "raw": {
+    "pe_cheap": 45.7,
+    "pb_cheap": 36.8
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 9.433962264150944,
+   "confidence": "low",
+   "raw": {
+    "buyback_incentive_n": 6
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": null,
+   "confidence": "none",
+   "raw": {}
+  }
+ }
+}

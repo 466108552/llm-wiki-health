@@ -50,3 +50,5 @@ evidence_src: SRC-20261129-QK-004
 
 ## 关联
 - [[wiki/06-invest/11-qiankun/00-principles|定位声明]] · [[wiki/06-invest/11-qiankun/AGENTS|域契约 R6.6]] · [[wiki/06-invest/11-qiankun/01-concepts/first-kline|首根K线原理]]
+
+- 🚨 **规则权威入口**：[[wiki/06-invest/11-qiankun/01-concepts/jiufa-rulebook|乾坤九法规则手册（PL-RULEBOOK-003）]]——本页已固化于 QK-JF-13（做T纪律），冲突以手册为准。

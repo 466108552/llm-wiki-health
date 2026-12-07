@@ -245,8 +245,9 @@ def check(pages: list[Page], only: set[str] | None) -> list[dict]:
                 add("MISSING_TIME_POINT", p, "投资记录页缺「数据时点」列（R3）", "error")
 
         for tag in p.tags:
-            # year:YYYY 是生成型维度（AGENTS §4.5），按模式放行，无需逐个登记年份
-            if tag in registered or re.fullmatch(r"year:\d{4}", tag):
+            # year:YYYY（AGENTS §4.5）与 code:六位股票代码（PL-DAILY-001 统一模板）
+            # 是生成型维度，按模式放行，无需逐个登记年份/代码
+            if tag in registered or re.fullmatch(r"year:\d{4}", tag) or re.fullmatch(r"code:\d{6}", tag):
                 continue
             add("UNREGISTERED_TAG", p, f"未注册标签 {tag}", "warn")
 

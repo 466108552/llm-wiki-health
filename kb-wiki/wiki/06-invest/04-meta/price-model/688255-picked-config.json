@@ -1,0 +1,64 @@
+{
+ "symbol": "688255",
+ "name": "688255",
+ "chosen": {
+  "key": "tight|三条OR|near2|009",
+  "near": 2,
+  "exit": "009",
+  "entry": "三条OR",
+  "n": 13,
+  "win": 38.5,
+  "ret": 84.63,
+  "mdd": 37.93,
+  "calmar": 2.23,
+  "expo": 30.6,
+  "hold": 29.2,
+  "conc_ex_top1_year": 36.1,
+  "max_year_share": 0.612,
+  "nyears": 6,
+  "neighbor_spread_pp": 0.0,
+  "J1_platform": true,
+  "J2_concentration": false,
+  "J3_not_boundary": true,
+  "pass": false
+ },
+ "reason": "只做① 无正收益可用档 → 回退三条OR",
+ "only1_best": null,
+ "or3_best": {
+  "key": "tight|三条OR|near2|009",
+  "n": 13,
+  "win": 38.5,
+  "ret": 84.63,
+  "mdd": 37.93,
+  "calmar": 2.23,
+  "pass": false
+ },
+ "ret_champion": {
+  "key": "tight|三条OR|near2|009",
+  "n": 13,
+  "win": 38.5,
+  "ret": 84.63,
+  "mdd": 37.93,
+  "calmar": 2.23,
+  "conc_ex_top1_year": 36.1,
+  "neighbor_spread_pp": 0.0,
+  "pass": false
+ },
+ "main_cfg": {
+  "near": 2,
+  "exit": "009",
+  "pair": [
+   1,
+   4
+  ],
+  "entry": "or3",
+  "label": "三条OR · near2 · 009",
+  "expect": [
+   13,
+   84.63
+  ],
+  "expect_mdd": 37.93,
+  "expect_calmar": 2.23
+ },
+ "disclosure": "机器定档（非用户指定）：只做① 无正收益可用档 → 回退三条OR；收益冠军 tight|三条OR|near2|009 +84.63% 因 剔最大年 36.1pp 集中度 未选。"
+}

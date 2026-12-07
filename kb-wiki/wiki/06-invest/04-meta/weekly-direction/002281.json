@@ -1,0 +1,174 @@
+{
+  "name": "光迅科技",
+  "as_of": "2026-12-02",
+  "built_at": "2026-12-02T19:18:33+08:00",
+  "current_week": {
+    "week": "2026W49",
+    "close": 115.87,
+    "open": 94.51,
+    "body_pct": 22.6,
+    "note": "进行中（未收盘）"
+  },
+  "anchor": {
+    "week": "2026W35",
+    "date": "2026-08-28",
+    "low": 159.94,
+    "kind": "swing_low",
+    "weeks_back": 14
+  },
+  "window": {
+    "start": "2026W35",
+    "end": "2026W49",
+    "closed_weeks": 14,
+    "red": 4,
+    "green": 10,
+    "doji": 0,
+    "red_share": 0.286,
+    "green_share": 0.714,
+    "share_diff_pct": -42.9
+  },
+  "volume": {
+    "red_avg": 1806453.0,
+    "green_avg": 1271331.9,
+    "ratio": 1.421,
+    "vol_unit": "手(lots)或接口原单位，同标的内部可比",
+    "zero_volume_red": 0,
+    "zero_volume_green": 0,
+    "ignore_zero_volume": false
+  },
+  "score": {
+    "quantity": -1,
+    "volume": 1,
+    "total": 0,
+    "label": "中性",
+    "thresholds": {
+      "share_diff": 0.1,
+      "vol_ratio_up": 1.2,
+      "vol_ratio_dn": 0.83
+    }
+  },
+  "compliance": "R1 不荐股：仅为方向参考指标，不进九法/价值闸门，不输出买卖指令",
+  "weekly_rows": [
+    {
+      "week": "2026W35",
+      "date": "2026-08-28",
+      "color": "绿",
+      "body_pct": -1.92,
+      "close": 173.24,
+      "volume": 1445159.0
+    },
+    {
+      "week": "2026W36",
+      "date": "2026-09-04",
+      "color": "绿",
+      "body_pct": -0.2,
+      "close": 167.33,
+      "volume": 1306701.0
+    },
+    {
+      "week": "2026W37",
+      "date": "2026-09-11",
+      "color": "红",
+      "body_pct": 2.47,
+      "close": 176.99,
+      "volume": 1756746.0
+    },
+    {
+      "week": "2026W38",
+      "date": "2026-09-18",
+      "color": "红",
+      "body_pct": 13.28,
+      "close": 195.03,
+      "volume": 1891557.0
+    },
+    {
+      "week": "2026W39",
+      "date": "2026-09-24",
+      "color": "绿",
+      "body_pct": -8.1,
+      "close": 181.62,
+      "volume": 964693.0
+    },
+    {
+      "week": "2026W40",
+      "date": "2026-09-30",
+      "color": "绿",
+      "body_pct": -8.51,
+      "close": 164.51,
+      "volume": 777104.0
+    },
+    {
+      "week": "2026W41",
+      "date": "2026-10-09",
+      "color": "绿",
+      "body_pct": -9.9,
+      "close": 148.34,
+      "volume": 703277.0
+    },
+    {
+      "week": "2026W42",
+      "date": "2026-10-16",
+      "color": "绿",
+      "body_pct": -9.12,
+      "close": 133.38,
+      "volume": 1346117.0
+    },
+    {
+      "week": "2026W43",
+      "date": "2026-10-23",
+      "color": "绿",
+      "body_pct": -3.85,
+      "close": 128.26,
+      "volume": 1296714.0
+    },
+    {
+      "week": "2026W44",
+      "date": "2026-10-30",
+      "color": "绿",
+      "body_pct": -20.23,
+      "close": 102.23,
+      "volume": 1332873.0
+    },
+    {
+      "week": "2026W45",
+      "date": "2026-11-06",
+      "color": "绿",
+      "body_pct": -12.81,
+      "close": 90.93,
+      "volume": 2065827.0
+    },
+    {
+      "week": "2026W46",
+      "date": "2026-11-13",
+      "color": "红",
+      "body_pct": 0.56,
+      "close": 94.15,
+      "volume": 1881096.0
+    },
+    {
+      "week": "2026W47",
+      "date": "2026-11-20",
+      "color": "绿",
+      "body_pct": -14.02,
+      "close": 79.92,
+      "volume": 1474854.0
+    },
+    {
+      "week": "2026W48",
+      "date": "2026-11-27",
+      "color": "红",
+      "body_pct": 11.57,
+      "close": 87.05,
+      "volume": 1696413.0
+    },
+    {
+      "week": "2026W49",
+      "date": "2026-12-02",
+      "color": "红",
+      "body_pct": 22.6,
+      "close": 115.87,
+      "volume": 1274680.0
+    }
+  ],
+  "kind": "stock"
+}

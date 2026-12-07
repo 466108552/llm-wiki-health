@@ -1,0 +1,165 @@
+{
+  "code": "000967",
+  "name": "盈峰环境",
+  "date": "2026-06-30",
+  "confidence": "medium",
+  "confidence_note": "东财 F10 转述年报/半年报「分部报告」，非一手 PDF；分部划分口径可能逐年调整，跨年比较须核年报原文",
+  "by_product": [
+    {
+      "code": "000967",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "智慧服务",
+      "revenue_yi": 34.58,
+      "revenue_ratio_pct": 43.93,
+      "cost_yi": 28.56,
+      "gross_margin_pct": 17.4,
+      "note": ""
+    },
+    {
+      "code": "000967",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "智能装备",
+      "revenue_yi": 32.51,
+      "revenue_ratio_pct": 41.3,
+      "cost_yi": 24.16,
+      "gross_margin_pct": 25.7,
+      "note": ""
+    },
+    {
+      "code": "000967",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "智云计算",
+      "revenue_yi": 6.86,
+      "revenue_ratio_pct": 8.71,
+      "cost_yi": 5.54,
+      "gross_margin_pct": 19.16,
+      "note": ""
+    },
+    {
+      "code": "000967",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "其他产品",
+      "revenue_yi": 4.77,
+      "revenue_ratio_pct": 6.06,
+      "cost_yi": 3.0,
+      "gross_margin_pct": 37.11,
+      "note": ""
+    }
+  ],
+  "by_region": [
+    {
+      "code": "000967",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "国内",
+      "revenue_yi": 75.86,
+      "revenue_ratio_pct": 96.36,
+      "cost_yi": 59.26,
+      "gross_margin_pct": 21.87,
+      "note": ""
+    },
+    {
+      "code": "000967",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "国外",
+      "revenue_yi": 2.86,
+      "revenue_ratio_pct": 3.64,
+      "cost_yi": 2.0,
+      "gross_margin_pct": 30.14,
+      "note": ""
+    }
+  ],
+  "by_industry": [
+    {
+      "code": "000967",
+      "date": "2026-06-30",
+      "dim": "按行业",
+      "item": "智慧城服",
+      "revenue_yi": 67.09,
+      "revenue_ratio_pct": 85.23,
+      "cost_yi": 52.72,
+      "gross_margin_pct": 21.42,
+      "note": ""
+    },
+    {
+      "code": "000967",
+      "date": "2026-06-30",
+      "dim": "按行业",
+      "item": "智云计算",
+      "revenue_yi": 6.86,
+      "revenue_ratio_pct": 8.71,
+      "cost_yi": 5.54,
+      "gross_margin_pct": 19.16,
+      "note": ""
+    },
+    {
+      "code": "000967",
+      "date": "2026-06-30",
+      "dim": "按行业",
+      "item": "其他业务",
+      "revenue_yi": 4.77,
+      "revenue_ratio_pct": 6.06,
+      "cost_yi": 3.0,
+      "gross_margin_pct": 37.11,
+      "note": ""
+    }
+  ],
+  "overseas_revenue_ratio_pct": 3.64,
+  "domestic_revenue_ratio_pct": 96.36,
+  "blended_gross_margin_pct": 22.18,
+  "industry_gross_margin_pct": 22.17,
+  "margin_gap_pct": 0.01,
+  "margin_gap_ok": true,
+  "checks": [
+    {
+      "dim": "按产品",
+      "ratio_sum_pct": 100.0,
+      "ok": true
+    },
+    {
+      "dim": "按地区",
+      "ratio_sum_pct": 100.0,
+      "ok": true
+    },
+    {
+      "dim": "按行业",
+      "ratio_sum_pct": 100.0,
+      "ok": true
+    }
+  ],
+  "history_dates": [
+    "2026-06-30",
+    "2025-12-31",
+    "2025-06-30",
+    "2024-12-31",
+    "2024-06-30",
+    "2023-12-31",
+    "2023-06-30",
+    "2022-12-31",
+    "2022-06-30",
+    "2021-12-31",
+    "2021-06-30",
+    "2020-12-31",
+    "2020-06-30",
+    "2019-12-31",
+    "2019-06-30",
+    "2018-12-31",
+    "2018-06-30",
+    "2017-12-31",
+    "2017-06-30",
+    "2016-12-31",
+    "2016-06-30",
+    "2015-12-31",
+    "2015-06-30"
+  ],
+  "caveats": [
+    "分部毛利率为公司披露口径，含分摊假设；不可与同业分部直接横比",
+    "「智能硬件」等合并口径可能跨年调整（如 AI 眼镜并入口径变化），趋势判断须回年报原文",
+    "占比合计与加权毛利率两项校验见 checks / margin_gap_pct，不通过则本摘要不可用于结论"
+  ]
+}

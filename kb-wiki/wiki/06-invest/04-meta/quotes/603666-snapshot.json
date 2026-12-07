@@ -1,0 +1,33 @@
+{
+ "code": "603666",
+ "name": "亿嘉和",
+ "secid": "sh603666",
+ "fetch_time": null,
+ "snapshot": {
+  "name": "亿嘉和",
+  "last": 30.21,
+  "high": 32.46,
+  "low": 29.85,
+  "open": 31.2,
+  "prev_close": 33.09,
+  "pct": -8.7,
+  "volume_lots": 210522,
+  "amount_cny": 651230000.0,
+  "mkt_cap_cny": 6209000000.0,
+  "float_cap_cny": 6209000000.0,
+  "pe_ttm": -28.77,
+  "pb": 3.16
+ },
+ "fund_flow_recent": null,
+ "indexes": null,
+ "sector_rank": null,
+ "units": "价格元；成交量为手；金额为元；市值为元",
+ "data_point": "2026-12-01",
+ "date_fixes": [],
+ "source": "sina_day+sina_min+tencent_qt（东财push2被沙盒代理挡，降级通道）",
+ "stale_fields": [
+  "fund_flow_recent",
+  "indexes",
+  "sector_rank"
+ ]
+}

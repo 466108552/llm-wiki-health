@@ -1,0 +1,1134 @@
+{
+ "meta": {
+  "sym": "301606",
+  "scope": "主图这套线（tight 逐日选线，全池 skip≤4）下枚举 entry×near×exit",
+  "fixed": "tight 线 · M1×M4 · 放量阈值 1.5 · 成本 0.1% · hfq · 2012 起",
+  "entry": {
+   "三条OR": "①②③",
+   "只做①": "仅 near + M1×M4"
+  },
+  "nears": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   8,
+   10,
+   12,
+   15
+  ],
+  "exits": [
+   "006",
+   "008",
+   "009",
+   "009a"
+  ],
+  "created": "2026-12-05",
+  "assert_main": {
+   "k": "tight|三条OR|near12|009",
+   "n": 3,
+   "win": 33.3,
+   "ret": -19.68,
+   "mdd": 19.68
+  }
+ },
+ "main": {
+  "n": 3,
+  "win": 33.3,
+  "ret": -19.68,
+  "mdd": 19.68,
+  "calmar": -1.0,
+  "expo": 22.4,
+  "hold": 42.7,
+  "yearly": {
+   "2025": {
+    "n": 2,
+    "sum": -3.2
+   },
+   "2026": {
+    "n": 1,
+    "sum": -16.1
+   }
+  }
+ },
+ "grid": {
+  "tight|三条OR|near2|006": {
+   "n": 1,
+   "win": 0.0,
+   "ret": -10.8,
+   "mdd": 10.8,
+   "calmar": -1.0,
+   "expo": 47.0,
+   "hold": 269.0,
+   "yearly": {
+    "2025": {
+     "n": 1,
+     "sum": -10.8
+    }
+   }
+  },
+  "tight|三条OR|near3|006": {
+   "n": 1,
+   "win": 0.0,
+   "ret": -10.8,
+   "mdd": 10.8,
+   "calmar": -1.0,
+   "expo": 47.0,
+   "hold": 269.0,
+   "yearly": {
+    "2025": {
+     "n": 1,
+     "sum": -10.8
+    }
+   }
+  },
+  "tight|三条OR|near4|006": {
+   "n": 1,
+   "win": 0.0,
+   "ret": -10.8,
+   "mdd": 10.8,
+   "calmar": -1.0,
+   "expo": 47.0,
+   "hold": 269.0,
+   "yearly": {
+    "2025": {
+     "n": 1,
+     "sum": -10.8
+    }
+   }
+  },
+  "tight|三条OR|near5|006": {
+   "n": 1,
+   "win": 0.0,
+   "ret": -10.8,
+   "mdd": 10.8,
+   "calmar": -1.0,
+   "expo": 47.0,
+   "hold": 269.0,
+   "yearly": {
+    "2025": {
+     "n": 1,
+     "sum": -10.8
+    }
+   }
+  },
+  "tight|三条OR|near6|006": {
+   "n": 1,
+   "win": 0.0,
+   "ret": -10.8,
+   "mdd": 10.8,
+   "calmar": -1.0,
+   "expo": 47.0,
+   "hold": 269.0,
+   "yearly": {
+    "2025": {
+     "n": 1,
+     "sum": -10.8
+    }
+   }
+  },
+  "tight|三条OR|near8|006": {
+   "n": 1,
+   "win": 0.0,
+   "ret": -10.8,
+   "mdd": 10.8,
+   "calmar": -1.0,
+   "expo": 47.0,
+   "hold": 269.0,
+   "yearly": {
+    "2025": {
+     "n": 1,
+     "sum": -10.8
+    }
+   }
+  },
+  "tight|三条OR|near10|006": {
+   "n": 1,
+   "win": 0.0,
+   "ret": -10.8,
+   "mdd": 10.8,
+   "calmar": -1.0,
+   "expo": 47.0,
+   "hold": 269.0,
+   "yearly": {
+    "2025": {
+     "n": 1,
+     "sum": -10.8
+    }
+   }
+  },
+  "tight|三条OR|near12|006": {
+   "n": 1,
+   "win": 0.0,
+   "ret": -10.8,
+   "mdd": 10.8,
+   "calmar": -1.0,
+   "expo": 47.0,
+   "hold": 269.0,
+   "yearly": {
+    "2025": {
+     "n": 1,
+     "sum": -10.8
+    }
+   }
+  },
+  "tight|三条OR|near15|006": {
+   "n": 1,
+   "win": 0.0,
+   "ret": -10.8,
+   "mdd": 10.8,
+   "calmar": -1.0,
+   "expo": 47.0,
+   "hold": 269.0,
+   "yearly": {
+    "2025": {
+     "n": 1,
+     "sum": -10.8
+    }
+   }
+  },
+  "tight|三条OR|near2|008": {
+   "n": 2,
+   "win": 50.0,
+   "ret": -3.73,
+   "mdd": 12.16,
+   "calmar": -0.31,
+   "expo": 22.6,
+   "hold": 64.5,
+   "yearly": {
+    "2025": {
+     "n": 2,
+     "sum": -2.6
+    }
+   }
+  },
+  "tight|三条OR|near3|008": {
+   "n": 2,
+   "win": 50.0,
+   "ret": -3.73,
+   "mdd": 12.16,
+   "calmar": -0.31,
+   "expo": 22.6,
+   "hold": 64.5,
+   "yearly": {
+    "2025": {
+     "n": 2,
+     "sum": -2.6
+    }
+   }
+  },
+  "tight|三条OR|near4|008": {
+   "n": 2,
+   "win": 50.0,
+   "ret": -3.73,
+   "mdd": 12.16,
+   "calmar": -0.31,
+   "expo": 22.6,
+   "hold": 64.5,
+   "yearly": {
+    "2025": {
+     "n": 2,
+     "sum": -2.6
+    }
+   }
+  },
+  "tight|三条OR|near5|008": {
+   "n": 2,
+   "win": 50.0,
+   "ret": -3.73,
+   "mdd": 12.16,
+   "calmar": -0.31,
+   "expo": 22.6,
+   "hold": 64.5,
+   "yearly": {
+    "2025": {
+     "n": 2,
+     "sum": -2.6
+    }
+   }
+  },
+  "tight|三条OR|near6|008": {
+   "n": 2,
+   "win": 50.0,
+   "ret": -3.73,
+   "mdd": 12.16,
+   "calmar": -0.31,
+   "expo": 22.6,
+   "hold": 64.5,
+   "yearly": {
+    "2025": {
+     "n": 2,
+     "sum": -2.6
+    }
+   }
+  },
+  "tight|三条OR|near8|008": {
+   "n": 2,
+   "win": 50.0,
+   "ret": -3.73,
+   "mdd": 12.16,
+   "calmar": -0.31,
+   "expo": 22.6,
+   "hold": 64.5,
+   "yearly": {
+    "2025": {
+     "n": 2,
+     "sum": -2.6
+    }
+   }
+  },
+  "tight|三条OR|near10|008": {
+   "n": 2,
+   "win": 50.0,
+   "ret": -3.73,
+   "mdd": 12.16,
+   "calmar": -0.31,
+   "expo": 22.6,
+   "hold": 64.5,
+   "yearly": {
+    "2025": {
+     "n": 2,
+     "sum": -2.6
+    }
+   }
+  },
+  "tight|三条OR|near12|008": {
+   "n": 2,
+   "win": 50.0,
+   "ret": -3.73,
+   "mdd": 12.16,
+   "calmar": -0.31,
+   "expo": 22.6,
+   "hold": 64.5,
+   "yearly": {
+    "2025": {
+     "n": 2,
+     "sum": -2.6
+    }
+   }
+  },
+  "tight|三条OR|near15|008": {
+   "n": 2,
+   "win": 50.0,
+   "ret": -3.73,
+   "mdd": 12.16,
+   "calmar": -0.31,
+   "expo": 22.6,
+   "hold": 64.5,
+   "yearly": {
+    "2025": {
+     "n": 2,
+     "sum": -2.6
+    }
+   }
+  },
+  "tight|三条OR|near2|009": {
+   "n": 3,
+   "win": 33.3,
+   "ret": -19.68,
+   "mdd": 19.68,
+   "calmar": -1.0,
+   "expo": 22.4,
+   "hold": 42.7,
+   "yearly": {
+    "2025": {
+     "n": 2,
+     "sum": -3.2
+    },
+    "2026": {
+     "n": 1,
+     "sum": -16.1
+    }
+   }
+  },
+  "tight|三条OR|near3|009": {
+   "n": 3,
+   "win": 33.3,
+   "ret": -19.68,
+   "mdd": 19.68,
+   "calmar": -1.0,
+   "expo": 22.4,
+   "hold": 42.7,
+   "yearly": {
+    "2025": {
+     "n": 2,
+     "sum": -3.2
+    },
+    "2026": {
+     "n": 1,
+     "sum": -16.1
+    }
+   }
+  },
+  "tight|三条OR|near4|009": {
+   "n": 3,
+   "win": 33.3,
+   "ret": -19.68,
+   "mdd": 19.68,
+   "calmar": -1.0,
+   "expo": 22.4,
+   "hold": 42.7,
+   "yearly": {
+    "2025": {
+     "n": 2,
+     "sum": -3.2
+    },
+    "2026": {
+     "n": 1,
+     "sum": -16.1
+    }
+   }
+  },
+  "tight|三条OR|near5|009": {
+   "n": 3,
+   "win": 33.3,
+   "ret": -19.68,
+   "mdd": 19.68,
+   "calmar": -1.0,
+   "expo": 22.4,
+   "hold": 42.7,
+   "yearly": {
+    "2025": {
+     "n": 2,
+     "sum": -3.2
+    },
+    "2026": {
+     "n": 1,
+     "sum": -16.1
+    }
+   }
+  },
+  "tight|三条OR|near6|009": {
+   "n": 3,
+   "win": 33.3,
+   "ret": -19.68,
+   "mdd": 19.68,
+   "calmar": -1.0,
+   "expo": 22.4,
+   "hold": 42.7,
+   "yearly": {
+    "2025": {
+     "n": 2,
+     "sum": -3.2
+    },
+    "2026": {
+     "n": 1,
+     "sum": -16.1
+    }
+   }
+  },
+  "tight|三条OR|near8|009": {
+   "n": 3,
+   "win": 33.3,
+   "ret": -19.68,
+   "mdd": 19.68,
+   "calmar": -1.0,
+   "expo": 22.4,
+   "hold": 42.7,
+   "yearly": {
+    "2025": {
+     "n": 2,
+     "sum": -3.2
+    },
+    "2026": {
+     "n": 1,
+     "sum": -16.1
+    }
+   }
+  },
+  "tight|三条OR|near10|009": {
+   "n": 3,
+   "win": 33.3,
+   "ret": -19.68,
+   "mdd": 19.68,
+   "calmar": -1.0,
+   "expo": 22.4,
+   "hold": 42.7,
+   "yearly": {
+    "2025": {
+     "n": 2,
+     "sum": -3.2
+    },
+    "2026": {
+     "n": 1,
+     "sum": -16.1
+    }
+   }
+  },
+  "tight|三条OR|near12|009": {
+   "n": 3,
+   "win": 33.3,
+   "ret": -19.68,
+   "mdd": 19.68,
+   "calmar": -1.0,
+   "expo": 22.4,
+   "hold": 42.7,
+   "yearly": {
+    "2025": {
+     "n": 2,
+     "sum": -3.2
+    },
+    "2026": {
+     "n": 1,
+     "sum": -16.1
+    }
+   }
+  },
+  "tight|三条OR|near15|009": {
+   "n": 3,
+   "win": 33.3,
+   "ret": -19.68,
+   "mdd": 19.68,
+   "calmar": -1.0,
+   "expo": 22.4,
+   "hold": 42.7,
+   "yearly": {
+    "2025": {
+     "n": 2,
+     "sum": -3.2
+    },
+    "2026": {
+     "n": 1,
+     "sum": -16.1
+    }
+   }
+  },
+  "tight|三条OR|near2|009a": {
+   "n": 2,
+   "win": 0.0,
+   "ret": -25.26,
+   "mdd": 25.26,
+   "calmar": -1.0,
+   "expo": 27.6,
+   "hold": 79.0,
+   "yearly": {
+    "2025": {
+     "n": 1,
+     "sum": -3.7
+    },
+    "2026": {
+     "n": 1,
+     "sum": -22.4
+    }
+   }
+  },
+  "tight|三条OR|near3|009a": {
+   "n": 2,
+   "win": 0.0,
+   "ret": -25.26,
+   "mdd": 25.26,
+   "calmar": -1.0,
+   "expo": 27.6,
+   "hold": 79.0,
+   "yearly": {
+    "2025": {
+     "n": 1,
+     "sum": -3.7
+    },
+    "2026": {
+     "n": 1,
+     "sum": -22.4
+    }
+   }
+  },
+  "tight|三条OR|near4|009a": {
+   "n": 2,
+   "win": 0.0,
+   "ret": -25.26,
+   "mdd": 25.26,
+   "calmar": -1.0,
+   "expo": 27.6,
+   "hold": 79.0,
+   "yearly": {
+    "2025": {
+     "n": 1,
+     "sum": -3.7
+    },
+    "2026": {
+     "n": 1,
+     "sum": -22.4
+    }
+   }
+  },
+  "tight|三条OR|near5|009a": {
+   "n": 2,
+   "win": 0.0,
+   "ret": -25.26,
+   "mdd": 25.26,
+   "calmar": -1.0,
+   "expo": 27.6,
+   "hold": 79.0,
+   "yearly": {
+    "2025": {
+     "n": 1,
+     "sum": -3.7
+    },
+    "2026": {
+     "n": 1,
+     "sum": -22.4
+    }
+   }
+  },
+  "tight|三条OR|near6|009a": {
+   "n": 2,
+   "win": 0.0,
+   "ret": -25.26,
+   "mdd": 25.26,
+   "calmar": -1.0,
+   "expo": 27.6,
+   "hold": 79.0,
+   "yearly": {
+    "2025": {
+     "n": 1,
+     "sum": -3.7
+    },
+    "2026": {
+     "n": 1,
+     "sum": -22.4
+    }
+   }
+  },
+  "tight|三条OR|near8|009a": {
+   "n": 2,
+   "win": 0.0,
+   "ret": -25.26,
+   "mdd": 25.26,
+   "calmar": -1.0,
+   "expo": 27.6,
+   "hold": 79.0,
+   "yearly": {
+    "2025": {
+     "n": 1,
+     "sum": -3.7
+    },
+    "2026": {
+     "n": 1,
+     "sum": -22.4
+    }
+   }
+  },
+  "tight|三条OR|near10|009a": {
+   "n": 2,
+   "win": 0.0,
+   "ret": -25.26,
+   "mdd": 25.26,
+   "calmar": -1.0,
+   "expo": 27.6,
+   "hold": 79.0,
+   "yearly": {
+    "2025": {
+     "n": 1,
+     "sum": -3.7
+    },
+    "2026": {
+     "n": 1,
+     "sum": -22.4
+    }
+   }
+  },
+  "tight|三条OR|near12|009a": {
+   "n": 2,
+   "win": 0.0,
+   "ret": -25.26,
+   "mdd": 25.26,
+   "calmar": -1.0,
+   "expo": 27.6,
+   "hold": 79.0,
+   "yearly": {
+    "2025": {
+     "n": 1,
+     "sum": -3.7
+    },
+    "2026": {
+     "n": 1,
+     "sum": -22.4
+    }
+   }
+  },
+  "tight|三条OR|near15|009a": {
+   "n": 2,
+   "win": 0.0,
+   "ret": -25.26,
+   "mdd": 25.26,
+   "calmar": -1.0,
+   "expo": 27.6,
+   "hold": 79.0,
+   "yearly": {
+    "2025": {
+     "n": 1,
+     "sum": -3.7
+    },
+    "2026": {
+     "n": 1,
+     "sum": -22.4
+    }
+   }
+  },
+  "tight|只做①|near2|006": {
+   "n": 0,
+   "win": 0.0,
+   "ret": 0.0,
+   "mdd": 0.0,
+   "calmar": null,
+   "expo": 0.0,
+   "hold": 0,
+   "yearly": {}
+  },
+  "tight|只做①|near3|006": {
+   "n": 0,
+   "win": 0.0,
+   "ret": 0.0,
+   "mdd": 0.0,
+   "calmar": null,
+   "expo": 0.0,
+   "hold": 0,
+   "yearly": {}
+  },
+  "tight|只做①|near4|006": {
+   "n": 0,
+   "win": 0.0,
+   "ret": 0.0,
+   "mdd": 0.0,
+   "calmar": null,
+   "expo": 0.0,
+   "hold": 0,
+   "yearly": {}
+  },
+  "tight|只做①|near5|006": {
+   "n": 0,
+   "win": 0.0,
+   "ret": 0.0,
+   "mdd": 0.0,
+   "calmar": null,
+   "expo": 0.0,
+   "hold": 0,
+   "yearly": {}
+  },
+  "tight|只做①|near6|006": {
+   "n": 0,
+   "win": 0.0,
+   "ret": 0.0,
+   "mdd": 0.0,
+   "calmar": null,
+   "expo": 0.0,
+   "hold": 0,
+   "yearly": {}
+  },
+  "tight|只做①|near8|006": {
+   "n": 0,
+   "win": 0.0,
+   "ret": 0.0,
+   "mdd": 0.0,
+   "calmar": null,
+   "expo": 0.0,
+   "hold": 0,
+   "yearly": {}
+  },
+  "tight|只做①|near10|006": {
+   "n": 0,
+   "win": 0.0,
+   "ret": 0.0,
+   "mdd": 0.0,
+   "calmar": null,
+   "expo": 0.0,
+   "hold": 0,
+   "yearly": {}
+  },
+  "tight|只做①|near12|006": {
+   "n": 0,
+   "win": 0.0,
+   "ret": 0.0,
+   "mdd": 0.0,
+   "calmar": null,
+   "expo": 0.0,
+   "hold": 0,
+   "yearly": {}
+  },
+  "tight|只做①|near15|006": {
+   "n": 0,
+   "win": 0.0,
+   "ret": 0.0,
+   "mdd": 0.0,
+   "calmar": null,
+   "expo": 0.0,
+   "hold": 0,
+   "yearly": {}
+  },
+  "tight|只做①|near2|008": {
+   "n": 0,
+   "win": 0.0,
+   "ret": 0.0,
+   "mdd": 0.0,
+   "calmar": null,
+   "expo": 0.0,
+   "hold": 0,
+   "yearly": {}
+  },
+  "tight|只做①|near3|008": {
+   "n": 0,
+   "win": 0.0,
+   "ret": 0.0,
+   "mdd": 0.0,
+   "calmar": null,
+   "expo": 0.0,
+   "hold": 0,
+   "yearly": {}
+  },
+  "tight|只做①|near4|008": {
+   "n": 0,
+   "win": 0.0,
+   "ret": 0.0,
+   "mdd": 0.0,
+   "calmar": null,
+   "expo": 0.0,
+   "hold": 0,
+   "yearly": {}
+  },
+  "tight|只做①|near5|008": {
+   "n": 0,
+   "win": 0.0,
+   "ret": 0.0,
+   "mdd": 0.0,
+   "calmar": null,
+   "expo": 0.0,
+   "hold": 0,
+   "yearly": {}
+  },
+  "tight|只做①|near6|008": {
+   "n": 0,
+   "win": 0.0,
+   "ret": 0.0,
+   "mdd": 0.0,
+   "calmar": null,
+   "expo": 0.0,
+   "hold": 0,
+   "yearly": {}
+  },
+  "tight|只做①|near8|008": {
+   "n": 0,
+   "win": 0.0,
+   "ret": 0.0,
+   "mdd": 0.0,
+   "calmar": null,
+   "expo": 0.0,
+   "hold": 0,
+   "yearly": {}
+  },
+  "tight|只做①|near10|008": {
+   "n": 0,
+   "win": 0.0,
+   "ret": 0.0,
+   "mdd": 0.0,
+   "calmar": null,
+   "expo": 0.0,
+   "hold": 0,
+   "yearly": {}
+  },
+  "tight|只做①|near12|008": {
+   "n": 0,
+   "win": 0.0,
+   "ret": 0.0,
+   "mdd": 0.0,
+   "calmar": null,
+   "expo": 0.0,
+   "hold": 0,
+   "yearly": {}
+  },
+  "tight|只做①|near15|008": {
+   "n": 0,
+   "win": 0.0,
+   "ret": 0.0,
+   "mdd": 0.0,
+   "calmar": null,
+   "expo": 0.0,
+   "hold": 0,
+   "yearly": {}
+  },
+  "tight|只做①|near2|009": {
+   "n": 0,
+   "win": 0.0,
+   "ret": 0.0,
+   "mdd": 0.0,
+   "calmar": null,
+   "expo": 0.0,
+   "hold": 0,
+   "yearly": {}
+  },
+  "tight|只做①|near3|009": {
+   "n": 0,
+   "win": 0.0,
+   "ret": 0.0,
+   "mdd": 0.0,
+   "calmar": null,
+   "expo": 0.0,
+   "hold": 0,
+   "yearly": {}
+  },
+  "tight|只做①|near4|009": {
+   "n": 0,
+   "win": 0.0,
+   "ret": 0.0,
+   "mdd": 0.0,
+   "calmar": null,
+   "expo": 0.0,
+   "hold": 0,
+   "yearly": {}
+  },
+  "tight|只做①|near5|009": {
+   "n": 0,
+   "win": 0.0,
+   "ret": 0.0,
+   "mdd": 0.0,
+   "calmar": null,
+   "expo": 0.0,
+   "hold": 0,
+   "yearly": {}
+  },
+  "tight|只做①|near6|009": {
+   "n": 0,
+   "win": 0.0,
+   "ret": 0.0,
+   "mdd": 0.0,
+   "calmar": null,
+   "expo": 0.0,
+   "hold": 0,
+   "yearly": {}
+  },
+  "tight|只做①|near8|009": {
+   "n": 0,
+   "win": 0.0,
+   "ret": 0.0,
+   "mdd": 0.0,
+   "calmar": null,
+   "expo": 0.0,
+   "hold": 0,
+   "yearly": {}
+  },
+  "tight|只做①|near10|009": {
+   "n": 0,
+   "win": 0.0,
+   "ret": 0.0,
+   "mdd": 0.0,
+   "calmar": null,
+   "expo": 0.0,
+   "hold": 0,
+   "yearly": {}
+  },
+  "tight|只做①|near12|009": {
+   "n": 0,
+   "win": 0.0,
+   "ret": 0.0,
+   "mdd": 0.0,
+   "calmar": null,
+   "expo": 0.0,
+   "hold": 0,
+   "yearly": {}
+  },
+  "tight|只做①|near15|009": {
+   "n": 0,
+   "win": 0.0,
+   "ret": 0.0,
+   "mdd": 0.0,
+   "calmar": null,
+   "expo": 0.0,
+   "hold": 0,
+   "yearly": {}
+  },
+  "tight|只做①|near2|009a": {
+   "n": 0,
+   "win": 0.0,
+   "ret": 0.0,
+   "mdd": 0.0,
+   "calmar": null,
+   "expo": 0.0,
+   "hold": 0,
+   "yearly": {}
+  },
+  "tight|只做①|near3|009a": {
+   "n": 0,
+   "win": 0.0,
+   "ret": 0.0,
+   "mdd": 0.0,
+   "calmar": null,
+   "expo": 0.0,
+   "hold": 0,
+   "yearly": {}
+  },
+  "tight|只做①|near4|009a": {
+   "n": 0,
+   "win": 0.0,
+   "ret": 0.0,
+   "mdd": 0.0,
+   "calmar": null,
+   "expo": 0.0,
+   "hold": 0,
+   "yearly": {}
+  },
+  "tight|只做①|near5|009a": {
+   "n": 0,
+   "win": 0.0,
+   "ret": 0.0,
+   "mdd": 0.0,
+   "calmar": null,
+   "expo": 0.0,
+   "hold": 0,
+   "yearly": {}
+  },
+  "tight|只做①|near6|009a": {
+   "n": 0,
+   "win": 0.0,
+   "ret": 0.0,
+   "mdd": 0.0,
+   "calmar": null,
+   "expo": 0.0,
+   "hold": 0,
+   "yearly": {}
+  },
+  "tight|只做①|near8|009a": {
+   "n": 0,
+   "win": 0.0,
+   "ret": 0.0,
+   "mdd": 0.0,
+   "calmar": null,
+   "expo": 0.0,
+   "hold": 0,
+   "yearly": {}
+  },
+  "tight|只做①|near10|009a": {
+   "n": 0,
+   "win": 0.0,
+   "ret": 0.0,
+   "mdd": 0.0,
+   "calmar": null,
+   "expo": 0.0,
+   "hold": 0,
+   "yearly": {}
+  },
+  "tight|只做①|near12|009a": {
+   "n": 0,
+   "win": 0.0,
+   "ret": 0.0,
+   "mdd": 0.0,
+   "calmar": null,
+   "expo": 0.0,
+   "hold": 0,
+   "yearly": {}
+  },
+  "tight|只做①|near15|009a": {
+   "n": 0,
+   "win": 0.0,
+   "ret": 0.0,
+   "mdd": 0.0,
+   "calmar": null,
+   "expo": 0.0,
+   "hold": 0,
+   "yearly": {}
+  }
+ },
+ "rankRet": [
+  "tight|只做①|near2|006",
+  "tight|只做①|near3|006",
+  "tight|只做①|near4|006",
+  "tight|只做①|near5|006",
+  "tight|只做①|near6|006",
+  "tight|只做①|near8|006",
+  "tight|只做①|near10|006",
+  "tight|只做①|near12|006",
+  "tight|只做①|near15|006",
+  "tight|只做①|near2|008",
+  "tight|只做①|near3|008",
+  "tight|只做①|near4|008",
+  "tight|只做①|near5|008",
+  "tight|只做①|near6|008",
+  "tight|只做①|near8|008",
+  "tight|只做①|near10|008",
+  "tight|只做①|near12|008",
+  "tight|只做①|near15|008",
+  "tight|只做①|near2|009",
+  "tight|只做①|near3|009",
+  "tight|只做①|near4|009",
+  "tight|只做①|near5|009",
+  "tight|只做①|near6|009",
+  "tight|只做①|near8|009",
+  "tight|只做①|near10|009",
+  "tight|只做①|near12|009",
+  "tight|只做①|near15|009",
+  "tight|只做①|near2|009a",
+  "tight|只做①|near3|009a",
+  "tight|只做①|near4|009a",
+  "tight|只做①|near5|009a",
+  "tight|只做①|near6|009a",
+  "tight|只做①|near8|009a",
+  "tight|只做①|near10|009a",
+  "tight|只做①|near12|009a",
+  "tight|只做①|near15|009a",
+  "tight|三条OR|near2|008",
+  "tight|三条OR|near3|008",
+  "tight|三条OR|near4|008",
+  "tight|三条OR|near5|008",
+  "tight|三条OR|near6|008",
+  "tight|三条OR|near8|008",
+  "tight|三条OR|near10|008",
+  "tight|三条OR|near12|008",
+  "tight|三条OR|near15|008",
+  "tight|三条OR|near2|006",
+  "tight|三条OR|near3|006",
+  "tight|三条OR|near4|006",
+  "tight|三条OR|near5|006",
+  "tight|三条OR|near6|006",
+  "tight|三条OR|near8|006",
+  "tight|三条OR|near10|006",
+  "tight|三条OR|near12|006",
+  "tight|三条OR|near15|006",
+  "tight|三条OR|near2|009",
+  "tight|三条OR|near3|009",
+  "tight|三条OR|near4|009",
+  "tight|三条OR|near5|009",
+  "tight|三条OR|near6|009",
+  "tight|三条OR|near8|009",
+  "tight|三条OR|near10|009",
+  "tight|三条OR|near12|009",
+  "tight|三条OR|near15|009",
+  "tight|三条OR|near2|009a",
+  "tight|三条OR|near3|009a",
+  "tight|三条OR|near4|009a",
+  "tight|三条OR|near5|009a",
+  "tight|三条OR|near6|009a",
+  "tight|三条OR|near8|009a",
+  "tight|三条OR|near10|009a",
+  "tight|三条OR|near12|009a",
+  "tight|三条OR|near15|009a"
+ ],
+ "rankCalmar": [],
+ "widthgapRef": {
+  "widthgap|只做①(M1×M3)|near4|006": {
+   "n": 0,
+   "win": 0.0,
+   "ret": 0.0,
+   "mdd": 0.0,
+   "calmar": null
+  },
+  "widthgap|只做①(M1×M3)|near4|008": {
+   "n": 0,
+   "win": 0.0,
+   "ret": 0.0,
+   "mdd": 0.0,
+   "calmar": null
+  },
+  "widthgap|只做①(M1×M3)|near4|009": {
+   "n": 0,
+   "win": 0.0,
+   "ret": 0.0,
+   "mdd": 0.0,
+   "calmar": null
+  },
+  "widthgap|只做①(M1×M3)|near4|009a": {
+   "n": 0,
+   "win": 0.0,
+   "ret": 0.0,
+   "mdd": 0.0,
+   "calmar": null
+  }
+ }
+}

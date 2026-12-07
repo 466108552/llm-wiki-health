@@ -1,8 +1,8 @@
 {
   "code": "603011",
   "name": "合锻智能",
-  "as_of": "2026-11-29T18:31:07+08:00",
-  "close_used": 14.98,
+  "as_of": "2026-12-06T16:56:38+08:00",
+  "close_used": 17.15,
   "years": [
     {
       "year": 2023,
@@ -11,8 +11,8 @@
       "bvps": 4.4944,
       "roe_pct": 0.76,
       "net_profit_yi": 0.17,
-      "implied_pe": 445.21,
-      "implied_pb": 3.33,
+      "implied_pe": 509.71,
+      "implied_pb": 3.82,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -26,7 +26,7 @@
       "roe_pct": -4.09,
       "net_profit_yi": -0.89,
       "implied_pe": null,
-      "implied_pb": 3.46,
+      "implied_pb": 3.96,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -40,7 +40,7 @@
       "roe_pct": -12.33,
       "net_profit_yi": -2.49,
       "implied_pe": null,
-      "implied_pb": 3.92,
+      "implied_pb": 4.49,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -53,8 +53,8 @@
       "bvps": 3.8667,
       "roe_pct": 1.32,
       "net_profit_yi": 0.25,
-      "implied_pe": 299.6,
-      "implied_pb": 3.87,
+      "implied_pe": 343.0,
+      "implied_pb": 4.44,
       "revision": {
         "tag": "持平",
         "delta_pct": 0.0,
@@ -68,8 +68,8 @@
       "bvps": 3.98,
       "roe_pct": 2.83,
       "net_profit_yi": 0.56,
-      "implied_pe": 132.18,
-      "implied_pb": 3.76,
+      "implied_pe": 151.32,
+      "implied_pb": 4.31,
       "revision": {
         "tag": "持平",
         "delta_pct": 0.0,
@@ -83,8 +83,8 @@
       "bvps": 4.1467,
       "roe_pct": 3.89,
       "net_profit_yi": 0.81,
-      "implied_pe": 89.88,
-      "implied_pb": 3.61,
+      "implied_pe": 102.9,
+      "implied_pb": 4.14,
       "revision": {
         "tag": "持平",
         "delta_pct": 0.0,
@@ -105,8 +105,8 @@
     },
     {
       "window": "3月内",
-      "org_count": 4,
-      "rating": "增持"
+      "org_count": null,
+      "rating": null
     },
     {
       "window": "6月内",
@@ -119,7 +119,14 @@
       "rating": "增持"
     }
   ],
-  "progress": null,
+  "progress": {
+    "year": 2026,
+    "as_of_report": "2026-09-30",
+    "realized_cum_yi": -0.16,
+    "full_year_forecast_yi": 0.25,
+    "completion_pct": -64.0,
+    "note": "已实现为年初至今累计，与全年预测同口径比较；季度间不均衡时完成度不代表线性进度"
+  },
   "revision_summary": {
     "count": 0,
     "detail": [],

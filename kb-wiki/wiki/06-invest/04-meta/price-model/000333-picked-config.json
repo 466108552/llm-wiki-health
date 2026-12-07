@@ -1,0 +1,72 @@
+{
+ "symbol": "000333",
+ "name": "美的集团",
+ "chosen": {
+  "key": "tight|三条OR|near12|009",
+  "near": 12,
+  "exit": "009",
+  "entry": "三条OR",
+  "n": 67,
+  "win": 52.2,
+  "ret": 813.32,
+  "mdd": 41.84,
+  "calmar": 19.44,
+  "expo": 80.7,
+  "hold": 37.9,
+  "conc_ex_top1_year": 194.8,
+  "max_year_share": 0.298,
+  "nyears": 13,
+  "neighbor_spread_pp": 13.5,
+  "J1_platform": true,
+  "J2_concentration": true,
+  "J3_not_boundary": true,
+  "pass": true
+ },
+ "reason": "三条OR Calmar 19.44 显著高于只做① 14.21（>1.2×）且过三判据",
+ "only1_best": {
+  "key": "tight|只做①|near12|006",
+  "n": 80,
+  "win": 53.8,
+  "ret": 577.87,
+  "mdd": 40.66,
+  "calmar": 14.21,
+  "pass": true
+ },
+ "or3_best": {
+  "key": "tight|三条OR|near12|009",
+  "n": 67,
+  "win": 52.2,
+  "ret": 813.32,
+  "mdd": 41.84,
+  "calmar": 19.44,
+  "pass": true
+ },
+ "ret_champion": {
+  "key": "tight|三条OR|near10|006",
+  "n": 78,
+  "win": 51.3,
+  "ret": 1125.67,
+  "mdd": 44.42,
+  "calmar": 25.34,
+  "conc_ex_top1_year": 218.9,
+  "neighbor_spread_pp": 682.8,
+  "pass": false
+ },
+ "main_cfg": {
+  "near": 12,
+  "exit": "009",
+  "pair": [
+   1,
+   4
+  ],
+  "entry": "or3",
+  "label": "三条OR · near12 · 009",
+  "expect": [
+   67,
+   813.32
+  ],
+  "expect_mdd": 41.84,
+  "expect_calmar": 19.44
+ },
+ "disclosure": "机器定档（非用户指定）：三条OR Calmar 19.44 显著高于只做① 14.21（>1.2×）且过三判据；收益冠军 tight|三条OR|near10|006 +1125.67% 因 邻域极差 682.8pp>50 悬崖 未选。"
+}

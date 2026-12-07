@@ -1,8 +1,8 @@
 {
   "code": "600862",
   "name": "中航高科",
-  "as_of": "2026-11-29T18:31:10+08:00",
-  "close_used": 17.08,
+  "as_of": "2026-12-06T16:56:42+08:00",
+  "close_used": 17.63,
   "years": [
     {
       "year": 2023,
@@ -11,8 +11,8 @@
       "bvps": 4.4764,
       "roe_pct": 17.68,
       "net_profit_yi": 10.31,
-      "implied_pe": 23.07,
-      "implied_pb": 3.82,
+      "implied_pe": 23.81,
+      "implied_pb": 3.94,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -25,8 +25,8 @@
       "bvps": 5.0846,
       "roe_pct": 17.21,
       "net_profit_yi": 11.53,
-      "implied_pe": 20.64,
-      "implied_pb": 3.36,
+      "implied_pe": 21.31,
+      "implied_pb": 3.47,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -39,8 +39,8 @@
       "bvps": 5.515,
       "roe_pct": 13.94,
       "net_profit_yi": 10.31,
-      "implied_pe": 23.08,
-      "implied_pb": 3.1,
+      "implied_pe": 23.83,
+      "implied_pb": 3.2,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -53,12 +53,12 @@
       "bvps": 5.6333,
       "roe_pct": 11.44,
       "net_profit_yi": 9.57,
-      "implied_pe": 25.56,
-      "implied_pb": 3.03,
+      "implied_pe": 26.38,
+      "implied_pb": 3.13,
       "revision": {
         "tag": "上修",
-        "delta_pct": 3.886,
-        "prev_eps": 0.643333333333
+        "delta_pct": 3.618,
+        "prev_eps": 0.645
       }
     },
     {
@@ -68,12 +68,12 @@
       "bvps": 6.1267,
       "roe_pct": 11.82,
       "net_profit_yi": 10.8,
-      "implied_pe": 22.62,
-      "implied_pb": 2.79,
+      "implied_pe": 23.35,
+      "implied_pb": 2.88,
       "revision": {
         "tag": "上修",
-        "delta_pct": 2.257,
-        "prev_eps": 0.738333333333
+        "delta_pct": 3.661,
+        "prev_eps": 0.728333333333
       }
     },
     {
@@ -83,20 +83,20 @@
       "bvps": 6.6933,
       "roe_pct": 12.48,
       "net_profit_yi": 12.49,
-      "implied_pe": 19.56,
-      "implied_pb": 2.55,
+      "implied_pe": 20.19,
+      "implied_pb": 2.63,
       "revision": {
-        "tag": "持平",
-        "delta_pct": 0.383,
-        "prev_eps": 0.87
+        "tag": "上修",
+        "delta_pct": 3.762,
+        "prev_eps": 0.841666666667
       }
     }
   ],
   "rating": [
     {
       "window": "1月内",
-      "org_count": 4.67,
-      "rating": "买入"
+      "org_count": 4,
+      "rating": "增持"
     },
     {
       "window": "2月内",
@@ -105,7 +105,7 @@
     },
     {
       "window": "3月内",
-      "org_count": 4.67,
+      "org_count": 4.75,
       "rating": "买入"
     },
     {
@@ -119,21 +119,34 @@
       "rating": "买入"
     }
   ],
-  "progress": null,
+  "progress": {
+    "year": 2026,
+    "as_of_report": "2026-09-30",
+    "realized_cum_yi": 7.27,
+    "full_year_forecast_yi": 9.57,
+    "completion_pct": 76.0,
+    "note": "已实现为年初至今累计，与全年预测同口径比较；季度间不均衡时完成度不代表线性进度"
+  },
   "revision_summary": {
-    "count": 2,
+    "count": 3,
     "detail": [
       {
         "year": 2026,
         "tag": "上修",
-        "delta_pct": 3.886,
-        "prev_eps": 0.643333333333
+        "delta_pct": 3.618,
+        "prev_eps": 0.645
       },
       {
         "year": 2027,
         "tag": "上修",
-        "delta_pct": 2.257,
-        "prev_eps": 0.738333333333
+        "delta_pct": 3.661,
+        "prev_eps": 0.728333333333
+      },
+      {
+        "year": 2028,
+        "tag": "上修",
+        "delta_pct": 3.762,
+        "prev_eps": 0.841666666667
       }
     ],
     "rule": "|修正幅度| ≤ 0.5% 记持平（避免四舍五入被读成上修）"

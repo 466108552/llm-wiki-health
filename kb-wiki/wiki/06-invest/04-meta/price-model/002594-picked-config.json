@@ -1,0 +1,72 @@
+{
+ "symbol": "002594",
+ "name": "比亚迪",
+ "chosen": {
+  "key": "tight|三条OR|near12|008",
+  "near": 12,
+  "exit": "008",
+  "entry": "三条OR",
+  "n": 90,
+  "win": 41.1,
+  "ret": 1237.84,
+  "mdd": 40.4,
+  "calmar": 30.64,
+  "expo": 64.2,
+  "hold": 25.8,
+  "conc_ex_top1_year": 201.1,
+  "max_year_share": 0.404,
+  "nyears": 15,
+  "neighbor_spread_pp": 47.1,
+  "J1_platform": true,
+  "J2_concentration": true,
+  "J3_not_boundary": true,
+  "pass": true
+ },
+ "reason": "三条OR Calmar 30.64 显著高于只做① 4.45（>1.2×）且过三判据",
+ "only1_best": {
+  "key": "tight|只做①|near5|006",
+  "n": 31,
+  "win": 38.7,
+  "ret": 146.17,
+  "mdd": 32.87,
+  "calmar": 4.45,
+  "pass": true
+ },
+ "or3_best": {
+  "key": "tight|三条OR|near12|008",
+  "n": 90,
+  "win": 41.1,
+  "ret": 1237.84,
+  "mdd": 40.4,
+  "calmar": 30.64,
+  "pass": true
+ },
+ "ret_champion": {
+  "key": "tight|三条OR|near15|006",
+  "n": 78,
+  "win": 43.6,
+  "ret": 2008.39,
+  "mdd": 38.81,
+  "calmar": 51.75,
+  "conc_ex_top1_year": 293.8,
+  "neighbor_spread_pp": null,
+  "pass": false
+ },
+ "main_cfg": {
+  "near": 12,
+  "exit": "008",
+  "pair": [
+   1,
+   4
+  ],
+  "entry": "or3",
+  "label": "三条OR · near12 · 008",
+  "expect": [
+   90,
+   1237.84
+  ],
+  "expect_mdd": 40.4,
+  "expect_calmar": 30.64
+ },
+ "disclosure": "机器定档（非用户指定）：三条OR Calmar 30.64 显著高于只做① 4.45（>1.2×）且过三判据；收益冠军 tight|三条OR|near15|006 +2008.39% 因 邻域极差 Nonepp>50 悬崖 未选。"
+}

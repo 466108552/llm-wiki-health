@@ -1,0 +1,186 @@
+{
+  "code": "603728",
+  "name": "鸣志电器",
+  "as_of": "2026-12-06T16:57:02+08:00",
+  "close_used": 54.45,
+  "years": [
+    {
+      "year": 2023,
+      "mark": "A",
+      "eps": 0.3353,
+      "bvps": 6.7801,
+      "roe_pct": 5.05,
+      "net_profit_yi": 1.4,
+      "implied_pe": 162.4,
+      "implied_pb": 8.03,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2024,
+      "mark": "A",
+      "eps": 0.186,
+      "bvps": 6.9544,
+      "roe_pct": 2.7,
+      "net_profit_yi": 0.78,
+      "implied_pe": 292.76,
+      "implied_pb": 7.83,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2025,
+      "mark": "A",
+      "eps": 0.1459,
+      "bvps": 7.1064,
+      "roe_pct": 2.08,
+      "net_profit_yi": 0.61,
+      "implied_pe": 373.12,
+      "implied_pb": 7.66,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2026,
+      "mark": "E",
+      "eps": 0.37,
+      "bvps": 7.31,
+      "roe_pct": 5.07,
+      "net_profit_yi": 1.54,
+      "implied_pe": 147.16,
+      "implied_pb": 7.45,
+      "revision": {
+        "tag": "上修",
+        "delta_pct": 4.52,
+        "prev_eps": 0.354
+      }
+    },
+    {
+      "year": 2027,
+      "mark": "E",
+      "eps": 0.515,
+      "bvps": 7.775,
+      "roe_pct": 6.5,
+      "net_profit_yi": 2.15,
+      "implied_pe": 105.73,
+      "implied_pb": 7.0,
+      "revision": {
+        "tag": "上修",
+        "delta_pct": 6.405,
+        "prev_eps": 0.484
+      }
+    },
+    {
+      "year": 2028,
+      "mark": "E",
+      "eps": 0.6775,
+      "bvps": 8.39,
+      "roe_pct": 8.04,
+      "net_profit_yi": 2.84,
+      "implied_pe": 80.37,
+      "implied_pb": 6.49,
+      "revision": {
+        "tag": "上修",
+        "delta_pct": 7.54,
+        "prev_eps": 0.63
+      }
+    }
+  ],
+  "rating": [
+    {
+      "window": "1月内",
+      "org_count": null,
+      "rating": null
+    },
+    {
+      "window": "2月内",
+      "org_count": 4.5,
+      "rating": "增持"
+    },
+    {
+      "window": "3月内",
+      "org_count": 4.5,
+      "rating": "增持"
+    },
+    {
+      "window": "6月内",
+      "org_count": 4.5,
+      "rating": "增持"
+    },
+    {
+      "window": "1年内",
+      "org_count": 4.6,
+      "rating": "买入"
+    }
+  ],
+  "progress": {
+    "year": 2026,
+    "as_of_report": "2026-09-30",
+    "realized_cum_yi": 1.0,
+    "full_year_forecast_yi": 1.54,
+    "completion_pct": 64.9,
+    "note": "已实现为年初至今累计，与全年预测同口径比较；季度间不均衡时完成度不代表线性进度"
+  },
+  "revision_summary": {
+    "count": 3,
+    "detail": [
+      {
+        "year": 2026,
+        "tag": "上修",
+        "delta_pct": 4.52,
+        "prev_eps": 0.354
+      },
+      {
+        "year": 2027,
+        "tag": "上修",
+        "delta_pct": 6.405,
+        "prev_eps": 0.484
+      },
+      {
+        "year": 2028,
+        "tag": "上修",
+        "delta_pct": 7.54,
+        "prev_eps": 0.63
+      }
+    ],
+    "rule": "|修正幅度| ≤ 0.5% 记持平（避免四舍五入被读成上修）"
+  },
+  "forecast_inst_count": 4,
+  "warnings": [
+    {
+      "notice_date": "2017-04-18",
+      "report_date": "2017-03-31",
+      "metric": "扣除非经常性损益后的净利润",
+      "amount_lower_yi": 0.21,
+      "amount_upper_yi": 0.21,
+      "yoy_lower_pct": 25,
+      "yoy_upper_pct": 28,
+      "content": "预计2017年1-3月扣除非经常性损益后的净利润盈利:2,070万元-2,120万元,较上年同期增长:25%-28%"
+    },
+    {
+      "notice_date": "2017-04-18",
+      "report_date": "2017-03-31",
+      "metric": "营业收入",
+      "amount_lower_yi": 3.33,
+      "amount_upper_yi": 3.42,
+      "yoy_lower_pct": 12,
+      "yoy_upper_pct": 15,
+      "content": "预计2017年1-3月营业收入:33,303万元-34,195万元,较上年同期增长:12%-15%"
+    }
+  ],
+  "gates": {
+    "no_target_price": "R1：隐含 PE/PB 为现价÷预期值的客观换算，不是目标估值",
+    "no_direction": "R5：一致预期是市场看法的记录，不是本库判断"
+  },
+  "caveats": [
+    "一致预期为卖方覆盖机构均值，覆盖家数少的年份代表性弱（见 forecast_inst_count）",
+    "隐含 PE 用当前收盘价，价格变动后需重跑",
+    "业绩预告区间为公告原文，正式财报可能落在区间外（预告修正/审计调整）"
+  ]
+}

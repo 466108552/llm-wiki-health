@@ -19,7 +19,7 @@ confidence: high
 
 | 信号 | 页面 |
 |------|------|
-| 判读信号辞典（15 组） | [[wiki/06-invest/11-qiankun/02-signals/signal-dictionary|signal-dictionary]] |
+| 判读信号辞典（15 组） | [[wiki/06-invest/11-qiankun/02-signals/signal-dictionary\|signal-dictionary]] |
 
 ## 关联
 - [[wiki/06-invest/11-qiankun/_index|乾坤九法域入口]]

@@ -1,0 +1,72 @@
+{
+ "symbol": "000400",
+ "name": "许继电气",
+ "chosen": {
+  "key": "tight|只做①|near12|009a",
+  "near": 12,
+  "exit": "009a",
+  "entry": "只做①",
+  "n": 31,
+  "win": 41.9,
+  "ret": 179.18,
+  "mdd": 40.59,
+  "calmar": 4.41,
+  "expo": 57.4,
+  "hold": 65.9,
+  "conc_ex_top1_year": 79.0,
+  "max_year_share": 0.53,
+  "nyears": 11,
+  "neighbor_spread_pp": 10.9,
+  "J1_platform": true,
+  "J2_concentration": true,
+  "J3_not_boundary": true,
+  "pass": true
+ },
+ "reason": "只做① 稳健最优（状态型可用）",
+ "only1_best": {
+  "key": "tight|只做①|near12|009a",
+  "n": 31,
+  "win": 41.9,
+  "ret": 179.18,
+  "mdd": 40.59,
+  "calmar": 4.41,
+  "pass": true
+ },
+ "or3_best": {
+  "key": "tight|三条OR|near8|009",
+  "n": 66,
+  "win": 50.0,
+  "ret": 134.3,
+  "mdd": 45.53,
+  "calmar": 2.95,
+  "pass": true
+ },
+ "ret_champion": {
+  "key": "tight|三条OR|near12|006",
+  "n": 49,
+  "win": 53.1,
+  "ret": 693.24,
+  "mdd": 31.4,
+  "calmar": 22.08,
+  "conc_ex_top1_year": 165.5,
+  "neighbor_spread_pp": 567.2,
+  "pass": false
+ },
+ "main_cfg": {
+  "near": 12,
+  "exit": "009a",
+  "pair": [
+   1,
+   4
+  ],
+  "entry": "only1",
+  "label": "只做① · near12 · 009a",
+  "expect": [
+   31,
+   179.18
+  ],
+  "expect_mdd": 40.59,
+  "expect_calmar": 4.41
+ },
+ "disclosure": "机器定档（非用户指定）：只做① 稳健最优（状态型可用）；收益冠军 tight|三条OR|near12|006 +693.24% 因 邻域极差 567.2pp>50 悬崖 未选。"
+}

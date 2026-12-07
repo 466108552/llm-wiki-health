@@ -1,0 +1,110 @@
+{
+  "name": "璞泰来",
+  "as_of": "2026-12-02",
+  "built_at": "2026-12-02T19:18:33+08:00",
+  "current_week": {
+    "week": "2026W49",
+    "close": 17.98,
+    "open": 17.87,
+    "body_pct": 0.62,
+    "note": "进行中（未收盘）"
+  },
+  "anchor": {
+    "week": "2026W43",
+    "date": "2026-10-23",
+    "low": 18.53,
+    "kind": "swing_low",
+    "weeks_back": 6
+  },
+  "window": {
+    "start": "2026W43",
+    "end": "2026W49",
+    "closed_weeks": 6,
+    "red": 3,
+    "green": 3,
+    "doji": 0,
+    "red_share": 0.5,
+    "green_share": 0.5,
+    "share_diff_pct": 0.0
+  },
+  "volume": {
+    "red_avg": 1242692.67,
+    "green_avg": 932022.33,
+    "ratio": 1.333,
+    "vol_unit": "手(lots)或接口原单位，同标的内部可比",
+    "zero_volume_red": 0,
+    "zero_volume_green": 0,
+    "ignore_zero_volume": false
+  },
+  "score": {
+    "quantity": 0,
+    "volume": 1,
+    "total": 1,
+    "label": "偏多",
+    "thresholds": {
+      "share_diff": 0.1,
+      "vol_ratio_up": 1.2,
+      "vol_ratio_dn": 0.83
+    }
+  },
+  "compliance": "R1 不荐股：仅为方向参考指标，不进九法/价值闸门，不输出买卖指令",
+  "weekly_rows": [
+    {
+      "week": "2026W43",
+      "date": "2026-10-23",
+      "color": "红",
+      "body_pct": 2.81,
+      "close": 19.79,
+      "volume": 1223654.0
+    },
+    {
+      "week": "2026W44",
+      "date": "2026-10-30",
+      "color": "红",
+      "body_pct": 1.98,
+      "close": 20.05,
+      "volume": 1036817.0
+    },
+    {
+      "week": "2026W45",
+      "date": "2026-11-06",
+      "color": "红",
+      "body_pct": 7.08,
+      "close": 21.49,
+      "volume": 1467607.0
+    },
+    {
+      "week": "2026W46",
+      "date": "2026-11-13",
+      "color": "绿",
+      "body_pct": -9.82,
+      "close": 19.66,
+      "volume": 928490.0
+    },
+    {
+      "week": "2026W47",
+      "date": "2026-11-20",
+      "color": "绿",
+      "body_pct": -5.93,
+      "close": 18.4,
+      "volume": 784019.0
+    },
+    {
+      "week": "2026W48",
+      "date": "2026-11-27",
+      "color": "绿",
+      "body_pct": -1.0,
+      "close": 17.87,
+      "volume": 1083558.0
+    },
+    {
+      "week": "2026W49",
+      "date": "2026-12-02",
+      "color": "红",
+      "body_pct": 0.62,
+      "close": 17.98,
+      "volume": 789066.0
+    }
+  ],
+  "kind": "stock"
+}

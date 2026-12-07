@@ -1,0 +1,623 @@
+{
+  "code": "pt01850853",
+  "name": "品牌消费电子",
+  "level": "sw3",
+  "level_cn": "申万三级",
+  "sector_code": "sw3_pt01850853",
+  "as_of": "2026-12-02",
+  "built_at": "2026-12-02T21:09:51+08:00",
+  "data_quality": {
+    "bars": 600,
+    "volume_zero_bars": 385,
+    "volume_valid_from": "2022W10",
+    "low_imputed": [
+      "2026W27",
+      "2026W49"
+    ],
+    "volume_note": "板块指数 2021-12 前 volume=0；量能项只用 volume>0 的周，记 0 不臆造，不跨板块比绝对量"
+  },
+  "jiufa": {
+    "ma": {
+      "ma5": 3206.9,
+      "ma12": 3200.81,
+      "ma72": 3739.22,
+      "ma20": 3293.23,
+      "ma60": 3605.88,
+      "arrangement": "交织",
+      "order": "MA72>MA5>MA12",
+      "slopes": {
+        "ma5": 1.33,
+        "ma12": -2.87,
+        "ma72": -1.12,
+        "ma20": -1.0,
+        "ma60": -3.39
+      },
+      "spreads": {
+        "5-12": 0.19,
+        "12-72": 14.4,
+        "20-60": 8.67
+      },
+      "crosses": {
+        "ma5_ma12": {
+          "type": "金叉",
+          "bars_ago": 0
+        },
+        "ma12_ma72": {
+          "type": "死叉",
+          "bars_ago": 47
+        }
+      },
+      "close_vs": {
+        "ma5": 1.48,
+        "ma12": 1.67,
+        "ma72": -12.97,
+        "ma20": -1.18,
+        "ma60": -9.75
+      },
+      "as_of": "2026-11-27",
+      "note": "周线 MA5/12/72、MA20/60 均为日线口径的级别上移适配（SELF-DEFINED，非原文直用）；斜率单位为 5 周变化率",
+      "pairwise": {
+        "5v12": "MA5>MA12",
+        "12v72": "MA12<MA72",
+        "5v72": "MA5<MA72"
+      },
+      "interlace": "5>12·12<72·5<72"
+    },
+    "direction": {
+      "anchor": {
+        "week": "2026W45",
+        "date": "2026-11-06",
+        "low": 2896.09,
+        "kind": "swing_low",
+        "weeks_back": 4
+      },
+      "window": {
+        "start": "2026W45",
+        "end": "2026W49",
+        "closed_weeks": 4,
+        "red": 2,
+        "green": 2,
+        "doji": 0,
+        "red_share": 0.5,
+        "green_share": 0.5,
+        "share_diff_pct": 0.0
+      },
+      "volume": {
+        "ratio": 0.92,
+        "red_avg": 6641500.0,
+        "green_avg": 7222250.0,
+        "zero_red": 0,
+        "zero_green": 0,
+        "unavailable": false
+      },
+      "score": {
+        "quantity": 0,
+        "volume_raw": 0,
+        "volume_used": 0,
+        "total": 0,
+        "label": "中性"
+      },
+      "doji": {
+        "threshold_body_pct": 0.5,
+        "vol_ratio_shrink": 0.8,
+        "vol_ratio_expand": 1.2,
+        "vol_lookback_weeks": 5,
+        "count": 1,
+        "items": [
+          {
+            "week": "2026W47",
+            "date": "2026-11-20",
+            "body_pct": -0.236,
+            "volume": 6322700.0,
+            "prior_avg": 5730280.0,
+            "vol_ratio": 1.103,
+            "vol_state": "平量",
+            "pos_pct": 50.5,
+            "zone": "中位",
+            "direction_hint": "中位十字·方向待定"
+          }
+        ],
+        "latest": {
+          "week": "2026W47",
+          "date": "2026-11-20",
+          "body_pct": -0.236,
+          "volume": 6322700.0,
+          "prior_avg": 5730280.0,
+          "vol_ratio": 1.103,
+          "vol_state": "平量",
+          "pos_pct": 50.5,
+          "zone": "中位",
+          "direction_hint": "中位十字·方向待定"
+        },
+        "direction_hint": "最近十字星 2026W47：中位十字·方向待定",
+        "note": "十字星（实体≤0.5%）+ 是否缩量 + 窗口内位置 → 方向参考标签；SELF-DEFINED 机械近似，须人工看图确认，不进数量/量能投票、不判买卖点"
+      },
+      "current_week": {
+        "week": "2026W49",
+        "close": 3274.06,
+        "open": 3229.88,
+        "body_pct": 1.37,
+        "note": "进行中（未收盘）"
+      },
+      "detail": {
+        "range": "2026W45 → 2026W49",
+        "closed_weeks": 4,
+        "red": 2,
+        "green": 2,
+        "doji": 0,
+        "share_diff_pct": 0.0,
+        "red_avg": 6641500.0,
+        "green_avg": 7222250.0,
+        "ratio": 0.92,
+        "quantity_vote": 0,
+        "volume_vote": 0,
+        "total": 0,
+        "window_short": true,
+        "window_short_note": "窗口不足5个已收盘周，红绿K占比与量能比样本偏小，方向仅供参考"
+      },
+      "note": "低点周→当前周，红K多绿K少 + 红放量绿缩量（周线九法方向口径）"
+    },
+    "stage": {
+      "candidate": "阶段未定",
+      "priority": null,
+      "failed": [
+        "上涨格局",
+        "下跌格局",
+        "震荡反弹",
+        "震荡洗盘",
+        "震荡整理"
+      ],
+      "unconfirmed": [
+        "指数同步（标的是指数本身，不适用）"
+      ],
+      "conflict": null,
+      "stages": [
+        {
+          "priority": 1,
+          "stage": "上涨格局",
+          "checks": [
+            {
+              "label": "三线方向皆多",
+              "passed": false,
+              "detail": "MA5 +1.33% / MA12 -2.87% / MA72 -1.12%（5周斜率）",
+              "kind": "判据"
+            },
+            {
+              "label": "三线多头排列",
+              "passed": false,
+              "detail": "MA5 3206.9 / MA12 3200.81 / MA72 3739.22",
+              "kind": "加强"
+            },
+            {
+              "label": "结构：创20周新高或回撤未破前低",
+              "passed": false,
+              "detail": "20周高 3732.32 / 前高 4115.56；20周低 2860.29 / 前低 3120.90",
+              "kind": "判据"
+            },
+            {
+              "label": "量能 ≥ 0.9x",
+              "passed": true,
+              "detail": "MA5量/MA20量 = 1.40x",
+              "kind": "判据"
+            },
+            {
+              "label": "指数同步",
+              "passed": null,
+              "detail": "标的是指数本身，无外部基准 → 该项未确认，不否决（非「不满足」）",
+              "kind": "判据"
+            },
+            {
+              "label": "价格相对三线位置",
+              "passed": false,
+              "detail": "收盘 3254.24 vs MA5 3206.9 / MA12 3200.81 / MA72 3739.22",
+              "kind": "记录"
+            }
+          ],
+          "passed_all": false,
+          "failed": [
+            "三线方向皆多",
+            "结构：创20周新高或回撤未破前低"
+          ],
+          "unconfirmed": [
+            "指数同步"
+          ]
+        },
+        {
+          "priority": 2,
+          "stage": "下跌格局",
+          "checks": [
+            {
+              "label": "三线方向皆空",
+              "passed": false,
+              "detail": "MA5 +1.33% / MA12 -2.87% / MA72 -1.12%（5周斜率）",
+              "kind": "判据"
+            },
+            {
+              "label": "三线空头排列",
+              "passed": false,
+              "detail": "MA5 3206.9 / MA12 3200.81 / MA72 3739.22",
+              "kind": "加强"
+            },
+            {
+              "label": "结构：创20周新低或反弹未过前高",
+              "passed": true,
+              "detail": "20周低 2860.29 / 前低 3120.90；20周高 3732.32 / 前高 4115.56",
+              "kind": "判据"
+            },
+            {
+              "label": "量能（不参与否决）",
+              "passed": null,
+              "detail": "MA5量/MA20量 = 1.40x",
+              "kind": "记录"
+            },
+            {
+              "label": "指数同步",
+              "passed": null,
+              "detail": "标的是指数本身，无外部基准 → 该项未确认，不否决（非「不满足」）",
+              "kind": "判据"
+            }
+          ],
+          "passed_all": false,
+          "failed": [
+            "三线方向皆空"
+          ],
+          "unconfirmed": [
+            "指数同步"
+          ]
+        },
+        {
+          "priority": 3,
+          "stage": "震荡反弹",
+          "checks": [
+            {
+              "label": "MA5<MA12 且中期转多或短期转强",
+              "passed": true,
+              "detail": "MA5 3206.9 vs MA12 3200.81；MA12×MA72 最近 死叉 @ 47周前；MA5 斜率 +1.33%",
+              "kind": "判据"
+            },
+            {
+              "label": "MA20 斜率转正",
+              "passed": false,
+              "detail": "MA20 斜率 -1.00%",
+              "kind": "判据"
+            },
+            {
+              "label": "自20周低点回升但未创20周新高",
+              "passed": true,
+              "detail": "收盘 3254.24 vs 20周低 2860.29；20周高 3732.32 vs 前高 4115.56",
+              "kind": "判据"
+            },
+            {
+              "label": "量能 0.8–1.5x",
+              "passed": true,
+              "detail": "MA5量/MA20量 = 1.40x",
+              "kind": "判据"
+            },
+            {
+              "label": "指数止跌",
+              "passed": null,
+              "detail": "标的是指数本身，无外部基准 → 该项未确认，不否决（非「不满足」）",
+              "kind": "判据"
+            }
+          ],
+          "passed_all": false,
+          "failed": [
+            "MA20 斜率转正"
+          ],
+          "unconfirmed": [
+            "指数止跌"
+          ]
+        },
+        {
+          "priority": 4,
+          "stage": "震荡洗盘",
+          "checks": [
+            {
+              "label": "三线交织（两两差距<3%）",
+              "passed": false,
+              "detail": "|MA5−MA12|/MA12 = 0.19%；|MA12−MA72|/MA72 = 14.40%",
+              "kind": "判据"
+            },
+            {
+              "label": "MA20/60 缠绕（<3%）",
+              "passed": false,
+              "detail": "|MA20−MA60|/MA60 = 8.67%",
+              "kind": "加强"
+            },
+            {
+              "label": "结构：不创新高也不创新低",
+              "passed": false,
+              "detail": "20周高 3732.32 vs 前高 4115.56；20周低 2860.29 vs 前低 3120.90",
+              "kind": "判据"
+            },
+            {
+              "label": "量能 < 0.8x（缩量）",
+              "passed": false,
+              "detail": "MA5量/MA20量 = 1.40x",
+              "kind": "判据"
+            },
+            {
+              "label": "指数横盘",
+              "passed": null,
+              "detail": "标的是指数本身，无外部基准 → 该项未确认，不否决（非「不满足」）",
+              "kind": "判据"
+            }
+          ],
+          "passed_all": false,
+          "failed": [
+            "三线交织（两两差距<3%）",
+            "结构：不创新高也不创新低",
+            "量能 < 0.8x（缩量）"
+          ],
+          "unconfirmed": [
+            "指数横盘"
+          ]
+        },
+        {
+          "priority": 5,
+          "stage": "震荡整理",
+          "checks": [
+            {
+              "label": "三线交织或轻微空头",
+              "passed": false,
+              "detail": "排列 交织；间距 0.19% / 14.40%",
+              "kind": "判据"
+            },
+            {
+              "label": "区间震荡（定性项不否决）",
+              "passed": null,
+              "detail": "定性项，本库不量化",
+              "kind": "记录"
+            },
+            {
+              "label": "量能 0.8–1.2x（平稳）",
+              "passed": false,
+              "detail": "MA5量/MA20量 = 1.40x",
+              "kind": "判据"
+            },
+            {
+              "label": "指数横盘",
+              "passed": null,
+              "detail": "标的是指数本身，无外部基准 → 该项未确认，不否决（非「不满足」）",
+              "kind": "判据"
+            }
+          ],
+          "passed_all": false,
+          "failed": [
+            "三线交织或轻微空头",
+            "量能 0.8–1.2x（平稳）"
+          ],
+          "unconfirmed": [
+            "指数横盘"
+          ]
+        }
+      ],
+      "note": "五阶段判据来自 build_market_stage（日线→周线级别上移，SELF-DEFINED）；9/12 指数 volume=0 时量能项标未确认不否决；阶段候选由人确认，不生成入场窗口"
+    }
+  },
+  "chan": {
+    "raw_bars": 600,
+    "merged_bars": 460,
+    "fractals": 205,
+    "strokes": 52,
+    "segments": 8,
+    "segment_centers": 1,
+    "stroke_centers": 6,
+    "endpoint_conflicts": 0,
+    "movement": {
+      "type": "盘整（中枢退化·存疑）",
+      "center_count": 1,
+      "pairs": [],
+      "centers": [
+        {
+          "start_date": "2015-05-08",
+          "end_date": "2024-08-09",
+          "zd": 5065.9,
+          "zg": 9618.97,
+          "width_pct": 89.88,
+          "segment_count": 6
+        }
+      ],
+      "degraded": [
+        1
+      ],
+      "basis": "1 个中枢（宽度 90% > 50% 门槛，疑数据源长周期并入整个牛熊）→ 形式上盘整，但不冒充干净分类",
+      "confidence": "low",
+      "note": "缠论层次一完全分类：唯一判据=中枢数量与相对位置；周线单级别机械划分，宽度>50%的中枢标退化；不递归/不做区间套/不判买卖点"
+    },
+    "component_chain": {
+      "k_bars": 600,
+      "merged_bars": 460,
+      "fractals": 205,
+      "strokes": 52,
+      "segments": 8,
+      "segment_centers": 1
+    },
+    "structural_points": {
+      "first": {
+        "status": "出现候选（周线近似·待人工确认）",
+        "detail": "6 处背驰候选落在中枢外",
+        "candidates": [
+          {
+            "type": "类一买结构候选",
+            "date": "2026-07-03",
+            "price": 3120.9,
+            "basis": "底背驰(笔)终点 3120.90 < 中枢ZD 5065.9",
+            "verdict": "背驰候选（面积+DIF双衰减）"
+          },
+          {
+            "type": "类一买结构候选",
+            "date": "2026-10-16",
+            "price": 2860.29,
+            "basis": "底背驰(笔)终点 2860.29 < 中枢ZD 5065.9",
+            "verdict": "背驰候选（仅面积缩水，DIF未同步）"
+          },
+          {
+            "type": "类一买结构候选",
+            "date": "2026-10-16",
+            "price": 2860.29,
+            "basis": "底背驰(线段)终点 2860.29 < 中枢ZD 5065.9",
+            "verdict": "背驰候选（面积+DIF双衰减）"
+          }
+        ],
+        "count": 6
+      },
+      "second": {
+        "status": "出现候选（周线笔近似·待人工确认）",
+        "detail": "19 处回踩未破类一极值",
+        "candidates": [
+          {
+            "type": "类二买结构候选",
+            "date": "2026-04-10",
+            "price": 3210.41,
+            "basis": "类一(2018-10-19 @2692.97)后up笔+down笔，回踩极值 3210.41 未破类一极值（周线笔近似）"
+          },
+          {
+            "type": "类二买结构候选",
+            "date": "2026-07-03",
+            "price": 3120.9,
+            "basis": "类一(2018-10-19 @2692.97)后up笔+down笔，回踩极值 3120.90 未破类一极值（周线笔近似）"
+          },
+          {
+            "type": "类二买结构候选",
+            "date": "2026-10-16",
+            "price": 2860.29,
+            "basis": "类一(2018-10-19 @2692.97)后up笔+down笔，回踩极值 2860.29 未破类一极值（周线笔近似）"
+          }
+        ],
+        "count": 19
+      },
+      "third": {
+        "status": "出现候选（周线笔近似·待人工确认）",
+        "detail": "13 处回抽未回中枢",
+        "candidates": [
+          {
+            "type": "类三卖结构候选",
+            "date": "2026-01-16",
+            "price": 4105.23,
+            "basis": "笔下穿中枢ZD 5065.9 后回抽极值 4105.23 未回中枢"
+          },
+          {
+            "type": "类三卖结构候选",
+            "date": "2026-05-22",
+            "price": 4115.56,
+            "basis": "笔下穿中枢ZD 5065.9 后回抽极值 4115.56 未回中枢"
+          },
+          {
+            "type": "类三卖结构候选",
+            "date": "2026-09-04",
+            "price": 3581.48,
+            "basis": "笔下穿中枢ZD 5065.9 后回抽极值 3581.48 未回中枢"
+          }
+        ],
+        "count": 13
+      },
+      "scope": "周线单级别机械近似（缠论标准定义需次级别走势，本库不递归）",
+      "note": "只登记已发生结构候选，须人工看图确认；不是买卖点判定、不进投票、不给操作位（R5/C3）",
+      "summary": "类一:出现候选（周线近似·待人工确认）（6 处背驰候选落在中枢外）；类二:出现候选（周线笔近似·待人工确认）（19 处回踩未破类一极值）；类三:出现候选（周线笔近似·待人工确认）（13 处回抽未回中枢）"
+    },
+    "abc": {
+      "current_role": "C",
+      "c_character": "创新低延伸",
+      "segments": [
+        {
+          "role": "A",
+          "direction": "down",
+          "start_date": "2023-04-14",
+          "end_date": "2024-08-09",
+          "start_price": 5786.89,
+          "end_price": 3020.97,
+          "change_pct": -47.8,
+          "endpoint_conflict": false,
+          "endpoint_note": "端点=区间极值",
+          "status": "已完成（特征序列底分型）"
+        },
+        {
+          "role": "B",
+          "direction": "up",
+          "start_date": "2024-08-09",
+          "end_date": "2025-09-26",
+          "start_price": 3020.97,
+          "end_price": 5014.68,
+          "change_pct": 66.0,
+          "endpoint_conflict": false,
+          "endpoint_note": "端点=区间极值",
+          "status": "已完成（特征序列顶分型）"
+        },
+        {
+          "role": "C",
+          "direction": "down",
+          "start_date": "2025-09-26",
+          "end_date": "2026-10-16",
+          "start_price": 5014.68,
+          "end_price": 2860.29,
+          "change_pct": -43.0,
+          "endpoint_conflict": false,
+          "endpoint_note": "",
+          "status": "未完成（未见特征序列分型，延伸至末）"
+        }
+      ],
+      "swing_note": "C段（向下·创新低延伸）：2025-09-26 5014.68 → 2026-10-16 2860.29（-43.0%）；未完成（未见特征序列分型，延伸至末）",
+      "note": "缠论原文无 ABC 术语；本口径＝最近 3 条交替线段的 A-B-C 编组，当前段与 A 段同向时按是否越过 A 段终点分为延伸/未过前段，只作结构定位，与波浪 ABC 不等价，不判买卖点（R5）"
+    },
+    "last_segment": {
+      "direction": "down",
+      "start_date": "2025-09-26",
+      "end_date": "2026-10-16",
+      "end_price": 2860.29,
+      "status": "未完成（未见特征序列分型，延伸至末）"
+    },
+    "last_segment_center": {
+      "start_date": "2015-05-08",
+      "end_date": "2024-08-09",
+      "zd": 5065.9,
+      "zg": 9618.97
+    },
+    "price_vs_center": "中枢下方",
+    "divergence": {
+      "candidates": 6,
+      "leans": 0,
+      "recent": [
+        {
+          "level": "笔",
+          "direction": "底",
+          "end_date": "2026-10-16",
+          "end_price": 2860.29,
+          "area_shrink_pct": 14.08,
+          "verdict": "背驰候选（仅面积缩水，DIF未同步）"
+        },
+        {
+          "level": "线段",
+          "direction": "底",
+          "end_date": "2024-08-09",
+          "end_price": 3020.97,
+          "area_shrink_pct": 76.56,
+          "verdict": "背驰候选（面积+DIF双衰减）"
+        },
+        {
+          "level": "线段",
+          "direction": "底",
+          "end_date": "2026-10-16",
+          "end_price": 2860.29,
+          "area_shrink_pct": 31.28,
+          "verdict": "背驰候选（面积+DIF双衰减）"
+        }
+      ],
+      "note": "机械候选（相邻同向段 MACD 面积对比），须人工看图，不判买卖点"
+    },
+    "vote": -1,
+    "note": "R5 只登记已发生结构；不做级别递归/区间套，不判买卖点"
+  },
+  "verdict": {
+    "tier": "中性",
+    "votes": {
+      "九法方向": 0,
+      "九法势(MA)": 0,
+      "缠论末段": -1
+    },
+    "agreement": 1,
+    "dissent": 0,
+    "rule": "三维投票：≥2 票同向且多于反向 → 该向；否则中性。九法阶段与缠论ABC只作结构定位展示，不改票；背驰候选只作警示。"
+  },
+  "compliance": "R1 不荐股：只判方向，不进九法/价值双闸门，不输出买卖指令；R5 缠论只登记结构事实，背驰候选须人工看图，不做级别递归/区间套；走势类型三分类（盘整/上涨/下跌）只作结构定位、不改票，三类买卖点只做结构登记（周线笔近似·须人工确认）、不判操作；九法阶段候选由人确认（R6.2），不升格为入场窗口"
+}

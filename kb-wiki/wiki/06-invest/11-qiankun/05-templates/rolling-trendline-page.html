@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>__SYMTITLE__ · rolling-trendline 长周期回测（__METHODNOTE__）</title>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+<style>
+:root{--bg:#f7f9fc;--card:#fff;--ink:#1f2733;--muted:#6b7688;--line:#e5e9f0;--blue:#2b5cff;--red:#d64545;--green:#2fa96b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;font-size:14px;line-height:1.55}
+.wrap{max-width:1400px;margin:0 auto;padding:24px 28px 60px}h1{font-size:23px;margin:0 0 6px}.sub{color:var(--muted);font-size:13px;margin-bottom:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-bottom:16px;box-shadow:0 2px 10px rgba(30,50,90,.04)}
+.boundary{background:#fff8ec;border:1px solid #f3dfb8;border-radius:8px;padding:11px 14px;font-size:13px;color:#7a5a20}
+.kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:14px 0}
+.kpi{background:#f9fbff;border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.kpi .v{font-size:21px;font-weight:700;color:var(--blue)}.kpi .v.up{color:var(--red)}.kpi .v.dn{color:var(--green)}.kpi .l{font-size:12px;color:var(--muted);margin-top:3px}
+.chart{height:440px;margin-top:8px}
+.zbar{display:flex;align-items:center;gap:6px;margin:4px 0 2px;font-size:12px;color:var(--muted)}
+.zbar button{font:inherit;font-size:12px;padding:2px 10px;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--ink);cursor:pointer}
+.zbar button:hover{border-color:#2b5cff;color:#2b5cff}
+.zbar button:active{background:#eef3ff}.tblwrap{overflow:auto;max-height:520px;border:1px solid var(--line);border-radius:8px}
+table{border-collapse:collapse;width:100%;font-size:13px}th{position:sticky;top:0;background:#eef3fb;z-index:1;padding:8px 10px;text-align:left;white-space:nowrap;border-bottom:1px solid var(--line)}
+td{padding:7px 10px;border-bottom:1px solid #eef1f6;white-space:nowrap}tbody tr:nth-child(even){background:#fafbfd}
+.hl{background:#fff6e8 !important;font-weight:600}.dim{color:#8a93a6}
+.note.rulebar{background:#fdf3f1 !important;border-left:4px solid #c0392b;border-radius:0 8px 8px 0;padding:10px 12px;margin:10px 0 8px;line-height:1.75}
+.hl2{background:#fdeedb !important;font-weight:600;box-shadow:inset 3px 0 0 #e08b2a}.badge{display:inline-block;padding:2px 7px;border-radius:5px;font-size:11px;font-weight:600}
+.up{color:var(--red)}.dn{color:var(--green)}
+.note{font-size:12px;color:var(--muted);margin-top:8px}.disc{font-size:12px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px;margin-top:24px}
+h2{font-size:16px;margin:0 0 12px}h3{font-size:14px;margin:18px 0 8px}
+.tabs{display:flex;gap:8px;margin-bottom:10px}.tabs button{border:1px solid var(--line);background:#f9fbff;border-radius:7px;padding:5px 12px;cursor:pointer;font-size:12px;color:var(--muted)}
+.tabs button.on{background:var(--blue);color:#fff;border-color:var(--blue)}
+.hide{display:none}
+.fold{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 20px;margin-bottom:16px;box-shadow:0 2px 10px rgba(30,50,90,.04)}
+.fold summary{cursor:pointer;font-weight:600;color:var(--blue);font-size:14px;list-style:none}
+.fold summary::-webkit-details-marker{display:none}
+.fold summary::before{content:'▸ '}
+.fold[open] summary::before{content:'▾ '}
+.fold summary:hover{text-decoration:underline}
+.foldinner{border:none!important;box-shadow:none!important;margin:10px 0 0!important;padding:0!important;background:transparent!important}
+</style></head><body><div class="wrap">
+<h1>__SYMTITLE__ · rolling-trendline 长周期回测</h1>
+<div class="sub">__SUBLINE__</div>
+<div class="boundary" id="rule">__RULE__</div>
+<div class="kpis" id="kpis">__KPI__</div>
+<div class="card"><h2>结论（推导至 2026-12-03）</h2><div class="boundary">__CONCLUSION__</div>
+<div class="note" id="current">__CURRENT__</div></div>
+
+<div class="card"><h2>🎯 主推档：PL-CHWIDTH-001 宽度改善换线 + 009/008 离场（定档 M1×M3 near=4）</h2>
+<div class="kpis">__N4WKPI__</div>
+<div class="note">__N4WNOTE__</div>
+<div class="note rulebar">🚨 <b>三条硬规则</b>：① <b>压线两端同为顶、撑线两端同为底</b>，<b>不连顶底</b>（价差混趋势、斜率无经济含义）；本池 顶顶 __NTOPP__ + 底底 __NBOTP__ = <b>__NSAMEP__ 条</b>，跨类型 0 条（放开会多 __NCROSS__ 条，已排除；脚本三重断言）。② <b>skip = 跳过的「同类」端点数</b>（顶线跳顶、底线跳底），异类端点不计——误按全部端点会得 2×skip+1。③ 图面只画<b>包络有效</b>线（压线不穿中间顶、撑线不破中间底），<b>回测不加此过滤</b>（实测伤收益，见下方专节）。
+<div class="tblwrap" style="margin:6px 0 0"><table><thead><tr><th>skip</th><th>示例线（同类配对）</th><th>端点区间</th><th>跳过的同类端点</th><th>中间全部端点</th><th>若按「全部端点」计数</th><th>存活日（收盘不破）/ 同档条数</th></tr></thead><tbody>__SKIPDEFROWS__</tbody></table></div>
+<div class="dim" style="margin-top:4px">最小档只能是 <b>skip0</b>（`T1-T2` 相邻两顶、中间只隔 1 个底）；若按全部端点计，最小只会是 1 ⇒ 可见计的是同类端点。图面与回测 `build_line_pool` 同口径。</div>
+</div>
+<div class="note">🖱️ <b>图面</b>：qfq 日K + 顶链 __NSEGT__ 段 / 底链 __NSEGB__ 段 + 通道池 <b>__NPOOL__ 条</b>（包络有效 __NVAL__）+ 当前生效通道（压/撑各自独立选、<b>只取包络有效线</b>、区间内实线、区间外虚线）+ 买卖点；按 skip 分档，<b>每档再拆压线(实线)/撑线(虚线)</b>共 13~14 个开关（实测 13），默认开 skip0/4/5、约 <b>__NDEF2__ 条</b>。<b>纯判读层</b>，不改 gate / 回测信号 / hfq 收益。__STGNOTE__
+<details class="fold" style="margin-top:6px"><summary>口径细节（端点取值 / skip0 构成 / 年份配额）</summary><div style="padding:8px 0 0;line-height:1.85">
+① <b>端点取值</b>：压线取合成K线 <b>h</b>、撑线取 <b>l</b>；__EPVALUECASE__已废弃。<br>
+② <b>skip0 构成</b>：= 相邻同类端点 = 顶顶 + 底底，<b>不是「只有顶顶」</b>；几何相邻 __NSEG__ 段（顶 __NSEGT__ + 底 __NSEGB__）→ 池内 __NP0__ 条（`B5-B6` 有效天数 0 剔除）→ 图上 __NP0T__ 压 + __NP0B__ 撑（再剔跨度 &lt;20 日的短顶线）。<br>
+③ <b>年份配额</b>：结束年份 ≥ __YEARMIN__ 的线优先占档内名额（否则早期长命线吃光名额、近两年无线）。<br>
+④ 通道宽度 <b>W = 压−撑</b>、<b>dW/dt = b_u−b_l</b> → 收敛三角 / 平行通道 / 扩张三角；顶点 t*=W₀/−dW/dt 是<b>条件外推</b>，非时间预测。
+</div></details>
+</div>
+<div class="chart" id="chart7" style="height:570px"></div>
+<div class="zbar"><span class="dim">缩放：</span><button type="button" onclick="zr('chart7',365)">近1年</button><button type="button" onclick="zr('chart7',750)">近3年</button><button type="button" onclick="zr('chart7',2030)">近8年</button><button type="button" onclick="zr('chart7',0)">全部</button><span class="dim">｜或拖滑块两端<b>蓝色把手</b>缩放（拖中间在全周期下无平移空间）</span></div>
+<details class="fold"><summary>主推档净值曲线对照（widthgap+009/008 vs tight 定档 vs 买入持有）</summary><div class="chart" id="chart7nav" style="height:320px"></div></details>
+<h3>完整四格交叉对照（入场恒为 near=4 只做① M1×M3）</h3>
+<div class="tblwrap"><table><thead><tr><th>选线</th><th>离场</th><th>笔数</th><th>胜率</th><th>收益</th><th>回撤</th><th>收益/回撤</th><th>在场%</th><th>标注</th></tr></thead><tbody>__GRID4ROWS__</tbody></table></div>
+<div class="note">__GRID4NOTE__</div>
+<details class="fold"><summary>主推档逐笔交易（__N4WN__ 笔）</summary><div class="tblwrap"><table><thead><tr><th>买入日</th><th>买入价</th><th>卖出日</th><th>卖出价</th><th>持仓日</th><th>收益</th><th>入场条件</th><th>离场原因</th><th>入场ds</th></tr></thead><tbody>__N4WTRADEROWS__</tbody></table></div></details></div>
+
+<div class="card"><h2>🚨 三要素：合成K线(OHLC蜡烛) + 端点 + 顶顶相连/底底相连</h2>
+<div class="note"><b>横轴 = 合成K线序号（1~__NCANDLE__）</b>，每根是<b>真正的 OHLC 蜡烛</b>（<b>红</b>=金叉、<b>绿</b>=死叉；high=max(O,C)、low=min(O,C)，不做包含处理）。<b>端点</b>：红点=顶、绿点=底，共 __NEP__ 个 = 顶 __EPTOP__ + 底 __EPBOT__，价=所在合成K线的 high/low（已还原真实高低点日）；蜡烛与端点统一 <b>__SYNCANDLEPX__</b>（O 按前点日、C 按后点日因子换算，__EPFIT__ 端点精确落在蜡烛上），tooltip 另给不复权对照。<b>顶顶/底底相连</b>：橙线=顶相邻 __NSEGT__ 段、绿线=底相邻 __NSEGB__ 段，合计 __NSEG__ 段；端点参与 __NPART__ 次 = 中间 (__NEP__−4)×2 + 首尾 4×1（<b>非 __NEP__×2</b>）。</div>
+<div class="chart" id="chart0" style="height:560px"></div></div>
+
+<div class="card"><h2>价格 + 动态压制线/支撑线 + 买卖点（标准日K线前复权 qfq）<span class="dim" style="font-weight:400;font-size:13px">｜本页档：__MAINCHANNELTAG__</span></h2>
+<div class="zoomhint">🖱️ <b>滚轮缩放</b> / <b>底部滑块拖动</b>查看局部。图例可单独开关各系列。 <label style="margin-left:14px;cursor:pointer"><input type="checkbox" id="onlyJump"> 只看跳连线（两两相连池）</label></div>
+<div class="note">🚨 <b>口径</b>：主图为 <b>qfq 日K</b>（红/绿=真实每日 OHLC）；端点、压制/支撑线、买卖点、跳连线按<b>各自日期的 qfq/raw 收盘比</b>换算到同一前复权坐标（tooltip 同时给不复权收盘）。<b>纯视觉换算，回测信号与 hfq 收益口径不变</b>。<br>
+<b>图例</b>：<b>淡紫虚线</b>=顶链 T1→T15、<b>淡青虚线</b>=底链 B1→B16（相邻端点折线）；<b>细虚线</b>=跳连线 <b>__NJUMPKEEP__</b> 条（skip≤4 同类配对池 __NJUMP__ 条 → 包络有效 __NJUMPV__ 条 → 其中至少当过一天「当日生效线对」__NJUMPKEEP__ 条；其余 __NJUMPREST__ 条<b>默认不画</b>，勾图例「跳连线(全池·未筛)」可显示；<b>C 端点确认后 +4 个交易日才入池</b>；🚨 <b>「确认后不回改」只对「确认日」成立</b>——端点价会被<b>后续行情扩张改写</b>，全样本视图 ≠ 当日可得视图：__LHDNOTE__；图上从 A 端点画起，长年延长的极端段不画）；<b>粗实线</b>=<b>当前段（规则口径）</b>：压线=顶-顶相连、撑线=底-底相连，两端各取<b>真实 high/low</b>，且<b>包络有效</b>（压线不得被中间顶穿透、撑线不得破中间底），取<b>出生最近</b>的一对——与下方「当前通道」图<b>同一套数据</b>。🚨 <b>每条线只画在它自己的两个端点之间（A 端点→C 端点），两端各落一个真实端点圆点</b>；当前那一对（末日仍在生效）加粗并<b>以虚线向今日延伸</b>，历史各对为同色细线。有效线不够用的交易日<b>留空</b>（早期 2014~2015 较稀），不退回无效线。红三角=入场、绿三角=离场。<b>收盘越出两线不算画错</b>——突破/跌破本身就是信号。📌 <b>细灰虚线＝回测选线（决策层，买卖点依据）</b>：全池、按「过端点次数」优先选线、<b>不做包络校验</b>（口径①：__VALIDIMPACT__，故 KPI 冻结）⇒ 它与粗线<b>不同源</b>，允许穿中间同类端点；勾掉图例「回测选线」即可只看规则线。<br>📌 <b>当前（末日）</b>：规则口径 压 __CURRES__ · 撑 __CURSUP__ · W __CURW__ 元 · __CURSHAPE__；回测选线 压 __CURDRES__ / 撑 __CURDSUP__（旧口径，允许穿中间端点）。
+<details class="fold" style="margin-top:6px"><summary>入场 / 离场规则 · 标的口径差异</summary><div style="padding:8px 0 0;line-height:1.85">
+<b>入场</b>：__ENTRYRULE__。<br>
+<b>离场</b>：__EXITRULE__。<br>
+<b>标的口径差异</b>：__CALDIFF__）。__POOLNOTE__
+</div></details>
+</div>
+__MAINKPI__
+__MAINKPISUB__
+__MAINBEST__
+<div class="chart" id="chart1" style="height:560px"></div>
+</div>
+
+<div class="card"><h2>净值曲线：策略 vs 买入持有（hfq，起点=100）</h2>
+<div class="chart" id="chart2" style="height:340px"></div></div>
+
+<details class="fold"><summary>合成K线 → ABC 漏斗</summary><div class="card foldinner"><h2>合成K线 → ABC 漏斗</h2><div class="note">__FUNNEL__</div></div></details>
+
+<details class="fold"><summary>near 全档（只做① M1×M5，逐 1% 扫 5~40%）</summary><div class="card foldinner"><h2>near 全档（只做① M1×M5，逐 1% 扫 5~40%）</h2>
+<div class="note">__M15NOTE__</div>
+<div class="tblwrap"><table><thead><tr><th>near</th><th>笔数</th><th>胜率</th><th>收益</th><th>回撤</th><th>收益/回撤</th><th>在场%</th><th>均持仓</th><th>覆盖日</th><th>胜率95%CI</th><th>前段 胜/收</th><th>后段 胜/收</th></tr></thead><tbody>__M15ROWS__</tbody></table></div></div></details>
+
+<details class="fold"><summary>near 全档（只做① M1×M3，逐 1% 扫 1~40%）</summary><div class="card foldinner"><h2>near 全档（只做① M1×M3，逐 1% 扫 1~40%）</h2>
+<div class="note">__M13NOTE__</div>
+<div class="tblwrap"><table><thead><tr><th>near</th><th>笔数</th><th>胜率</th><th>收益</th><th>回撤</th><th>收益/回撤</th><th>在场%</th><th>均持仓</th><th>覆盖日</th><th>胜率95%CI</th><th>前段 胜/收</th><th>后段 胜/收</th></tr></thead><tbody>__M13ROWS__</tbody></table></div></div></details>
+
+<details class="fold"><summary>🎯 定档详情：只做① M1×M3，near=4（用户 2026-12-04 圈定）</summary><div class="card foldinner"><h2>🎯 定档详情：只做① M1×M3，near=4（用户 2026-12-04 圈定）</h2>
+<div class="kpis">__N4KPI__</div>
+<div class="note">__N4NOTE__</div>
+<div class="chart" id="chart5" style="height:340px"></div>
+<h3>逐笔交易（定档，__N4N__ 笔）</h3>
+<div class="tblwrap"><table><thead><tr><th>买入日</th><th>买入价</th><th>卖出日</th><th>卖出价</th><th>持仓日</th><th>收益</th><th>入场条件</th><th>离场原因</th><th>入场ds</th></tr></thead><tbody>__N4TRADEROWS__</tbody></table></div></div></details>
+
+<details class="fold"><summary>只做①：M1~M5 两两组合（按胜率降序）</summary><div class="card foldinner"><h2>只做①：M1~M5 两两组合（按胜率降序）</h2>
+<div class="tabs"><button class="on" onclick="tabPair('chart')">图</button><button onclick="tabPair('table')">表</button></div>
+<div id="pairChart"><div class="chart" id="chart4" style="height:400px"></div></div>
+<div id="pairTable" class="tblwrap hide"><table><thead><tr><th>均线对</th><th>笔数</th><th>胜率</th><th>收益</th><th>回撤</th><th>在场</th><th>胜率95%CI</th></tr></thead><tbody>__PAIRROWS__</tbody></table></div>
+<div class="note">10 组共享同一支撑线与离场规则、笔数高度重叠；胜率 95%CI 全部重叠 → 组间差异不显著，仅作方向性证据。</div></div></details>
+
+<details class="fold"><summary>离场口径对照（含净值图）</summary><div class="card foldinner"><h2>离场口径对照（含净值图）</h2>
+<div class="chart" id="chart9" style="height:380px"></div>
+<div class="tblwrap"><table><thead><tr><th>口径</th><th>笔数</th><th>胜率</th><th>收益</th><th>超额</th><th>回撤</th><th>平均持仓</th></tr></thead><tbody>__EXITROWS__</tbody></table></div>
+<div class="note">__EXITNOTE__</div></div></details>
+
+<details class="fold"><summary>收益口径对照（🚨 qfq 负价禁用）</summary><div class="card foldinner"><h2>收益口径对照（🚨 qfq 负价禁用）</h2><div class="tblwrap"><table><thead><tr><th>口径</th><th>笔数</th><th>胜率</th><th>收益</th><th>基准</th><th>超额</th><th>回撤</th></tr></thead><tbody>__BASISROWS__</tbody></table></div></div></details>
+
+<details class="fold" open id="skim-sens"><summary>画法 / skip / 容差 敏感性</summary><div class="card foldinner"><h2>画法 / skip / 容差 敏感性</h2>
+<div class="note">🚨 第一行是<b>用户规则主档</b>（端点价真实 high/low + tight 最近线）；第 2/3/4 行分别是端点价 close、hits 选线、011 相邻线，均为<b>旧口径对照，非用户规则</b>，仅用于说明本次纠错的影响幅度。</div>
+<h3>画线口径</h3><div class="tblwrap"><table><thead><tr><th>口径</th><th>笔数</th><th>胜率</th><th>收益</th><th>超额</th><th>回撤</th><th>平均持仓</th></tr></thead><tbody>__LINEROWS__</tbody></table></div>
+<h3>跳连范围 skip</h3><div class="tblwrap"><table><thead><tr><th>skip</th><th>候选线</th><th>笔数</th><th>胜率</th><th>收益</th><th>超额</th><th>回撤</th><th>在场</th></tr></thead><tbody>__SKIPROWS__</tbody></table></div>
+<h3>🎯 主推档 skip 敏感性（__WGSKIPCALIBER__）· 图上两种高收益档</h3>
+<div class="note dim">口径提醒：每行是「<b>候选池上限 = skip≤k</b>」的<b>整池</b>结果，<b>不是</b>图上该档那几条线单跑的成绩（__SKIP4EXAMPLE__）。</div><div class="tblwrap"><table><thead><tr><th>skip</th><th>候选线</th><th>笔数</th><th>胜率</th><th>收益</th><th>超额</th><th>回撤</th><th>在场</th><th>图上档位</th></tr></thead><tbody>__WGSKIPROWS__</tbody></table></div>
+<div class="note">🚨 <b>与上表不同源</b>：上表=主档（tight + 三条OR + near12），本表=<b>主推档</b>（widthgap + 只做① M1×M3 near=4 + 009/008），<b>两组不可横向比</b>；__SKIP4STAT__。<br>
+__SKIPCONCLUSION__
+🎨 <b>图例</b>：每档按压线(实线)/撑线(虚线)拆两个开关（共 13~14 个，空档自动省略）；默认开 skip0/4/5、约 <b>__NDEF2__ 条</b>。压+撑合计仍按档内 `TOPN=12` 截断，<b>拆分不增线条数</b>；只画包络有效线，无效线留池不进图。</div>
+<h3>⚠️ 包络校验（valid）该不该进回测？—— 作用域界定（2026-12-05 实跑）</h3>
+<div class="note rulebar">图面为可读性<b>只画包络有效线</b>，但<b>回测选线并没有加这道过滤</b>。这里用<b>完全同一套回测口径</b>（widthgap 选线 tau=15% + M1×M3 near=4 仅做① + 009/008 离场 + hfq 收益 + skip≤4 定档池），<b>只改一件事</b>：候选池是否剔除包络无效线。三档对照用来界定 valid 的作用域，回答「跳线规则变化要不要重算收益」：</div>
+<div class="tblwrap"><table><thead><tr><th>口径</th><th>候选线</th><th>笔数</th><th>胜率</th><th>收益</th><th>回撤</th><th>Calmar</th><th>取舍</th></tr></thead><tbody>__VALCMPROWS__</tbody></table></div>
+<div class="note">__VALCPNOTE__</div>
+<h3>🎯 主图（价格 + 动态压撑线 + 买卖点）的跳线能学这套换线吗？—— 整档换线否决，跳线闸门零收益增益（2026-12-05）</h3>
+<div class="note rulebar">主图用的是 <b>tight 逐日重选</b>，本页主推档用的是 <b>widthgap 换线</b>。这里用<b>同一套入场/离场（三条OR + near=12 + 009a）</b>、<b>分两层</b>对照：① 整档把选线换成 widthgap；② 只给<b>跳线</b>加一道宽度准入闸门（下一小节）。<b>跳连线是候选池（输入层），换线是选线层的事</b>——两种口径共用同一个池（回测上限 __POOLCAP__）。</div>
+<div class="tblwrap"><table><thead><tr><th>场景（入场/离场）</th><th>选线</th><th>笔数</th><th>胜率</th><th>收益</th><th>回撤</th><th>Calmar</th><th>换线</th><th>取舍</th></tr></thead><tbody>__MAINWGMAINROWS__</tbody></table></div>
+<div class="note">__MAINWGNOTE__</div>
+<details class="fold" style="margin-top:6px"><summary>换线阈值 τ 敏感性 · near 双列对照（主图口径）</summary><div style="padding:8px 0 0">
+<div class="dim" style="margin-bottom:4px">① 主图口径（三条OR + near=12）下扫 τ——<b>四档均未超过 tight 主档</b>（基线见上表）：</div>
+<div class="tblwrap"><table><thead><tr><th>τ（宽度改善门槛）</th><th>笔数</th><th>胜率</th><th>收益</th><th>回撤</th><th>Calmar</th><th>换线</th></tr></thead><tbody>__MAINWGTAROWS__</tbody></table></div>
+<div class="dim" style="margin:8px 0 4px">② 同一 near 下 tight vs widthgap（收益）——<b>换线在多数档为负贡献</b>（逐档差额见下表），而 near 本身才是主图的杠杆（near 下移带来的收益变化远大于任何换线幅度，与换线无关）：</div>
+<div class="tblwrap"><table><thead><tr><th>near</th><th>tight（笔数 / 收益）</th><th>widthgap（笔数 / 收益）</th><th>差额</th><th>回撤（tight）</th></tr></thead><tbody>__MAINWGNROWS__</tbody></table></div>
+<div class="dim" style="margin-top:6px">⚠️ near 属 RECAL 参数、须按标的重标定，<b>此处仅作归因对照，未改任何定档</b>。</div>
+</div></details>
+
+<h3>🎯 换个范围：只给「跳线」加宽度准入闸门（skip0 基线不动）</h3>
+<div class="note rulebar">上一节是<b>整档换选线</b>（连 skip0 一起改）→ 亏。这一节把范围缩到<b>跳线（skip≥1）</b>：skip0 相邻线照旧逐日重选，只给跳线一道准入——当选线对里含跳线时，必须相对「<b>纯 skip0 线对</b>」把通道宽度收窄 ≥ τ，否则退回 skip0 线对（跳线只在“显著更贴合”时才准上场）。入场 / 离场 / near / 成本全部不动。</div>
+<div class="tblwrap"><table><thead><tr><th>τ（跳线准入门槛）</th><th>笔数</th><th>胜率</th><th>收益</th><th>回撤</th><th>Calmar</th><th>换线</th><th>跳线在场日</th><th>跳线日变化</th><th>闸门拦截</th><th>交易是否变化</th></tr></thead><tbody>__JUMPWGROWS__</tbody></table></div>
+<div class="note">__JUMPWGNOTE__</div>
+<h3>🎯 换一层：跳线精简（96 → 23 条）直接搬进<b>选线层</b>重算，收益会变吗？</h3>
+<div class="note rulebar">上一节是「事后闸门」（在基线线对之上二选一），这一节把主图的精简规则<b>真正搬进候选池</b>：只用被保留下来的线去逐日选线，同一套入场/离场/near/成本重跑。四档对照回答「画布少画 73 条跳线，KPI 会不会跟着动」。入场三条OR 里<b>只有条件① 用线的位置</b>，②③ 是均线金叉+放量、不看线——这是理解结果的关键。</div>
+<div class="tblwrap"><table><thead><tr><th>变体</th><th>候选池</th><th>笔数</th><th>胜率</th><th>收益</th><th>回撤</th><th>Calmar</th><th>换线</th><th>跳线在场日</th><th>Δ收益</th><th>交易是否变化</th></tr></thead><tbody>__MAINJBROWS__</tbody></table></div>
+<div class="note">__MAINJBNOTE__</div>
+<h3>画法附加参数敏感性（容差；tight 最近线选法不依赖容差，仅作对照）</h3><div class="tblwrap"><table><thead><tr><th>容差</th><th>笔数</th><th>胜率</th><th>收益</th><th>超额</th><th>回撤</th><th>在场</th></tr></thead><tbody>__TOLROWS__</tbody></table></div></div></details>
+
+<details class="fold"><summary>分年统计（主档）</summary><div class="card foldinner"><h2>分年统计（主档）</h2><div class="tblwrap"><table><thead><tr><th>年份</th><th>笔数</th><th>胜率</th><th>收益合计</th></tr></thead><tbody>__YEARLYROWS__</tbody></table></div></div></details>
+
+<details class="fold"><summary>逐笔交易（主档，__NC__ 笔）</summary><div class="card foldinner"><h2>逐笔交易（主档，__NC__ 笔）</h2><div class="tblwrap"><table><thead><tr><th>买入日</th><th>买入价</th><th>卖出日</th><th>卖出价</th><th>持仓日</th><th>收益</th><th>入场条件</th><th>离场原因</th><th>入场ds</th></tr></thead><tbody>__TRADEROWS__</tbody></table></div></div></details>__DIAGBLOCKS__
+
+<div class="disc">__META__
+<div style="margin-top:10px"><b>免责声明</b>：以上内容基于公开数据和量化分析，仅供参考，不构成投资建议。市场有风险，投资需谨慎。任何投资决策应结合个人风险承受能力、资金状况和投资目标独立判断，必要时咨询持牌专业机构。过往表现不预示未来收益。</div></div>
+</div>
+<script>
+const P = __PAYLOAD__;
+function c0(){
+  // 🚨 用户四次纠错：横轴=合成K线序号(1~129)，合成K线必须是真正的 OHLC 蜡烛（不是斜线！）
+  // 金叉=前低开后高收(红)、死叉=前高开后低收(绿)；端点按 syn_idx 定位；顶顶/底底相连=相邻端点折线
+  const CD=P.candles, EP=P.endpoints, n=CD.length;
+  const cats=CD.map((c,i)=>String(i+1));
+  const ohlc=CD.map(c=>[c.o,c.c,c.l,c.h]);   // ECharts candlestick: [open,close,lowest,highest]
+  const tops=EP.filter(e=>e.kind==='top').map(e=>({x:e.syn_idx-1,v:e.price,d:e.date})).sort((a,b)=>a.x-b.x);
+  const bots=EP.filter(e=>e.kind==='bottom').map(e=>({x:e.syn_idx-1,v:e.price,d:e.date})).sort((a,b)=>a.x-b.x);
+  // 相邻端点折线（万华口径）：顶端点连成 n_top-1 段、底端点连成 n_bot-1 段
+  const topLine=Array(n).fill(null), botLine=Array(n).fill(null);
+  tops.forEach(e=>topLine[e.x]=e.v); bots.forEach(e=>botLine[e.x]=e.v);
+  const S=[
+    {name:'合成K线',type:'candlestick',data:ohlc,
+     itemStyle:{color:'#d64545',color0:'#2fa96b',borderColor:'#d64545',borderColor0:'#2fa96b'},z:3},
+    {name:'顶顶相连',type:'line',data:topLine,connectNulls:true,showSymbol:false,
+     lineStyle:{width:1.6,color:'#e08b2a'},silent:true,z:2},
+    {name:'底底相连',type:'line',data:botLine,connectNulls:true,showSymbol:false,
+     lineStyle:{width:1.6,color:'#2fa96b'},silent:true,z:2},
+    {name:'顶端点',type:'scatter',data:tops.map(e=>[e.x,e.v]),symbolSize:9,itemStyle:{color:'#d64545'},z:6},
+    {name:'底端点',type:'scatter',data:bots.map(e=>[e.x,e.v]),symbolSize:9,itemStyle:{color:'#2fa96b'},z:6}
+  ];
+  echarts.init(document.getElementById('chart0')).setOption({
+    animation:false,
+    tooltip:{trigger:'axis',axisPointer:{type:'cross'},formatter:ps=>{
+      const i=ps[0].dataIndex,c=CD[i]; if(!c) return '';
+      return '#'+c.idx+' '+c.date+' '+c.type+'<br>前复权 O '+c.o+' / H '+c.h+' / L '+c.l+' / C '+c.c+
+             '<br>不复权 O '+c.o_raw+' / H '+c.h_raw+' / L '+c.l_raw+' / C '+c.c_raw+
+             '<br>前 '+c.s+' → 后 '+c.e;}},
+    legend:{data:S.map(s=>s.name),top:4,textStyle:{fontSize:11}},
+    grid:{left:56,right:24,top:44,bottom:56},
+    xAxis:{type:'category',data:cats,name:'合成K线序号',axisLabel:{interval:4,fontSize:10}},
+    yAxis:{type:'value',scale:true,name:'价格(前复权qfq)',splitLine:{lineStyle:{type:'dashed'}}},
+    dataZoom:[{type:'inside',zoomOnMouseWheel:'shift',moveOnMouseMove:false},{type:'slider',brushSelect:false,handleSize:'140%',showDetail:true,height:22,bottom:4,handleStyle:{color:'#2b5cff',borderColor:'#fff',borderWidth:2}}],
+    series:S},true);
+}
+function c1(){
+  // 用户 2026-12-04 定档：标准日K线前复权(qfq)。蜡烛=qfq真实OHLC；线/端点/买卖点/跳连线按各自日期收盘因子换算
+  const A=P.A, EP=P.endpoints, TQ=P.tradesQ;
+  const TK=EP.filter(e=>e.kind==='top'), BK=EP.filter(e=>e.kind==='bottom');
+  const ent=TQ.map(t=>({name:'入场',value:[t.e,t.ep_q],itemStyle:{color:'#d64545'}}));
+  const ext=TQ.map(t=>({name:'离场',value:[t.x,t.xp_q],itemStyle:{color:'#2fa96b'}}));
+  const didx={};A.forEach((s,i)=>didx[s.date]=i);
+  const tlineD=new Array(A.length).fill(null), blineD=new Array(A.length).fill(null);
+  const tptsD=[], bptsD=[];
+  TK.forEach((e,i)=>{const k=didx[e.date]; if(k!==undefined){tlineD[k]=e.price; tptsD.push({value:[k,e.price],label:{show:true,formatter:'T'+(i+1),position:'top',fontSize:9,color:'#b23a8e',fontWeight:'bold'}});}});
+  BK.forEach((e,i)=>{const k=didx[e.date]; if(k!==undefined){blineD[k]=e.price; bptsD.push({value:[k,e.price],label:{show:true,formatter:'B'+(i+1),position:'bottom',fontSize:9,color:'#00838f',fontWeight:'bold'}});}});
+  // 🚨 2026-12-05 五轮（用户「压制线 和 支撑线 当前段 不准确，参照 规则定义」）：
+  //   规则口径当前段 = 下方「当前通道」图同一套（QK-TR-03/06：同类配对 + 过真实端点 + 包络有效 + 出生最近）
+  //   ⇒ 这里直接复用 n4w.channel 的 u1/l1，保证「一页两图同一套线」，且线必过端点、不穿中间同类端点。
+  const CHM={}; (P.n4w&&P.n4w.channel||[]).forEach(c=>{ if(c) CHM[c.date]=c; });
+  // 🚨🚨 2026-12-05 六轮（用户「压制线 和 支撑线 必须 过两个端点 这条规则没加吗？」）：
+  //   旧写法以「该线生效首日」（= C 端点确认之后，晚于 C 本身）为起点往后画 ⇒ 粗线只是悬空拖尾，
+  //   只擦得到 C 端点、永远到不了 A 端点（实测：T8-T13 的 A 端点 2019-12-19，生效首日 2025-09-05）。
+  //   规则定义 = 「顶-顶 / 底-底 相连」⇒ 线必须**跨过它的两个端点**。
+  //   现改：每条「当过当前段」的线，**只画在自己 d0→d1 两个端点之间**（两端各落一个真实端点圆点）；
+  //   当前那一对再向后画虚线外推（端点外不是线的一部分，只是条件延伸）。
+  function segsOf(tagKey, dStartKey, dEndKey, aqKey, slKey, nm, col, curWidth, oldWidth){
+    const seen={}, order=[];
+    A.forEach((s,i)=>{ const c=CHM[s.date]; if(!c) return;
+      const t=c[tagKey]; if(!seen[t]){ seen[t]={tag:t, d0:c[dStartKey], d1:c[dEndKey], aq:c[aqKey], sl:c[slKey], last:i}; order.push(t); }
+      else { seen[t].last=i; }
+    });
+    const out=[];
+    order.forEach(t=>{ const r=seen[t];
+      const st=didx[r.d0], en=didx[r.d1];
+      if(st===undefined||en===undefined||en<=st) return;
+      const isCur = (r.last>=A.length-1);
+      const w = isCur?curWidth:oldWidth;
+      out.push({name:nm,type:'line',data:[[A[st].date,r.aq],[A[en].date,+(r.aq+r.sl*(en-st)).toFixed(3)]],
+                showSymbol:false,connectNulls:false,silent:true,
+                lineStyle:{width:w,color:col,opacity:isCur?1:0.34},z:isCur?6:4});
+      if(isCur){ // 当前段：端点之外用虚线延伸到今天
+        const d=[]; for(let t2=en;t2<A.length;t2++) d.push([A[t2].date, +(r.aq+r.sl*(t2-st)).toFixed(3)]);
+        out.push({name:nm,type:'line',data:d,showSymbol:false,connectNulls:false,silent:true,
+                  lineStyle:{width:curWidth,color:col,type:'dashed',opacity:.75},z:6});
+      }
+    });
+    return out;
+  }
+  const segU=segsOf('resTag','dStart','dEnd','aq','bu','压制线(当前段·规则)','#b23a8e',2.6,1.3);
+  const segL=segsOf('supTag','dStartL','dEndL','bq','bsl','支撑线(当前段·规则)','#00838f',2.6,1.3);
+  // 回测选线（决策层，买卖点依据）：换段当天断开，避免新端点确认时出现垂直跳变竖线
+  const resArr=A.map((s,i)=>{
+    if(s.res==null) return null;
+    const p=i>0?A[i-1]:null;
+    if(p&&p.res!=null&&(p.res_A!==s.res_A||p.res_C!==s.res_C)) return null;
+    return s.res;
+  });
+  const supArr=A.map((s,i)=>{
+    if(s.sup==null) return null;
+    const p=i>0?A[i-1]:null;
+    if(p&&p.sup!=null&&(p.sup_A!==s.sup_A||p.sup_C!==s.sup_C)) return null;
+    return s.sup;
+  });
+  const ymax=Math.ceil(A.reduce((m,x)=>Math.max(m,x.ohlc?x.ohlc[3]:x.close),0)*1.22);
+  const chart=echarts.init(document.getElementById('chart1'));
+  chart.setOption({animation:false,
+    tooltip:{trigger:'axis',axisPointer:{type:'cross'},formatter:ps=>{const i=ps[0].dataIndex,s=A[i];
+      const k=s.ohlc?'<br>前复权 OHLC '+s.ohlc[1].toFixed(2)+' / '+s.ohlc[2].toFixed(2)+'~'+s.ohlc[3].toFixed(2)+'<br>不复权收 '+s.close_raw.toFixed(2):'';
+      const cr=CHM[s.date];
+      const rule=cr?('<br><b style="color:#6b3fa0">规则口径当前段 '+cr.tag+'</b><br>压 '+cr.u1+' / 撑 '+cr.l1+' · W '+cr.w+'元 · '+cr.shape+(cr.tstar?' · 条件顶点 '+cr.tstar+'日':''))
+                    :'<br><span style="color:#9aa3b2">规则口径：当日无包络有效线（留空，不退回无效线）</span>';
+      const dec=(s.res!=null)?('<br><span style="color:#9aa3b2">回测选线（买卖点依据）：压 '+s.res.toFixed(2)+' ('+s.res_A+'→'+s.res_C+') / 撑 '+s.sup.toFixed(2)+' ('+s.sup_A+'→'+s.sup_C+')</span>'):'';
+      const ds=(s.d_sup!=null)?('<br>d_sup '+s.d_sup+'% / d_res '+s.d_res+'%'):'';
+      return s.date+'<br>前复权收 '+s.close.toFixed(2)+k+rule+dec+ds+'<br>状态 '+(s.pos?'持仓':'空仓')+' · 净值 '+s.nav.toFixed(4);}},
+    legend:{data:['日K线(qfq前复权)','顶链','底链','顶端点','底端点','压制线(当前段·规则)','支撑线(当前段·规则)','回测选线(压·决策层)','回测选线(撑·决策层)','入场','离场','跳连线','跳连线(全池·未筛)'],top:4,type:'scroll',textStyle:{fontSize:10},selected:{'跳连线(全池·未筛)':false}},
+    grid:{left:56,right:28,top:44,bottom:130},
+    xAxis:{type:'category',data:A.map(s=>s.date),axisLabel:{fontSize:10,hideOverlap:true}},
+    yAxis:{scale:true,max:ymax,splitLine:{lineStyle:{type:'dashed'}},name:'价(前复权)',nameTextStyle:{fontSize:10}},
+    dataZoom:[
+      {type:'inside',xAxisIndex:0,start:0,end:100,zoomOnMouseWheel:'shift',moveOnMouseMove:false,moveOnMouseWheel:false},
+      {type:'slider',xAxisIndex:0,start:0,end:100,height:30,bottom:50,brushSelect:false,handleSize:'140%',showDetail:true,
+       dataBackground:{lineStyle:{color:'#9fb3d9'},areaStyle:{color:'#e3ebf9'}},
+       selectedDataBackground:{lineStyle:{color:'#2b5cff'},areaStyle:{color:'#d5e2ff'}},
+       handleStyle:{color:'#2b5cff',borderColor:'#fff',borderWidth:2,shadowBlur:4,shadowColor:'rgba(43,92,255,.45)'},fillerColor:'rgba(43,92,255,.12)'},
+      {type:'slider',xAxisIndex:0,start:0,end:100,height:22,bottom:10,showDetail:true,brushSelect:false,handleSize:'140%',
+       dataBackground:{lineStyle:{color:'#c7d2e5'},areaStyle:{color:'#eef2f8'}},handleSize:'80%',handleStyle:{color:'#2b5cff',borderColor:'#fff',borderWidth:2},fillerColor:'rgba(120,140,175,.10)'}
+    ],
+    toolbox:{right:16,top:2,feature:{restore:{title:'重置'},dataZoom:{title:'框选缩放',yAxisIndex:'none'}}},
+    series:[{name:'日K线(qfq前复权)',type:'candlestick',data:A.map(s=>s.ohlc||'-'),barWidth:4,
+      itemStyle:{color:'#d64545',color0:'#2fa96b',borderColor:'#d64545',borderColor0:'#2fa96b'},z:1},
+      {name:'顶链',type:'line',data:tlineD,connectNulls:true,showSymbol:false,lineStyle:{width:1.6,type:'dashed',opacity:.85,color:'#b23a8e'},z:3},
+      {name:'底链',type:'line',data:blineD,connectNulls:true,showSymbol:false,lineStyle:{width:1.6,type:'dashed',opacity:.85,color:'#00838f'},z:3},
+      {name:'顶端点',type:'scatter',data:tptsD,symbolSize:10,itemStyle:{color:'#b23a8e',borderColor:'#fff',borderWidth:1.5},z:9},
+      {name:'底端点',type:'scatter',data:bptsD,symbolSize:10,itemStyle:{color:'#00838f',borderColor:'#fff',borderWidth:1.5},z:9},
+      ...segU,
+      ...segL,
+      {name:'回测选线(压·决策层)',type:'line',data:resArr,showSymbol:false,connectNulls:false,silent:true,lineStyle:{width:1.0,type:'dashed',opacity:.38,color:'#b23a8e'},z:4},
+      {name:'回测选线(撑·决策层)',type:'line',data:supArr,showSymbol:false,connectNulls:false,silent:true,lineStyle:{width:1.0,type:'dashed',opacity:.38,color:'#00838f'},z:4},
+      {name:'入场',type:'scatter',data:ent,symbol:'triangle',symbolSize:13,z:8},
+      {name:'离场',type:'scatter',data:ext,symbol:'triangle',symbolRotate:180,symbolSize:13,z:8},
+      ...P.jumpLines.map(l=>({name:'跳连线',type:'line',showSymbol:false,silent:true,
+        data:[[l.sdate,l.spx_q],[l.edate,l.epx_q]],connectNulls:false,z:2,
+        lineStyle:{color:l.kind==='top'?'#b23a8e':'#00838f',width:1.3,type:'dashed',opacity:.62}})),
+      // 🚨 2026-12-05：被两道筛挡掉的跳线（穿透中间同类端点 / 从未上场）默认不画，图例勾一下即可显示
+      ...(P.jumpLinesRest||[]).map(l=>({name:'跳连线(全池·未筛)',type:'line',showSymbol:false,silent:true,
+        data:[[l.sdate,l.spx_q],[l.edate,l.epx_q]],connectNulls:false,z:2,
+        lineStyle:{color:l.kind==='top'?'#b23a8e':'#00838f',width:1.1,type:'dashed',opacity:.30}}))
+    ]},true);
+  // 「只看跳连线」开关：优雅地用 legend select/unselect，不动缩放状态
+  const hideNames=['日K线(qfq前复权)','顶链','底链','顶端点','底端点','压制线(当前段·规则)','支撑线(当前段·规则)','回测选线(压·决策层)','回测选线(撑·决策层)','入场','离场','跳连线(全池·未筛)'];
+  const tog=document.getElementById('onlyJump');
+  if(tog) tog.addEventListener('change',e=>{
+    hideNames.forEach(n=>chart.dispatchAction({type:e.target.checked?'legendUnSelect':'legendSelect',name:n}));
+  });
+}
+function c2(){
+  echarts.init(document.getElementById('chart2')).setOption({
+    tooltip:{trigger:'axis'}, legend:{data:['策略净值','买入持有']},
+    xAxis:{type:'category',data:P.dates}, yAxis:{type:'value',name:'净值(起点100)'},
+    series:[
+      {name:'策略净值',type:'line',data:P.nav,showSymbol:false,lineStyle:{width:1.6,color:'#2b5cff'},itemStyle:{color:'#2b5cff'}},
+      {name:'买入持有',type:'line',data:P.bench,showSymbol:false,lineStyle:{width:1.2,color:'#9aa3b2'},itemStyle:{color:'#9aa3b2'}}
+    ]
+  });
+}
+function c3(){
+  // near 全档已改为详细表格（与 M1×M3 同构）；原 chart3 容器移除，此处保留函数占位避免引用报错。
+}
+function c4(){
+  echarts.init(document.getElementById('chart4')).setOption({
+    tooltip:{trigger:'axis'}, legend:{data:['胜率%','收益%']},
+    grid:{left:70}, xAxis:{type:'value'}, yAxis:{type:'category',data:P.pairs.map(r=>r[0])},
+    series:[
+      {name:'胜率%',type:'bar',data:P.pairs.map(r=>r[2]),itemStyle:{color:'#2b5cff'}},
+      {name:'收益%',type:'bar',data:P.pairs.map(r=>r[3]),itemStyle:{color:'#d64545'}}
+    ]
+  });
+}
+function c5(){
+  if(!P.n4) return;
+  echarts.init(document.getElementById('chart5')).setOption({
+    tooltip:{trigger:'axis'}, legend:{data:['定档净值(near4)','买入持有']},
+    grid:{left:56,right:24,top:40,bottom:48},
+    xAxis:{type:'category',data:P.n4.dates,axisLabel:{fontSize:10,hideOverlap:true}},
+    yAxis:{type:'value',name:'净值(起点100)',scale:true},
+    dataZoom:[{type:'inside',zoomOnMouseWheel:'shift',moveOnMouseMove:false},{type:'slider',brushSelect:false,handleSize:'140%',showDetail:true,height:22,bottom:4,handleStyle:{color:'#2b5cff',borderColor:'#fff',borderWidth:2}}],
+    series:[
+      {name:'定档净值(near4)',type:'line',data:P.n4.nav,showSymbol:false,lineStyle:{width:1.7,color:'#d64545'},itemStyle:{color:'#d64545'}},
+      {name:'买入持有',type:'line',data:P.n4.benchSeries,showSymbol:false,lineStyle:{width:1.2,color:'#9aa3b2'},itemStyle:{color:'#9aa3b2'}}
+    ]
+  });
+}
+function c6(){
+  if(!P.n4e6) return;
+  echarts.init(document.getElementById('chart6')).setOption({
+    tooltip:{trigger:'axis'}, legend:{data:['006离场净值(near4)','009+008主档定档','买入持有']},
+    grid:{left:56,right:24,top:40,bottom:48},
+    xAxis:{type:'category',data:P.n4e6.dates,axisLabel:{fontSize:10,hideOverlap:true}},
+    yAxis:{type:'value',name:'净值(起点100)',scale:true},
+    dataZoom:[{type:'inside',zoomOnMouseWheel:'shift',moveOnMouseMove:false},{type:'slider',brushSelect:false,handleSize:'140%',showDetail:true,height:22,bottom:4,handleStyle:{color:'#2b5cff',borderColor:'#fff',borderWidth:2}}],
+    series:[
+      {name:'006离场净值(near4)',type:'line',data:P.n4e6.nav,showSymbol:false,lineStyle:{width:1.7,color:'#2f8f6b'},itemStyle:{color:'#2f8f6b'}},
+      ...(P.n4?[{name:'009+008主档定档',type:'line',data:P.n4.nav,showSymbol:false,lineStyle:{width:1.3,color:'#d64545',type:'dashed'},itemStyle:{color:'#d64545'}}]:[]),
+      {name:'买入持有',type:'line',data:P.n4e6.benchSeries,showSymbol:false,lineStyle:{width:1.2,color:'#9aa3b2'},itemStyle:{color:'#9aa3b2'}}
+    ]
+  });
+}
+function c7(){
+  // 🚨 2026-12-04 用户第四轮定档（PL-CHWIDTH-001 终态）：
+  // 「同一对通道线 = 同一合成K线起点和结束点」—— 压线 = 起点K线h→终点K线h，
+  // 撑线 = 起点K线l→终点K线l，两条线共用完全相同的起止K线，天然共起共止；
+  // 相邻（skip=0）与跳线（skip≥1）都画，跳线单独一层，可单独开关。
+  const W=P.n4w; if(!W||!W.A) return;
+  const A=W.A, TQ=W.tradesQ||[], CH=W.channel||[];
+  const ent=TQ.map(t=>({name:'入场',value:[t.e,t.ep_q],itemStyle:{color:'#d64545'}}));
+  const ext=TQ.map(t=>({name:'离场',value:[t.x,t.xp_q],itemStyle:{color:'#2fa96b'}}));
+  const didx={}; A.forEach((s,i)=>didx[s.date]=i);
+  let LAST=null; for(let i=CH.length-1;i>=0;i--){ if(CH[i]){LAST=CH[i];break;} }
+  const chU=(LAST&&LAST.uSeries)?LAST.uSeries:A.map(()=>null);
+  const chL=(LAST&&LAST.lSeries)?LAST.lSeries:A.map(()=>null);
+  // 实线只在「各自两端点之间」；端点之外由虚线延长（压线顶→顶、撑线底→底，各自截断）
+  const iEndU=LAST?didx[LAST.dEndU]:null, iEndL=LAST?didx[LAST.dEndL]:null;
+  if(iEndU!=null){ for(let i=iEndU+1;i<chU.length;i++){ chU[i]=null; } }
+  if(iEndL!=null){ for(let i=iEndL+1;i<chL.length;i++){ chL[i]=null; } }
+  const chUE=(LAST&&LAST.uExt)?LAST.uExt:A.map(()=>null);
+  const chLE=(LAST&&LAST.lExt)?LAST.lExt:A.map(()=>null);
+  const CC=W.channelChain||{tops:[],bots:[]};
+  const topLine=CC.tops.map(e=>[e.date,e.v]);
+  const botLine=CC.bots.map(e=>[e.date,e.v]);
+  // 通道池：每个通道 = 一对同起止合成K线（压=hh / 撑=ll）。
+  // 🚨 用户 2026-12-04：跳连 skip 分档（具体收益见上表，按标的实测，勿照搬他标的）—— skip≤4 定档 / skip≤6=ALL 饱和，
+  //    故分三档：skip0 相邻（基线）/ skip1-4 定档跳线 / skip5-6 饱和边际（ALL 相对定档新增的层）。
+  // 🚨 2026-12-04 第六轮（用户：跳线太多需要精减，经过端点多+收益高的候选线才有效，每种 skip 加一个可关闭开关）：
+  // ⇒ 按 skip 精确分档（0~6 各一个 series，压+撑合并同色 = 一对通道），每档在图例里**单独可开关**；
+  // ⇒ 默认只开「有效档」= skip0 基线 + skip4 定档 + skip5 饱和，
+  //    skip1/2/3（低档杂线，收益仅 +239~327%）与 skip6（=skip5，重复叠色）默认关，勾一下即可查看。
+  const POOL=W.channelPool||[];
+  // 🚨 2026-12-05 第二轮（用户「只有 skip0 分了压线、撑线，其它的也要拆分」）：
+  //    所有 skip 档一律拆成「压线(顶顶) 实线」/「撑线(底底) 虚线」两个独立开关 —— 同档同色，只靠线型区分，
+  //    不引入红绿（避免与涨跌色冲突）；档内压+撑合计仍受 TOPN 限制（拆分不增加总线条数）。
+  const BASECOL={0:'88,104,140',1:'178,58,142',2:'178,58,142',3:'178,58,142',4:'142,31,111',5:'224,139,42',6:'196,109,20'};
+  const SKIPW={0:1.3,1:1.1,2:1.1,3:1.1,4:1.4,5:1.5,6:1.2};
+  const ALPHA_T={0:0.66,1:0.30,2:0.34,3:0.38,4:0.58,5:0.62,6:0.42};
+  const ALPHA_B={0:0.52,1:0.24,2:0.28,3:0.32,4:0.46,5:0.50,6:0.36};
+  const SKIPMETA={};
+  for(let s=0;s<=6;s++){
+    SKIPMETA[s+'t']={c:'rgba('+BASECOL[s]+','+ALPHA_T[s]+')',w:SKIPW[s],tag:'skip'+s+'压线',dash:false};
+    SKIPMETA[s+'b']={c:'rgba('+BASECOL[s]+','+ALPHA_B[s]+')',w:SKIPW[s],tag:'skip'+s+'撑线',dash:true};
+  }
+  // key = 数字档 + 种类后缀：4t=skip4 压线（顶顶）、4b=skip4 撑线（底底）
+  const keyOf=h=>(h.skip+(h.kind==='top'?'t':'b'));
+  // 🚨 档内精减 + 年份配额（2026-12-04 第七轮，用户「后续两年的线不足」）：
+  // 旧逻辑按**全局 days 降序取前 12**，早期长命线把名额吃光 → 2024-10 之后（近两年）几乎没线。
+  // ⇒ 先保证「结束年份 ≥ 今年−2」的线优先占名额，剩余名额再按 days 补给早期。
+  // ⇒ 名额按**数字档**分配（压+撑合计），再按 kind 分流到两个开关（拆分不改总线条数）。
+  const MIN_DAYS=20, TOPN=12, YEAR=+A[A.length-1].date.slice(0,4);
+  const pickOf={};
+  for(let s=0;s<=6;s++){
+    // 🚨 只画「包络有效」线：压线不得被中间顶点穿透、撑线不得破中间底点（用户：撑线没有过端点）
+    const arr=POOL.filter(h=>h.skip===s && (h.days||0)>=MIN_DAYS && h.valid!==false);
+    const recent=arr.filter(h=>+h.d1.slice(0,4)>=YEAR-2).sort((a,b)=>(b.days||0)-(a.days||0));
+    const older=arr.filter(h=>+h.d1.slice(0,4)<YEAR-2).sort((a,b)=>(b.days||0)-(a.days||0));
+    // skip0 = 相邻同类端点（顶顶/底底相连），本身就稀疏，全画不截断
+    const cap=(s===0)?999:TOPN;
+    const picked=recent.slice(0,cap).concat(older.slice(0,Math.max(0,cap-recent.length)));
+    pickOf[s+'t']=picked.filter(h=>h.kind==='top');
+    pickOf[s+'b']=picked.filter(h=>h.kind==='bottom');
+  }
+  // 图例名只带档位+条数：收益是「池上限 skip≤k」的整池口径，挂到单类开关上会误导
+  function skipName(k){return SKIPMETA[k].tag+'·'+pickOf[k].length;}
+  // 每条线只画自己的两个真实端点之间（压线接顶、撑线接底），不按有效天数拉伸
+  function skipData(k){const a=[];pickOf[k].forEach(h=>{a.push([h.d0,h.v1],[h.d1,h.v2],null);});return a;}
+  const SKIPS=['0t','0b','1t','1b','2t','2b','3t','3b','4t','4b','5t','5b','6t','6b']
+    .filter(k=>pickOf[k]&&pickOf[k].length);
+  const skipSeries=SKIPS.map(k=>({name:skipName(k),type:'line',data:skipData(k),showSymbol:false,
+    connectNulls:false,silent:true,z:3,
+    lineStyle:{width:SKIPMETA[k].w,color:SKIPMETA[k].c,type:(SKIPMETA[k].dash?'dashed':'solid')}}));
+  // 默认开：skip0 压/撑（基线）+ skip4 压/撑（定档）+ skip5 压/撑（饱和）；1/2/3/6 关
+  const skipSel={}; SKIPS.forEach(k=>{skipSel[skipName(k)]=/^[045]/.test(k);});
+  const resArr=A.map((s,i)=>{ if(s.res==null) return null;
+    const p=i>0?A[i-1]:null; if(p&&p.res!=null&&(p.res_A!==s.res_A||p.res_C!==s.res_C)) return null; return s.res;});
+  const supArr=A.map((s,i)=>{ if(s.sup==null) return null;
+    const p=i>0?A[i-1]:null; if(p&&p.sup!=null&&(p.sup_A!==s.sup_A||p.sup_C!==s.sup_C)) return null; return s.sup;});
+  const ymax=Math.ceil(A.reduce((m,x)=>Math.max(m,x.ohlc?x.ohlc[3]:x.close),0)*1.22);
+  const ZSTART=0;
+  const chart=echarts.init(document.getElementById('chart7'));
+  // 缩放（按钮 / 拖把手 / Shift+滚轮）后 y 轴跟随可见窗口重算，否则 K 线被全周期 y 轴压扁、看着像没缩放
+  chart.on('dataZoom',function(){fitYAxis(chart);});
+  // 🚨 两层图例（2026-12-04 第五轮）：一层价格结构，一层「通道池三档」，避免 19 项挤成 1/3 滚动条
+  const N1=['日K线(qfq)','顶端点','底端点','顶链','底链',
+            '当前通道压线','当前通道撑线','压线延长(虚线)','撑线延长(虚线)','入场','离场',
+            '旧逐日压制(关)','旧逐日支撑(关)'];
+  // 通道池第二行图例 = 每个 skip 档一项（可单独勾选/关闭）
+  const N2=SKIPS.map(k=>skipName(k));
+  const SEL={'顶端点':true,'底端点':true,'顶链':true,'底链':true,
+    '当前通道压线':true,'当前通道撑线':true,'压线延长(虚线)':true,'撑线延长(虚线)':true,
+    '旧逐日压制(关)':false,'旧逐日支撑(关)':false};
+  Object.keys(skipSel).forEach(k=>{SEL[k]=skipSel[k];});
+  // 🚨 第三层图例（参考层，仅注入 P.stg 的标的）：温斯坦阶段带 + MA150 + 海龟唐奇安。
+  //    P.stg 缺失 ⇒ N3=null、grid.top 保持 62、series 不追加 ⇒ 渲染内容零变化。
+  const N3=P.stg?['温斯坦阶段带','MA150(温斯坦30周)','唐奇安55高','唐奇安55低','唐奇安20高','唐奇安20低']:null;
+  if(N3){['温斯坦阶段带','MA150(温斯坦30周)','唐奇安55高','唐奇安55低'].forEach(k=>{SEL[k]=true;});
+         ['唐奇安20高','唐奇安20低'].forEach(k=>{SEL[k]=false;});}
+  const LEG=[{data:N1,top:2,left:52,type:'scroll',itemWidth:13,itemHeight:8,itemGap:9,textStyle:{fontSize:10},selected:SEL},
+    {data:N2,top:20,left:52,type:'scroll',itemWidth:13,itemHeight:8,itemGap:9,textStyle:{fontSize:10},selected:SEL}];
+  if(N3) LEG.push({data:N3,top:38,left:52,type:'scroll',itemWidth:13,itemHeight:8,itemGap:9,textStyle:{fontSize:10},selected:SEL});
+  chart.setOption({animation:false,
+    tooltip:{trigger:'axis',axisPointer:{type:'cross'},formatter:ps=>{const i=ps[0].dataIndex,s=A[i],ci=CH[i];
+      const k=s.ohlc?'<br>前复权 OHLC '+s.ohlc[1].toFixed(2)+' / '+s.ohlc[2].toFixed(2)+'~'+s.ohlc[3].toFixed(2)+'<br>不复权收 '+s.close_raw.toFixed(2):'';
+      const ch=ci?('<br><b style="color:#6b3fa0">通道 '+ci.tag+'（skip='+ci.skip+'）· '+ci.shape+'</b><br>压 '+ci.u1+' / 撑 '+ci.l1+' · W '+ci.w+'元 · dW/dt '+ci.dw+(ci.tstar?' · 条件顶点 '+ci.tstar+'日':'')+'<br>'+ci.ends):'<br><b style="color:#b23a8e">通道未成形（合成K线端点不足）</b>';
+      const old=(s.res!=null)?('<br><span style="color:#9aa3b2">旧逐日线：压 '+s.res.toFixed(2)+' / 撑 '+s.sup.toFixed(2)+'</span>'):'';
+      return s.date+'<br>前复权收 '+s.close.toFixed(2)+k+ch+old+'<br>状态 '+(s.pos?'持仓':'空仓');}},
+    legend:LEG,
+    grid:{left:56,right:28,top:(N3?84:62),bottom:88},
+    xAxis:{type:'category',data:A.map(s=>s.date),axisLabel:{fontSize:10,hideOverlap:true}},
+    yAxis:{scale:true,max:ymax,splitLine:{lineStyle:{type:'dashed'}},name:'价(前复权)',nameTextStyle:{fontSize:10}},
+    dataZoom:[
+      {type:'inside',xAxisIndex:0,start:ZSTART,end:100,zoomOnMouseWheel:'shift',moveOnMouseMove:false,moveOnMouseWheel:false},
+      {type:'slider',xAxisIndex:0,start:ZSTART,end:100,height:22,bottom:22,brushSelect:false,handleSize:'140%',showDetail:true,
+       dataBackground:{lineStyle:{color:'#9fb3d9'},areaStyle:{color:'#e3ebf9'}},
+       selectedDataBackground:{lineStyle:{color:'#2b5cff'},areaStyle:{color:'#d5e2ff'}},
+       handleStyle:{color:'#2b5cff',borderColor:'#fff',borderWidth:2,shadowBlur:4,shadowColor:'rgba(43,92,255,.45)'},fillerColor:'rgba(43,92,255,.12)',showDetail:true}
+    ],
+    toolbox:{right:8,top:2,feature:{restore:{title:'重置'},dataZoom:{title:'框选缩放',yAxisIndex:'none'}}},
+    series:[
+      // 🚨 参考层（仅注入 P.stg 的标的）：温斯坦阶段底色带。
+      //    markArea 挂在「空 line series」上而非 K 线上 ⇒ 可用图例「温斯坦阶段带」一键开关；
+      //    z:0 压在 K 线(z:1)之下。Stage2 淡绿 / Stage4 淡红 / Stage1·3 极浅灰（保证时间轴连续）；
+      //    用 bandsDraw（≤4 日碎片段已并入前一段）而非 bands，否则全周期会成斑马纹。
+      ...(P.stg?[{name:'温斯坦阶段带',type:'line',data:[],silent:true,z:0,showSymbol:false,
+        markArea:{silent:true,
+          data:(P.stg.bandsDraw||[]).filter(function(b){return b.stage;})
+            .map(function(b){var c=(b.stage===2?'rgba(47,143,107,0.13)'
+                                       :(b.stage===4?'rgba(214,69,69,0.13)':'rgba(154,163,178,0.10)'));
+              return [{xAxis:b.from,itemStyle:{color:c}},{xAxis:b.to}];})}
+      }]:[]),
+      {name:'日K线(qfq)',type:'candlestick',data:A.map(s=>s.ohlc||'-'),barWidth:4,
+      itemStyle:{color:'#d64545',color0:'#2fa96b',borderColor:'#d64545',borderColor0:'#2fa96b'},z:1},
+      {name:'顶端点',type:'scatter',data:CC.tops.map(e=>[e.date,e.v]),symbolSize:11,itemStyle:{color:'#b23a8e',borderColor:'#fff',borderWidth:1.5},z:9},
+      {name:'底端点',type:'scatter',data:CC.bots.map(e=>[e.date,e.v]),symbolSize:11,itemStyle:{color:'#00838f',borderColor:'#fff',borderWidth:1.5},z:9},
+      {name:'顶链',type:'line',data:topLine,showSymbol:false,connectNulls:false,lineStyle:{width:1.3,color:'rgba(178,58,142,0.72)'},z:5},
+      {name:'底链',type:'line',data:botLine,showSymbol:false,connectNulls:false,lineStyle:{width:1.3,color:'rgba(0,131,143,0.72)'},z:5},
+      ...skipSeries,
+      {name:'当前通道压线',type:'line',data:chU,showSymbol:false,connectNulls:false,lineStyle:{width:2.8,color:'#8e1f6f'},z:6},
+      {name:'当前通道撑线',type:'line',data:chL,showSymbol:false,connectNulls:false,lineStyle:{width:2.8,color:'#00646e'},z:6},
+      {name:'压线延长(虚线)',type:'line',data:chUE,showSymbol:false,connectNulls:false,lineStyle:{width:1.6,color:'#8e1f6f',type:'dashed'},z:6},
+      {name:'撑线延长(虚线)',type:'line',data:chLE,showSymbol:false,connectNulls:false,lineStyle:{width:1.6,color:'#00646e',type:'dashed'},z:6},
+      {name:'旧逐日压制(关)',type:'line',data:resArr,showSymbol:false,connectNulls:false,lineStyle:{width:1.4,color:'#d7a9c8',type:'dashed'},z:4},
+      {name:'旧逐日支撑(关)',type:'line',data:supArr,showSymbol:false,connectNulls:false,lineStyle:{width:1.4,color:'#9ed0d4',type:'dashed'},z:4},
+      {name:'入场',type:'scatter',data:ent,symbol:'triangle',symbolSize:13,z:8},
+      {name:'离场',type:'scatter',data:ext,symbol:'triangle',symbolRotate:180,symbolSize:13,z:8},
+      // 🚨 参考层图层（仅注入 P.stg 的标的）：温斯坦 MA150(30周) + 海龟唐奇安 20/55（shift 1）。
+      //    数据在 raw 空间标定、按当日因子换算到图面价 ⇒ **与探针判定日期逐日一致**。
+      //    🚨 纯判读：不产买卖指令、不进回测、不改 gate。
+      ...(P.stg?[
+        {name:'MA150(温斯坦30周)',type:'line',data:P.stg.ma,showSymbol:false,connectNulls:false,
+          lineStyle:{width:2.2,color:'#b07d2a'},itemStyle:{color:'#b07d2a'},z:6},
+        {name:'唐奇安55高',type:'line',data:P.stg.donchian.hi55,showSymbol:false,connectNulls:false,
+          lineStyle:{width:1.1,color:'rgba(196,120,60,0.8)',type:'dashed'},itemStyle:{color:'#c4783c'},z:4},
+        {name:'唐奇安55低',type:'line',data:P.stg.donchian.lo55,showSymbol:false,connectNulls:false,
+          lineStyle:{width:1.1,color:'rgba(196,120,60,0.8)',type:'dashed'},itemStyle:{color:'#c4783c'},z:4},
+        {name:'唐奇安20高',type:'line',data:P.stg.donchian.hi20,showSymbol:false,connectNulls:false,
+          lineStyle:{width:1,color:'rgba(120,120,196,0.62)',type:'dotted'},itemStyle:{color:'#7878c4'},z:4},
+        {name:'唐奇安20低',type:'line',data:P.stg.donchian.lo20,showSymbol:false,connectNulls:false,
+          lineStyle:{width:1,color:'rgba(120,120,196,0.62)',type:'dotted'},itemStyle:{color:'#7878c4'},z:4}
+      ]:[])
+    ]},true);
+}
+function c7nav(){
+  // 净值曲线对照保留：折叠区，避免改图后丢失原主推档 vs tight vs 买入持有对比
+  const W=P.n4w; if(!W) return;
+  const el=document.getElementById('chart7nav'); if(!el) return;
+  echarts.init(el).setOption({
+    tooltip:{trigger:'axis'}, legend:{data:['宽度改善换线(tau15)','tight主档定档','买入持有']},
+    grid:{left:56,right:24,top:40,bottom:48},
+    xAxis:{type:'category',data:W.dates,axisLabel:{fontSize:10,hideOverlap:true}},
+    yAxis:{type:'value',name:'净值(起点100)',scale:true},
+    dataZoom:[{type:'inside',zoomOnMouseWheel:'shift',moveOnMouseMove:false},{type:'slider',brushSelect:false,handleSize:'140%',showDetail:true,height:22,bottom:4,handleStyle:{color:'#2b5cff',borderColor:'#fff',borderWidth:2}}],
+    series:[
+      {name:'宽度改善换线(tau15)',type:'line',data:W.nav,showSymbol:false,lineStyle:{width:1.7,color:'#3a7d99'},itemStyle:{color:'#3a7d99'}},
+      ...(P.n4?[{name:'tight主档定档',type:'line',data:P.n4.nav,showSymbol:false,lineStyle:{width:1.3,color:'#d64545',type:'dashed'},itemStyle:{color:'#d64545'}}]:[]),
+      {name:'买入持有',type:'line',data:W.benchSeries,showSymbol:false,lineStyle:{width:1.2,color:'#9aa3b2'},itemStyle:{color:'#9aa3b2'}}
+    ]
+  });
+}
+function c8(){
+  if(!P.n4w6) return;
+  echarts.init(document.getElementById('chart8')).setOption({
+    tooltip:{trigger:'axis'}, legend:{data:['widthgap+006','widthgap+009/008','tight+006','买入持有']},
+    grid:{left:56,right:24,top:40,bottom:48},
+    xAxis:{type:'category',data:P.n4w6.dates,axisLabel:{fontSize:10,hideOverlap:true}},
+    yAxis:{type:'value',name:'净值(起点100)',scale:true},
+    dataZoom:[{type:'inside',zoomOnMouseWheel:'shift',moveOnMouseMove:false},{type:'slider',brushSelect:false,handleSize:'140%',showDetail:true,height:22,bottom:4,handleStyle:{color:'#2b5cff',borderColor:'#fff',borderWidth:2}}],
+    series:[
+      {name:'widthgap+006',type:'line',data:P.n4w6.nav,showSymbol:false,lineStyle:{width:1.7,color:'#8a6bb0'},itemStyle:{color:'#8a6bb0'}},
+      ...(P.n4w?[{name:'widthgap+009/008',type:'line',data:P.n4w.nav,showSymbol:false,lineStyle:{width:1.3,color:'#3a7d99',type:'dashed'},itemStyle:{color:'#3a7d99'}}]:[]),
+      ...(P.n4e6?[{name:'tight+006',type:'line',data:P.n4e6.nav,showSymbol:false,lineStyle:{width:1.1,color:'#2f8f6b',type:'dashed'},itemStyle:{color:'#2f8f6b'}}]:[]),
+      {name:'买入持有',type:'line',data:P.n4w6.benchSeries,showSymbol:false,lineStyle:{width:1.2,color:'#9aa3b2'},itemStyle:{color:'#9aa3b2'}}
+    ]
+  });
+}
+function c9(){
+  var el=document.getElementById('chart9'); if(!el||!P.exitNav) return;
+  var names=Object.keys(P.exitNav);
+  var palette=['#8a6bb0','#2f8f6b','#d64545','#e08b2a','#2b5cff'];
+  var series=names.map(function(n,i){return {name:n,type:'line',data:P.exitNav[n],showSymbol:false,
+    lineStyle:{width:1.7,color:palette[i%palette.length]},itemStyle:{color:palette[i%palette.length]}};});
+  echarts.init(el).setOption({
+    tooltip:{trigger:'axis'},legend:{type:'scroll',data:names,top:0},
+    grid:{left:56,right:24,top:52,bottom:48},
+    xAxis:{type:'category',data:P.dates,axisLabel:{fontSize:10,hideOverlap:true}},
+    yAxis:{type:'value',name:'净值(起点100)',scale:true},
+    dataZoom:[{type:'inside',zoomOnMouseWheel:'shift',moveOnMouseMove:false},{type:'slider',brushSelect:false,handleSize:'140%',showDetail:true,height:22,bottom:4,handleStyle:{color:'#2b5cff',borderColor:'#fff',borderWidth:2}}],
+    series:series
+  });
+}
+function cRS(){
+  // 参考层（仅注入 P.stg 的标的）：温斯坦 RS 相对强度 = __RSBENCH__ 收盘比，归一化起点 100，叠其 MA150。
+  // 🚨 判读用：RS 走弱 ≠ 卖出信号（实测按 RS 过滤 −609.49pp，8/8 参数格全等 ⇒ 方向问题非调参）。
+  var el=document.getElementById('chartRS'); if(!el||!P.stg||!P.stg.rs) return;
+  var R0=P.stg.rs;
+  echarts.init(el).setOption({
+    tooltip:{trigger:'axis'},
+    legend:{data:['__RSLEGEND__','RS 的 MA150'],top:0,textStyle:{fontSize:10}},
+    grid:{left:56,right:24,top:38,bottom:44},
+    xAxis:{type:'category',data:R0.dates,axisLabel:{fontSize:10,hideOverlap:true}},
+    yAxis:{type:'value',scale:true,name:'相对强度',nameTextStyle:{fontSize:10}},
+    dataZoom:[{type:'inside',zoomOnMouseWheel:'shift',moveOnMouseMove:false},
+      {type:'slider',brushSelect:false,handleSize:'140%',showDetail:true,height:20,bottom:4,
+       handleStyle:{color:'#2b5cff',borderColor:'#fff',borderWidth:2}}],
+    series:[
+      {name:'__RSLEGEND__',type:'line',data:R0.rs,showSymbol:false,
+       lineStyle:{width:1.6,color:'#8a6bb0'},itemStyle:{color:'#8a6bb0'}},
+      {name:'RS 的 MA150',type:'line',data:R0.ma,showSymbol:false,
+       lineStyle:{width:1.2,color:'#9aa3b2',type:'dashed'},itemStyle:{color:'#9aa3b2'}}
+    ]
+  });
+}
+function tabNear(t){
+  document.getElementById('nearChart').className=(t==='chart'?'':'hide');
+  document.getElementById('nearTable').className=(t==='table'?'':'hide');
+  if(t==='table'){}else{}
+}
+function tabPair(t){
+  document.getElementById('pairChart').className=(t==='chart'?'':'hide');
+  document.getElementById('pairTable').className=(t==='table'?'':'hide');
+}
+c0();c1();c2();c4();c5();c7();c7nav();c9();cRS();
+document.querySelectorAll('.fold').forEach(function(d){d.addEventListener('toggle',function(){if(!d.open)return;d.querySelectorAll('.chart').forEach(function(el){var ins=echarts.getInstanceByDom(el);if(ins)ins.resize();});});});
+// 2026-12-04 修复「蜡烛挤左侧/右侧空白」：面板宽度延迟稳定后 init 画布宽度不对 → 全局 resize
+// 🚨 2026-12-05（用户「缩放近1年又不行了」）：y 轴原来固定 max=全周期最高×1.22(≈39)，
+//    缩到近 1 年后 K 线被压在下方 1/4 处、看着像"没缩放" ⇒ 按可见窗口重算 y 范围。
+function fitYAxis(ins){if(!ins)return;
+  var o=ins.getOption();var cs=(o.series||[]).filter(function(s){return s.type==='candlestick';})[0];
+  if(!cs||!cs.data||!cs.data.length)return;
+  var dz=(o.dataZoom&&o.dataZoom[0])||{start:0,end:100};
+  var n=cs.data.length;
+  var i0=Math.max(0,Math.floor(n*dz.start/100)-3),i1=Math.min(n,Math.ceil(n*dz.end/100)+3);
+  var hi=-Infinity,lo=Infinity;
+  for(var i=i0;i<i1;i++){var d=cs.data[i];if(!d)continue;
+    var h=Array.isArray(d)?+d[3]:+d,l=Array.isArray(d)?+d[2]:+d;
+    if(isFinite(h)&&h>hi)hi=h;if(isFinite(l)&&l<lo)lo=l;}
+  if(!isFinite(hi)||!isFinite(lo))return;
+  // 🚨 廿六轮：y 轴只按蜡烛定界时，「端点圆点 / 当前通道线及延长 / 买卖三角」若价更高就被裁掉，
+  //   看上去就是「线冲出图外、圆点不在线上」。⇒ 把这些必看元素一并纳入可见区间定界。
+  var keep={'顶端点':1,'底端点':1,'当前通道压线':1,'当前通道撑线':1,
+            '压线延长(虚线)':1,'撑线延长(虚线)':1,'入场':1,'离场':1,
+            // 参考层（仅注入 P.stg 的标的）：MA150 / 唐奇安 55 也要纳入定界，否则缩放后被裁出图外
+            'MA150(温斯坦30周)':1,'唐奇安55高':1,'唐奇安55低':1};
+  var cats=(o.xAxis&&o.xAxis[0]&&o.xAxis[0].data)||[];var cidx={};
+  for(var ci=0;ci<cats.length;ci++){cidx[cats[ci]]=ci;}
+  (o.series||[]).forEach(function(s){
+    if(!keep[s.name]||!s.data)return;
+    for(var j=0;j<s.data.length;j++){
+      var it=s.data[j]; if(it==null) continue;
+      var v=null,k=-1;
+      if(typeof it==='number'){v=it;k=j;}
+      else if(Array.isArray(it)){v=+it[1];k=(typeof it[0]==='number')?it[0]:cidx[it[0]];}
+      else if(it.value!=null){var vv=it.value;v=+vv[1];k=(typeof vv[0]==='number')?vv[0]:cidx[vv[0]];}
+      if(!isFinite(v)||k==null||k<0||k<i0||k>=i1)continue;
+      if(v>hi)hi=v;if(v<lo)lo=v;
+    }
+  });
+  var pad=(hi-lo)*0.12||1;
+  ins.setOption({yAxis:{min:+Math.max(0,lo-pad).toFixed(2),max:+(hi+pad).toFixed(2)}});
+}
+function zr(id,days){var el=document.getElementById(id);if(!el)return;var ins=window.echarts&&echarts.getInstanceByDom(el);if(!ins)return;var n=((ins.getOption().xAxis&&ins.getOption().xAxis[0]&&ins.getOption().xAxis[0].data)||[]).length;if(!days||!n){ins.dispatchAction({type:'dataZoom',start:0,end:100});fitYAxis(ins);return;}var st=Math.max(0,100-days/n*100);ins.dispatchAction({type:'dataZoom',start:st,end:100});fitYAxis(ins);}
+function resizeAll(){document.querySelectorAll('.chart').forEach(function(el){var ins=echarts.getInstanceByDom(el);if(ins)ins.resize();});}
+window.addEventListener('resize',resizeAll);
+setTimeout(resizeAll,60); setTimeout(resizeAll,400); setTimeout(resizeAll,1200);
+// 首屏也让 y 轴贴合全周期可见区间（与点「全部」后的结果一致，避免 39→35 的跳动）
+setTimeout(function(){var el=document.getElementById('chart7');var ins=window.echarts&&echarts.getInstanceByDom(el);if(ins)fitYAxis(ins);},150);
+if(window.ResizeObserver){var ro=new ResizeObserver(function(){resizeAll();});document.querySelectorAll('.chart').forEach(function(el){ro.observe(el);});}
+</script>
+</body></html>

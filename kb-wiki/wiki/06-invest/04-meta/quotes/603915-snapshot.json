@@ -1,0 +1,33 @@
+{
+ "code": "603915",
+ "name": "国茂股份",
+ "secid": "sh603915",
+ "fetch_time": null,
+ "snapshot": {
+  "name": "国茂股份",
+  "last": 13.7,
+  "high": 14.05,
+  "low": 13.61,
+  "open": 14.05,
+  "prev_close": 14.19,
+  "pct": -3.45,
+  "volume_lots": 76180,
+  "amount_cny": 104940000.0,
+  "mkt_cap_cny": 9150000000.0,
+  "float_cap_cny": 8996000000.0,
+  "pe_ttm": 33.44,
+  "pb": 2.38
+ },
+ "fund_flow_recent": null,
+ "indexes": null,
+ "sector_rank": null,
+ "units": "价格元；成交量为手；金额为元；市值为元",
+ "data_point": "2026-12-01",
+ "date_fixes": [],
+ "source": "sina_day+sina_min+tencent_qt（东财push2被沙盒代理挡，降级通道）",
+ "stale_fields": [
+  "fund_flow_recent",
+  "indexes",
+  "sector_rank"
+ ]
+}

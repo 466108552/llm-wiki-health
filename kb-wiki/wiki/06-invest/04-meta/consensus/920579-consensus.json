@@ -1,0 +1,89 @@
+{
+  "code": "920579",
+  "name": "机科股份",
+  "as_of": "2026-12-06T16:56:45+08:00",
+  "close_used": 12.92,
+  "years": [
+    {
+      "year": 2023,
+      "mark": "A",
+      "eps": 0.3176,
+      "bvps": 4.01,
+      "roe_pct": 15.55,
+      "net_profit_yi": 0.41,
+      "implied_pe": 40.68,
+      "implied_pb": 3.22,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2024,
+      "mark": "A",
+      "eps": 0.0904,
+      "bvps": 4.03,
+      "roe_pct": 2.21,
+      "net_profit_yi": 0.12,
+      "implied_pe": 142.86,
+      "implied_pb": 3.21,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2025,
+      "mark": "A",
+      "eps": -0.2938,
+      "bvps": 3.7072,
+      "roe_pct": -7.57,
+      "net_profit_yi": -0.38,
+      "implied_pe": null,
+      "implied_pb": 3.49,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    }
+  ],
+  "rating": [],
+  "progress": null,
+  "revision_summary": {
+    "count": 0,
+    "detail": [],
+    "rule": "|修正幅度| ≤ 0.5% 记持平（避免四舍五入被读成上修）"
+  },
+  "forecast_inst_count": 0,
+  "warnings": [
+    {
+      "notice_date": "2026-01-29",
+      "report_date": "2025-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": -0.45,
+      "amount_upper_yi": -0.35,
+      "yoy_lower_pct": -484.28,
+      "yoy_upper_pct": -398.89,
+      "content": "预计2025年1-12月归属于上市公司股东的净利润亏损:3,500万元至4,500万元。"
+    },
+    {
+      "notice_date": "2025-01-23",
+      "report_date": "2024-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 0.09,
+      "amount_upper_yi": 0.12,
+      "yoy_lower_pct": -77.39,
+      "yoy_upper_pct": -70.82,
+      "content": "预计2024年1-12月归属于上市公司股东的净利润盈利:930万元至1,200万元,同比上年下降:70.82%至77.39%。"
+    }
+  ],
+  "gates": {
+    "no_target_price": "R1：隐含 PE/PB 为现价÷预期值的客观换算，不是目标估值",
+    "no_direction": "R5：一致预期是市场看法的记录，不是本库判断"
+  },
+  "caveats": [
+    "一致预期为卖方覆盖机构均值，覆盖家数少的年份代表性弱（见 forecast_inst_count）",
+    "隐含 PE 用当前收盘价，价格变动后需重跑",
+    "业绩预告区间为公告原文，正式财报可能落在区间外（预告修正/审计调整）"
+  ]
+}

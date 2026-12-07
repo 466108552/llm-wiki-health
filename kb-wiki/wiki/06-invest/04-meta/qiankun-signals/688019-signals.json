@@ -1,119 +1,118 @@
 {
   "code": "688019",
-  "date": "2026-11-27",
-  "built_at": "2026-11-29T19:12:24+08:00",
+  "date": "2026-12-02",
+  "built_at": "2026-12-02T19:30:05+08:00",
   "units": "价格 元CNY / 量 手 / 幅度 %",
   "facts": {
     "prev_close": {
-      "value": 190.71,
-      "date": "2026-11-26"
+      "value": 237.51,
+      "date": "2026-12-01"
     },
     "open": {
-      "value": 192.96,
-      "gap_vs_prev_close_pct": 1.18,
+      "value": 239.39,
+      "gap_vs_prev_close_pct": 0.79,
       "position": "开高"
     },
     "first_bar_5min": {
-      "dt": "2026-11-27 09:35",
-      "open": 192.96,
-      "close": 195.87,
-      "direction": "红",
-      "volume_lots": 4847.0,
-      "volume_vs_5d_avg_ratio": 0.75,
-      "volume_tag": "量萎缩",
-      "avg_5d_first_bar_volume": 6451.0,
+      "dt": "2026-12-02 09:35",
+      "open": 239.39,
+      "close": 238.98,
+      "direction": "黑",
+      "volume_lots": 603315.0,
+      "volume_vs_5d_avg_ratio": 71.21,
+      "volume_tag": "量放大",
+      "avg_5d_first_bar_volume": 8472.0,
       "compare_days": [
-        "2026-11-20",
-        "2026-11-23",
         "2026-11-24",
         "2026-11-25",
-        "2026-11-26"
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-30"
       ]
     },
     "close": {
-      "value": 228.85,
-      "vs_prev_close_pct": 20.0,
+      "value": 240.1,
+      "vs_prev_close_pct": 1.09,
       "tag": "收红"
     },
-    "high": 228.85,
-    "low": 191.8,
-    "volume_lots": 105233.0
+    "high": 243.88,
+    "low": 232.58,
+    "volume_lots": 8008540.0
   },
   "pattern": {
-    "grid": "开高红",
-    "volume": "量萎缩",
+    "grid": "开高黑",
+    "volume": "量放大",
     "close": "收红",
-    "composite": "开高红 · 量萎缩 · 收红"
+    "composite": "开高黑 · 量放大 · 收红"
   },
   "ma_structure": {
-    "date": "2026-11-27",
+    "date": "2026-12-02",
     "as_of_match": true,
     "lines": {
       "ma5": {
-        "value": 208.026,
-        "slope_5d_pct": -2.77,
-        "price_vs_pct": 10.01
+        "value": 228.636,
+        "slope_5d_pct": 9.33,
+        "price_vs_pct": 5.01
       },
       "ma12": {
-        "value": 211.895,
-        "slope_5d_pct": -0.58,
-        "price_vs_pct": 8.0
+        "value": 218.2967,
+        "slope_5d_pct": 2.67,
+        "price_vs_pct": 9.99
       },
       "ma72": {
-        "value": 214.8079,
-        "slope_5d_pct": -1.25,
-        "price_vs_pct": 6.54
+        "value": 214.5657,
+        "slope_5d_pct": -0.62,
+        "price_vs_pct": 11.9
       },
       "ma20": {
-        "value": 208.56,
-        "slope_5d_pct": 4.9,
-        "price_vs_pct": 9.73
+        "value": 216.06,
+        "slope_5d_pct": 6.03,
+        "price_vs_pct": 11.13
       },
       "ma60": {
-        "value": 208.2385,
-        "slope_5d_pct": -1.25,
-        "price_vs_pct": 9.9
+        "value": 208.4785,
+        "slope_5d_pct": -0.38,
+        "price_vs_pct": 15.17
       }
     },
     "alignment": {
-      "tag": "空头排列",
-      "detail": "MA5 < MA12 < MA72，三线依次向下",
-      "since": "2026-11-24",
+      "tag": "多头排列",
+      "detail": "MA5 > MA12 > MA72，三线依次向上",
+      "since": "2026-12-01",
       "evidence_src": "SELF-DEFINED（阈值口径为脚本约定，非原书原文）"
     },
     "cross": {
       "ma5_ma12": {
-        "type": "死叉",
-        "date": "2026-11-24",
-        "bars_ago": 3
+        "type": "金叉",
+        "date": "2026-11-30",
+        "bars_ago": 2
       },
       "ma12_ma72": {
-        "type": "死叉",
-        "date": "2026-08-07",
-        "bars_ago": 74
+        "type": "金叉",
+        "date": "2026-12-01",
+        "bars_ago": 1
       }
     },
-    "stage_hint": "下跌候选（5<12<72 三线空头）",
+    "stage_hint": "上涨格局候选（5>12>72 三线多头）——仍须结构/量能/指数三组指标确认",
     "evidence_src": "5/12/72 = 一手原文 SRC-20261129-QK-002；量化阈值 = SELF-DEFINED",
     "note": "均线只给「阶段前提」的客观读数，阶段结论仍由人判定（R6.2）"
   },
   "matched_rules": [
     {
       "opens": [
-        "开高红",
-        "开高十字"
+        "开高黑"
       ],
       "vols": [
-        "量萎缩",
-        "量微缩"
+        "量微增",
+        "量放大"
       ],
       "closes": [
-        "收红",
-        "收黑"
+        "收红"
       ],
-      "result": "2 依然建仓",
-      "need": null,
-      "gate": "free"
+      "result": "买入（市场乐观、主力洗盘结束、准备进攻）",
+      "need": "上涨格局",
+      "note": "工作表2 第14行原文；精确表无此条（精确表开高黑均以收黑为条件）",
+      "gate": "support"
     }
   ],
   "thresholds": {

@@ -1,0 +1,611 @@
+{
+  "meta": {
+    "rulebook": "PL-RULEBOOK-001（QK-TR-24 / 25 / 26 / 27 / 28）",
+    "src": "SRC-20261205-SPACE-001",
+    "generated_by": "scripts/probe_space_measurement.py",
+    "note": "判读层；全部 hfq 空间；枢轴/极值均为描述器而非预测器（含随机对照）；不产买卖指令（R1/R5/R6.3）。"
+  },
+  "symbols": {
+    "600406": {
+      "code": "600406",
+      "data": {
+        "hfq_bars": 3960,
+        "range": [
+          "2010-01-04",
+          "2026-12-04"
+        ]
+      },
+      "QK-TR-24": {
+        "price_space": "hfq，复用 QK-TR-22 端点形态颈线",
+        "tol": 0.03,
+        "count": 6,
+        "by_type": {
+          "W底": 4,
+          "M头": 2
+        },
+        "recent": [
+          {
+            "pattern": "W底",
+            "neckline": 994.457,
+            "neck_date": "2023-01-17",
+            "extreme": 864.742,
+            "H": 129.715,
+            "project_up": 1124.172,
+            "confirm_date": "2023-01-05",
+            "confirm_idx": 20
+          },
+          {
+            "pattern": "W底",
+            "neckline": 1020.148,
+            "neck_date": "2023-06-20",
+            "extreme": 875.219,
+            "H": 144.929,
+            "project_up": 1165.077,
+            "confirm_date": "2024-02-02",
+            "confirm_idx": 23
+          },
+          {
+            "pattern": "W底",
+            "neckline": 1335.498,
+            "neck_date": "2024-10-08",
+            "extreme": 971.672,
+            "H": 363.826,
+            "project_up": 1699.324,
+            "confirm_date": "2025-09-04",
+            "confirm_idx": 27
+          },
+          {
+            "pattern": "M头",
+            "neckline": 302.663,
+            "neck_date": "2013-06-25",
+            "extreme": 415.573,
+            "H": 112.91,
+            "project_down": 189.753,
+            "confirm_date": "2013-05-21",
+            "confirm_idx": 2
+          },
+          {
+            "pattern": "M头",
+            "neckline": 875.219,
+            "neck_date": "2023-01-05",
+            "extreme": 1020.148,
+            "H": 144.929,
+            "project_down": 730.29,
+            "confirm_date": "2023-06-20",
+            "confirm_idx": 22
+          }
+        ]
+      },
+      "QK-TR-25": {
+        "price_space": "hfq TR",
+        "n": 14,
+        "mult": 1.5,
+        "latest_atr": 19.41,
+        "latest_close": 1146.22,
+        "band_pct_of_close": 2.54
+      },
+      "QK-TR-26": {
+        "price_space": "hfq t-1 H/L/C",
+        "tol_pct": 1.0,
+        "latest": {
+          "p": 1135.533,
+          "r1": 1146.487,
+          "s1": 1129.257
+        },
+        "stats": {
+          "bars": 3958,
+          "r1_hit": 2211,
+          "s1_hit": 2278,
+          "r1_hit_pct": 55.86,
+          "s1_hit_pct": 57.55,
+          "naive_high_hit_pct": 50.45,
+          "naive_low_hit_pct": 50.0,
+          "r1_excess_pp": 5.41,
+          "s1_excess_pp": 7.55
+        }
+      },
+      "QK-TR-27": {
+        "price_space": "hfq + hfq volume",
+        "window": 20,
+        "vol_th": 1.5,
+        "up_shadow_th": 0.5,
+        "spring_count": 7,
+        "upthrust_count": 11,
+        "recent_spring": [
+          {
+            "break_date": "2021-05-24",
+            "recover_date": "2021-05-25",
+            "support": 711.34,
+            "close": 695.56,
+            "vol_ratio": 2.76
+          },
+          {
+            "break_date": "2021-12-29",
+            "recover_date": "2021-12-30",
+            "support": 1172.02,
+            "close": 1162.28,
+            "vol_ratio": 1.55
+          },
+          {
+            "break_date": "2022-01-28",
+            "recover_date": "2022-02-07",
+            "support": 1053.73,
+            "close": 1033.96,
+            "vol_ratio": 1.6
+          }
+        ],
+        "recent_upthrust": [
+          {
+            "date": "2019-10-14",
+            "resistance": 550.6,
+            "close": 565.21,
+            "up_shadow": 0.604,
+            "vol_ratio": 1.92
+          },
+          {
+            "date": "2023-07-05",
+            "resistance": 1029.72,
+            "close": 1036.14,
+            "up_shadow": 0.833,
+            "vol_ratio": 1.71
+          },
+          {
+            "date": "2025-11-06",
+            "resistance": 1142.45,
+            "close": 1150.47,
+            "up_shadow": 0.549,
+            "vol_ratio": 1.91
+          }
+        ]
+      },
+      "QK-TR-28": {
+        "price_space": "hfq",
+        "window": 20,
+        "doji_th": 0.3,
+        "count": 227,
+        "by_kind": {
+          "high": 128,
+          "low": 99
+        },
+        "recent": [
+          {
+            "extreme_date": "2026-08-27",
+            "next_date": "2026-08-28",
+            "kind": "low",
+            "doji_ratio": 0.037
+          },
+          {
+            "extreme_date": "2026-09-08",
+            "next_date": "2026-09-09",
+            "kind": "low",
+            "doji_ratio": 0.179
+          },
+          {
+            "extreme_date": "2026-09-15",
+            "next_date": "2026-09-16",
+            "kind": "low",
+            "doji_ratio": 0.14
+          },
+          {
+            "extreme_date": "2026-10-19",
+            "next_date": "2026-10-20",
+            "kind": "high",
+            "doji_ratio": 0.0
+          },
+          {
+            "extreme_date": "2026-11-16",
+            "next_date": "2026-11-17",
+            "kind": "high",
+            "doji_ratio": 0.275
+          }
+        ],
+        "baseline": {
+          "doji_threshold": 0.3,
+          "extreme_events": 227,
+          "baseline_rate_pct": 34.05,
+          "note": "极值后十字星比例 vs 全样本基线；差值仅描述性，非预测器"
+        }
+      },
+      "plateau": {
+        "spring_by_window": [
+          {
+            "window": 15,
+            "count": 7
+          },
+          {
+            "window": 20,
+            "count": 7
+          },
+          {
+            "window": 25,
+            "count": 7
+          }
+        ],
+        "upthrust_by_window_and_us": [
+          {
+            "window": 15,
+            "count": 14
+          },
+          {
+            "window": 20,
+            "count": 11
+          },
+          {
+            "window": 25,
+            "count": 9
+          },
+          {
+            "up_shadow": 0.4,
+            "count": 21
+          },
+          {
+            "up_shadow": 0.45,
+            "count": 17
+          },
+          {
+            "up_shadow": 0.5,
+            "count": 11
+          },
+          {
+            "up_shadow": 0.55,
+            "count": 8
+          },
+          {
+            "up_shadow": 0.6,
+            "count": 5
+          }
+        ],
+        "extreme_by_doji": [
+          {
+            "doji": 0.25,
+            "count": 198
+          },
+          {
+            "doji": 0.3,
+            "count": 227
+          },
+          {
+            "doji": 0.35,
+            "count": 244
+          },
+          {
+            "doji": 0.4,
+            "count": 264
+          }
+        ],
+        "spring_non_single": true,
+        "upthrust_non_single": true,
+        "extreme_non_single": true
+      },
+      "assertions": [
+        {
+          "id": "M1",
+          "ok": true,
+          "detail": "hfq 3960 根升序无重=True"
+        },
+        {
+          "id": "M2",
+          "ok": true,
+          "detail": "Measured Move 非法（H<=0 或投射不等于颈线±H）0/6"
+        },
+        {
+          "id": "M3",
+          "ok": true,
+          "detail": "ATR 全正=True、截断重算逐值相等=True、系数 1.5 锁定"
+        },
+        {
+          "id": "M4",
+          "ok": true,
+          "detail": "枢轴 S1<=P<=R1 违例 0、截断重算=True、R1/S1 命中 55.86/57.55% vs 朴素 50.45/50.0%（超 5.41/7.55pp，描述器非预测器）"
+        },
+        {
+          "id": "M5",
+          "ok": true,
+          "detail": "威科夫违例 spring 0/upthrust 0、阈值非单点 spring=True/upthrust=True"
+        },
+        {
+          "id": "M6",
+          "ok": true,
+          "detail": "极值不延续违例 0/227、阈值非单点=True、基线十字星 34.05%（描述器非预测器）"
+        },
+        {
+          "id": "M7",
+          "ok": true,
+          "detail": "五卡仅登记结构幅度/容错/参考位/事件，无买卖指令字段，不进 gate（R1/R5/R6.3）"
+        }
+      ],
+      "all_ok": true
+    },
+    "600309": {
+      "code": "600309",
+      "data": {
+        "hfq_bars": 3970,
+        "range": [
+          "2010-01-04",
+          "2026-12-04"
+        ]
+      },
+      "QK-TR-24": {
+        "price_space": "hfq，复用 QK-TR-22 端点形态颈线",
+        "tol": 0.03,
+        "count": 3,
+        "by_type": {
+          "W底": 2,
+          "M头": 1
+        },
+        "recent": [
+          {
+            "pattern": "W底",
+            "neckline": 473.093,
+            "neck_date": "2011-03-29",
+            "extreme": 268.185,
+            "H": 204.908,
+            "project_up": 678.001,
+            "confirm_date": "2011-12-15",
+            "confirm_idx": 2
+          },
+          {
+            "pattern": "W底",
+            "neckline": 1559.762,
+            "neck_date": "2020-01-20",
+            "extreme": 1212.366,
+            "H": 347.396,
+            "project_up": 1907.158,
+            "confirm_date": "2020-04-27",
+            "confirm_idx": 14
+          },
+          {
+            "pattern": "M头",
+            "neckline": 2020.679,
+            "neck_date": "2024-02-02",
+            "extreme": 3021.846,
+            "H": 1001.167,
+            "project_down": 1019.512,
+            "confirm_date": "2024-10-08",
+            "confirm_idx": 21
+          }
+        ]
+      },
+      "QK-TR-25": {
+        "price_space": "hfq TR",
+        "n": 14,
+        "mult": 1.5,
+        "latest_atr": 41.978,
+        "latest_close": 2151.62,
+        "band_pct_of_close": 2.93
+      },
+      "QK-TR-26": {
+        "price_space": "hfq t-1 H/L/C",
+        "tol_pct": 1.0,
+        "latest": {
+          "p": 2204.547,
+          "r1": 2215.083,
+          "s1": 2192.503
+        },
+        "stats": {
+          "bars": 3968,
+          "r1_hit": 2273,
+          "s1_hit": 2295,
+          "r1_hit_pct": 57.28,
+          "s1_hit_pct": 57.84,
+          "naive_high_hit_pct": 50.76,
+          "naive_low_hit_pct": 51.71,
+          "r1_excess_pp": 6.53,
+          "s1_excess_pp": 6.12
+        }
+      },
+      "QK-TR-27": {
+        "price_space": "hfq + hfq volume",
+        "window": 20,
+        "vol_th": 1.5,
+        "up_shadow_th": 0.5,
+        "spring_count": 9,
+        "upthrust_count": 11,
+        "recent_spring": [
+          {
+            "break_date": "2022-10-19",
+            "recover_date": "2022-10-20",
+            "support": 2476.57,
+            "close": 2454.25,
+            "vol_ratio": 2.19
+          },
+          {
+            "break_date": "2024-06-28",
+            "recover_date": "2024-07-01",
+            "support": 2448.86,
+            "close": 2418.51,
+            "vol_ratio": 1.57
+          },
+          {
+            "break_date": "2024-07-30",
+            "recover_date": "2024-07-31",
+            "support": 2331.72,
+            "close": 2275.53,
+            "vol_ratio": 1.71
+          }
+        ],
+        "recent_upthrust": [
+          {
+            "date": "2021-12-13",
+            "resistance": 2849.31,
+            "close": 2925.56,
+            "up_shadow": 0.684,
+            "vol_ratio": 2.38
+          },
+          {
+            "date": "2022-06-09",
+            "resistance": 2458.51,
+            "close": 2460.77,
+            "up_shadow": 0.531,
+            "vol_ratio": 1.61
+          },
+          {
+            "date": "2023-07-31",
+            "resistance": 2759.01,
+            "close": 2801.65,
+            "up_shadow": 0.678,
+            "vol_ratio": 1.72
+          }
+        ]
+      },
+      "QK-TR-28": {
+        "price_space": "hfq",
+        "window": 20,
+        "doji_th": 0.3,
+        "count": 217,
+        "by_kind": {
+          "high": 126,
+          "low": 91
+        },
+        "recent": [
+          {
+            "extreme_date": "2026-06-04",
+            "next_date": "2026-06-05",
+            "kind": "low",
+            "doji_ratio": 0.088
+          },
+          {
+            "extreme_date": "2026-09-16",
+            "next_date": "2026-09-17",
+            "kind": "low",
+            "doji_ratio": 0.273
+          },
+          {
+            "extreme_date": "2026-09-24",
+            "next_date": "2026-09-28",
+            "kind": "low",
+            "doji_ratio": 0.06
+          },
+          {
+            "extreme_date": "2026-10-13",
+            "next_date": "2026-10-14",
+            "kind": "low",
+            "doji_ratio": 0.273
+          },
+          {
+            "extreme_date": "2026-11-24",
+            "next_date": "2026-11-25",
+            "kind": "low",
+            "doji_ratio": 0.085
+          }
+        ],
+        "baseline": {
+          "doji_threshold": 0.3,
+          "extreme_events": 217,
+          "baseline_rate_pct": 31.61,
+          "note": "极值后十字星比例 vs 全样本基线；差值仅描述性，非预测器"
+        }
+      },
+      "plateau": {
+        "spring_by_window": [
+          {
+            "window": 15,
+            "count": 11
+          },
+          {
+            "window": 20,
+            "count": 9
+          },
+          {
+            "window": 25,
+            "count": 8
+          }
+        ],
+        "upthrust_by_window_and_us": [
+          {
+            "window": 15,
+            "count": 13
+          },
+          {
+            "window": 20,
+            "count": 11
+          },
+          {
+            "window": 25,
+            "count": 10
+          },
+          {
+            "up_shadow": 0.4,
+            "count": 20
+          },
+          {
+            "up_shadow": 0.45,
+            "count": 18
+          },
+          {
+            "up_shadow": 0.5,
+            "count": 11
+          },
+          {
+            "up_shadow": 0.55,
+            "count": 7
+          },
+          {
+            "up_shadow": 0.6,
+            "count": 6
+          }
+        ],
+        "extreme_by_doji": [
+          {
+            "doji": 0.25,
+            "count": 181
+          },
+          {
+            "doji": 0.3,
+            "count": 217
+          },
+          {
+            "doji": 0.35,
+            "count": 233
+          },
+          {
+            "doji": 0.4,
+            "count": 246
+          }
+        ],
+        "spring_non_single": true,
+        "upthrust_non_single": true,
+        "extreme_non_single": true
+      },
+      "assertions": [
+        {
+          "id": "M1",
+          "ok": true,
+          "detail": "hfq 3970 根升序无重=True"
+        },
+        {
+          "id": "M2",
+          "ok": true,
+          "detail": "Measured Move 非法（H<=0 或投射不等于颈线±H）0/3"
+        },
+        {
+          "id": "M3",
+          "ok": true,
+          "detail": "ATR 全正=True、截断重算逐值相等=True、系数 1.5 锁定"
+        },
+        {
+          "id": "M4",
+          "ok": true,
+          "detail": "枢轴 S1<=P<=R1 违例 0、截断重算=True、R1/S1 命中 57.28/57.84% vs 朴素 50.76/51.71%（超 6.53/6.12pp，描述器非预测器）"
+        },
+        {
+          "id": "M5",
+          "ok": true,
+          "detail": "威科夫违例 spring 0/upthrust 0、阈值非单点 spring=True/upthrust=True"
+        },
+        {
+          "id": "M6",
+          "ok": true,
+          "detail": "极值不延续违例 0/217、阈值非单点=True、基线十字星 31.61%（描述器非预测器）"
+        },
+        {
+          "id": "M7",
+          "ok": true,
+          "detail": "五卡仅登记结构幅度/容错/参考位/事件，无买卖指令字段，不进 gate（R1/R5/R6.3）"
+        }
+      ],
+      "all_ok": true
+    }
+  },
+  "all_ok": true
+}

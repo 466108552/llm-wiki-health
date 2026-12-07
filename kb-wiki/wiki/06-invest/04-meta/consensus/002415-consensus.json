@@ -1,0 +1,366 @@
+{
+  "code": "002415",
+  "name": "海康威视",
+  "as_of": "2026-12-06T16:56:28+08:00",
+  "close_used": 33.92,
+  "years": [
+    {
+      "year": 2023,
+      "mark": "A",
+      "eps": 1.5393,
+      "bvps": 8.1832,
+      "roe_pct": 19.64,
+      "net_profit_yi": 141.08,
+      "implied_pe": 22.04,
+      "implied_pb": 4.15,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2024,
+      "mark": "A",
+      "eps": 1.3069,
+      "bvps": 8.7368,
+      "roe_pct": 15.34,
+      "net_profit_yi": 119.77,
+      "implied_pe": 25.96,
+      "implied_pb": 3.88,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2025,
+      "mark": "A",
+      "eps": 1.5489,
+      "bvps": 9.0943,
+      "roe_pct": 17.3,
+      "net_profit_yi": 141.95,
+      "implied_pe": 21.9,
+      "implied_pb": 3.73,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2026,
+      "mark": "E",
+      "eps": 1.9762,
+      "bvps": 10.2123,
+      "roe_pct": 19.64,
+      "net_profit_yi": 181.11,
+      "implied_pe": 17.16,
+      "implied_pb": 3.32,
+      "revision": {
+        "tag": "上修",
+        "delta_pct": 0.701,
+        "prev_eps": 1.9624375
+      }
+    },
+    {
+      "year": 2027,
+      "mark": "E",
+      "eps": 2.2329,
+      "bvps": 11.4489,
+      "roe_pct": 19.88,
+      "net_profit_yi": 204.59,
+      "implied_pe": 15.19,
+      "implied_pb": 2.96,
+      "revision": {
+        "tag": "上修",
+        "delta_pct": 0.591,
+        "prev_eps": 2.2198125
+      }
+    },
+    {
+      "year": 2028,
+      "mark": "E",
+      "eps": 2.5173,
+      "bvps": 13.0017,
+      "roe_pct": 19.94,
+      "net_profit_yi": 230.76,
+      "implied_pe": 13.47,
+      "implied_pb": 2.61,
+      "revision": {
+        "tag": "上修",
+        "delta_pct": 0.72,
+        "prev_eps": 2.499266666667
+      }
+    }
+  ],
+  "rating": [
+    {
+      "window": "1月内",
+      "org_count": 5,
+      "rating": "买入"
+    },
+    {
+      "window": "2月内",
+      "org_count": 4.77,
+      "rating": "买入"
+    },
+    {
+      "window": "3月内",
+      "org_count": 4.77,
+      "rating": "买入"
+    },
+    {
+      "window": "6月内",
+      "org_count": 4.69,
+      "rating": "买入"
+    },
+    {
+      "window": "1年内",
+      "org_count": 4.77,
+      "rating": "买入"
+    }
+  ],
+  "progress": {
+    "year": 2026,
+    "as_of_report": "2026-09-30",
+    "realized_cum_yi": 129.11,
+    "full_year_forecast_yi": 181.11,
+    "completion_pct": 71.3,
+    "note": "已实现为年初至今累计，与全年预测同口径比较；季度间不均衡时完成度不代表线性进度"
+  },
+  "revision_summary": {
+    "count": 3,
+    "detail": [
+      {
+        "year": 2026,
+        "tag": "上修",
+        "delta_pct": 0.701,
+        "prev_eps": 1.9624375
+      },
+      {
+        "year": 2027,
+        "tag": "上修",
+        "delta_pct": 0.591,
+        "prev_eps": 2.2198125
+      },
+      {
+        "year": 2028,
+        "tag": "上修",
+        "delta_pct": 0.72,
+        "prev_eps": 2.499266666667
+      }
+    ],
+    "rule": "|修正幅度| ≤ 0.5% 记持平（避免四舍五入被读成上修）"
+  },
+  "forecast_inst_count": 11,
+  "warnings": [
+    {
+      "notice_date": "2019-10-19",
+      "report_date": "2019-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": null,
+      "amount_upper_yi": null,
+      "yoy_lower_pct": 5,
+      "yoy_upper_pct": 20,
+      "content": "预计2019年1-12月归属于上市公司股东的净利润:同比上年上升:5%-20%。"
+    },
+    {
+      "notice_date": "2019-07-20",
+      "report_date": "2019-09-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": null,
+      "amount_upper_yi": null,
+      "yoy_lower_pct": 0,
+      "yoy_upper_pct": 15,
+      "content": "预计2019年1-9月归属于上市公司股东的净利润:比上年同期上升:0%-15%。"
+    },
+    {
+      "notice_date": "2019-04-20",
+      "report_date": "2019-06-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 37.33,
+      "amount_upper_yi": 45.62,
+      "yoy_lower_pct": -10,
+      "yoy_upper_pct": 10,
+      "content": "预计2019年1-6月归属于上市公司股东的净利润盈利:373,265.60万元-456,213.51万元,同比变动-10.00%至10.00%。"
+    },
+    {
+      "notice_date": "2018-10-20",
+      "report_date": "2018-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 103.52,
+      "amount_upper_yi": 122.34,
+      "yoy_lower_pct": 10,
+      "yoy_upper_pct": 30,
+      "content": "预计2018年1-12月归属于上市公司股东的净利润盈利1,035,194.06万元-1,223,411.16万元,比上年同期增加10%-30%"
+    },
+    {
+      "notice_date": "2018-07-21",
+      "report_date": "2018-09-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 70.76,
+      "amount_upper_yi": 83.06,
+      "yoy_lower_pct": 15,
+      "yoy_upper_pct": 35,
+      "content": "预计2018年1-9月归属于上市公司股东的净利润盈利707,573.63万元-830,629.92万元,比上年同期上升15%-35%"
+    },
+    {
+      "notice_date": "2018-04-21",
+      "report_date": "2018-06-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 37.85,
+      "amount_upper_yi": 44.44,
+      "yoy_lower_pct": 15,
+      "yoy_upper_pct": 35,
+      "content": "预计2018年1-6月归属于上市公司股东的净利润盈利378,527.80万元-444,358.72万元,比上年同期上升15%至35%"
+    },
+    {
+      "notice_date": "2017-10-31",
+      "report_date": "2017-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 85.38,
+      "amount_upper_yi": 100.23,
+      "yoy_lower_pct": 15,
+      "yoy_upper_pct": 35,
+      "content": "预计2017年1-12月归属于上市公司股东的净利润盈利:853,832.67万元-1,002,325.31万元,较上年同期增长:15%-35%"
+    },
+    {
+      "notice_date": "2017-07-22",
+      "report_date": "2017-09-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 55.8,
+      "amount_upper_yi": 65.5,
+      "yoy_lower_pct": 15,
+      "yoy_upper_pct": 35,
+      "content": "预计2017年1-9月归属于上市公司股东的净利润:557,952.68万元-654,987.92万元,比去年同期增长:15%-35%。"
+    },
+    {
+      "notice_date": "2017-04-14",
+      "report_date": "2017-06-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 29.98,
+      "amount_upper_yi": 35.19,
+      "yoy_lower_pct": 15,
+      "yoy_upper_pct": 35,
+      "content": "预计2017年1-6月归属于上市公司股东的净利润盈利:299,787.35万元-351,924.28万元,较上年同期增长:15.00%-35.00%"
+    },
+    {
+      "notice_date": "2016-10-12",
+      "report_date": "2016-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 67.49,
+      "amount_upper_yi": 79.23,
+      "yoy_lower_pct": 15,
+      "yoy_upper_pct": 35,
+      "content": "预计2016年1-12月归属于上市公司股东的净利润盈利674,940.71万元-792,321.70万元,较上年同期增长15%-35%"
+    },
+    {
+      "notice_date": "2016-07-23",
+      "report_date": "2016-09-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 41.47,
+      "amount_upper_yi": 49.01,
+      "yoy_lower_pct": 10,
+      "yoy_upper_pct": 30,
+      "content": "预计2016年1-9月归属于上市公司股东的净利润盈利414698.55万元-490,098.28万元,较上年同期增长10%-30%"
+    },
+    {
+      "notice_date": "2016-04-09",
+      "report_date": "2016-06-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 24.27,
+      "amount_upper_yi": 28.68,
+      "yoy_lower_pct": 10,
+      "yoy_upper_pct": 30,
+      "content": "预计2016年1-6月归属于上市公司股东的净利润盈利:242,717.39万元-286,847.83万元,同比上期增长10.00%-30.00%。"
+    },
+    {
+      "notice_date": "2016-01-19",
+      "report_date": "2015-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 58.32,
+      "amount_upper_yi": 62.98,
+      "yoy_lower_pct": 25,
+      "yoy_upper_pct": 35,
+      "content": "预计2015年1-12月归属于上市公司股东的净利润:583,171.08-629,824.77万元,同比上年增长:25%-35%"
+    },
+    {
+      "notice_date": "2015-07-23",
+      "report_date": "2015-09-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 35.23,
+      "amount_upper_yi": 40.65,
+      "yoy_lower_pct": 30,
+      "yoy_upper_pct": 50,
+      "content": "预计2015年1-9月归属于上市公司股东的净利润352,263.67万元至406,458.08万元,同比上年变动幅度30%至50%"
+    },
+    {
+      "notice_date": "2015-04-11",
+      "report_date": "2015-06-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 20.51,
+      "amount_upper_yi": 23.55,
+      "yoy_lower_pct": 35,
+      "yoy_upper_pct": 55,
+      "content": "预计2015年1-6月归属于上市公司股东的净利润205,146.19万元-235,538.22万元,同比上年增长35%-55%。"
+    },
+    {
+      "notice_date": "2015-03-12",
+      "report_date": "2015-03-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 10.3,
+      "amount_upper_yi": 10.99,
+      "yoy_lower_pct": 50,
+      "yoy_upper_pct": 60,
+      "content": "预计2015年1-3月归属于上市公司股东的净利润102,994.98-109,861.31万元,与上年同期相比增长50%-60%。"
+    },
+    {
+      "notice_date": "2014-10-16",
+      "report_date": "2014-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 42.93,
+      "amount_upper_yi": 49.07,
+      "yoy_lower_pct": 40,
+      "yoy_upper_pct": 60,
+      "content": "预计2014年1-12月归属于上市公司股东的净利润:盈利429,330.79-490,663.76万元,比上年同期增长:40%-60%"
+    },
+    {
+      "notice_date": "2014-07-19",
+      "report_date": "2014-09-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 23.76,
+      "amount_upper_yi": 27.28,
+      "yoy_lower_pct": 35,
+      "yoy_upper_pct": 55,
+      "content": "预计2014年1-9月归属于上市公司股东的净利润237,621.86-272,825.09万元,同比上年增长35%-55%"
+    },
+    {
+      "notice_date": "2014-04-22",
+      "report_date": "2014-03-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 6.08,
+      "amount_upper_yi": 6.98,
+      "yoy_lower_pct": 35,
+      "yoy_upper_pct": 55,
+      "content": "预计2014年1-3月归属于上市公司股东的净利润60,808.31 至 69,816.94万元,同比上年增长35% 至 55%"
+    },
+    {
+      "notice_date": "2014-04-22",
+      "report_date": "2014-06-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 13.31,
+      "amount_upper_yi": 15.28,
+      "yoy_lower_pct": 35,
+      "yoy_upper_pct": 55,
+      "content": "预计2014年1-6月归属于上市公司股东的净利润133,068.56万元-152,782.42万元,同比上年增长35%-55%。"
+    }
+  ],
+  "gates": {
+    "no_target_price": "R1：隐含 PE/PB 为现价÷预期值的客观换算，不是目标估值",
+    "no_direction": "R5：一致预期是市场看法的记录，不是本库判断"
+  },
+  "caveats": [
+    "一致预期为卖方覆盖机构均值，覆盖家数少的年份代表性弱（见 forecast_inst_count）",
+    "隐含 PE 用当前收盘价，价格变动后需重跑",
+    "业绩预告区间为公告原文，正式财报可能落在区间外（预告修正/审计调整）"
+  ]
+}

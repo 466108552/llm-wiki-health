@@ -1,0 +1,103 @@
+{
+ "code": "301606",
+ "name": "绿联科技",
+ "built_at": "2026-12-02T22:50:05+08:00",
+ "pool_size": 131,
+ "composite": 68.97279185875742,
+ "n_dims": 10,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 85.1048951048951,
+   "confidence": "high",
+   "raw": {
+    "seg_hhi_inv": 0.6834033799999999,
+    "cust_top1_inv": 0.8327
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 85.19764957264958,
+   "confidence": "high",
+   "raw": {
+    "rev_cagr3": 35.212005659918354,
+    "np_cagr3": 29.10389225118426,
+    "rev_yoy_latest": 44.264
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 77.43589743589745,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 37.323033333333335,
+    "nm_avg3": 7.690966666666667,
+    "roe_avg3": 22.636666666666667
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 32.56410256410256,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 0.5833333333333334,
+    "deduct_avg3": 95.55,
+    "ar_gap_inv": -118.166
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 85.55944055944056,
+   "confidence": "high",
+   "raw": {
+    "inv_days_inv": -109.9,
+    "capex_ocf_inv": 133.74
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 74.23076923076923,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -33.31,
+    "net_debt_ratio_inv": 16.232982939858694
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 86.15384615384616,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": 11.381533333333334,
+    "growth_premium": 27.84093867032353
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 55.71133167907361,
+   "confidence": "high",
+   "raw": {
+    "pe_cheap": 87.5,
+    "pb_cheap": 47.4
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 38.83794745194851,
+   "confidence": "high",
+   "raw": {
+    "dividend_n": 3,
+    "buyback_incentive_n": 6
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": 68.93203883495146,
+   "confidence": "high",
+   "raw": {
+    "anchor_n": 5,
+    "anchor_confirmed_ratio": 0.0
+   }
+  }
+ }
+}

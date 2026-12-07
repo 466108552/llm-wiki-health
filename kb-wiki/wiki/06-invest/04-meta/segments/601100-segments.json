@@ -1,0 +1,174 @@
+{
+  "code": "601100",
+  "name": "恒立液压",
+  "date": "2025-12-31",
+  "confidence": "medium",
+  "confidence_note": "东财 F10 转述年报/半年报「分部报告」，非一手 PDF；分部划分口径可能逐年调整，跨年比较须核年报原文",
+  "by_product": [
+    {
+      "code": "601100",
+      "date": "2025-12-31",
+      "dim": "按产品",
+      "item": "液压油缸",
+      "revenue_yi": 52.54,
+      "revenue_ratio_pct": 48.02,
+      "cost_yi": 31.68,
+      "gross_margin_pct": 39.71,
+      "note": ""
+    },
+    {
+      "code": "601100",
+      "date": "2025-12-31",
+      "dim": "按产品",
+      "item": "液压泵阀及马达",
+      "revenue_yi": 43.26,
+      "revenue_ratio_pct": 39.53,
+      "cost_yi": 22.13,
+      "gross_margin_pct": 48.83,
+      "note": ""
+    },
+    {
+      "code": "601100",
+      "date": "2025-12-31",
+      "dim": "按产品",
+      "item": "配件及铸件",
+      "revenue_yi": 8.91,
+      "revenue_ratio_pct": 8.15,
+      "cost_yi": 7.55,
+      "gross_margin_pct": 15.25,
+      "note": ""
+    },
+    {
+      "code": "601100",
+      "date": "2025-12-31",
+      "dim": "按产品",
+      "item": "液压系统",
+      "revenue_yi": 3.85,
+      "revenue_ratio_pct": 3.52,
+      "cost_yi": 2.53,
+      "gross_margin_pct": 34.39,
+      "note": ""
+    },
+    {
+      "code": "601100",
+      "date": "2025-12-31",
+      "dim": "按产品",
+      "item": "其他(补充)",
+      "revenue_yi": 0.85,
+      "revenue_ratio_pct": 0.77,
+      "cost_yi": 0.03,
+      "gross_margin_pct": 96.86,
+      "note": ""
+    }
+  ],
+  "by_region": [
+    {
+      "code": "601100",
+      "date": "2025-12-31",
+      "dim": "按地区",
+      "item": "国内销售",
+      "revenue_yi": 87.5,
+      "revenue_ratio_pct": 79.98,
+      "cost_yi": 51.55,
+      "gross_margin_pct": 41.09,
+      "note": ""
+    },
+    {
+      "code": "601100",
+      "date": "2025-12-31",
+      "dim": "按地区",
+      "item": "国外销售",
+      "revenue_yi": 21.06,
+      "revenue_ratio_pct": 19.25,
+      "cost_yi": 12.34,
+      "gross_margin_pct": 41.39,
+      "note": ""
+    },
+    {
+      "code": "601100",
+      "date": "2025-12-31",
+      "dim": "按地区",
+      "item": "其他(补充)",
+      "revenue_yi": 0.85,
+      "revenue_ratio_pct": 0.77,
+      "cost_yi": 0.03,
+      "gross_margin_pct": 96.86,
+      "note": ""
+    }
+  ],
+  "by_industry": [
+    {
+      "code": "601100",
+      "date": "2025-12-31",
+      "dim": "按行业",
+      "item": "机械装备制造",
+      "revenue_yi": 108.56,
+      "revenue_ratio_pct": 99.23,
+      "cost_yi": 63.89,
+      "gross_margin_pct": 41.15,
+      "note": ""
+    },
+    {
+      "code": "601100",
+      "date": "2025-12-31",
+      "dim": "按行业",
+      "item": "其他(补充)",
+      "revenue_yi": 0.85,
+      "revenue_ratio_pct": 0.77,
+      "cost_yi": 0.03,
+      "gross_margin_pct": 96.86,
+      "note": ""
+    }
+  ],
+  "overseas_revenue_ratio_pct": 19.25,
+  "domestic_revenue_ratio_pct": 79.98,
+  "blended_gross_margin_pct": 41.57,
+  "industry_gross_margin_pct": 41.58,
+  "margin_gap_pct": -0.01,
+  "margin_gap_ok": true,
+  "checks": [
+    {
+      "dim": "按产品",
+      "ratio_sum_pct": 99.99,
+      "ok": true
+    },
+    {
+      "dim": "按地区",
+      "ratio_sum_pct": 100.0,
+      "ok": true
+    },
+    {
+      "dim": "按行业",
+      "ratio_sum_pct": 100.0,
+      "ok": true
+    }
+  ],
+  "history_dates": [
+    "2025-12-31",
+    "2024-12-31",
+    "2023-12-31",
+    "2022-12-31",
+    "2021-12-31",
+    "2020-12-31",
+    "2019-12-31",
+    "2018-12-31",
+    "2017-12-31",
+    "2016-12-31",
+    "2016-06-30",
+    "2015-12-31",
+    "2015-06-30",
+    "2014-12-31",
+    "2014-06-30",
+    "2013-12-31",
+    "2013-06-30",
+    "2012-12-31",
+    "2012-06-30",
+    "2011-12-31",
+    "2011-06-30"
+  ],
+  "caveats": [
+    "分部毛利率为公司披露口径，含分摊假设；不可与同业分部直接横比",
+    "「智能硬件」等合并口径可能跨年调整（如 AI 眼镜并入口径变化），趋势判断须回年报原文",
+    "占比合计与加权毛利率两项校验见 checks / margin_gap_pct，不通过则本摘要不可用于结论"
+  ]
+}

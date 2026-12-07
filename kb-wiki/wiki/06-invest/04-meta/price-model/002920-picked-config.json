@@ -1,0 +1,72 @@
+{
+ "symbol": "002920",
+ "name": "德赛西威",
+ "chosen": {
+  "key": "tight|只做①|near12|009",
+  "near": 12,
+  "exit": "009",
+  "entry": "只做①",
+  "n": 31,
+  "win": 38.7,
+  "ret": 19.62,
+  "mdd": 45.92,
+  "calmar": 0.43,
+  "expo": 47.8,
+  "hold": 33.4,
+  "conc_ex_top1_year": -4.4,
+  "max_year_share": 1.119,
+  "nyears": 7,
+  "neighbor_spread_pp": 7.0,
+  "J1_platform": true,
+  "J2_concentration": false,
+  "J3_not_boundary": true,
+  "pass": false
+ },
+ "reason": "只做① 稳健最优（状态型可用）",
+ "only1_best": {
+  "key": "tight|只做①|near12|009",
+  "n": 31,
+  "win": 38.7,
+  "ret": 19.62,
+  "mdd": 45.92,
+  "calmar": 0.43,
+  "pass": false
+ },
+ "or3_best": {
+  "key": "tight|三条OR|near12|009a",
+  "n": 29,
+  "win": 37.9,
+  "ret": 179.25,
+  "mdd": 45.14,
+  "calmar": 3.97,
+  "pass": false
+ },
+ "ret_champion": {
+  "key": "tight|三条OR|near3|009a",
+  "n": 22,
+  "win": 45.5,
+  "ret": 306.38,
+  "mdd": 26.65,
+  "calmar": 11.5,
+  "conc_ex_top1_year": 41.1,
+  "neighbor_spread_pp": 178.1,
+  "pass": false
+ },
+ "main_cfg": {
+  "near": 12,
+  "exit": "009",
+  "pair": [
+   1,
+   4
+  ],
+  "entry": "only1",
+  "label": "只做① · near12 · 009",
+  "expect": [
+   31,
+   19.62
+  ],
+  "expect_mdd": 45.92,
+  "expect_calmar": 0.43
+ },
+ "disclosure": "机器定档（非用户指定）：只做① 稳健最优（状态型可用）；收益冠军 tight|三条OR|near3|009a +306.38% 因 邻域极差 178.1pp>50 悬崖；剔最大年 41.1pp 集中度 未选。"
+}

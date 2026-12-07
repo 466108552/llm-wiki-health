@@ -1,0 +1,295 @@
+{
+  "code": "688836",
+  "freq": "daily",
+  "built_at": "2026-12-02T19:24:26+08:00",
+  "data_point": "2026-12-02",
+  "raw_bars": 70,
+  "merged_bars": 55,
+  "range": {
+    "start": "2026-08-19",
+    "end": "2026-12-02"
+  },
+  "method": {
+    "笔": "严格老笔：顶底交替 + 分型中心索引差 >= 4（≥3 根分型K线之间至少 1 根独立K线）",
+    "线段": "特征序列法：向上线段取向下笔为特征序列找顶分型，向下线段取向上笔找底分型；最少 3 笔；有缺口的第二种情况标 gap 待人工确认；不做线段破坏的级别递归",
+    "中枢": "线段中枢（主，延伸式：三线段重叠定 ZD/ZG，后续重叠并入至完全脱离）+ 笔中枢（辅，三笔重叠），两者均未做级别递归",
+    "背驰": "MACD(12,26,9) 同向段力度对比：相邻同向两段比较「价格是否创新极值 + 同向柱面积缩水（阈值 10%）+ DIF 极值是否衰减」，结论一律为**候选**，不做级别递归/区间套，需人工看图确认"
+  },
+  "fractals": [
+    {
+      "kind": "bottom",
+      "idx": 5,
+      "date": "2026-08-26",
+      "price": 571.0
+    },
+    {
+      "kind": "top",
+      "idx": 6,
+      "date": "2026-08-28",
+      "price": 615.05
+    },
+    {
+      "kind": "bottom",
+      "idx": 7,
+      "date": "2026-08-31",
+      "price": 555.8
+    },
+    {
+      "kind": "top",
+      "idx": 8,
+      "date": "2026-09-01",
+      "price": 591.0
+    },
+    {
+      "kind": "bottom",
+      "idx": 9,
+      "date": "2026-09-02",
+      "price": 545.0
+    },
+    {
+      "kind": "top",
+      "idx": 10,
+      "date": "2026-09-03",
+      "price": 565.5
+    },
+    {
+      "kind": "bottom",
+      "idx": 16,
+      "date": "2026-09-14",
+      "price": 465.58
+    },
+    {
+      "kind": "top",
+      "idx": 17,
+      "date": "2026-09-15",
+      "price": 483.0
+    },
+    {
+      "kind": "bottom",
+      "idx": 18,
+      "date": "2026-09-16",
+      "price": 458.02
+    },
+    {
+      "kind": "top",
+      "idx": 20,
+      "date": "2026-09-21",
+      "price": 522.22
+    },
+    {
+      "kind": "bottom",
+      "idx": 22,
+      "date": "2026-09-23",
+      "price": 483.11
+    },
+    {
+      "kind": "top",
+      "idx": 23,
+      "date": "2026-09-24",
+      "price": 499.78
+    },
+    {
+      "kind": "bottom",
+      "idx": 29,
+      "date": "2026-10-12",
+      "price": 414.95
+    },
+    {
+      "kind": "top",
+      "idx": 30,
+      "date": "2026-10-14",
+      "price": 436.87
+    },
+    {
+      "kind": "bottom",
+      "idx": 31,
+      "date": "2026-10-15",
+      "price": 404.03
+    },
+    {
+      "kind": "top",
+      "idx": 35,
+      "date": "2026-10-29",
+      "price": 739.03
+    },
+    {
+      "kind": "bottom",
+      "idx": 37,
+      "date": "2026-11-03",
+      "price": 565.0
+    },
+    {
+      "kind": "top",
+      "idx": 41,
+      "date": "2026-11-11",
+      "price": 809.0
+    },
+    {
+      "kind": "bottom",
+      "idx": 47,
+      "date": "2026-11-20",
+      "price": 577.0
+    },
+    {
+      "kind": "top",
+      "idx": 49,
+      "date": "2026-11-24",
+      "price": 762.61
+    },
+    {
+      "kind": "bottom",
+      "idx": 51,
+      "date": "2026-11-26",
+      "price": 653.0
+    },
+    {
+      "kind": "top",
+      "idx": 53,
+      "date": "2026-11-30",
+      "price": 877.0
+    }
+  ],
+  "strokes": [
+    {
+      "from_date": "2026-09-16",
+      "from_price": 458.02,
+      "from_idx": 18,
+      "to_date": "2026-09-24",
+      "to_price": 499.78,
+      "to_idx": 23,
+      "direction": "up",
+      "amplitude_pct": 9.12,
+      "bars": 5
+    },
+    {
+      "from_date": "2026-09-24",
+      "from_price": 499.78,
+      "from_idx": 23,
+      "to_date": "2026-10-15",
+      "to_price": 404.03,
+      "to_idx": 31,
+      "direction": "down",
+      "amplitude_pct": -19.16,
+      "bars": 8
+    },
+    {
+      "from_date": "2026-10-15",
+      "from_price": 404.03,
+      "from_idx": 31,
+      "to_date": "2026-11-11",
+      "to_price": 809.0,
+      "to_idx": 41,
+      "direction": "up",
+      "amplitude_pct": 100.23,
+      "bars": 10
+    },
+    {
+      "from_date": "2026-11-11",
+      "from_price": 809.0,
+      "from_idx": 41,
+      "to_date": "2026-11-20",
+      "to_price": 577.0,
+      "to_idx": 47,
+      "direction": "down",
+      "amplitude_pct": -28.68,
+      "bars": 6
+    },
+    {
+      "from_date": "2026-11-20",
+      "from_price": 577.0,
+      "from_idx": 47,
+      "to_date": "2026-11-30",
+      "to_price": 877.0,
+      "to_idx": 53,
+      "direction": "up",
+      "amplitude_pct": 51.99,
+      "bars": 6
+    }
+  ],
+  "segments": [
+    {
+      "start_date": "2026-09-16",
+      "start_price": 458.02,
+      "end_date": "2026-11-30",
+      "end_price": 877.0,
+      "direction": "up",
+      "stroke_count": 5,
+      "status": "未完成（未见特征序列分型，延伸至末）",
+      "fractal": null,
+      "gap": null,
+      "confirm": "—"
+    }
+  ],
+  "segment_centers": [],
+  "centers": [
+    {
+      "start_date": "2026-09-16",
+      "end_date": "2026-11-11",
+      "zd": 458.02,
+      "zg": 499.78,
+      "width_pct": 9.12,
+      "stroke_count": 3,
+      "stroke_indices": [
+        0,
+        1,
+        2
+      ],
+      "note": "笔中枢（辅口径），主口径见 segment_centers"
+    }
+  ],
+  "macd_params": {
+    "fast": 12,
+    "slow": 26,
+    "signal": 9,
+    "min_shrink_pct": 10.0
+  },
+  "divergences": [
+    {
+      "level": "笔",
+      "direction": "up",
+      "prev": {
+        "start_date": "2026-09-16",
+        "end_date": "2026-09-24",
+        "end_price": 499.78,
+        "macd_area": 87.0229,
+        "dif_ext": -55.8975
+      },
+      "curr": {
+        "start_date": "2026-10-15",
+        "end_date": "2026-11-11",
+        "end_price": 809.0,
+        "macd_area": 759.5072,
+        "dif_ext": 55.4091
+      },
+      "price_new_extreme": true,
+      "area_shrink_pct": -772.77,
+      "dif_weaker": false,
+      "verdict": "无背驰",
+      "note": "候选，需人工看图确认（不做级别递归/区间套）"
+    },
+    {
+      "level": "笔",
+      "direction": "up",
+      "prev": {
+        "start_date": "2026-10-15",
+        "end_date": "2026-11-11",
+        "end_price": 809.0,
+        "macd_area": 759.5072,
+        "dif_ext": 55.4091
+      },
+      "curr": {
+        "start_date": "2026-11-20",
+        "end_date": "2026-11-30",
+        "end_price": 877.0,
+        "macd_area": 22.8442,
+        "dif_ext": 38.4077
+      },
+      "price_new_extreme": true,
+      "area_shrink_pct": 96.99,
+      "dif_weaker": true,
+      "verdict": "背驰候选（面积+DIF双衰减）",
+      "note": "候选，需人工看图确认（不做级别递归/区间套）"
+    }
+  ],
+  "compliance": "R5 只登记已发生结构，不预测方向、不判买卖点、不回写价值锚点"
+}

@@ -1,8 +1,8 @@
 {
   "code": "300207",
   "name": "欣旺达",
-  "as_of": "2026-11-29T17:38:44+08:00",
-  "close_used": 15.56,
+  "as_of": "2026-12-06T16:56:05+08:00",
+  "close_used": 15.87,
   "years": [
     {
       "year": 2023,
@@ -11,8 +11,8 @@
       "bvps": 12.4129,
       "roe_pct": 4.93,
       "net_profit_yi": 10.76,
-      "implied_pe": 26.71,
-      "implied_pb": 1.25,
+      "implied_pe": 27.24,
+      "implied_pb": 1.28,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -25,8 +25,8 @@
       "bvps": 12.8551,
       "roe_pct": 6.26,
       "net_profit_yi": 14.68,
-      "implied_pe": 19.58,
-      "implied_pb": 1.21,
+      "implied_pe": 19.97,
+      "implied_pb": 1.23,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -39,8 +39,8 @@
       "bvps": 13.244,
       "roe_pct": 4.39,
       "net_profit_yi": 10.57,
-      "implied_pe": 27.19,
-      "implied_pb": 1.17,
+      "implied_pe": 27.73,
+      "implied_pb": 1.2,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -53,12 +53,12 @@
       "bvps": 14.07,
       "roe_pct": 6.32,
       "net_profit_yi": 17.46,
-      "implied_pe": 16.48,
-      "implied_pb": 1.11,
+      "implied_pe": 16.81,
+      "implied_pb": 1.13,
       "revision": {
         "tag": "下修",
-        "delta_pct": -8.702,
-        "prev_eps": 1.034285714286
+        "delta_pct": -5.301,
+        "prev_eps": 0.997142857143
       }
     },
     {
@@ -68,12 +68,12 @@
       "bvps": 15.3467,
       "roe_pct": 8.98,
       "net_profit_yi": 26.46,
-      "implied_pe": 10.86,
-      "implied_pb": 1.01,
+      "implied_pe": 11.08,
+      "implied_pb": 1.03,
       "revision": {
         "tag": "下修",
-        "delta_pct": -8.402,
-        "prev_eps": 1.564285714286
+        "delta_pct": -6.086,
+        "prev_eps": 1.525714285714
       }
     },
     {
@@ -83,12 +83,12 @@
       "bvps": 17.102,
       "roe_pct": 11.34,
       "net_profit_yi": 37.02,
-      "implied_pe": 7.77,
-      "implied_pb": 0.91,
+      "implied_pe": 7.92,
+      "implied_pb": 0.93,
       "revision": {
         "tag": "下修",
-        "delta_pct": -6.677,
-        "prev_eps": 2.146666666667
+        "delta_pct": -5.13,
+        "prev_eps": 2.111666666667
       }
     }
   ],
@@ -105,7 +105,7 @@
     },
     {
       "window": "3月内",
-      "org_count": 4.6,
+      "org_count": 5,
       "rating": "买入"
     },
     {
@@ -119,27 +119,34 @@
       "rating": "买入"
     }
   ],
-  "progress": null,
+  "progress": {
+    "year": 2026,
+    "as_of_report": "2026-09-30",
+    "realized_cum_yi": 6.13,
+    "full_year_forecast_yi": 17.46,
+    "completion_pct": 35.1,
+    "note": "已实现为年初至今累计，与全年预测同口径比较；季度间不均衡时完成度不代表线性进度"
+  },
   "revision_summary": {
     "count": 3,
     "detail": [
       {
         "year": 2026,
         "tag": "下修",
-        "delta_pct": -8.702,
-        "prev_eps": 1.034285714286
+        "delta_pct": -5.301,
+        "prev_eps": 0.997142857143
       },
       {
         "year": 2027,
         "tag": "下修",
-        "delta_pct": -8.402,
-        "prev_eps": 1.564285714286
+        "delta_pct": -6.086,
+        "prev_eps": 1.525714285714
       },
       {
         "year": 2028,
         "tag": "下修",
-        "delta_pct": -6.677,
-        "prev_eps": 2.146666666667
+        "delta_pct": -5.13,
+        "prev_eps": 2.111666666667
       }
     ],
     "rule": "|修正幅度| ≤ 0.5% 记持平（避免四舍五入被读成上修）"

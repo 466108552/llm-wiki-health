@@ -1,14 +1,14 @@
 {
  "code": "688019",
  "name": "安集科技",
- "built_at": "2026-11-29T18:59:48+08:00",
- "pool_size": 85,
- "composite": 65.82299485578176,
+ "built_at": "2026-12-02T22:50:06+08:00",
+ "pool_size": 131,
+ "composite": 64.46049629155213,
  "n_dims": 10,
  "dims": {
   "m1": {
    "name": "生意结构",
-   "score": 39.285714285714285,
+   "score": 34.61538461538461,
    "confidence": "low",
    "raw": {
     "seg_hhi_inv": 0.33545654999999996
@@ -16,7 +16,7 @@
   },
   "m2": {
    "name": "成长性",
-   "score": 84.92063492063492,
+   "score": 85.57692307692308,
    "confidence": "high",
    "raw": {
     "rev_cagr3": 32.489203341701824,
@@ -26,7 +26,7 @@
   },
   "m3": {
    "name": "盈利能力",
-   "score": 95.23809523809524,
+   "score": 96.92307692307692,
    "confidence": "high",
    "raw": {
     "gm_avg3": 56.99666666666667,
@@ -36,17 +36,17 @@
   },
   "m4": {
    "name": "盈利质量",
-   "score": 52.38095238095238,
+   "score": 52.05128205128205,
    "confidence": "high",
    "raw": {
     "ocf_np_avg3": 0.77,
-    "deduct_avg3": 89.15333333333332,
+    "deduct_avg3": 89.15333333333335,
     "ar_gap_inv": 12.437899999999996
    }
   },
   "m5": {
    "name": "资产效率",
-   "score": 39.285714285714285,
+   "score": 37.69230769230769,
    "confidence": "low",
    "raw": {
     "capex_ocf_inv": -80.81
@@ -54,7 +54,7 @@
   },
   "m6": {
    "name": "财务安全",
-   "score": 87.5,
+   "score": 85.76923076923077,
    "confidence": "high",
    "raw": {
     "debt_ratio_inv": -17.01,
@@ -63,25 +63,25 @@
   },
   "m7": {
    "name": "相对竞争",
-   "score": 91.66666666666667,
+   "score": 93.46153846153847,
    "confidence": "high",
    "raw": {
-    "gm_premium": 31.6317,
-    "growth_premium": 25.112747550476858
+    "gm_premium": 31.05516666666667,
+    "growth_premium": 25.118136352107
    }
   },
   "m8": {
    "name": "估值位置",
-   "score": 47.823965651834506,
+   "score": 46.86931348221671,
    "confidence": "high",
    "raw": {
-    "pe_cheap": 90.7,
-    "pb_cheap": 36.5
+    "pe_cheap": 84.2,
+    "pb_cheap": 35.0
    }
   },
   "m9": {
    "name": "资本行为",
-   "score": 36.15384615384615,
+   "score": 33.490566037735846,
    "confidence": "high",
    "raw": {
     "dividend_n": 0,
@@ -90,10 +90,10 @@
   },
   "m10": {
    "name": "证伪强度",
-   "score": 83.97435897435898,
+   "score": 78.15533980582524,
    "confidence": "high",
    "raw": {
-    "anchor_n": 5,
+    "anchor_n": 4,
     "anchor_confirmed_ratio": 0.0
    }
   }

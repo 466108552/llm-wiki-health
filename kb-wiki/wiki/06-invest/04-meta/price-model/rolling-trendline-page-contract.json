@@ -1,0 +1,356 @@
+{
+ "spec": "PL-TRENDROLL-001 页面模板契约",
+ "generated": "2026-12-05",
+ "source": "scripts/build_600406_report.py",
+ "template": "wiki/06-invest/11-qiankun/05-templates/rolling-trendline-page.html",
+ "mode": "template-file",
+ "stats": {
+  "bytes": 58490,
+  "placeholders_unique": 81,
+  "placeholders_occurrences": 92,
+  "blocks": 20,
+  "fillers_repl": 101,
+  "fillers_cur": 6,
+  "subfragment_only": 26
+ },
+ "checks": {
+  "C1_all_placeholders_filled": true,
+  "C2_no_symbol_hardcode": true,
+  "C3_blocks_parsed": true,
+  "C4_names_valid": true
+ },
+ "allOk": true,
+ "symbol_slots": [
+  "__SYMTITLE__",
+  "__METHODFROM__",
+  "__METHODNOTE__",
+  "__SUBLINE__",
+  "__CALDIFF__"
+ ],
+ "dynamic_blocks": [
+  {
+   "placeholder": "__DIAGBLOCKS__",
+   "condition": "SYM in build_600406_report.DIAG_SYMS（默认 {'600309'}；可用 --diag/--no-diag 强制）",
+   "blocks": [
+    {
+     "kind": "fold",
+     "id": "diagline",
+     "title": "🔍 双线异常诊断（尖峰 / 跳变 / 倒挂从哪来）",
+     "source": "report-src.diag（res_high / sup_low / res_jumps / sup_jumps / inversion / valid_bars / outside）"
+    },
+    {
+     "kind": "fold",
+     "id": "gaps",
+     "title": "🕳️ 空窗诊断：为什么某些年份长时间没有交易",
+     "source": "report-src.gap_diag（n_cross / counts / gaps / longest）+ 主档 trades（近段入场笔数）"
+    }
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "title": "结论（推导至 2026-12-03）",
+   "kind": "card",
+   "placeholders": [
+    "__CONCLUSION__",
+    "__CURRENT__"
+   ],
+   "bytes": 158
+  },
+  {
+   "title": "🎯 主推档：PL-CHWIDTH-001 宽度改善换线 + 009/008 离场（定档 M1×M3 near=4）",
+   "kind": "card",
+   "placeholders": [
+    "__N4WKPI__",
+    "__N4WNOTE__",
+    "__NBOTP__",
+    "__NCROSS__",
+    "__NDEF2__",
+    "__NPOOL__",
+    "__NSAMEP__",
+    "__NSEGB__",
+    "__NSEGT__",
+    "__NTOPP__",
+    "__NVAL__",
+    "__SKIPDEFROWS__"
+   ],
+   "bytes": 1933
+  },
+  {
+   "title": "口径细节（端点取值 / skip0 构成 / 年份配额）",
+   "kind": "fold",
+   "placeholders": [
+    "__NP0B__",
+    "__NP0T__",
+    "__NP0__",
+    "__NSEGB__",
+    "__NSEGT__",
+    "__NSEG__",
+    "__YEARMIN__"
+   ],
+   "bytes": 1552
+  },
+  {
+   "title": "主推档净值曲线对照（widthgap+009/008 vs tight 定档 vs 买入持有）",
+   "kind": "fold",
+   "placeholders": [
+    "__GRID4NOTE__",
+    "__GRID4ROWS__"
+   ],
+   "bytes": 546
+  },
+  {
+   "title": "主推档逐笔交易（__N4WN__ 笔）",
+   "kind": "fold",
+   "placeholders": [
+    "__N4WN__",
+    "__N4WTRADEROWS__"
+   ],
+   "bytes": 359
+  },
+  {
+   "title": "🚨 三要素：合成K线(OHLC蜡烛) + 端点 + 顶顶相连/底底相连",
+   "kind": "card",
+   "placeholders": [
+    "__EPBOT__",
+    "__EPTOP__",
+    "__NCANDLE__",
+    "__NEP__",
+    "__NPART__",
+    "__NSEGB__",
+    "__NSEGT__",
+    "__NSEG__"
+   ],
+   "bytes": 909
+  },
+  {
+   "title": "价格 + 动态压制线/支撑线 + 买卖点（标准日K线前复权 qfq）",
+   "kind": "card",
+   "placeholders": [
+    "__CURDRES__",
+    "__CURDSUP__",
+    "__CURRES__",
+    "__CURSHAPE__",
+    "__CURSUP__",
+    "__CURW__",
+    "__NJUMPKEEP__",
+    "__NJUMPREST__",
+    "__NJUMPV__",
+    "__NJUMP__"
+   ],
+   "bytes": 2538
+  },
+  {
+   "title": "入场 / 离场规则 · 标的口径差异",
+   "kind": "fold",
+   "placeholders": [
+    "__CALDIFF__",
+    "__MAINBEST__",
+    "__MAINKPISUB__",
+    "__MAINKPI__",
+    "__POOLNOTE__"
+   ],
+   "bytes": 681
+  },
+  {
+   "title": "净值曲线：策略 vs 买入持有（hfq，起点=100）",
+   "kind": "card",
+   "placeholders": [],
+   "bytes": 153
+  },
+  {
+   "title": "合成K线 → ABC 漏斗",
+   "kind": "fold",
+   "placeholders": [
+    "__FUNNEL__"
+   ],
+   "bytes": 180
+  },
+  {
+   "title": "near 全档（只做① M1×M5，逐 1% 扫 5~40%）",
+   "kind": "fold",
+   "placeholders": [
+    "__M15NOTE__",
+    "__M15ROWS__"
+   ],
+   "bytes": 542
+  },
+  {
+   "title": "near 全档（只做① M1×M3，逐 1% 扫 1~40%）",
+   "kind": "fold",
+   "placeholders": [
+    "__M13NOTE__",
+    "__M13ROWS__"
+   ],
+   "bytes": 542
+  },
+  {
+   "title": "🎯 定档详情：只做① M1×M3，near=4（用户 2026-12-04 圈定）",
+   "kind": "fold",
+   "placeholders": [
+    "__N4KPI__",
+    "__N4NOTE__",
+    "__N4N__",
+    "__N4TRADEROWS__"
+   ],
+   "bytes": 683
+  },
+  {
+   "title": "只做①：M1~M5 两两组合（按胜率降序）",
+   "kind": "fold",
+   "placeholders": [
+    "__PAIRROWS__"
+   ],
+   "bytes": 809
+  },
+  {
+   "title": "离场口径对照（含净值图）",
+   "kind": "fold",
+   "placeholders": [
+    "__EXITNOTE__",
+    "__EXITROWS__"
+   ],
+   "bytes": 469
+  },
+  {
+   "title": "收益口径对照（🚨 qfq 负价禁用）",
+   "kind": "fold",
+   "placeholders": [
+    "__BASISROWS__"
+   ],
+   "bytes": 385
+  },
+  {
+   "title": "画法 / skip / 容差 敏感性",
+   "kind": "fold",
+   "placeholders": [
+    "__LINEROWS__",
+    "__MAINWGMAINROWS__",
+    "__MAINWGNOTE__",
+    "__NDEF2__",
+    "__SKIPROWS__",
+    "__VALCMPROWS__",
+    "__VALCPNOTE__",
+    "__WGSKIPROWS__"
+   ],
+   "bytes": 4251
+  },
+  {
+   "title": "换线阈值 τ 敏感性 · near 双列对照（主图口径）",
+   "kind": "fold",
+   "placeholders": [
+    "__JUMPWGNOTE__",
+    "__JUMPWGROWS__",
+    "__MAINJBNOTE__",
+    "__MAINJBROWS__",
+    "__MAINWGNROWS__",
+    "__MAINWGTAROWS__",
+    "__TOLROWS__"
+   ],
+   "bytes": 3355
+  },
+  {
+   "title": "分年统计（主档）",
+   "kind": "fold",
+   "placeholders": [
+    "__YEARLYROWS__"
+   ],
+   "bytes": 305
+  },
+  {
+   "title": "逐笔交易（主档，__NC__ 笔）",
+   "kind": "fold",
+   "placeholders": [
+    "__DIAGBLOCKS__",
+    "__META__",
+    "__NC__",
+    "__PAYLOAD__",
+    "__TRADEROWS__"
+   ],
+   "bytes": 34276
+  }
+ ],
+ "placeholders": [
+  "__BASISROWS__",
+  "__CALDIFF__",
+  "__CONCLUSION__",
+  "__CURDRES__",
+  "__CURDSUP__",
+  "__CURRENT__",
+  "__CURRES__",
+  "__CURSHAPE__",
+  "__CURSUP__",
+  "__CURW__",
+  "__DIAGBLOCKS__",
+  "__EPBOT__",
+  "__EPTOP__",
+  "__EXITNOTE__",
+  "__EXITROWS__",
+  "__FUNNEL__",
+  "__GRID4NOTE__",
+  "__GRID4ROWS__",
+  "__JUMPWGNOTE__",
+  "__JUMPWGROWS__",
+  "__KPI__",
+  "__LINEROWS__",
+  "__M13NOTE__",
+  "__M13ROWS__",
+  "__M15NOTE__",
+  "__M15ROWS__",
+  "__MAINBEST__",
+  "__MAINJBNOTE__",
+  "__MAINJBROWS__",
+  "__MAINKPISUB__",
+  "__MAINKPI__",
+  "__MAINWGMAINROWS__",
+  "__MAINWGNOTE__",
+  "__MAINWGNROWS__",
+  "__MAINWGTAROWS__",
+  "__META__",
+  "__METHODNOTE__",
+  "__N4KPI__",
+  "__N4NOTE__",
+  "__N4N__",
+  "__N4TRADEROWS__",
+  "__N4WKPI__",
+  "__N4WNOTE__",
+  "__N4WN__",
+  "__N4WTRADEROWS__",
+  "__NBOTP__",
+  "__NCANDLE__",
+  "__NCROSS__",
+  "__NC__",
+  "__NDEF2__",
+  "__NEP__",
+  "__NJUMPKEEP__",
+  "__NJUMPREST__",
+  "__NJUMPV__",
+  "__NJUMP__",
+  "__NP0B__",
+  "__NP0T__",
+  "__NP0__",
+  "__NPART__",
+  "__NPOOL__",
+  "__NSAMEP__",
+  "__NSEGB__",
+  "__NSEGT__",
+  "__NSEG__",
+  "__NTOPP__",
+  "__NVAL__",
+  "__PAIRROWS__",
+  "__PAYLOAD__",
+  "__POOLNOTE__",
+  "__RULE__",
+  "__SKIPDEFROWS__",
+  "__SKIPROWS__",
+  "__SUBLINE__",
+  "__SYMTITLE__",
+  "__TOLROWS__",
+  "__TRADEROWS__",
+  "__VALCMPROWS__",
+  "__VALCPNOTE__",
+  "__WGSKIPROWS__",
+  "__YEARLYROWS__",
+  "__YEARMIN__"
+ ]
+}

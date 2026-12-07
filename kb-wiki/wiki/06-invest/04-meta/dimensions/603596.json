@@ -1,14 +1,14 @@
 {
  "code": "603596",
  "name": "伯特利",
- "built_at": "2026-11-29T18:59:48+08:00",
- "pool_size": 85,
- "composite": 55.18796657161312,
+ "built_at": "2026-12-02T22:50:05+08:00",
+ "pool_size": 131,
+ "composite": 55.45541054491205,
  "n_dims": 10,
  "dims": {
   "m1": {
    "name": "生意结构",
-   "score": 61.904761904761905,
+   "score": 62.30769230769231,
    "confidence": "low",
    "raw": {
     "seg_hhi_inv": 0.5743692
@@ -16,7 +16,7 @@
   },
   "m2": {
    "name": "成长性",
-   "score": 75.7936507936508,
+   "score": 77.72970085470085,
    "confidence": "high",
    "raw": {
     "rev_cagr3": 29.444160870487114,
@@ -26,7 +26,7 @@
   },
   "m3": {
    "name": "盈利能力",
-   "score": 65.47619047619047,
+   "score": 65.8974358974359,
    "confidence": "high",
    "raw": {
     "gm_avg3": 20.8904,
@@ -36,7 +36,7 @@
   },
   "m4": {
    "name": "盈利质量",
-   "score": 43.25396825396825,
+   "score": 43.84615384615385,
    "confidence": "high",
    "raw": {
     "ocf_np_avg3": 0.7633333333333333,
@@ -46,7 +46,7 @@
   },
   "m5": {
    "name": "资产效率",
-   "score": 34.523809523809526,
+   "score": 29.230769230769234,
    "confidence": "low",
    "raw": {
     "capex_ocf_inv": -90.53
@@ -54,7 +54,7 @@
   },
   "m6": {
    "name": "财务安全",
-   "score": 30.952380952380956,
+   "score": 26.923076923076923,
    "confidence": "high",
    "raw": {
     "debt_ratio_inv": -55.71,
@@ -63,34 +63,34 @@
   },
   "m7": {
    "name": "相对竞争",
-   "score": 58.33333333333333,
+   "score": 59.61538461538461,
    "confidence": "high",
    "raw": {
-    "gm_premium": -4.4745666666666715,
-    "growth_premium": 22.067705079262147
+    "gm_premium": -5.051100000000002,
+    "growth_premium": 22.073093880892294
    }
   },
   "m8": {
    "name": "估值位置",
-   "score": 82.27946916471507,
+   "score": 89.00744416873448,
    "confidence": "high",
    "raw": {
-    "pe_cheap": 96.6,
-    "pb_cheap": 93.8
+    "pe_cheap": 98.3,
+    "pb_cheap": 96.4
    }
   },
   "m9": {
    "name": "资本行为",
-   "score": 30.131332082551594,
+   "score": 32.520719449832484,
    "confidence": "high",
    "raw": {
     "dividend_n": 1,
-    "buyback_incentive_n": 25
+    "buyback_incentive_n": 26
    }
   },
   "m10": {
    "name": "证伪强度",
-   "score": 69.23076923076924,
+   "score": 67.47572815533981,
    "confidence": "high",
    "raw": {
     "anchor_n": 3,

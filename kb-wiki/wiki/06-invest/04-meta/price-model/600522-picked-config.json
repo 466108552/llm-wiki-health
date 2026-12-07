@@ -1,0 +1,72 @@
+{
+ "symbol": "600522",
+ "name": "中天科技",
+ "chosen": {
+  "key": "tight|三条OR|near12|009",
+  "near": 12,
+  "exit": "009",
+  "entry": "三条OR",
+  "n": 73,
+  "win": 49.3,
+  "ret": 809.97,
+  "mdd": 43.3,
+  "calmar": 18.71,
+  "expo": 80.4,
+  "hold": 39.0,
+  "conc_ex_top1_year": 258.1,
+  "max_year_share": 0.203,
+  "nyears": 15,
+  "neighbor_spread_pp": 34.3,
+  "J1_platform": true,
+  "J2_concentration": true,
+  "J3_not_boundary": true,
+  "pass": true
+ },
+ "reason": "三条OR Calmar 18.71 显著高于只做① 5.76（>1.2×）且过三判据",
+ "only1_best": {
+  "key": "tight|只做①|near12|009a",
+  "n": 38,
+  "win": 50.0,
+  "ret": 265.04,
+  "mdd": 45.99,
+  "calmar": 5.76,
+  "pass": true
+ },
+ "or3_best": {
+  "key": "tight|三条OR|near12|009",
+  "n": 73,
+  "win": 49.3,
+  "ret": 809.97,
+  "mdd": 43.3,
+  "calmar": 18.71,
+  "pass": true
+ },
+ "ret_champion": {
+  "key": "tight|三条OR|near15|008",
+  "n": 113,
+  "win": 55.8,
+  "ret": 3508.31,
+  "mdd": 38.24,
+  "calmar": 91.74,
+  "conc_ex_top1_year": 363.4,
+  "neighbor_spread_pp": null,
+  "pass": false
+ },
+ "main_cfg": {
+  "near": 12,
+  "exit": "009",
+  "pair": [
+   1,
+   4
+  ],
+  "entry": "or3",
+  "label": "三条OR · near12 · 009",
+  "expect": [
+   73,
+   809.97
+  ],
+  "expect_mdd": 43.3,
+  "expect_calmar": 18.71
+ },
+ "disclosure": "机器定档（非用户指定）：三条OR Calmar 18.71 显著高于只做① 5.76（>1.2×）且过三判据；收益冠军 tight|三条OR|near15|008 +3508.31% 因 邻域极差 Nonepp>50 悬崖 未选。"
+}

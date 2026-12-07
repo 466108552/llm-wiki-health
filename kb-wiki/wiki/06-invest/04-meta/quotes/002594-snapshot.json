@@ -2,128 +2,125 @@
   "code": "002594",
   "name": "比亚迪",
   "secid": "0.002594",
-  "fetch_time": "2026-11-29T15:47:04+08:00",
+  "fetch_time": "2026-11-30T16:35:24+08:00",
   "snapshot": {
     "name": "比亚迪",
-    "last": 76.13,
-    "high": 76.22,
-    "low": 73.14,
-    "open": 74.0,
-    "prev_close": 73.62,
-    "pct": 3.41,
-    "volume_lots": 388637.0,
-    "amount_cny": 2912378729.5,
-    "mkt_cap_cny": 694092250623.45,
-    "float_cap_cny": 265470541805.86,
-    "pe_ttm": 23.3,
-    "pb": 2.79
+    "last": 75.98,
+    "high": 76.14,
+    "low": 74.4,
+    "open": 76.13,
+    "prev_close": 76.13,
+    "pct": -0.2,
+    "volume_lots": 400700.0,
+    "amount_cny": 3015984795.28,
+    "mkt_cap_cny": 692724670988.7001,
+    "float_cap_cny": 264947481497.56,
+    "pe_ttm": 23.25,
+    "pb": 2.78
   },
   "fund_flow_recent": [
     {
-      "date": "2026-11-27",
-      "main_net_cny": 155920976.0,
-      "small_net_cny": -78001344.0,
-      "mid_net_cny": -77919632.0,
-      "big_net_cny": -34608832.0,
-      "xlarge_net_cny": 190529808.0
+      "date": "2026-11-30",
+      "main_net_cny": -142972848.0,
+      "small_net_cny": 130311184.0,
+      "mid_net_cny": 12661680.0,
+      "big_net_cny": -69327488.0,
+      "xlarge_net_cny": -73645360.0
     }
   ],
   "indexes": {
     "沪深300": {
-      "close": 4063.06,
-      "pct": 4.17
+      "error": "ConnectionError"
     },
     "上证指数": {
-      "close": 3606.49,
-      "pct": 3.73
+      "error": "ConnectionError"
     },
     "创业板指": {
-      "close": 2443.96,
-      "pct": 11.61
+      "error": "ConnectionError"
     }
   },
   "sector_rank": {
     "total": 496,
     "top": [
       {
+        "code": "BK1295",
+        "name": "其他数字媒体",
+        "pct": 13.31
+      },
+      {
         "code": "BK1326",
         "name": "半导体设备",
-        "pct": 17.6
+        "pct": 10.42
       },
       {
-        "code": "BK1325",
-        "name": "半导体材料",
-        "pct": 16.57
+        "code": "BK1408",
+        "name": "机器人",
+        "pct": 9.89
       },
       {
-        "code": "BK1329",
-        "name": "集成电路制造",
-        "pct": 16.49
-      },
-      {
-        "code": "BK1036",
-        "name": "半导体",
-        "pct": 15.0
-      },
-      {
-        "code": "BK1332",
-        "name": "电子化学品Ⅲ",
-        "pct": 14.74
-      },
-      {
-        "code": "BK1039",
-        "name": "电子化学品Ⅱ",
-        "pct": 14.74
+        "code": "BK1395",
+        "name": "机床工具",
+        "pct": 9.89
       },
       {
         "code": "BK1328",
         "name": "集成电路封测",
-        "pct": 14.55
+        "pct": 8.68
       },
       {
-        "code": "BK1331",
-        "name": "数字芯片设计",
-        "pct": 14.32
+        "code": "BK1325",
+        "name": "半导体材料",
+        "pct": 8.59
       },
       {
-        "code": "BK1334",
-        "name": "光学元件",
-        "pct": 14.13
+        "code": "BK1296",
+        "name": "视频媒体",
+        "pct": 8.06
+      },
+      {
+        "code": "BK1036",
+        "name": "半导体",
+        "pct": 7.6
       },
       {
         "code": "BK1327",
         "name": "分立器件",
-        "pct": 13.72
+        "pct": 7.57
       },
       {
-        "code": "BK1591",
-        "name": "通信网络设备及器件",
-        "pct": 13.48
+        "code": "BK1592",
+        "name": "通信线缆及配套",
+        "pct": 7.51
       },
       {
-        "code": "BK1330",
-        "name": "模拟芯片设计",
-        "pct": 13.34
+        "code": "BK1334",
+        "name": "光学元件",
+        "pct": 7.45
       },
       {
-        "code": "BK1409",
-        "name": "激光设备",
-        "pct": 12.88
-      },
-      {
-        "code": "BK1201",
-        "name": "电子",
-        "pct": 12.48
+        "code": "BK1237",
+        "name": "自动化设备",
+        "pct": 7.37
       },
       {
         "code": "BK1410",
         "name": "其他自动化设备",
-        "pct": 12.09
+        "pct": 7.18
+      },
+      {
+        "code": "BK1332",
+        "name": "电子化学品Ⅲ",
+        "pct": 7.05
+      },
+      {
+        "code": "BK1039",
+        "name": "电子化学品Ⅱ",
+        "pct": 7.05
       }
     ],
     "note": "东财行业板块口径（≈496 个），与申万 124 行业排名不可直接比较"
   },
   "units": "价格 元CNY / 量 手 / 额 元 / 涨幅 %",
-  "data_point": "2026-11-27",
+  "data_point": "2026-11-30",
   "date_fixes": []
 }

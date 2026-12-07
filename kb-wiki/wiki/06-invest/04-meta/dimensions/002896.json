@@ -1,0 +1,95 @@
+{
+ "code": "002896",
+ "name": "中大力德",
+ "built_at": "2026-12-02T22:50:05+08:00",
+ "pool_size": 131,
+ "composite": 42.95311207609595,
+ "n_dims": 8,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 80.76923076923077,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.66141196
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 48.91025641025641,
+   "confidence": "high",
+   "raw": {
+    "rev_cagr3": 5.060790475214527,
+    "np_cagr3": -1.868115017715144,
+    "rev_yoy_latest": 21.8818
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 48.97435897435897,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 24.6764,
+    "nm_avg3": 6.729400000000001,
+    "roe_avg3": 6.136666666666667
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 40.769230769230774,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 1.93,
+    "deduct_avg3": 77.21,
+    "ar_gap_inv": -14.278199999999998
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 6.153846153846154,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -489.45
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 31.923076923076923,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -40.66,
+    "net_debt_ratio_inv": -16.439024390243905
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 45.0,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": -1.2651000000000003,
+    "growth_premium": -2.310276514380294
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 41.12489660876758,
+   "confidence": "high",
+   "raw": {
+    "pe_cheap": 46.0,
+    "pb_cheap": 55.2
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": null,
+   "confidence": "none",
+   "raw": {}
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": null,
+   "confidence": "none",
+   "raw": {}
+  }
+ }
+}

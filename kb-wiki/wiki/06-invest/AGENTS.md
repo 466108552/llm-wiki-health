@@ -73,6 +73,31 @@ confidence: high
 - **赛道页（06-themes）五要素**：政策锚点 · 验证锚点 · 关键节点 · 代表标的 · 反证条件
   - 反证条件必须可证伪：写清"出现什么信号即判定该赛道逻辑被削弱/推翻"。
 - **标的页（02-assets）四要素**：公司事实 · 收入驱动因子 · 订单/中标记录 · 赛道映射
+- **人员流动维度（2026-12-02 增，股票分析固定项）**：每只标的必答「招什么人 / 裁什么人」。
+  数据落 `04-meta/workforce/workforce.csv`，经 `AUTO:WORKFORCE` 区块注入标的页。
+  员工数走自动接口；员工同比、招聘结构、裁员信号须人工回溯一手来源并标时点（R3），不得臆造。
+  判定框架见 [[wiki/06-invest/03-foundation/stock-analysis-framework|股票分析框架 §2.1]]。
+  只作基本面事实标注，不进价值闸门、不进九法时机，R1 不荐股。
+- **周线方向指标（2026-12-02 增，大盘/板块/个股通用）**：问「方向」时，除日线九法/缠论外并列看
+  「低点周→当前周 红K多绿K少 + 红放量绿缩量」。算法契约见
+  [[wiki/06-invest/03-foundation/weekly-direction-indicator|周线方向指标]]，产出 `04-meta/weekly-direction/`。
+  ⚠️ 只看方向不荐股、不进双闸门；与九法首根量（短窗口）口径不同，不混用。
+  全量跟踪：申万一级31/二级124/三级259 共414板块 → [[wiki/06-invest/13-market-views/sector-weekly-direction|排名总表]]；
+  **每板块 600 根周K**（三段拼接，约 2015-04→2026-12-02；3 个板块数据源历史上限豁免：pt01801179=354、pt01801785/pt01857851=526，见方法页）；⚠️ 2021-12-03 前板块接口 `volume=0`，量能比只用 `volume>0` 周、红绿数量按全部已收盘周统计。
+  日更管线 `scripts/harvest_sector_week_600.py`（按date去重留600根）+ `scripts/update_sector_weekly.py plan/all`（拉取仍走 MCP，脚本只收割+重算+验收；`DATA_LIMIT` 按实际上限验收）。
+  全球大盘同口径 → [[wiki/06-invest/13-market-views/global-index-weekly-direction|全球主要大盘指数周线方向排名]]
+  （清单 `04-meta/sectors/global-index-universe.csv`：**60 指数 / 50 国家地区**，ready 21 / watch 39），
+  **westock 组 12 个目标 1000 根**：6 个已满（上证/深证/沪深300/恒生/国企/红筹），6 个数据源上限豁免（科创50=357、创业板指=849、道指=916、纳指综=939、纳指100=987、标普500=989，见 `DATA_LIMIT`）；
+  **东财组 9 个（德/英/法/日/韩/印/澳/新/加）目标 >500 根，实得 560 根**（2016-03→2026-12；东财 push2his `klt=102`，secid `100.GDAXI/FTSE/FCHI/N225/KS11/SENSEX/AS51/STI/TSX`，加拿大正确 secid 为 `100.TSX`）；
+  ⚠️ 美股 2009 前/中国香港 2022-03 前接口 `volume=0`；东财组德/法/日/印 `volume=0`，澳洲/新加坡部分有量，英/加/韩完整；量能比只用 `volume>0` 周（同板块口径）；watch 39 只登记权威来源、不臆造量能、不进排名。
+  脚本 `collect_global_index_1000.py`（westock 组按date去重收1000根）+ `collect_global_index_500.py`（东财组两段按date去重收560根）+ `build_global_index_direction.py` + `update_global_index_weekly.py`（plan/check 按各自目标验收）。
+  九法+缠论周线判读 → [[wiki/06-invest/13-market-views/global-index-chan-jiufa|全球大盘指数九法+缠论方向]]
+  （21 ready，方向票三维：九法周线方向 + 周MA5/12/72势 + 缠论末段方向；背驰候选只作警示不改票）；
+  视图另展开四组明细：§3 低点周→当前周的红绿K/占比差/红绿均量/量能比/两项得分，
+  §4 MA5/12/72 数值 + 实际高→低排序 + 5周斜率 + MA20/60 + 五阶段候选，
+  §5 缠论 A/B/C 段与当前段性质（延伸/未过前段）。
+  逐指数 `04-meta/global-chan-jiufa/{code}.json` + `ranking.csv/json`（35列），脚本 `build_global_chan_jiufa.py`。
+  ⚠️ 缠论复用 `build_chan_structure.py` 纯函数只登记结构、不判买卖点（R5）；缠论原文无 ABC 术语，本口径=最近3条交替线段编组，端点在窗口边界退化的段标 ⚠️（`chan.endpoint_conflicts`）；五阶段候选由人确认（R6.2）不改票；无量窗口量能项记0不臆造；只看方向不荐股、不进双闸门（R1/R6）；周MA、周线方向、五阶段均为 SELF-DEFINED 级别迁移口径。
 - **事件页（07-events）**：结构化摘要 + 影响判断 → 定期归并到所属赛道页/标的页，归并后在事件页标注"已归并至（赛道页链接）"。
 - **仪表盘（00-dashboard）**：只呈现状态——验证锚点 确认/削弱/推翻 + 资料缺口，不做分析正文。
 - **三张矩阵分工（不可互相替代）**：M 层 `dimension-matrix` 量「生意好不好」（池内百分位，无绝对好坏）；

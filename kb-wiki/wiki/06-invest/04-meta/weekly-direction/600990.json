@@ -1,0 +1,174 @@
+{
+  "name": "四创电子",
+  "as_of": "2026-12-02",
+  "built_at": "2026-12-02T19:18:34+08:00",
+  "current_week": {
+    "week": "2026W49",
+    "close": 14.98,
+    "open": 14.45,
+    "body_pct": 3.67,
+    "note": "进行中（未收盘）"
+  },
+  "anchor": {
+    "week": "2026W35",
+    "date": "2026-08-28",
+    "low": 17.41,
+    "kind": "swing_low",
+    "weeks_back": 14
+  },
+  "window": {
+    "start": "2026W35",
+    "end": "2026W49",
+    "closed_weeks": 14,
+    "red": 5,
+    "green": 9,
+    "doji": 0,
+    "red_share": 0.357,
+    "green_share": 0.643,
+    "share_diff_pct": -28.6
+  },
+  "volume": {
+    "red_avg": 163666.0,
+    "green_avg": 114618.78,
+    "ratio": 1.428,
+    "vol_unit": "手(lots)或接口原单位，同标的内部可比",
+    "zero_volume_red": 0,
+    "zero_volume_green": 0,
+    "ignore_zero_volume": false
+  },
+  "score": {
+    "quantity": -1,
+    "volume": 1,
+    "total": 0,
+    "label": "中性",
+    "thresholds": {
+      "share_diff": 0.1,
+      "vol_ratio_up": 1.2,
+      "vol_ratio_dn": 0.83
+    }
+  },
+  "compliance": "R1 不荐股：仅为方向参考指标，不进九法/价值闸门，不输出买卖指令",
+  "weekly_rows": [
+    {
+      "week": "2026W35",
+      "date": "2026-08-28",
+      "color": "红",
+      "body_pct": 5.0,
+      "close": 18.9,
+      "volume": 170584.0
+    },
+    {
+      "week": "2026W36",
+      "date": "2026-09-04",
+      "color": "红",
+      "body_pct": 1.02,
+      "close": 18.89,
+      "volume": 175337.0
+    },
+    {
+      "week": "2026W37",
+      "date": "2026-09-11",
+      "color": "绿",
+      "body_pct": -0.37,
+      "close": 18.78,
+      "volume": 133350.0
+    },
+    {
+      "week": "2026W38",
+      "date": "2026-09-18",
+      "color": "绿",
+      "body_pct": -3.78,
+      "close": 18.06,
+      "volume": 120584.0
+    },
+    {
+      "week": "2026W39",
+      "date": "2026-09-24",
+      "color": "绿",
+      "body_pct": -0.78,
+      "close": 17.85,
+      "volume": 79232.0
+    },
+    {
+      "week": "2026W40",
+      "date": "2026-09-30",
+      "color": "绿",
+      "body_pct": -0.06,
+      "close": 17.84,
+      "volume": 63176.0
+    },
+    {
+      "week": "2026W41",
+      "date": "2026-10-09",
+      "color": "绿",
+      "body_pct": -0.62,
+      "close": 17.64,
+      "volume": 51941.0
+    },
+    {
+      "week": "2026W42",
+      "date": "2026-10-16",
+      "color": "红",
+      "body_pct": 0.85,
+      "close": 17.7,
+      "volume": 140166.0
+    },
+    {
+      "week": "2026W43",
+      "date": "2026-10-23",
+      "color": "绿",
+      "body_pct": -1.47,
+      "close": 17.46,
+      "volume": 190198.0
+    },
+    {
+      "week": "2026W44",
+      "date": "2026-10-30",
+      "color": "绿",
+      "body_pct": -9.98,
+      "close": 15.7,
+      "volume": 159552.0
+    },
+    {
+      "week": "2026W45",
+      "date": "2026-11-06",
+      "color": "红",
+      "body_pct": 5.74,
+      "close": 16.57,
+      "volume": 162972.0
+    },
+    {
+      "week": "2026W46",
+      "date": "2026-11-13",
+      "color": "绿",
+      "body_pct": -2.93,
+      "close": 16.21,
+      "volume": 107567.0
+    },
+    {
+      "week": "2026W47",
+      "date": "2026-11-20",
+      "color": "绿",
+      "body_pct": -15.51,
+      "close": 13.73,
+      "volume": 125969.0
+    },
+    {
+      "week": "2026W48",
+      "date": "2026-11-27",
+      "color": "红",
+      "body_pct": 7.73,
+      "close": 14.5,
+      "volume": 169271.0
+    },
+    {
+      "week": "2026W49",
+      "date": "2026-12-02",
+      "color": "红",
+      "body_pct": 3.67,
+      "close": 14.98,
+      "volume": 88919.0
+    }
+  ],
+  "kind": "stock"
+}

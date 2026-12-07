@@ -1,0 +1,198 @@
+{
+  "code": "em.100.STI",
+  "name": "富时新加坡海峡时报",
+  "country": "新加坡",
+  "region": "亚太",
+  "currency": "SGD",
+  "level": "market",
+  "source": {
+    "provider": "eastmoney push2his kline",
+    "fetch_mode": "eastmoney_week",
+    "as_of_declared": "2026-12-02",
+    "raw": "04-meta/quotes/global-index-week/all-week.json"
+  },
+  "data_quality": {
+    "bars": 560,
+    "target": 500,
+    "at_source_limit": false,
+    "source_limit_note": null,
+    "volume_zero_bars": 411,
+    "volume_valid_from": "2017W07",
+    "volume_note": "量能比只用 volume>0 的周；红绿K数量按全部已收盘周",
+    "low_imputed": [],
+    "volume_status": "partial"
+  },
+  "as_of": "2026-12-02",
+  "built_at": "2026-12-04T17:10:32+08:00",
+  "current_week": {
+    "week": "2026W49",
+    "close": 4972.75,
+    "open": 5022.42,
+    "body_pct": -0.99,
+    "note": "进行中（未收盘）"
+  },
+  "anchor": {
+    "week": "2026W42",
+    "date": "2026-10-16",
+    "low": 5362.72,
+    "kind": "swing_low",
+    "weeks_back": 7
+  },
+  "window": {
+    "start": "2026W42",
+    "end": "2026W49",
+    "closed_weeks": 7,
+    "red": 4,
+    "green": 3,
+    "doji": 0,
+    "red_share": 0.571,
+    "green_share": 0.429,
+    "share_diff_pct": 14.3
+  },
+  "volume": {
+    "red_avg": 1449836792.0,
+    "green_avg": 1511055671.33,
+    "ratio": 0.959,
+    "vol_unit": "手(lots)或接口原单位，同标的内部可比",
+    "zero_volume_red": 0,
+    "zero_volume_green": 0,
+    "ignore_zero_volume": true
+  },
+  "score": {
+    "quantity": 1,
+    "volume": 0,
+    "total": 1,
+    "label": "偏多",
+    "thresholds": {
+      "share_diff": 0.1,
+      "vol_ratio_up": 1.2,
+      "vol_ratio_dn": 0.83
+    }
+  },
+  "doji": {
+    "threshold_body_pct": 0.5,
+    "vol_ratio_shrink": 0.8,
+    "vol_ratio_expand": 1.2,
+    "vol_lookback_weeks": 5,
+    "count": 3,
+    "items": [
+      {
+        "week": "2026W42",
+        "date": "2026-10-16",
+        "body_pct": 0.048,
+        "volume": 1415768276.0,
+        "prior_avg": 1465117792.4,
+        "vol_ratio": 0.966,
+        "vol_state": "平量",
+        "pos_pct": 92.4,
+        "zone": "高位",
+        "direction_hint": "高位平量·方向待定"
+      },
+      {
+        "week": "2026W43",
+        "date": "2026-10-23",
+        "body_pct": 0.12,
+        "volume": 1449221366.0,
+        "prior_avg": 1481432675.0,
+        "vol_ratio": 0.978,
+        "vol_state": "平量",
+        "pos_pct": 93.6,
+        "zone": "高位",
+        "direction_hint": "高位平量·方向待定"
+      },
+      {
+        "week": "2026W46",
+        "date": "2026-11-13",
+        "body_pct": 0.326,
+        "volume": 1263325992.0,
+        "prior_avg": 1501398328.8,
+        "vol_ratio": 0.841,
+        "vol_state": "平量",
+        "pos_pct": 59.9,
+        "zone": "中位",
+        "direction_hint": "中位十字·方向待定"
+      }
+    ],
+    "latest": {
+      "week": "2026W46",
+      "date": "2026-11-13",
+      "body_pct": 0.326,
+      "volume": 1263325992.0,
+      "prior_avg": 1501398328.8,
+      "vol_ratio": 0.841,
+      "vol_state": "平量",
+      "pos_pct": 59.9,
+      "zone": "中位",
+      "direction_hint": "中位十字·方向待定"
+    },
+    "direction_hint": "最近十字星 2026W46：中位十字·方向待定",
+    "note": "十字星（实体≤0.5%）+ 是否缩量 + 窗口内位置 → 方向参考标签；SELF-DEFINED 机械近似，须人工看图确认，不进数量/量能投票、不判买卖点"
+  },
+  "compliance": "R1 不荐股：仅为方向参考指标，不进九法/价值闸门，不输出买卖指令",
+  "weekly_rows": [
+    {
+      "week": "2026W42",
+      "date": "2026-10-16",
+      "color": "红",
+      "body_pct": 0.05,
+      "close": 5415.53,
+      "volume": 1415768276.0
+    },
+    {
+      "week": "2026W43",
+      "date": "2026-10-23",
+      "color": "红",
+      "body_pct": 0.12,
+      "close": 5422.16,
+      "volume": 1449221366.0
+    },
+    {
+      "week": "2026W44",
+      "date": "2026-10-30",
+      "color": "绿",
+      "body_pct": -0.7,
+      "close": 5376.74,
+      "volume": 1238773162.0
+    },
+    {
+      "week": "2026W45",
+      "date": "2026-11-06",
+      "color": "绿",
+      "body_pct": -3.27,
+      "close": 5179.17,
+      "volume": 1857107634.0
+    },
+    {
+      "week": "2026W46",
+      "date": "2026-11-13",
+      "color": "红",
+      "body_pct": 0.33,
+      "close": 5231.84,
+      "volume": 1263325992.0
+    },
+    {
+      "week": "2026W47",
+      "date": "2026-11-20",
+      "color": "绿",
+      "body_pct": -4.95,
+      "close": 4975.17,
+      "volume": 1437286218.0
+    },
+    {
+      "week": "2026W48",
+      "date": "2026-11-27",
+      "color": "红",
+      "body_pct": 1.43,
+      "close": 4995.23,
+      "volume": 1671031534.0
+    },
+    {
+      "week": "2026W49",
+      "date": "2026-12-02",
+      "color": "绿",
+      "body_pct": -0.99,
+      "close": 4972.75,
+      "volume": 2233735280.0
+    }
+  ]
+}

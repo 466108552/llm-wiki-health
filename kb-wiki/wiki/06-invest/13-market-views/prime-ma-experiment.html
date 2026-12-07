@@ -1,0 +1,120 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>素数均线参数实验 PRIMEMA-001</title>
+<style>
+body{margin:0;padding:26px 32px;background:#f7f8fa;color:#1f2430;font:14px/1.65 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+.wrap{max-width:1240px;margin:0 auto}h1{font-size:25px;margin:0 0 4px}h2{font-size:17px;margin:30px 0 12px;border-left:4px solid #2b5cff;padding-left:10px}
+.sub{color:#6b7280;font-size:12px;margin-bottom:16px}.kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:18px 0}
+.kpi{background:#fff;border:1px solid #e5e7eb;border-radius:8px;padding:13px;min-height:82px}.kpi .v{font-size:21px;font-weight:700}
+.kpi .l{font-size:11px;color:#6b7280;margin-top:5px}.card{background:#fff;border:1px solid #e5e7eb;border-radius:8px;padding:16px;margin:12px 0}
+.verdict{background:#eef2ff;border:1px solid #c7d2fe;border-radius:8px;padding:16px 18px;margin:16px 0}
+.verdict b{color:#2b5cff}.boundary{background:#fffbeb;border:1px solid #fde68a;border-radius:8px;padding:12px 14px;font-size:12px;color:#7c5b12;margin:12px 0}
+.note{font-size:12px;color:#6b7280;margin:8px 0}table{width:100%;border-collapse:collapse;font-size:12px}
+th,td{border-bottom:1px solid #eef0f3;padding:7px 8px;text-align:right}th{background:#f3f5f9;color:#374151;font-weight:600}
+td:first-child,th:first-child,td:nth-child(2),th:nth-child(2){text-align:left}
+.pos{color:#c0392b;font-weight:600}.neg{color:#1e8449;font-weight:600}.dim{color:#9aa3b2}
+.tag{display:inline-block;padding:1px 7px;border-radius:10px;background:#eef2ff;color:#2b5cff;font-size:11px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}</style></head><body><div class="wrap">
+<h1>素数均线参数实验 · PRIMEMA-001</h1>
+<div class="sub">问题：5 个 ≤100 的素数周期组成的均线组，作为日K观察工具，是否比传统周期组「更好」？ 口径：6 标的 × 6 组 × hfq 收盘 SMA · FWD20 · step=5 · 置换 5000 次 · seed 20261206 · 判读层实验，非买卖建议 R1/R5/R6。</div>
+<div class="verdict"><b>结论：</b>没有证据表明素数周期优于传统周期。36 组「素数−传统」对照，收益差均值 <b>-0.27pp</b>、中位 <b>-0.11pp</b>，32/36（89%）差值在 ±1pp 内，素胜 14 / 传胜 22——等价于噪声级差异。更关键：多线「多头排列」后 20 日<b>并不比空头排列涨得多</b>（6 组多数标的为负），置换检验全部不显著或仅个股单点显著。⇒ 这组素数刻度只能当<b>描述状态的观察尺</b>，不能升级为买卖信号或 gate（与 RULEBOOST-001 / QK-TR-30「描述器非预测器」一致）。</div>
+<div class="kpis">
+<div class="kpi"><div class="v neg">-0.27pp</div><div class="l">素数−传统 多排后20日均值差</div></div>
+<div class="kpi"><div class="v blue">32/36</div><div class="l">|Δ|≤1pp 的标的×组数</div></div>
+<div class="kpi"><div class="v blue">14/36</div><div class="l">素数跑赢传统的组数</div></div>
+<div class="kpi"><div class="v neg">6/6</div><div class="l">spread 多数标的为负的组数</div></div>
+<div class="kpi"><div class="v neg">10/36</div><div class="l">置换检验 p<0.05 的个数</div></div>
+</div>
+<h2>① 六组素数刻度与用户给定对照</h2><div class="card"><table>
+<tr><th>组名</th><th>5 个素数周期</th><th>对照传统组合</th><th style="text-align:left">用途（用户原话）</th></tr>
+<tr><td>A保守替代</td><td>5–11–19–43–59</td><td>5/10/20/40/60</td><td style="text-align:left">最接近传统，看换成素数差异大不大</td></tr>
+<tr><td>B均衡趋势</td><td>7–13–29–53–89</td><td>7/13/30/55/90</td><td style="text-align:left">短中长均衡，用户推荐优先试</td></tr>
+<tr><td>C长线趋势</td><td>11–23–43–67–97</td><td>10/20/45/65/100</td><td style="text-align:left">偏趋势跟随，信号慢、少</td></tr>
+<tr><td>D一目素数</td><td>5–11–17–29–53</td><td>9/26/52（退化对照）</td><td style="text-align:left">短中周期素数刻度节奏</td></tr>
+<tr><td>E多线观察</td><td>5–13–31–61–97</td><td>5/13/30/60/100</td><td style="text-align:left">线多看排列发散，不建议每条交叉都交易</td></tr>
+<tr><td>F超长观察</td><td>3–7–17–37–97</td><td>3/7/15/35/100（补齐）</td><td style="text-align:left">研究用，3 太敏感不做主交易线</td></tr>
+</table><div class="note">D 组传统对照用户只给 9/26/52 三值 ⇒ 退化（重复值使「5 线全升序」恒假）；F 组无明确对照 ⇒ 按量级补齐 3/7/15/35/100。这两组的「素数 vs 传统」差不可直接解读。</div></div>
+<h2>② 素数 vs 传统：多排后 20 日收益差（pp）</h2><div class="card"><table>
+<tr><th>组名</th><th>标的</th><th>素数多排后</th><th>传统多排后</th><th>差 Δpp</th><th>素数多排占比</th><th>传统多排占比</th></tr>
+<tr><td>A保守替代</td><td>水晶光电 002273</td><td>+0.26%</td><td>+0.75%</td><td class="neg">-0.49</td><td>17%</td><td>16%</td></tr>
+<tr><td>A保守替代</td><td>万华化学 600309</td><td>+0.90%</td><td>+0.86%</td><td class="pos">+0.04</td><td>20%</td><td>20%</td></tr>
+<tr><td>A保守替代</td><td>国电南瑞 600406</td><td>-1.44%</td><td>-1.37%</td><td class="neg">-0.07</td><td>15%</td><td>14%</td></tr>
+<tr><td>A保守替代</td><td>西南证券 600369</td><td>-2.15%</td><td>-1.32%</td><td class="neg">-0.83</td><td>8%</td><td>8%</td></tr>
+<tr><td>A保守替代</td><td>上证指数 000001</td><td>+0.81%</td><td>+0.85%</td><td class="neg">-0.04</td><td>16%</td><td>16%</td></tr>
+<tr><td>A保守替代</td><td>深证成指 399001</td><td>+0.94%</td><td>+0.97%</td><td class="neg">-0.04</td><td>18%</td><td>17%</td></tr>
+<tr><td>B均衡趋势</td><td>水晶光电 002273</td><td>-1.54%</td><td>-1.10%</td><td class="neg">-0.44</td><td>15%</td><td>15%</td></tr>
+<tr><td>B均衡趋势</td><td>万华化学 600309</td><td>+1.46%</td><td>+1.37%</td><td class="pos">+0.10</td><td>20%</td><td>20%</td></tr>
+<tr><td>B均衡趋势</td><td>国电南瑞 600406</td><td>-2.39%</td><td>-2.43%</td><td class="pos">+0.04</td><td>14%</td><td>15%</td></tr>
+<tr><td>B均衡趋势</td><td>西南证券 600369</td><td>+0.96%</td><td>+1.15%</td><td class="neg">-0.19</td><td>7%</td><td>7%</td></tr>
+<tr><td>B均衡趋势</td><td>上证指数 000001</td><td>+0.45%</td><td>+0.74%</td><td class="neg">-0.29</td><td>15%</td><td>16%</td></tr>
+<tr><td>B均衡趋势</td><td>深证成指 399001</td><td>+0.47%</td><td>+0.77%</td><td class="neg">-0.30</td><td>16%</td><td>17%</td></tr>
+<tr><td>C长线趋势</td><td>水晶光电 002273</td><td>-2.14%</td><td>-1.25%</td><td class="neg">-0.89</td><td>17%</td><td>17%</td></tr>
+<tr><td>C长线趋势</td><td>万华化学 600309</td><td>+0.80%</td><td>+0.41%</td><td class="pos">+0.39</td><td>23%</td><td>22%</td></tr>
+<tr><td>C长线趋势</td><td>国电南瑞 600406</td><td>-2.24%</td><td>-2.74%</td><td class="pos">+0.50</td><td>16%</td><td>15%</td></tr>
+<tr><td>C长线趋势</td><td>西南证券 600369</td><td>+1.76%</td><td>+0.84%</td><td class="pos">+0.91</td><td>9%</td><td>7%</td></tr>
+<tr><td>C长线趋势</td><td>上证指数 000001</td><td>+0.33%</td><td>+0.32%</td><td class="pos">+0.01</td><td>17%</td><td>18%</td></tr>
+<tr><td>C长线趋势</td><td>深证成指 399001</td><td>+0.47%</td><td>+0.50%</td><td class="neg">-0.03</td><td>18%</td><td>18%</td></tr>
+<tr><td>D一目素数</td><td>水晶光电 002273</td><td>-0.54%</td><td>-0.62%</td><td class="pos">+0.08</td><td>19%</td><td>33%</td></tr>
+<tr><td>D一目素数</td><td>万华化学 600309</td><td>+2.19%</td><td>+1.69%</td><td class="pos">+0.50</td><td>21%</td><td>37%</td></tr>
+<tr><td>D一目素数</td><td>国电南瑞 600406</td><td>-1.88%</td><td>-1.72%</td><td class="neg">-0.15</td><td>17%</td><td>31%</td></tr>
+<tr><td>D一目素数</td><td>西南证券 600369</td><td>-3.91%</td><td>-2.22%</td><td class="neg">-1.69</td><td>9%</td><td>22%</td></tr>
+<tr><td>D一目素数</td><td>上证指数 000001</td><td>+0.53%</td><td>+0.37%</td><td class="pos">+0.16</td><td>18%</td><td>34%</td></tr>
+<tr><td>D一目素数</td><td>深证成指 399001</td><td>+0.50%</td><td>+0.73%</td><td class="neg">-0.23</td><td>19%</td><td>34%</td></tr>
+<tr><td>E多线观察</td><td>水晶光电 002273</td><td>-1.56%</td><td>-0.83%</td><td class="neg">-0.73</td><td>14%</td><td>13%</td></tr>
+<tr><td>E多线观察</td><td>万华化学 600309</td><td>+1.40%</td><td>+1.13%</td><td class="pos">+0.27</td><td>19%</td><td>19%</td></tr>
+<tr><td>E多线观察</td><td>国电南瑞 600406</td><td>-2.86%</td><td>-2.15%</td><td class="neg">-0.72</td><td>14%</td><td>14%</td></tr>
+<tr><td>E多线观察</td><td>西南证券 600369</td><td>+1.36%</td><td>+2.63%</td><td class="neg">-1.27</td><td>7%</td><td>7%</td></tr>
+<tr><td>E多线观察</td><td>上证指数 000001</td><td>+0.51%</td><td>+1.08%</td><td class="neg">-0.56</td><td>17%</td><td>16%</td></tr>
+<tr><td>E多线观察</td><td>深证成指 399001</td><td>+0.36%</td><td>+0.81%</td><td class="neg">-0.46</td><td>15%</td><td>16%</td></tr>
+<tr><td>F超长观察</td><td>水晶光电 002273</td><td>-1.79%</td><td>-0.05%</td><td class="neg">-1.74</td><td>12%</td><td>11%</td></tr>
+<tr><td>F超长观察</td><td>万华化学 600309</td><td>+1.32%</td><td>+2.05%</td><td class="neg">-0.73</td><td>18%</td><td>18%</td></tr>
+<tr><td>F超长观察</td><td>国电南瑞 600406</td><td>-1.51%</td><td>-1.57%</td><td class="pos">+0.06</td><td>12%</td><td>12%</td></tr>
+<tr><td>F超长观察</td><td>西南证券 600369</td><td>-0.33%</td><td>+1.23%</td><td class="neg">-1.56</td><td>6%</td><td>7%</td></tr>
+<tr><td>F超长观察</td><td>上证指数 000001</td><td>+0.88%</td><td>+0.70%</td><td class="pos">+0.19</td><td>16%</td><td>14%</td></tr>
+<tr><td>F超长观察</td><td>深证成指 399001</td><td>+1.11%</td><td>+0.71%</td><td class="pos">+0.41</td><td>14%</td><td>15%</td></tr>
+</table></div>
+<h2>③ 判读力检验：多头排列后 20 日 − 空头排列后 20 日（含置换 p）</h2>
+<div class="boundary">🚨 直觉上「多头排列后应更强」，但实测 spread 多数为负——这是均值回归特征：排列走到极致时短线反而回吐。置换检验 5000 次打乱标签，p&lt;0.05 才判定显著。<b>36 格中仅 10 格显著，且全部落在个股（国电南瑞600406、水晶光电002273、西南证券600369），两指数 12 格全不显著；没有任何一组在多数标的（≥4/6）上显著</b> ⇒ 不能当预测器。</div>
+<div class="card"><table>
+<tr><th>组名</th><th>标的</th><th>多排后20日</th><th>空排后20日</th><th>spread pp</th><th>置换 p</th></tr>
+<tr><td>A保守替代</td><td>水晶光电 002273</td><td>+0.26%</td><td>+3.20%</td><td class="neg">-2.94</td><td class="dim">0.1118</td></tr>
+<tr><td>A保守替代</td><td>万华化学 600309</td><td>+0.90%</td><td>+1.78%</td><td class="neg">-0.87</td><td class="dim">0.4782</td></tr>
+<tr><td>A保守替代</td><td>国电南瑞 600406</td><td>-1.44%</td><td>+4.26%</td><td class="neg">-5.70</td><td class="pos">0.0</td></tr>
+<tr><td>A保守替代</td><td>西南证券 600369</td><td>-2.15%</td><td>+1.35%</td><td class="neg">-3.50</td><td class="dim">0.11</td></tr>
+<tr><td>A保守替代</td><td>上证指数 000001</td><td>+0.81%</td><td>+1.51%</td><td class="neg">-0.70</td><td class="dim">0.3898</td></tr>
+<tr><td>A保守替代</td><td>深证成指 399001</td><td>+0.94%</td><td>+0.60%</td><td class="pos">+0.33</td><td class="dim">0.7262</td></tr>
+<tr><td>B均衡趋势</td><td>水晶光电 002273</td><td>-1.54%</td><td>+3.05%</td><td class="neg">-4.60</td><td class="pos">0.013</td></tr>
+<tr><td>B均衡趋势</td><td>万华化学 600309</td><td>+1.46%</td><td>+2.38%</td><td class="neg">-0.92</td><td class="dim">0.46</td></tr>
+<tr><td>B均衡趋势</td><td>国电南瑞 600406</td><td>-2.39%</td><td>+3.08%</td><td class="neg">-5.47</td><td class="pos">0.0</td></tr>
+<tr><td>B均衡趋势</td><td>西南证券 600369</td><td>+0.96%</td><td>+1.60%</td><td class="neg">-0.64</td><td class="dim">0.7888</td></tr>
+<tr><td>B均衡趋势</td><td>上证指数 000001</td><td>+0.45%</td><td>+0.96%</td><td class="neg">-0.51</td><td class="dim">0.5628</td></tr>
+<tr><td>B均衡趋势</td><td>深证成指 399001</td><td>+0.47%</td><td>+0.20%</td><td class="pos">+0.26</td><td class="dim">0.807</td></tr>
+<tr><td>C长线趋势</td><td>水晶光电 002273</td><td>-2.14%</td><td>+3.16%</td><td class="neg">-5.30</td><td class="pos">0.0044</td></tr>
+<tr><td>C长线趋势</td><td>万华化学 600309</td><td>+0.80%</td><td>+1.92%</td><td class="neg">-1.12</td><td class="dim">0.3872</td></tr>
+<tr><td>C长线趋势</td><td>国电南瑞 600406</td><td>-2.24%</td><td>+3.16%</td><td class="neg">-5.39</td><td class="pos">0.001</td></tr>
+<tr><td>C长线趋势</td><td>西南证券 600369</td><td>+1.76%</td><td>+1.21%</td><td class="pos">+0.55</td><td class="dim">0.8404</td></tr>
+<tr><td>C长线趋势</td><td>上证指数 000001</td><td>+0.33%</td><td>+1.57%</td><td class="neg">-1.24</td><td class="dim">0.1168</td></tr>
+<tr><td>C长线趋势</td><td>深证成指 399001</td><td>+0.47%</td><td>+0.47%</td><td class="pos">+0.00</td><td class="dim">0.999</td></tr>
+<tr><td>D一目素数</td><td>水晶光电 002273</td><td>-0.54%</td><td>+2.63%</td><td class="neg">-3.17</td><td class="dim">0.0698</td></tr>
+<tr><td>D一目素数</td><td>万华化学 600309</td><td>+2.19%</td><td>+1.25%</td><td class="pos">+0.94</td><td class="dim">0.4298</td></tr>
+<tr><td>D一目素数</td><td>国电南瑞 600406</td><td>-1.88%</td><td>+3.58%</td><td class="neg">-5.46</td><td class="pos">0.0</td></tr>
+<tr><td>D一目素数</td><td>西南证券 600369</td><td>-3.91%</td><td>+1.10%</td><td class="neg">-5.00</td><td class="pos">0.0014</td></tr>
+<tr><td>D一目素数</td><td>上证指数 000001</td><td>+0.53%</td><td>+1.34%</td><td class="neg">-0.81</td><td class="dim">0.283</td></tr>
+<tr><td>D一目素数</td><td>深证成指 399001</td><td>+0.50%</td><td>+0.67%</td><td class="neg">-0.17</td><td class="dim">0.8546</td></tr>
+<tr><td>E多线观察</td><td>水晶光电 002273</td><td>-1.56%</td><td>+3.30%</td><td class="neg">-4.86</td><td class="pos">0.0204</td></tr>
+<tr><td>E多线观察</td><td>万华化学 600309</td><td>+1.40%</td><td>+1.67%</td><td class="neg">-0.27</td><td class="dim">0.8526</td></tr>
+<tr><td>E多线观察</td><td>国电南瑞 600406</td><td>-2.86%</td><td>+3.71%</td><td class="neg">-6.57</td><td class="pos">0.0</td></tr>
+<tr><td>E多线观察</td><td>西南证券 600369</td><td>+1.36%</td><td>+0.39%</td><td class="pos">+0.97</td><td class="dim">0.7462</td></tr>
+<tr><td>E多线观察</td><td>上证指数 000001</td><td>+0.51%</td><td>+1.05%</td><td class="neg">-0.54</td><td class="dim">0.5612</td></tr>
+<tr><td>E多线观察</td><td>深证成指 399001</td><td>+0.36%</td><td>+0.07%</td><td class="pos">+0.28</td><td class="dim">0.8062</td></tr>
+<tr><td>F超长观察</td><td>水晶光电 002273</td><td>-1.79%</td><td>+1.21%</td><td class="neg">-3.00</td><td class="dim">0.1546</td></tr>
+<tr><td>F超长观察</td><td>万华化学 600309</td><td>+1.32%</td><td>+0.24%</td><td class="pos">+1.09</td><td class="dim">0.4606</td></tr>
+<tr><td>F超长观察</td><td>国电南瑞 600406</td><td>-1.51%</td><td>+3.56%</td><td class="neg">-5.07</td><td class="pos">0.002</td></tr>
+<tr><td>F超长观察</td><td>西南证券 600369</td><td>-0.33%</td><td>+1.40%</td><td class="neg">-1.73</td><td class="dim">0.4978</td></tr>
+<tr><td>F超长观察</td><td>上证指数 000001</td><td>+0.88%</td><td>+1.43%</td><td class="neg">-0.54</td><td class="dim">0.5174</td></tr>
+<tr><td>F超长观察</td><td>深证成指 399001</td><td>+1.11%</td><td>+1.16%</td><td class="neg">-0.05</td><td class="dim">0.966</td></tr>
+</table></div>
+<h2>④ 六组是不是同一件事：与 B 组（用户推荐组）状态重合</h2>
+<div class="card"><div class="note">A 保守替代组与 B 均衡趋势组：三态重合 <b>82.1%</b>，只看多排/空排时重合 <b>100.0%</b>（6 标的均值）。⇒ 素数刻度的具体取值几乎不改变「今天是不是多头排列」这个判断，六组本质是同一观察尺的不同刻度，不需要六套并行。</div></div>
+<div class="boundary">🚨 语义边界（防止结论被误用）：本实验测的是<b>多均线排列/发散当判读器</b>（用户用法）。它<b>不是</b> build_structure() 的端点源——后者是单一均线对 M5×M72 驱动合成K线（FASTPAIR-001）。两者不可互引。本报告不产买卖指令、不进任何 gate、不改任何定档收益。</div>
+<div class="sub">数据源：wiki/06-invest/04-meta/price-model/prime-ma-scan_s6.json · 复现：python3 scripts/probe_prime_ma.py --syms 6 · 置换固化： transplant in json（perm 5000 / seed 20261206）· 生成：python3 scripts/build_prime_ma_report.py</div>
+</div></body></html>

@@ -1,8 +1,8 @@
 {
   "code": "002273",
   "name": "水晶光电",
-  "as_of": "2026-11-29T16:08:15+08:00",
-  "close_used": null,
+  "as_of": "2026-12-06T16:56:43+08:00",
+  "close_used": 22.92,
   "years": [
     {
       "year": 2023,
@@ -11,8 +11,8 @@
       "bvps": 6.1863,
       "roe_pct": 7.15,
       "net_profit_yi": 6.0,
-      "implied_pe": null,
-      "implied_pb": null,
+      "implied_pe": 53.09,
+      "implied_pb": 3.7,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -25,8 +25,8 @@
       "bvps": 6.4931,
       "roe_pct": 11.8,
       "net_profit_yi": 10.3,
-      "implied_pe": null,
-      "implied_pb": null,
+      "implied_pe": 30.95,
+      "implied_pb": 3.53,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -39,8 +39,8 @@
       "bvps": 7.0267,
       "roe_pct": 12.45,
       "net_profit_yi": 11.72,
-      "implied_pe": null,
-      "implied_pb": null,
+      "implied_pe": 27.18,
+      "implied_pb": 3.26,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -53,12 +53,12 @@
       "bvps": 7.8193,
       "roe_pct": 12.64,
       "net_profit_yi": 13.69,
-      "implied_pe": null,
-      "implied_pb": null,
+      "implied_pe": 23.3,
+      "implied_pb": 2.93,
       "revision": {
         "tag": "下修",
-        "delta_pct": -1.776,
-        "prev_eps": 1.001538461538
+        "delta_pct": -0.631,
+        "prev_eps": 0.99
       }
     },
     {
@@ -68,12 +68,12 @@
       "bvps": 8.7821,
       "roe_pct": 13.94,
       "net_profit_yi": 16.92,
-      "implied_pe": null,
-      "implied_pb": null,
+      "implied_pe": 18.84,
+      "implied_pb": 2.61,
       "revision": {
         "tag": "下修",
-        "delta_pct": -1.375,
-        "prev_eps": 1.233846153846
+        "delta_pct": -0.96,
+        "prev_eps": 1.228666666667
       }
     },
     {
@@ -83,20 +83,20 @@
       "bvps": 10.0108,
       "roe_pct": 15.41,
       "net_profit_yi": 21.34,
-      "implied_pe": null,
-      "implied_pb": null,
+      "implied_pe": 14.93,
+      "implied_pb": 2.29,
       "revision": {
         "tag": "下修",
-        "delta_pct": -1.042,
-        "prev_eps": 1.550833333333
+        "delta_pct": -0.806,
+        "prev_eps": 1.547142857143
       }
     }
   ],
   "rating": [
     {
       "window": "1月内",
-      "org_count": 4.71,
-      "rating": "买入"
+      "org_count": 4.5,
+      "rating": "增持"
     },
     {
       "window": "2月内",
@@ -105,7 +105,7 @@
     },
     {
       "window": "3月内",
-      "org_count": 4.62,
+      "org_count": 4.7,
       "rating": "买入"
     },
     {
@@ -133,20 +133,20 @@
       {
         "year": 2026,
         "tag": "下修",
-        "delta_pct": -1.776,
-        "prev_eps": 1.001538461538
+        "delta_pct": -0.631,
+        "prev_eps": 0.99
       },
       {
         "year": 2027,
         "tag": "下修",
-        "delta_pct": -1.375,
-        "prev_eps": 1.233846153846
+        "delta_pct": -0.96,
+        "prev_eps": 1.228666666667
       },
       {
         "year": 2028,
         "tag": "下修",
-        "delta_pct": -1.042,
-        "prev_eps": 1.550833333333
+        "delta_pct": -0.806,
+        "prev_eps": 1.547142857143
       }
     ],
     "rule": "|修正幅度| ≤ 0.5% 记持平（避免四舍五入被读成上修）"

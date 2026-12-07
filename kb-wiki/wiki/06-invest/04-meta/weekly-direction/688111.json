@@ -1,0 +1,94 @@
+{
+  "name": "金山办公",
+  "as_of": "2026-12-02",
+  "built_at": "2026-12-02T19:18:33+08:00",
+  "current_week": {
+    "week": "2026W49",
+    "close": 226.9,
+    "open": 230.0,
+    "body_pct": -1.35,
+    "note": "进行中（未收盘）"
+  },
+  "anchor": {
+    "week": "2026W45",
+    "date": "2026-11-06",
+    "low": 205.68,
+    "kind": "swing_low",
+    "weeks_back": 4
+  },
+  "window": {
+    "start": "2026W45",
+    "end": "2026W49",
+    "closed_weeks": 4,
+    "red": 3,
+    "green": 1,
+    "doji": 0,
+    "red_share": 0.75,
+    "green_share": 0.25,
+    "share_diff_pct": 50.0
+  },
+  "volume": {
+    "red_avg": 228060.67,
+    "green_avg": 220886.0,
+    "ratio": 1.032,
+    "vol_unit": "手(lots)或接口原单位，同标的内部可比",
+    "zero_volume_red": 0,
+    "zero_volume_green": 0,
+    "ignore_zero_volume": false
+  },
+  "score": {
+    "quantity": 1,
+    "volume": 0,
+    "total": 1,
+    "label": "偏多",
+    "thresholds": {
+      "share_diff": 0.1,
+      "vol_ratio_up": 1.2,
+      "vol_ratio_dn": 0.83
+    }
+  },
+  "compliance": "R1 不荐股：仅为方向参考指标，不进九法/价值闸门，不输出买卖指令",
+  "weekly_rows": [
+    {
+      "week": "2026W45",
+      "date": "2026-11-06",
+      "color": "红",
+      "body_pct": 8.41,
+      "close": 232.0,
+      "volume": 291413.0
+    },
+    {
+      "week": "2026W46",
+      "date": "2026-11-13",
+      "color": "绿",
+      "body_pct": -6.93,
+      "close": 217.21,
+      "volume": 220886.0
+    },
+    {
+      "week": "2026W47",
+      "date": "2026-11-20",
+      "color": "红",
+      "body_pct": 2.6,
+      "close": 221.62,
+      "volume": 188756.0
+    },
+    {
+      "week": "2026W48",
+      "date": "2026-11-27",
+      "color": "红",
+      "body_pct": 4.81,
+      "close": 231.11,
+      "volume": 204013.0
+    },
+    {
+      "week": "2026W49",
+      "date": "2026-12-02",
+      "color": "绿",
+      "body_pct": -1.35,
+      "close": 226.9,
+      "volume": 14232340.0
+    }
+  ],
+  "kind": "stock"
+}

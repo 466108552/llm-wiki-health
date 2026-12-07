@@ -1,0 +1,318 @@
+{
+  "meta": {
+    "generated": "2026-12-03",
+    "subject": "万华化学 600309 基本面锚定建模：毛利率能否收窄股价区间",
+    "source": "东财F10利润表RPT_F10_FINANCE_GINCOME累计口径差分单季(99季2002Q1-2026Q3)；新浪日线scale240 datalen5000转季末价；口径与quarters/600309-single-quarter.csv交叉校验23季零偏差",
+    "no_lookahead": "训练≤2020，验证2021-2026；毛利率分位只用过去8季",
+    "boundary": "🚨基本面信号弱且逐年翻转，季度σ25.67%导致区间宽72-190pp，基本面锚定做不到窄区间；R1不荐股非买卖建议。"
+  },
+  "data_span": {
+    "obs": 84,
+    "first": "2005Q3",
+    "last": "2026Q3",
+    "train_n": 61,
+    "valid_n": 23
+  },
+  "S1_gm_leadlag": {
+    "full_sample_r": {
+      "-3": -0.727,
+      "-2": -0.664,
+      "-1": -0.615,
+      "0": -0.589,
+      "1": -0.577,
+      "2": -0.577,
+      "3": -0.596
+    },
+    "old_12q_claim": "毛利率领先股价2季 r=0.722（transmission_chain 12季样本）",
+    "verdict": "🚨证伪：84季样本各阶全负相关(k=-3 r=-0.727最强，股价反而领先毛利率3季)；逐年r从+0.9到-0.95剧烈翻转，0.722是小样本伪相关",
+    "yearly_r": {
+      "2006": 0.807,
+      "2007": -0.952,
+      "2008": -0.862,
+      "2009": 0.891,
+      "2010": -0.382,
+      "2011": 0.26,
+      "2012": 0.657,
+      "2013": 0.751,
+      "2014": 0.263,
+      "2015": 0.278,
+      "2016": 0.88,
+      "2018": -0.865,
+      "2019": 0.314,
+      "2020": 0.86,
+      "2021": 0.675,
+      "2022": -0.362,
+      "2023": 0.873,
+      "2024": -0.131,
+      "2025": -0.888
+    }
+  },
+  "S2_predictive_power": {
+    "毛利率水平": {
+      "1": {
+        "r_all": 0.022,
+        "r_train": -0.131,
+        "r_valid": -0.126,
+        "n_all": 82,
+        "year_consistency_pos": 4,
+        "year_consistency_total": 20
+      },
+      "2": {
+        "r_all": 0.046,
+        "r_train": -0.159,
+        "r_valid": -0.214,
+        "n_all": 80,
+        "year_consistency_pos": 5,
+        "year_consistency_total": 19
+      },
+      "4": {
+        "r_all": -0.078,
+        "r_train": -0.415,
+        "r_valid": -0.232,
+        "n_all": 76,
+        "year_consistency_pos": 3,
+        "year_consistency_total": 19
+      }
+    },
+    "毛利率环比": {
+      "1": {
+        "r_all": 0.063,
+        "r_train": 0.074,
+        "r_valid": -0.061,
+        "n_all": 81,
+        "year_consistency_pos": 6,
+        "year_consistency_total": 20
+      },
+      "2": {
+        "r_all": 0.178,
+        "r_train": 0.206,
+        "r_valid": -0.231,
+        "n_all": 79,
+        "year_consistency_pos": 5,
+        "year_consistency_total": 19
+      },
+      "4": {
+        "r_all": -0.095,
+        "r_train": -0.108,
+        "r_valid": -0.161,
+        "n_all": 75,
+        "year_consistency_pos": 4,
+        "year_consistency_total": 19
+      }
+    },
+    "净利同比": {
+      "1": {
+        "r_all": 0.086,
+        "r_train": 0.097,
+        "r_valid": 0.042,
+        "n_all": 78,
+        "year_consistency_pos": 4,
+        "year_consistency_total": 19
+      },
+      "2": {
+        "r_all": 0.05,
+        "r_train": 0.069,
+        "r_valid": -0.072,
+        "n_all": 76,
+        "year_consistency_pos": 3,
+        "year_consistency_total": 18
+      },
+      "4": {
+        "r_all": -0.04,
+        "r_train": -0.014,
+        "r_valid": -0.278,
+        "n_all": 72,
+        "year_consistency_pos": 2,
+        "year_consistency_total": 18
+      }
+    },
+    "营收同比": {
+      "1": {
+        "r_all": -0.008,
+        "r_train": 0.004,
+        "r_valid": -0.041,
+        "n_all": 78,
+        "year_consistency_pos": 5,
+        "year_consistency_total": 19
+      },
+      "2": {
+        "r_all": -0.068,
+        "r_train": -0.043,
+        "r_valid": -0.201,
+        "n_all": 76,
+        "year_consistency_pos": 3,
+        "year_consistency_total": 18
+      },
+      "4": {
+        "r_all": -0.137,
+        "r_train": -0.129,
+        "r_valid": -0.3,
+        "n_all": 72,
+        "year_consistency_pos": 3,
+        "year_consistency_total": 18
+      }
+    },
+    "毛利率同比": {
+      "1": {
+        "r_all": -0.136,
+        "r_train": -0.154,
+        "r_valid": -0.077,
+        "n_all": 78,
+        "year_consistency_pos": 4,
+        "year_consistency_total": 19
+      },
+      "2": {
+        "r_all": -0.175,
+        "r_train": -0.201,
+        "r_valid": -0.117,
+        "n_all": 76,
+        "year_consistency_pos": 4,
+        "year_consistency_total": 18
+      },
+      "4": {
+        "r_all": -0.384,
+        "r_train": -0.432,
+        "r_valid": -0.178,
+        "n_all": 72,
+        "year_consistency_pos": 4,
+        "year_consistency_total": 18
+      }
+    },
+    "毛利率8季分位": {
+      "1": {
+        "r_all": -0.124,
+        "r_train": -0.132,
+        "r_valid": -0.198,
+        "n_all": 74,
+        "year_consistency_pos": 6,
+        "year_consistency_total": 16
+      },
+      "2": {
+        "r_all": -0.206,
+        "r_train": -0.242,
+        "r_valid": -0.244,
+        "n_all": 72,
+        "year_consistency_pos": 6,
+        "year_consistency_total": 16
+      },
+      "4": {
+        "r_all": -0.346,
+        "r_train": -0.447,
+        "r_valid": -0.077,
+        "n_all": 68,
+        "year_consistency_pos": 4,
+        "year_consistency_total": 16
+      }
+    }
+  },
+  "S3_conditional_sigma": {
+    "global_quarterly_sigma_pct": 25.67,
+    "states": {
+      "gm_pctile_h2": {
+        "train_groups": {
+          "高": {
+            "n": 27,
+            "up_ratio": 0.593,
+            "median_pct": 7.51,
+            "std_pct": 32.89
+          },
+          "低": {
+            "n": 24,
+            "up_ratio": 0.583,
+            "median_pct": 7.65,
+            "std_pct": 34.28
+          }
+        },
+        "cond_sigma_pct": {
+          "高": 32.89,
+          "低": 34.28
+        },
+        "oos_dir": "7/21=33.3%",
+        "always_up": "7/21=33.3%",
+        "interval_width_pp": {
+          "global_z1": 72.6,
+          "cond_z1": 95.0
+        }
+      },
+      "gm_pctile_h4": {
+        "train_groups": {
+          "高": {
+            "n": 25,
+            "up_ratio": 0.44,
+            "median_pct": -3.96,
+            "std_pct": 44.1
+          },
+          "低": {
+            "n": 24,
+            "up_ratio": 0.75,
+            "median_pct": 24.96,
+            "std_pct": 51.24
+          }
+        },
+        "cond_sigma_pct": {
+          "高": 44.1,
+          "低": 51.24
+        },
+        "oos_dir": "8/19=42.1%",
+        "always_up": "6/19=31.6%",
+        "interval_width_pp": {
+          "global_z1": 102.7,
+          "cond_z1": 190.7
+        }
+      },
+      "gm_dev_h2": {
+        "train_groups": {
+          "高": {
+            "n": 22,
+            "up_ratio": 0.591,
+            "median_pct": 8.46,
+            "std_pct": 32.23
+          },
+          "低": {
+            "n": 29,
+            "up_ratio": 0.586,
+            "median_pct": 7.51,
+            "std_pct": 34.92
+          }
+        },
+        "cond_sigma_pct": {
+          "高": 32.23,
+          "低": 34.92
+        },
+        "oos_dir": "7/21=33.3%",
+        "always_up": "7/21=33.3%",
+        "interval_width_pp": {
+          "global_z1": 72.6,
+          "cond_z1": 95.0
+        }
+      },
+      "gm_dev_h4": {
+        "train_groups": {
+          "高": {
+            "n": 20,
+            "up_ratio": 0.45,
+            "median_pct": -4.66,
+            "std_pct": 46.76
+          },
+          "低": {
+            "n": 29,
+            "up_ratio": 0.69,
+            "median_pct": 20.62,
+            "std_pct": 51.46
+          }
+        },
+        "cond_sigma_pct": {
+          "高": 46.76,
+          "低": 51.46
+        },
+        "oos_dir": "8/19=42.1%",
+        "always_up": "6/19=31.6%",
+        "interval_width_pp": {
+          "global_z1": 102.7,
+          "cond_z1": 196.4
+        }
+      }
+    }
+  },
+  "verdict": "基本面锚定失败：①原12季'毛利率领先2季r0.722'在84季被证伪(各阶负相关、逐年翻转)；②6变量预测力|r|<0.25且训练/验证多反号；③条件σ季度区间宽72-190pp、样本外方向不如always-up。根因=季度σ25.67%(周3.99%放大)，基本面信息已反映在价格中。结论：守商品方向(13周88%)+波动率锚定；不因换锚点而幻想收窄区间。"
+}

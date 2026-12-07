@@ -45,7 +45,8 @@ generated_by: scripts/build_market_views.py
 > [!WARNING] "降息→股市跌"为原作者个人口径，与主流框架相反，照录不采信。
 
 ### 1.3 周期位置
-> 复苏 / 繁荣 / 停滞 / 衰退（框架要素，当前位置待投喂）
+> 🟢 **已接自动化（2026-12-04）**：周度脚本判定 → [[wiki/06-invest/13-market-views/cycle-position|四阶段定位（周度视图）]]，框架与边界见 [[wiki/06-invest/03-foundation/cycle-positioning-framework|经济周期四阶段定位框架]]。
+> 当前判定 **滞涨**（低增长 + 高通胀，增长分 −3 / PPI 同比 5.7%），首期待连续确认。四阶段 = 复苏 / 繁荣 / 滞涨 / 衰退；本层只定风格池方向，**不进仓位表、不改 gate**，执行层仍以趋势线主档为准（R1/R5/R6）。
 
 
 ## 2. 行业景气（各赛道窗口）
@@ -57,6 +58,9 @@ generated_by: scripts/build_market_views.py
 
 > 比价关系衡量同类标的的相对位次与资金流向。本库按 R5 只登记参考位次，**不构成买卖结论**。
 > 方法论：[[wiki/06-invest/10-chan/00-three-systems\|三面框架 §比价关系]]。各板块具体位次见对应赛道窗口 §3。
+> 周线方向全量排名 → [[wiki/06-invest/13-market-views/sector-weekly-direction\|申万414板块周线方向排名]]（低点周→当前周，方向参考，不荐股）
+> 全球大盘周线方向 → [[wiki/06-invest/13-market-views/global-index-weekly-direction\|全球主要大盘指数周线方向排名]]（12 码可算 + 8 码缺口登记，不荐股）
+> 个股与指数周线方向 → [[wiki/06-invest/13-market-views/stock-weekly-direction\|个股与指数周线方向排名]]（169 只本地日K派生，方向参考，不荐股）
 
 ## 关联
 - 窗口索引 → [[wiki/06-invest/13-market-views/_index\|市场窗口索引]] · 单股窗口 → [[wiki/06-invest/12-stock-views/_index\|单股档案]]

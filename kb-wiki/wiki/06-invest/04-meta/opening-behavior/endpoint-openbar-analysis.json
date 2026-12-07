@@ -1,0 +1,273 @@
+{
+  "method": "端点前首根5min价值检验（横截面描述+预测双检验，前视纪律见脚本头）",
+  "n_symbols": 164,
+  "n_endpoints": 329,
+  "n_base_firstbars": 4293,
+  "base": {
+    "pos_rate": 0.5271,
+    "vr_median": 0.8653
+  },
+  "T": {
+    "k1": {
+      "T1_top_prev_dir": {
+        "n": 137,
+        "pos": 100,
+        "pos_rate": 0.7299,
+        "ci": [
+          0.6501,
+          0.7973
+        ],
+        "p_two": 0.0
+      },
+      "T1_bot_prev_dir": {
+        "n": 186,
+        "pos": 64,
+        "pos_rate": 0.3441,
+        "ci": [
+          0.2796,
+          0.4149
+        ],
+        "p_two": 0.0
+      },
+      "T2_top_prev_vr": {
+        "n": 139,
+        "median": 0.958
+      },
+      "T2_bot_prev_vr": {
+        "n": 190,
+        "median": 0.8788
+      },
+      "T1_top_prev_amp": {
+        "n": 139,
+        "mean": 1.1564
+      },
+      "T1_bot_prev_amp": {
+        "n": 190,
+        "mean": -0.5823
+      },
+      "T4_same_dir_align": {
+        "hit": 222,
+        "n": 323,
+        "rate": 0.6873,
+        "p_two": 0.0
+      },
+      "T6_majority_align": {
+        "hit": 0,
+        "n": 0,
+        "rate": null
+      },
+      "P_precision": {
+        "red_next_top": 0.04713,
+        "red_n": 2122,
+        "green_next_bot": 0.06331,
+        "green_n": 1927,
+        "base_top_next": 0.03433,
+        "base_bot_next": 0.04693
+      }
+    },
+    "k2": {
+      "T1_top_prev_dir": {
+        "n": 125,
+        "pos": 80,
+        "pos_rate": 0.64,
+        "ci": [
+          0.5528,
+          0.7188
+        ],
+        "p_two": 0.0017
+      },
+      "T1_bot_prev_dir": {
+        "n": 182,
+        "pos": 61,
+        "pos_rate": 0.3352,
+        "ci": [
+          0.2706,
+          0.4065
+        ],
+        "p_two": 0.0
+      },
+      "T2_top_prev_vr": {
+        "n": 126,
+        "median": 0.9027
+      },
+      "T2_bot_prev_vr": {
+        "n": 187,
+        "median": 0.9091
+      },
+      "T1_top_prev_amp": {
+        "n": 126,
+        "mean": 0.5812
+      },
+      "T1_bot_prev_amp": {
+        "n": 187,
+        "mean": -0.5121
+      },
+      "T4_same_dir_align": {
+        "hit": 201,
+        "n": 307,
+        "rate": 0.6547,
+        "p_two": 0.0
+      },
+      "T6_majority_align": {
+        "hit": 214,
+        "n": 318,
+        "rate": 0.673
+      },
+      "P_precision": {
+        "red_next_top": 0.04713,
+        "red_n": 2122,
+        "green_next_bot": 0.06331,
+        "green_n": 1927,
+        "base_top_next": 0.03433,
+        "base_bot_next": 0.04693
+      }
+    },
+    "k3": {
+      "T1_top_prev_dir": {
+        "n": 119,
+        "pos": 74,
+        "pos_rate": 0.6218,
+        "ci": [
+          0.5322,
+          0.7039
+        ],
+        "p_two": 0.0079
+      },
+      "T1_bot_prev_dir": {
+        "n": 186,
+        "pos": 98,
+        "pos_rate": 0.5269,
+        "ci": [
+          0.4553,
+          0.5974
+        ],
+        "p_two": 0.4634
+      },
+      "T2_top_prev_vr": {
+        "n": 122,
+        "median": 0.8778
+      },
+      "T2_bot_prev_vr": {
+        "n": 187,
+        "median": 0.8983
+      },
+      "T1_top_prev_amp": {
+        "n": 122,
+        "mean": 0.4556
+      },
+      "T1_bot_prev_amp": {
+        "n": 187,
+        "mean": 0.0057
+      },
+      "T4_same_dir_align": {
+        "hit": 162,
+        "n": 305,
+        "rate": 0.5311,
+        "p_two": 0.2766
+      },
+      "T6_majority_align": {
+        "hit": 228,
+        "n": 328,
+        "rate": 0.6951
+      },
+      "P_precision": {
+        "red_next_top": 0.04713,
+        "red_n": 2122,
+        "green_next_bot": 0.06331,
+        "green_n": 1927,
+        "base_top_next": 0.03433,
+        "base_bot_next": 0.04693
+      }
+    },
+    "k5": {
+      "T1_top_prev_dir": {
+        "n": 118,
+        "pos": 68,
+        "pos_rate": 0.5763,
+        "ci": [
+          0.4861,
+          0.6616
+        ],
+        "p_two": 0.0975
+      },
+      "T1_bot_prev_dir": {
+        "n": 154,
+        "pos": 44,
+        "pos_rate": 0.2857,
+        "ci": [
+          0.2203,
+          0.3616
+        ],
+        "p_two": 0.0
+      },
+      "T2_top_prev_vr": {
+        "n": 120,
+        "median": 0.7509
+      },
+      "T2_bot_prev_vr": {
+        "n": 156,
+        "median": 0.7497
+      },
+      "T1_top_prev_amp": {
+        "n": 120,
+        "mean": 0.2449
+      },
+      "T1_bot_prev_amp": {
+        "n": 156,
+        "mean": -0.6714
+      },
+      "T4_same_dir_align": {
+        "hit": 178,
+        "n": 272,
+        "rate": 0.6544,
+        "p_two": 0.0
+      },
+      "T6_majority_align": {
+        "hit": 232,
+        "n": 329,
+        "rate": 0.7052
+      },
+      "P_precision": {
+        "red_next_top": 0.04713,
+        "red_n": 2122,
+        "green_next_bot": 0.06331,
+        "green_n": 1927,
+        "base_top_next": 0.03433,
+        "base_bot_next": 0.04693
+      }
+    },
+    "T5_at_top": {
+      "n": 137,
+      "pos": 99,
+      "pos_rate": 0.7226,
+      "vr_median": 1.0294,
+      "amp_mean": 0.6469
+    },
+    "T5_at_bottom": {
+      "n": 188,
+      "pos": 82,
+      "pos_rate": 0.4362,
+      "vr_median": 0.846,
+      "amp_mean": -0.0464
+    },
+    "T3_after1": {
+      "n": 319,
+      "confirm": 204,
+      "rate": 0.6395,
+      "p_two": 0.0
+    },
+    "T3_after2": {
+      "n": 314,
+      "confirm": 201,
+      "rate": 0.6401,
+      "p_two": 0.0
+    },
+    "T3_after3": {
+      "n": 304,
+      "confirm": 187,
+      "rate": 0.6151,
+      "p_two": 0.0001
+    }
+  },
+  "boundary": "端点 date 是分型成立日（需右侧K线确认，前视），首根5min仅31日窗口；421 个端点来自 161 只个股横截面；只作描述性统计，非买卖建议 R1/R5/R6"
+}

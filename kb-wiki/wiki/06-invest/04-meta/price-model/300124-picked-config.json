@@ -1,0 +1,72 @@
+{
+ "symbol": "300124",
+ "name": "汇川技术",
+ "chosen": {
+  "key": "tight|只做①|near12|008",
+  "near": 12,
+  "exit": "008",
+  "entry": "只做①",
+  "n": 76,
+  "win": 50.0,
+  "ret": 463.64,
+  "mdd": 33.09,
+  "calmar": 14.01,
+  "expo": 50.1,
+  "hold": 23.8,
+  "conc_ex_top1_year": 101.7,
+  "max_year_share": 0.55,
+  "nyears": 11,
+  "neighbor_spread_pp": 27.8,
+  "J1_platform": true,
+  "J2_concentration": true,
+  "J3_not_boundary": true,
+  "pass": true
+ },
+ "reason": "只做① 稳健最优（状态型可用）",
+ "only1_best": {
+  "key": "tight|只做①|near12|008",
+  "n": 76,
+  "win": 50.0,
+  "ret": 463.64,
+  "mdd": 33.09,
+  "calmar": 14.01,
+  "pass": true
+ },
+ "or3_best": {
+  "key": "tight|三条OR|near12|008",
+  "n": 85,
+  "win": 48.2,
+  "ret": 458.53,
+  "mdd": 33.09,
+  "calmar": 13.86,
+  "pass": false
+ },
+ "ret_champion": {
+  "key": "tight|三条OR|near8|006",
+  "n": 46,
+  "win": 52.2,
+  "ret": 1493.22,
+  "mdd": 25.47,
+  "calmar": 58.63,
+  "conc_ex_top1_year": 185.8,
+  "neighbor_spread_pp": 361.4,
+  "pass": false
+ },
+ "main_cfg": {
+  "near": 12,
+  "exit": "008",
+  "pair": [
+   1,
+   4
+  ],
+  "entry": "only1",
+  "label": "只做① · near12 · 008",
+  "expect": [
+   76,
+   463.64
+  ],
+  "expect_mdd": 33.09,
+  "expect_calmar": 14.01
+ },
+ "disclosure": "机器定档（非用户指定）：只做① 稳健最优（状态型可用）；收益冠军 tight|三条OR|near8|006 +1493.22% 因 邻域极差 361.4pp>50 悬崖；剔最大年 185.8pp 集中度 未选。"
+}

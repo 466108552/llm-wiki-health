@@ -1,0 +1,72 @@
+{
+ "symbol": "002223",
+ "name": "鱼跃医疗",
+ "chosen": {
+  "key": "tight|只做①|near2|009a",
+  "near": 2,
+  "exit": "009a",
+  "entry": "只做①",
+  "n": 27,
+  "win": 59.3,
+  "ret": 374.89,
+  "mdd": 18.77,
+  "calmar": 19.97,
+  "expo": 58.6,
+  "hold": 77.0,
+  "conc_ex_top1_year": 124.5,
+  "max_year_share": 0.353,
+  "nyears": 11,
+  "neighbor_spread_pp": 47.6,
+  "J1_platform": true,
+  "J2_concentration": true,
+  "J3_not_boundary": true,
+  "pass": true
+ },
+ "reason": "只做① 稳健最优（状态型可用）",
+ "only1_best": {
+  "key": "tight|只做①|near2|009a",
+  "n": 27,
+  "win": 59.3,
+  "ret": 374.89,
+  "mdd": 18.77,
+  "calmar": 19.97,
+  "pass": true
+ },
+ "or3_best": {
+  "key": "tight|三条OR|near8|008",
+  "n": 113,
+  "win": 51.3,
+  "ret": 149.1,
+  "mdd": 24.62,
+  "calmar": 6.06,
+  "pass": true
+ },
+ "ret_champion": {
+  "key": "tight|三条OR|near4|006",
+  "n": 51,
+  "win": 58.8,
+  "ret": 809.87,
+  "mdd": 26.11,
+  "calmar": 31.02,
+  "conc_ex_top1_year": 153.7,
+  "neighbor_spread_pp": 416.4,
+  "pass": false
+ },
+ "main_cfg": {
+  "near": 2,
+  "exit": "009a",
+  "pair": [
+   1,
+   4
+  ],
+  "entry": "only1",
+  "label": "只做① · near2 · 009a",
+  "expect": [
+   27,
+   374.89
+  ],
+  "expect_mdd": 18.77,
+  "expect_calmar": 19.97
+ },
+ "disclosure": "机器定档（非用户指定）：只做① 稳健最优（状态型可用）；收益冠军 tight|三条OR|near4|006 +809.87% 因 邻域极差 416.4pp>50 悬崖 未选。"
+}

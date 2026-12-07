@@ -343,6 +343,7 @@ tracking_anchors: []
     body = [
         block_basic(code, u),
         block_fin(code),
+        "<!-- AUTO:WORKFORCE:START 由 scripts/build_workforce.py 生成，勿手改 -->\n<!-- AUTO:WORKFORCE:END -->",
         block_quarters(code),
         "## 财务节奏（脚本回填区）\n\n<!-- FUNDAMENTAL_PACE:BEGIN 由 scripts/build_quarterly_view.py 生成，勿手改 -->\n<!-- FUNDAMENTAL_PACE:END -->",
         block_val(code),

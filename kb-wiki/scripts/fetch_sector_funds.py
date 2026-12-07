@@ -344,6 +344,8 @@ def load_sector_of() -> dict[str, dict]:
     return by
 
 
+MIN_COVERAGE = 0.80   # 成功率低于此值拒绝写盘：接口失败时只拿到 1 行，覆写 86 行好数据
+
 def build(codes: list[str], etfs: list[dict], dry: bool) -> list[dict]:
     uni = load_sector_of()
     freq = theme_freq(etfs)
@@ -383,6 +385,11 @@ def build(codes: list[str], etfs: list[dict], dry: bool) -> list[dict]:
         time.sleep(0.08)
     if missing:
         print(f"  ⚠️ {len(missing)} 只取数失败：{[c for c, _ in missing]}")
+    coverage = len(rows) / len(codes) if codes else 1.0
+    if coverage < MIN_COVERAGE:
+        raise RuntimeError(
+            f"板块归属取数覆盖率 {len(rows)}/{len(codes)} = {coverage:.0%} "
+            f"< {MIN_COVERAGE:.0%}，拒绝写盘以避免半成品覆盖已有数据")
     return rows
 
 
@@ -544,7 +551,7 @@ def write_index(rows: list[dict], etf_total: int, dry: bool) -> None:
     for t in sorted(themes, key=lambda k: (-len(themes[k]["codes"]), k)):
         cs = " · ".join(themes[t]["codes"][:6])
         more = " 等" if len(themes[t]["codes"]) > 6 else ""
-        L.append(f"| {t} | {_etf_cell(themes[t]["etfs"], top=3)} | {len(themes[t]['codes'])} | {cs}{more} |")
+        L.append(f"| {t} | {_etf_cell(themes[t]['etfs'], top=3)} | {len(themes[t]['codes'])} | {cs}{more} |")
     L.append("")
     L.append("## 4. 标的全表")
     L.append("")

@@ -2,17 +2,17 @@
   "code": "688326",
   "name": "经纬恒润-W",
   "secid": "1.688326",
-  "fetch_time": "2026-11-29T15:47:30+08:00",
+  "fetch_time": "2026-11-30T21:35:20+08:00",
   "snapshot": {
     "name": "经纬恒润-W",
-    "last": 48.22,
-    "high": 48.39,
-    "low": 42.42,
-    "open": 42.88,
-    "prev_close": 42.31,
-    "pct": 13.97,
-    "volume_lots": 32722.0,
-    "amount_cny": 149946386.0,
+    "last": 54.15,
+    "high": 55.0,
+    "low": 48.0,
+    "open": 48.3,
+    "prev_close": 48.22,
+    "pct": 12.3,
+    "volume_lots": 5907833.0,
+    "amount_cny": 306540000.0,
     "mkt_cap_cny": 5783136470.4,
     "float_cap_cny": 5385434160.54,
     "pe_ttm": -11.04,
@@ -124,6 +124,12 @@
     "note": "东财行业板块口径（≈496 个），与申万 124 行业排名不可直接比较"
   },
   "units": "价格 元CNY / 量 手 / 额 元 / 涨幅 %",
-  "data_point": "2026-11-27",
-  "date_fixes": []
+  "data_point": "2026-11-30",
+  "date_fixes": [],
+  "source": "fallback/tencent+sina（东财 push2 沙盒代理拦截）",
+  "stale_fields": {
+    "fund_flow_recent": "保留 11-27 值，东财对应接口未恢复",
+    "indexes": "保留 11-27 值，东财对应接口未恢复",
+    "sector_rank": "保留 11-27 值，东财对应接口未恢复"
+  }
 }

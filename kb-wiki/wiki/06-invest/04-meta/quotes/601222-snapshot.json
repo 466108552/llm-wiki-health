@@ -2,17 +2,17 @@
   "code": "601222",
   "name": "林洋能源",
   "secid": "1.601222",
-  "fetch_time": "2026-11-29T16:02:01+08:00",
+  "fetch_time": "2026-11-30T21:33:59+08:00",
   "snapshot": {
     "name": "林洋能源",
-    "last": 4.98,
-    "high": 4.98,
-    "low": 4.76,
-    "open": 4.81,
-    "prev_close": 4.79,
-    "pct": 3.97,
-    "volume_lots": 251074.0,
-    "amount_cny": 122910034.0,
+    "last": 5.0,
+    "high": 5.01,
+    "low": 4.93,
+    "open": 4.98,
+    "prev_close": 4.98,
+    "pct": 0.4,
+    "volume_lots": 214112.0,
+    "amount_cny": 106500000.0,
     "mkt_cap_cny": 10165276376.88,
     "float_cap_cny": 10165276376.88,
     "pe_ttm": 17.32,
@@ -124,6 +124,12 @@
     "note": "东财行业板块口径（≈496 个），与申万 124 行业排名不可直接比较"
   },
   "units": "价格 元CNY / 量 手 / 额 元 / 涨幅 %",
-  "data_point": "2026-11-27",
-  "date_fixes": []
+  "data_point": "2026-11-30",
+  "date_fixes": [],
+  "source": "fallback/tencent+sina（东财 push2 沙盒代理拦截）",
+  "stale_fields": {
+    "fund_flow_recent": "保留 11-27 值，东财对应接口未恢复",
+    "indexes": "保留 11-27 值，东财对应接口未恢复",
+    "sector_rank": "保留 11-27 值，东财对应接口未恢复"
+  }
 }

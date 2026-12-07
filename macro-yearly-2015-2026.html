@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>宏观数据按年整理 2015–2026</title>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+<script>window.echarts={init:function(){return {setOption:function(){},resize:function(){}};}};</script>
+<style>
+:root{--bg:#f7f8fa;--card:#fff;--ink:#1a1d24;--sub:#5b6472;--line:#e5e9f0;--red:#b02a2a;--blue:#2f6fb0;--band:#fdf3f3}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.65}
+.wrap{max-width:1180px;margin:0 auto;padding:32px 20px 64px}
+h1{font-size:28px;margin:0 0 6px}
+h2{font-size:19px;margin:34px 0 14px;padding-left:10px;border-left:4px solid var(--red)}
+.sub{color:var(--sub);font-size:13px;margin-bottom:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin-bottom:18px;box-shadow:0 1px 3px rgba(0,0,0,.03)}
+.tldr{background:linear-gradient(135deg,#fff,#fdf6f6);border-left:4px solid var(--red)}
+.tldr p{margin:8px 0;font-size:14px}
+.tag{display:inline-block;background:#eef2f7;color:var(--sub);border-radius:4px;padding:2px 8px;font-size:12px;margin-right:6px}
+.chart{width:100%;height:400px}
+.chart-sm{width:100%;height:320px}
+table{width:100%;border-collapse:collapse;font-size:12.5px;margin-top:10px}
+th,td{padding:7px 9px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+th{background:#f3f5f8;color:var(--sub);font-weight:600;position:sticky;top:0}
+th:first-child,td:first-child,th:nth-child(2),td:nth-child(2){text-align:left}
+.tscroll{max-height:520px;overflow:auto}
+.note{background:var(--band);border:1px solid #f0d9d9;border-radius:8px;padding:12px 16px;font-size:13px;color:#7a3030}
+ul{margin:8px 0;padding-left:20px;font-size:14px}
+li{margin:5px 0}
+@media(max-width:720px){.chart{height:320px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>宏观数据按年整理 2015–2026</h1>
+<div class="sub">年末序列（万亿元，GDP 现价）　·　采集 2026-12-04　·　<span class="tag">客观统计</span><span class="tag">非投资建议</span></div>
+
+<div class="card tldr">
+<b>结论先行</b>
+<p>① <b>总资产扩张快于名义增长</b>：社融存量 138.14→442.12 万亿（2015→2025，×3.2），社融/GDP 从 200.5% 升至 <b>315.4%</b>（+115pct）；M2/GDP 202%→243%。</p>
+<p>② <b>居民资产负债表转折</b>是十年最大结构变化：住户净存款 27.77→82.61 万亿（×3.0），住户贷款 2022 后明显减速（2023–25 三年仅增约 8.3 万亿，2025 仅 +0.44 万亿）。</p>
+<p>③ <b>货币乘数持续上行</b>：5.04（2015）→8.52（2025）→8.88（2026-10）；但乘数创新高 ≠ 宽信用见效，详见 [[货币乘数序列]]。</p>
+</div>
+
+<h2>一、五条核心序列（2015–2026）</h2>
+<div class="card">
+<div id="c1" class="chart"></div>
+<div class="sub" style="font-size:12px">* 2026 为最新可得值（非年末）：社融/M2/存款为 10 月、住户贷款为 9 月推算、GDP 为前三季累计，不可与历年全年直接比。</div>
+</div>
+
+<h2>二、居民净存款与住户贷存比</h2>
+<div class="card"><div id="c2" class="chart-sm"></div></div>
+
+<h2>三、货币乘数与宏观杠杆率</h2>
+<div class="card"><div id="c3" class="chart-sm"></div></div>
+
+<h2>四、年度面板全表</h2>
+<div class="card"><div class="tscroll"><table><thead><tr><th>年份</th><th>状态</th><th>社融存量</th><th>住户存款</th><th>住户贷款</th><th>净存款</th><th>M2</th><th>GDP(万亿)</th><th>货币乘数</th><th>社融/GDP%</th><th>M2/GDP%</th><th>贷存比%</th></tr></thead><tbody>
+<tr><td>2015</td><td>年末</td><td>138.14</td><td>54.64</td><td>26.87</td><td>27.77</td><td>139.23</td><td>68.89</td><td>5.04</td><td>200.5</td><td>202.1</td><td>49.2</td></tr>
+<tr><td>2016</td><td>年末</td><td>155.99</td><td>59.78</td><td>31.16</td><td>28.62</td><td>155.01</td><td>74.64</td><td>5.02</td><td>209.0</td><td>207.7</td><td>52.1</td></tr>
+<tr><td>2017</td><td>年末</td><td>174.64</td><td>65.2</td><td>37.47</td><td>27.73</td><td>169.02</td><td>83.2</td><td>5.25</td><td>209.9</td><td>203.1</td><td>57.5</td></tr>
+<tr><td>2018</td><td>年末</td><td>200.75</td><td>72.44</td><td>47.88</td><td>24.56</td><td>182.67</td><td>91.93</td><td>5.52</td><td>218.4</td><td>198.7</td><td>66.1</td></tr>
+<tr><td>2019</td><td>年末</td><td>251.31</td><td>82.14</td><td>55.33</td><td>26.81</td><td>198.65</td><td>98.65</td><td>6.13</td><td>254.7</td><td>201.4</td><td>67.4</td></tr>
+<tr><td>2020</td><td>年末</td><td>284.83</td><td>93.44</td><td>63.19</td><td>30.25</td><td>218.68</td><td>101.36</td><td>6.62</td><td>281.0</td><td>215.8</td><td>67.6</td></tr>
+<tr><td>2021</td><td>年末</td><td>314.13</td><td>103.31</td><td>71.11</td><td>32.2</td><td>238.29</td><td>114.92</td><td>7.23</td><td>273.3</td><td>207.3</td><td>68.8</td></tr>
+<tr><td>2022</td><td>年末</td><td>344.21</td><td>121.21</td><td>74.94</td><td>46.27</td><td>266.43</td><td>120.47</td><td>7.38</td><td>285.7</td><td>221.2</td><td>61.8</td></tr>
+<tr><td>2023</td><td>年末</td><td>378.09</td><td>137.88</td><td>80.1</td><td>57.78</td><td>292.27</td><td>126.06</td><td>7.51</td><td>299.9</td><td>231.9</td><td>58.1</td></tr>
+<tr><td>2024</td><td>年末</td><td>408.34</td><td>151.25</td><td>82.83</td><td>68.42</td><td>313.53</td><td>134.91</td><td>8.52</td><td>302.7</td><td>232.4</td><td>54.8</td></tr>
+<tr><td>2025</td><td>年末</td><td>442.12</td><td>165.89</td><td>83.28</td><td>82.61</td><td>340.29</td><td>140.19</td><td>8.52</td><td>315.4</td><td>242.7</td><td>50.2</td></tr>
+<tr><td>2026</td><td>最新(非年末)</td><td>469.16</td><td>175.3</td><td>79.8</td><td>95.5</td><td>359.06</td><td>107.11</td><td>8.88</td><td>None</td><td>None</td><td>45.5</td></tr>
+</tbody></table></div></div>
+
+<h2>五、口径红线</h2>
+<div class="card">
+<div class="note">🚨 <b>2026 非年末</b>：GDP 为前三季累计 107.11 万亿（非全年 140 万亿量级），若误当年末会使社融/GDP 虚高到 438%（假象）、M2/GDP 虚高到 335%，故 <b>2026 行的这两列已置空</b>，图中 2026 点也随之断开。其余存量为 10 月/9 月时点，与历年末可比但非严格年末。</div>
+<ul>
+<li><b>住户净存款为派生口径</b>：存款 − 贷款；央行未直接发布"净存款"指标。</li>
+<li><b>社融存量口径扩围</b>：2018 起纳入 ABS/贷款核销/专项债等，跨年比用可比口径同比；绝对值序列仅看趋势。</li>
+<li><b>存量/流量比</b>：社融/GDP、M2/GDP 是宏观杠杆率近似，不是当年新增占比；GDP 为现价未平减。</li>
+<li><b>住户贷款 2025 口径</b>：本外币住户贷款余额 83.28 万亿(+0.5%)；与人民币口径略有差异。</li>
+</ul>
+</div>
+
+<div class="sub" style="margin-top:28px">配套数据：<code>wiki/06-invest/04-meta/macro-yearly/series.json</code>　·　生成脚本：<code>scripts/build_macro_yearly.py</code></div>
+</div>
+
+<script>
+try{
+  var yr=["2015", "2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026*"];
+  var base={
+    tooltip:{trigger:'axis'},
+    legend:{data:["社融存量", "住户存款", "住户贷款", "M2", "GDP(万亿)"],top:0,type:'scroll'},
+    grid:{left:56,right:24,top:44,bottom:40},
+    xAxis:{type:'category',data:yr},
+    yAxis:{type:'value',name:'万亿元'}
+  };
+  var c1=echarts.init(document.getElementById('c1'));
+  var s1=[{"name": "社融存量", "type": "line", "data": [138.14, 155.99, 174.64, 200.75, 251.31, 284.83, 314.13, 344.21, 378.09, 408.34, 442.12, 469.16], "smooth": true, "symbolSize": 6}, {"name": "住户存款", "type": "line", "data": [54.64, 59.78, 65.2, 72.44, 82.14, 93.44, 103.31, 121.21, 137.88, 151.25, 165.89, 175.3], "smooth": true, "symbolSize": 6}, {"name": "住户贷款", "type": "line", "data": [26.87, 31.16, 37.47, 47.88, 55.33, 63.19, 71.11, 74.94, 80.1, 82.83, 83.28, 79.8], "smooth": true, "symbolSize": 6}, {"name": "M2", "type": "line", "data": [139.23, 155.01, 169.02, 182.67, 198.65, 218.68, 238.29, 266.43, 292.27, 313.53, 340.29, 359.06], "smooth": true, "symbolSize": 6}, {"name": "GDP(万亿)", "type": "line", "data": [68.89, 74.64, 83.2, 91.93, 98.65, 101.36, 114.92, 120.47, 126.06, 134.91, 140.19, 107.11], "smooth": true, "symbolSize": 6}];
+  c1.setOption(Object.assign({},base,{series:s1}));
+
+  var net=[27.77, 28.62, 27.73, 24.56, 26.81, 30.25, 32.2, 46.27, 57.78, 68.42, 82.61, 95.5];
+  var c2=echarts.init(document.getElementById('c2'));
+  c2.setOption({
+    tooltip:{trigger:'axis'},
+    legend:{data:['居民净存款(万亿)','住户贷存比(%)'],top:0},
+    grid:{left:56,right:56,top:40,bottom:36},
+    xAxis:{type:'category',data:yr},
+    yAxis:[{type:'value',name:'万亿'},{type:'value',name:'%',min:40,max:75}],
+    series:[
+      {name:'居民净存款(万亿)',type:'bar',data:net,itemStyle:{color:'#b02a2a'}},
+      {name:'住户贷存比(%)',type:'line',yAxisIndex:1,data:[49.2, 52.1, 57.5, 66.1, 67.4, 67.6, 68.8, 61.8, 58.1, 54.8, 50.2, 45.5],itemStyle:{color:'#2f6fb0'},smooth:true}
+    ]
+  });
+
+  var c3=echarts.init(document.getElementById('c3'));
+  c3.setOption({
+    tooltip:{trigger:'axis'},
+    legend:{data:['货币乘数','社融/GDP%','M2/GDP%'],top:0},
+    grid:{left:50,right:56,top:40,bottom:36},
+    xAxis:{type:'category',data:yr},
+    yAxis:[{type:'value',name:'倍',min:3,max:10},{type:'value',name:'%',min:150,max:350}],
+    series:[
+      {name:'货币乘数',type:'line',data:[5.04, 5.02, 5.25, 5.52, 6.13, 6.62, 7.23, 7.38, 7.51, 8.52, 8.52, 8.88],yAxisIndex:0,itemStyle:{color:'#b02a2a'},smooth:true,symbolSize:6},
+      {name:'社融/GDP%',type:'line',data:[200.5, 209.0, 209.9, 218.4, 254.7, 281.0, 273.3, 285.7, 299.9, 302.7, 315.4, null],yAxisIndex:1,itemStyle:{color:'#2f6fb0'},smooth:true},
+      {name:'M2/GDP%',type:'line',data:[202.1, 207.7, 203.1, 198.7, 201.4, 215.8, 207.3, 221.2, 231.9, 232.4, 242.7, null],yAxisIndex:1,itemStyle:{color:'#8a8f98'},smooth:true,lineStyle:{type:'dashed'}}
+    ]
+  });
+  window.addEventListener('resize',function(){c1.resize();c2.resize();c3.resize();});
+}catch(e){console.warn('ECharts 不可用，正文与表格仍可查阅：',e);}
+</script>
+</body>
+</html>

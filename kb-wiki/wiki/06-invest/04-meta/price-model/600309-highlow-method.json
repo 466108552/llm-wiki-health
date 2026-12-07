@@ -1,0 +1,1653 @@
+{
+ "meta": {
+  "method": "HIGHLOW-METHOD",
+  "source": "新浪日K不复权 OHLCV（或 --from-json 指定数据）",
+  "n_bars": 900,
+  "first": "2023-03-17",
+  "last": "2026-12-02",
+  "note": "端点价=开/收（非K线high/low）；limited=清单口径，relaxed=合成K线口径；非缠论笔连线、不判背驰、非买卖建议 R1/R5/R6"
+ },
+ "params": {
+  "field": "close",
+  "min_gap": 4,
+  "fast": 5,
+  "slow": 72,
+  "start": "2024-01-01",
+  "confirm": 0
+ },
+ "audit": {
+  "n_bars": 900,
+  "n_endpoints": 51,
+  "n_crosses": 16,
+  "n_pairs_limited": 29,
+  "n_pairs_relaxed": 32,
+  "n_candles": 16,
+  "kind_alternating": true,
+  "pre_type_ok": true,
+  "post_type_ok": true,
+  "no_lookahead": true,
+  "candles_closed": true,
+  "param_fingerprint": "13409cc7d9ac",
+  "all_pass": true
+ },
+ "endpoints": [
+  {
+   "kind": "bottom",
+   "t": 209,
+   "date": "2024-01-23",
+   "price": 69.62
+  },
+  {
+   "kind": "top",
+   "t": 213,
+   "date": "2024-01-29",
+   "price": 72.7
+  },
+  {
+   "kind": "bottom",
+   "t": 217,
+   "date": "2024-02-02",
+   "price": 67.71
+  },
+  {
+   "kind": "top",
+   "t": 225,
+   "date": "2024-02-22",
+   "price": 78.8
+  },
+  {
+   "kind": "bottom",
+   "t": 234,
+   "date": "2024-03-06",
+   "price": 75.95
+  },
+  {
+   "kind": "top",
+   "t": 257,
+   "date": "2024-04-10",
+   "price": 87.42
+  },
+  {
+   "kind": "bottom",
+   "t": 268,
+   "date": "2024-04-25",
+   "price": 84.5
+  },
+  {
+   "kind": "top",
+   "t": 276,
+   "date": "2024-05-10",
+   "price": 90.22
+  },
+  {
+   "kind": "bottom",
+   "t": 283,
+   "date": "2024-05-21",
+   "price": 88.6
+  },
+  {
+   "kind": "top",
+   "t": 290,
+   "date": "2024-05-30",
+   "price": 88.87
+  },
+  {
+   "kind": "bottom",
+   "t": 318,
+   "date": "2024-07-10",
+   "price": 77.75
+  },
+  {
+   "kind": "top",
+   "t": 326,
+   "date": "2024-07-22",
+   "price": 81.63
+  },
+  {
+   "kind": "bottom",
+   "t": 352,
+   "date": "2024-08-27",
+   "price": 69.55
+  },
+  {
+   "kind": "top",
+   "t": 375,
+   "date": "2024-10-08",
+   "price": 93.75
+  },
+  {
+   "kind": "bottom",
+   "t": 392,
+   "date": "2024-10-31",
+   "price": 75.25
+  },
+  {
+   "kind": "top",
+   "t": 398,
+   "date": "2024-11-08",
+   "price": 81.56
+  },
+  {
+   "kind": "bottom",
+   "t": 417,
+   "date": "2024-12-05",
+   "price": 72.33
+  },
+  {
+   "kind": "top",
+   "t": 423,
+   "date": "2024-12-13",
+   "price": 74.75
+  },
+  {
+   "kind": "bottom",
+   "t": 443,
+   "date": "2025-01-13",
+   "price": 66.69
+  },
+  {
+   "kind": "top",
+   "t": 448,
+   "date": "2025-01-20",
+   "price": 68.72
+  },
+  {
+   "kind": "bottom",
+   "t": 455,
+   "date": "2025-02-06",
+   "price": 67.12
+  },
+  {
+   "kind": "top",
+   "t": 460,
+   "date": "2025-02-13",
+   "price": 73.3
+  },
+  {
+   "kind": "bottom",
+   "t": 468,
+   "date": "2025-02-25",
+   "price": 67.06
+  },
+  {
+   "kind": "top",
+   "t": 482,
+   "date": "2025-03-17",
+   "price": 70.8
+  },
+  {
+   "kind": "bottom",
+   "t": 507,
+   "date": "2025-04-22",
+   "price": 54.08
+  },
+  {
+   "kind": "top",
+   "t": 521,
+   "date": "2025-05-15",
+   "price": 57.43
+  },
+  {
+   "kind": "bottom",
+   "t": 547,
+   "date": "2025-06-23",
+   "price": 52.53
+  },
+  {
+   "kind": "top",
+   "t": 574,
+   "date": "2025-07-30",
+   "price": 63.84
+  },
+  {
+   "kind": "bottom",
+   "t": 581,
+   "date": "2025-08-08",
+   "price": 60.8
+  },
+  {
+   "kind": "top",
+   "t": 597,
+   "date": "2025-09-01",
+   "price": 69.02
+  },
+  {
+   "kind": "bottom",
+   "t": 614,
+   "date": "2025-09-24",
+   "price": 63.68
+  },
+  {
+   "kind": "top",
+   "t": 620,
+   "date": "2025-10-10",
+   "price": 67.73
+  },
+  {
+   "kind": "bottom",
+   "t": 627,
+   "date": "2025-10-21",
+   "price": 61.18
+  },
+  {
+   "kind": "top",
+   "t": 644,
+   "date": "2025-11-13",
+   "price": 68.71
+  },
+  {
+   "kind": "bottom",
+   "t": 651,
+   "date": "2025-11-24",
+   "price": 62.79
+  },
+  {
+   "kind": "top",
+   "t": 697,
+   "date": "2026-01-29",
+   "price": 87.6
+  },
+  {
+   "kind": "bottom",
+   "t": 708,
+   "date": "2026-02-13",
+   "price": 84.96
+  },
+  {
+   "kind": "top",
+   "t": 714,
+   "date": "2026-03-03",
+   "price": 91.09
+  },
+  {
+   "kind": "bottom",
+   "t": 729,
+   "date": "2026-03-24",
+   "price": 75.13
+  },
+  {
+   "kind": "top",
+   "t": 743,
+   "date": "2026-04-14",
+   "price": 90.68
+  },
+  {
+   "kind": "bottom",
+   "t": 748,
+   "date": "2026-04-21",
+   "price": 87.49
+  },
+  {
+   "kind": "top",
+   "t": 755,
+   "date": "2026-04-30",
+   "price": 89.54
+  },
+  {
+   "kind": "bottom",
+   "t": 782,
+   "date": "2026-06-11",
+   "price": 67.15
+  },
+  {
+   "kind": "top",
+   "t": 790,
+   "date": "2026-06-24",
+   "price": 74.7
+  },
+  {
+   "kind": "bottom",
+   "t": 795,
+   "date": "2026-07-01",
+   "price": 68.29
+  },
+  {
+   "kind": "top",
+   "t": 816,
+   "date": "2026-07-30",
+   "price": 76.56
+  },
+  {
+   "kind": "bottom",
+   "t": 828,
+   "date": "2026-08-17",
+   "price": 73.13
+  },
+  {
+   "kind": "top",
+   "t": 845,
+   "date": "2026-09-09",
+   "price": 78.87
+  },
+  {
+   "kind": "bottom",
+   "t": 865,
+   "date": "2026-10-15",
+   "price": 64.95
+  },
+  {
+   "kind": "top",
+   "t": 881,
+   "date": "2026-11-06",
+   "price": 72.65
+  },
+  {
+   "kind": "bottom",
+   "t": 894,
+   "date": "2026-11-25",
+   "price": 67.86
+  }
+ ],
+ "crosses": [
+  {
+   "i": 226,
+   "date": "2024-02-23",
+   "type": "金叉",
+   "fast": 76.804,
+   "slow": 76.1808
+  },
+  {
+   "i": 304,
+   "date": "2024-06-20",
+   "type": "死叉",
+   "fast": 85.118,
+   "slow": 85.3194
+  },
+  {
+   "i": 371,
+   "date": "2024-09-25",
+   "type": "金叉",
+   "fast": 76.722,
+   "slow": 76.6176
+  },
+  {
+   "i": 409,
+   "date": "2024-11-25",
+   "type": "死叉",
+   "fast": 75.498,
+   "slow": 75.9935
+  },
+  {
+   "i": 566,
+   "date": "2025-07-18",
+   "type": "金叉",
+   "fast": 55.996,
+   "slow": 55.6093
+  },
+  {
+   "i": 626,
+   "date": "2025-10-20",
+   "type": "死叉",
+   "fast": 62.976,
+   "slow": 63.1096
+  },
+  {
+   "i": 642,
+   "date": "2025-11-11",
+   "type": "金叉",
+   "fast": 64.85,
+   "slow": 64.4046
+  },
+  {
+   "i": 651,
+   "date": "2025-11-24",
+   "type": "死叉",
+   "fast": 64.162,
+   "slow": 64.8533
+  },
+  {
+   "i": 656,
+   "date": "2025-12-01",
+   "type": "金叉",
+   "fast": 65.544,
+   "slow": 65.1167
+  },
+  {
+   "i": 727,
+   "date": "2026-03-20",
+   "type": "死叉",
+   "fast": 79.134,
+   "slow": 80.7694
+  },
+  {
+   "i": 738,
+   "date": "2026-04-07",
+   "type": "金叉",
+   "fast": 82.736,
+   "slow": 82.5204
+  },
+  {
+   "i": 760,
+   "date": "2026-05-12",
+   "type": "死叉",
+   "fast": 84.986,
+   "slow": 85.7897
+  },
+  {
+   "i": 823,
+   "date": "2026-08-10",
+   "type": "金叉",
+   "fast": 75.358,
+   "slow": 75.0181
+  },
+  {
+   "i": 829,
+   "date": "2026-08-18",
+   "type": "死叉",
+   "fast": 73.522,
+   "slow": 73.7735
+  },
+  {
+   "i": 831,
+   "date": "2026-08-20",
+   "type": "金叉",
+   "fast": 73.698,
+   "slow": 73.5226
+  },
+  {
+   "i": 851,
+   "date": "2026-09-17",
+   "type": "死叉",
+   "fast": 72.422,
+   "slow": 73.0279
+  }
+ ],
+ "pairs_limited": [
+  {
+   "cross_date": "2024-02-23",
+   "cross_type": "金叉",
+   "mode": "limited",
+   "side": "前",
+   "point_date": "2024-02-02",
+   "kind": "bottom",
+   "price": 67.71,
+   "gap": 9
+  },
+  {
+   "cross_date": "2024-02-23",
+   "cross_type": "金叉",
+   "mode": "limited",
+   "side": "后",
+   "point_date": "2024-04-10",
+   "kind": "top",
+   "price": 87.42,
+   "gap": 31
+  },
+  {
+   "cross_date": "2024-06-20",
+   "cross_type": "死叉",
+   "mode": "limited",
+   "side": "前",
+   "point_date": "2024-05-30",
+   "kind": "top",
+   "price": 88.87,
+   "gap": 14
+  },
+  {
+   "cross_date": "2024-06-20",
+   "cross_type": "死叉",
+   "mode": "limited",
+   "side": "后",
+   "point_date": "2024-07-10",
+   "kind": "bottom",
+   "price": 77.75,
+   "gap": 14
+  },
+  {
+   "cross_date": "2024-09-25",
+   "cross_type": "金叉",
+   "mode": "limited",
+   "side": "前",
+   "point_date": "2024-08-27",
+   "kind": "bottom",
+   "price": 69.55,
+   "gap": 19
+  },
+  {
+   "cross_date": "2024-09-25",
+   "cross_type": "金叉",
+   "mode": "limited",
+   "side": "后",
+   "point_date": "2024-10-08",
+   "kind": "top",
+   "price": 93.75,
+   "gap": 4
+  },
+  {
+   "cross_date": "2024-11-25",
+   "cross_type": "死叉",
+   "mode": "limited",
+   "side": "前",
+   "point_date": "2024-11-08",
+   "kind": "top",
+   "price": 81.56,
+   "gap": 11
+  },
+  {
+   "cross_date": "2024-11-25",
+   "cross_type": "死叉",
+   "mode": "limited",
+   "side": "后",
+   "point_date": "2024-12-05",
+   "kind": "bottom",
+   "price": 72.33,
+   "gap": 8
+  },
+  {
+   "cross_date": "2025-07-18",
+   "cross_type": "金叉",
+   "mode": "limited",
+   "side": "前",
+   "point_date": "2025-06-23",
+   "kind": "bottom",
+   "price": 52.53,
+   "gap": 19
+  },
+  {
+   "cross_date": "2025-07-18",
+   "cross_type": "金叉",
+   "mode": "limited",
+   "side": "后",
+   "point_date": "2025-07-30",
+   "kind": "top",
+   "price": 63.84,
+   "gap": 8
+  },
+  {
+   "cross_date": "2025-10-20",
+   "cross_type": "死叉",
+   "mode": "limited",
+   "side": "前",
+   "point_date": "2025-10-10",
+   "kind": "top",
+   "price": 67.73,
+   "gap": 6
+  },
+  {
+   "cross_date": "2025-10-20",
+   "cross_type": "死叉",
+   "mode": "limited",
+   "side": "后",
+   "point_date": "2025-10-21",
+   "kind": "bottom",
+   "price": 61.18,
+   "gap": 1
+  },
+  {
+   "cross_date": "2025-11-11",
+   "cross_type": "金叉",
+   "mode": "limited",
+   "side": "前",
+   "point_date": "2025-10-21",
+   "kind": "bottom",
+   "price": 61.18,
+   "gap": 15
+  },
+  {
+   "cross_date": "2025-11-11",
+   "cross_type": "金叉",
+   "mode": "limited",
+   "side": "后",
+   "point_date": "2025-11-13",
+   "kind": "top",
+   "price": 68.71,
+   "gap": 2
+  },
+  {
+   "cross_date": "2025-11-24",
+   "cross_type": "死叉",
+   "mode": "limited",
+   "side": "前",
+   "point_date": "2025-11-13",
+   "kind": "top",
+   "price": 68.71,
+   "gap": 7
+  },
+  {
+   "cross_date": "2025-12-01",
+   "cross_type": "金叉",
+   "mode": "limited",
+   "side": "前",
+   "point_date": "2025-11-24",
+   "kind": "bottom",
+   "price": 62.79,
+   "gap": 5
+  },
+  {
+   "cross_date": "2025-12-01",
+   "cross_type": "金叉",
+   "mode": "limited",
+   "side": "后",
+   "point_date": "2026-01-29",
+   "kind": "top",
+   "price": 87.6,
+   "gap": 41
+  },
+  {
+   "cross_date": "2026-03-20",
+   "cross_type": "死叉",
+   "mode": "limited",
+   "side": "前",
+   "point_date": "2026-03-03",
+   "kind": "top",
+   "price": 91.09,
+   "gap": 13
+  },
+  {
+   "cross_date": "2026-03-20",
+   "cross_type": "死叉",
+   "mode": "limited",
+   "side": "后",
+   "point_date": "2026-03-24",
+   "kind": "bottom",
+   "price": 75.13,
+   "gap": 2
+  },
+  {
+   "cross_date": "2026-04-07",
+   "cross_type": "金叉",
+   "mode": "limited",
+   "side": "前",
+   "point_date": "2026-03-24",
+   "kind": "bottom",
+   "price": 75.13,
+   "gap": 9
+  },
+  {
+   "cross_date": "2026-04-07",
+   "cross_type": "金叉",
+   "mode": "limited",
+   "side": "后",
+   "point_date": "2026-04-14",
+   "kind": "top",
+   "price": 90.68,
+   "gap": 5
+  },
+  {
+   "cross_date": "2026-05-12",
+   "cross_type": "死叉",
+   "mode": "limited",
+   "side": "前",
+   "point_date": "2026-04-30",
+   "kind": "top",
+   "price": 89.54,
+   "gap": 5
+  },
+  {
+   "cross_date": "2026-05-12",
+   "cross_type": "死叉",
+   "mode": "limited",
+   "side": "后",
+   "point_date": "2026-06-11",
+   "kind": "bottom",
+   "price": 67.15,
+   "gap": 22
+  },
+  {
+   "cross_date": "2026-08-10",
+   "cross_type": "金叉",
+   "mode": "limited",
+   "side": "前",
+   "point_date": "2026-07-01",
+   "kind": "bottom",
+   "price": 68.29,
+   "gap": 28
+  },
+  {
+   "cross_date": "2026-08-18",
+   "cross_type": "死叉",
+   "mode": "limited",
+   "side": "前",
+   "point_date": "2026-07-30",
+   "kind": "top",
+   "price": 76.56,
+   "gap": 13
+  },
+  {
+   "cross_date": "2026-08-20",
+   "cross_type": "金叉",
+   "mode": "limited",
+   "side": "前",
+   "point_date": "2026-08-17",
+   "kind": "bottom",
+   "price": 73.13,
+   "gap": 3
+  },
+  {
+   "cross_date": "2026-08-20",
+   "cross_type": "金叉",
+   "mode": "limited",
+   "side": "后",
+   "point_date": "2026-09-09",
+   "kind": "top",
+   "price": 78.87,
+   "gap": 14
+  },
+  {
+   "cross_date": "2026-09-17",
+   "cross_type": "死叉",
+   "mode": "limited",
+   "side": "前",
+   "point_date": "2026-09-09",
+   "kind": "top",
+   "price": 78.87,
+   "gap": 6
+  },
+  {
+   "cross_date": "2026-09-17",
+   "cross_type": "死叉",
+   "mode": "limited",
+   "side": "后",
+   "point_date": "2026-10-15",
+   "kind": "bottom",
+   "price": 64.95,
+   "gap": 14
+  }
+ ],
+ "pairs_relaxed": [
+  {
+   "cross_date": "2024-02-23",
+   "cross_type": "金叉",
+   "mode": "relaxed",
+   "side": "前",
+   "point_date": "2024-02-02",
+   "kind": "bottom",
+   "price": 67.71,
+   "gap": 9
+  },
+  {
+   "cross_date": "2024-02-23",
+   "cross_type": "金叉",
+   "mode": "relaxed",
+   "side": "后",
+   "point_date": "2024-04-10",
+   "kind": "top",
+   "price": 87.42,
+   "gap": 31
+  },
+  {
+   "cross_date": "2024-06-20",
+   "cross_type": "死叉",
+   "mode": "relaxed",
+   "side": "前",
+   "point_date": "2024-05-30",
+   "kind": "top",
+   "price": 88.87,
+   "gap": 14
+  },
+  {
+   "cross_date": "2024-06-20",
+   "cross_type": "死叉",
+   "mode": "relaxed",
+   "side": "后",
+   "point_date": "2024-07-10",
+   "kind": "bottom",
+   "price": 77.75,
+   "gap": 14
+  },
+  {
+   "cross_date": "2024-09-25",
+   "cross_type": "金叉",
+   "mode": "relaxed",
+   "side": "前",
+   "point_date": "2024-08-27",
+   "kind": "bottom",
+   "price": 69.55,
+   "gap": 19
+  },
+  {
+   "cross_date": "2024-09-25",
+   "cross_type": "金叉",
+   "mode": "relaxed",
+   "side": "后",
+   "point_date": "2024-10-08",
+   "kind": "top",
+   "price": 93.75,
+   "gap": 4
+  },
+  {
+   "cross_date": "2024-11-25",
+   "cross_type": "死叉",
+   "mode": "relaxed",
+   "side": "前",
+   "point_date": "2024-11-08",
+   "kind": "top",
+   "price": 81.56,
+   "gap": 11
+  },
+  {
+   "cross_date": "2024-11-25",
+   "cross_type": "死叉",
+   "mode": "relaxed",
+   "side": "后",
+   "point_date": "2024-12-05",
+   "kind": "bottom",
+   "price": 72.33,
+   "gap": 8
+  },
+  {
+   "cross_date": "2025-07-18",
+   "cross_type": "金叉",
+   "mode": "relaxed",
+   "side": "前",
+   "point_date": "2025-06-23",
+   "kind": "bottom",
+   "price": 52.53,
+   "gap": 19
+  },
+  {
+   "cross_date": "2025-07-18",
+   "cross_type": "金叉",
+   "mode": "relaxed",
+   "side": "后",
+   "point_date": "2025-07-30",
+   "kind": "top",
+   "price": 63.84,
+   "gap": 8
+  },
+  {
+   "cross_date": "2025-10-20",
+   "cross_type": "死叉",
+   "mode": "relaxed",
+   "side": "前",
+   "point_date": "2025-10-10",
+   "kind": "top",
+   "price": 67.73,
+   "gap": 6
+  },
+  {
+   "cross_date": "2025-10-20",
+   "cross_type": "死叉",
+   "mode": "relaxed",
+   "side": "后",
+   "point_date": "2025-10-21",
+   "kind": "bottom",
+   "price": 61.18,
+   "gap": 1
+  },
+  {
+   "cross_date": "2025-11-11",
+   "cross_type": "金叉",
+   "mode": "relaxed",
+   "side": "前",
+   "point_date": "2025-10-21",
+   "kind": "bottom",
+   "price": 61.18,
+   "gap": 15
+  },
+  {
+   "cross_date": "2025-11-11",
+   "cross_type": "金叉",
+   "mode": "relaxed",
+   "side": "后",
+   "point_date": "2025-11-13",
+   "kind": "top",
+   "price": 68.71,
+   "gap": 2
+  },
+  {
+   "cross_date": "2025-11-24",
+   "cross_type": "死叉",
+   "mode": "relaxed",
+   "side": "前",
+   "point_date": "2025-11-13",
+   "kind": "top",
+   "price": 68.71,
+   "gap": 7
+  },
+  {
+   "cross_date": "2025-11-24",
+   "cross_type": "死叉",
+   "mode": "relaxed",
+   "side": "后",
+   "point_date": "2026-02-13",
+   "kind": "bottom",
+   "price": 84.96,
+   "gap": 57
+  },
+  {
+   "cross_date": "2025-12-01",
+   "cross_type": "金叉",
+   "mode": "relaxed",
+   "side": "前",
+   "point_date": "2025-11-24",
+   "kind": "bottom",
+   "price": 62.79,
+   "gap": 5
+  },
+  {
+   "cross_date": "2025-12-01",
+   "cross_type": "金叉",
+   "mode": "relaxed",
+   "side": "后",
+   "point_date": "2026-01-29",
+   "kind": "top",
+   "price": 87.6,
+   "gap": 41
+  },
+  {
+   "cross_date": "2026-03-20",
+   "cross_type": "死叉",
+   "mode": "relaxed",
+   "side": "前",
+   "point_date": "2026-03-03",
+   "kind": "top",
+   "price": 91.09,
+   "gap": 13
+  },
+  {
+   "cross_date": "2026-03-20",
+   "cross_type": "死叉",
+   "mode": "relaxed",
+   "side": "后",
+   "point_date": "2026-03-24",
+   "kind": "bottom",
+   "price": 75.13,
+   "gap": 2
+  },
+  {
+   "cross_date": "2026-04-07",
+   "cross_type": "金叉",
+   "mode": "relaxed",
+   "side": "前",
+   "point_date": "2026-03-24",
+   "kind": "bottom",
+   "price": 75.13,
+   "gap": 9
+  },
+  {
+   "cross_date": "2026-04-07",
+   "cross_type": "金叉",
+   "mode": "relaxed",
+   "side": "后",
+   "point_date": "2026-04-14",
+   "kind": "top",
+   "price": 90.68,
+   "gap": 5
+  },
+  {
+   "cross_date": "2026-05-12",
+   "cross_type": "死叉",
+   "mode": "relaxed",
+   "side": "前",
+   "point_date": "2026-04-30",
+   "kind": "top",
+   "price": 89.54,
+   "gap": 5
+  },
+  {
+   "cross_date": "2026-05-12",
+   "cross_type": "死叉",
+   "mode": "relaxed",
+   "side": "后",
+   "point_date": "2026-06-11",
+   "kind": "bottom",
+   "price": 67.15,
+   "gap": 22
+  },
+  {
+   "cross_date": "2026-08-10",
+   "cross_type": "金叉",
+   "mode": "relaxed",
+   "side": "前",
+   "point_date": "2026-07-01",
+   "kind": "bottom",
+   "price": 68.29,
+   "gap": 28
+  },
+  {
+   "cross_date": "2026-08-10",
+   "cross_type": "金叉",
+   "mode": "relaxed",
+   "side": "后",
+   "point_date": "2026-09-09",
+   "kind": "top",
+   "price": 78.87,
+   "gap": 22
+  },
+  {
+   "cross_date": "2026-08-18",
+   "cross_type": "死叉",
+   "mode": "relaxed",
+   "side": "前",
+   "point_date": "2026-07-30",
+   "kind": "top",
+   "price": 76.56,
+   "gap": 13
+  },
+  {
+   "cross_date": "2026-08-18",
+   "cross_type": "死叉",
+   "mode": "relaxed",
+   "side": "后",
+   "point_date": "2026-10-15",
+   "kind": "bottom",
+   "price": 64.95,
+   "gap": 36
+  },
+  {
+   "cross_date": "2026-08-20",
+   "cross_type": "金叉",
+   "mode": "relaxed",
+   "side": "前",
+   "point_date": "2026-08-17",
+   "kind": "bottom",
+   "price": 73.13,
+   "gap": 3
+  },
+  {
+   "cross_date": "2026-08-20",
+   "cross_type": "金叉",
+   "mode": "relaxed",
+   "side": "后",
+   "point_date": "2026-09-09",
+   "kind": "top",
+   "price": 78.87,
+   "gap": 14
+  },
+  {
+   "cross_date": "2026-09-17",
+   "cross_type": "死叉",
+   "mode": "relaxed",
+   "side": "前",
+   "point_date": "2026-09-09",
+   "kind": "top",
+   "price": 78.87,
+   "gap": 6
+  },
+  {
+   "cross_date": "2026-09-17",
+   "cross_type": "死叉",
+   "mode": "relaxed",
+   "side": "后",
+   "point_date": "2026-10-15",
+   "kind": "bottom",
+   "price": 64.95,
+   "gap": 14
+  }
+ ],
+ "candles": [
+  {
+   "idx": 1,
+   "year": "2024",
+   "cross_date": "2024-02-23",
+   "cross_type": "金叉",
+   "start_date": "2024-02-02",
+   "start_kind": "bottom",
+   "start_price": 67.71,
+   "end_date": "2024-04-10",
+   "end_kind": "top",
+   "end_price": 87.42,
+   "open": 67.71,
+   "close": 87.42,
+   "high": 87.42,
+   "low": 67.71,
+   "span_bars": 40,
+   "pre_gap": 9,
+   "post_gap": 31,
+   "seg_true_high": 88.66,
+   "seg_true_low": 66.81,
+   "body_up": true
+  },
+  {
+   "idx": 2,
+   "year": "2024",
+   "cross_date": "2024-06-20",
+   "cross_type": "死叉",
+   "start_date": "2024-05-30",
+   "start_kind": "top",
+   "start_price": 88.87,
+   "end_date": "2024-07-10",
+   "end_kind": "bottom",
+   "end_price": 77.75,
+   "open": 88.87,
+   "close": 77.75,
+   "high": 88.87,
+   "low": 77.75,
+   "span_bars": 28,
+   "pre_gap": 14,
+   "post_gap": 14,
+   "seg_true_high": 92.18,
+   "seg_true_low": 77.4,
+   "body_up": false
+  },
+  {
+   "idx": 3,
+   "year": "2024",
+   "cross_date": "2024-09-25",
+   "cross_type": "金叉",
+   "start_date": "2024-08-27",
+   "start_kind": "bottom",
+   "start_price": 69.55,
+   "end_date": "2024-10-08",
+   "end_kind": "top",
+   "end_price": 93.75,
+   "open": 69.55,
+   "close": 93.75,
+   "high": 93.75,
+   "low": 69.55,
+   "span_bars": 23,
+   "pre_gap": 19,
+   "post_gap": 4,
+   "seg_true_high": 100.4,
+   "seg_true_low": 68.9,
+   "body_up": true
+  },
+  {
+   "idx": 4,
+   "year": "2024",
+   "cross_date": "2024-11-25",
+   "cross_type": "死叉",
+   "start_date": "2024-11-08",
+   "start_kind": "top",
+   "start_price": 81.56,
+   "end_date": "2024-12-05",
+   "end_kind": "bottom",
+   "end_price": 72.33,
+   "open": 81.56,
+   "close": 72.33,
+   "high": 81.56,
+   "low": 72.33,
+   "span_bars": 19,
+   "pre_gap": 11,
+   "post_gap": 8,
+   "seg_true_high": 83.59,
+   "seg_true_low": 72.0,
+   "body_up": false
+  },
+  {
+   "idx": 5,
+   "year": "2025",
+   "cross_date": "2025-07-18",
+   "cross_type": "金叉",
+   "start_date": "2025-06-23",
+   "start_kind": "bottom",
+   "start_price": 52.53,
+   "end_date": "2025-07-30",
+   "end_kind": "top",
+   "end_price": 63.84,
+   "open": 52.53,
+   "close": 63.84,
+   "high": 63.84,
+   "low": 52.53,
+   "span_bars": 27,
+   "pre_gap": 19,
+   "post_gap": 8,
+   "seg_true_high": 64.95,
+   "seg_true_low": 52.1,
+   "body_up": true
+  },
+  {
+   "idx": 6,
+   "year": "2025",
+   "cross_date": "2025-10-20",
+   "cross_type": "死叉",
+   "start_date": "2025-10-10",
+   "start_kind": "top",
+   "start_price": 67.73,
+   "end_date": "2025-10-21",
+   "end_kind": "bottom",
+   "end_price": 61.18,
+   "open": 67.73,
+   "close": 61.18,
+   "high": 67.73,
+   "low": 61.18,
+   "span_bars": 7,
+   "pre_gap": 6,
+   "post_gap": 1,
+   "seg_true_high": 68.8,
+   "seg_true_low": 60.6,
+   "body_up": false
+  },
+  {
+   "idx": 7,
+   "year": "2025",
+   "cross_date": "2025-11-11",
+   "cross_type": "金叉",
+   "start_date": "2025-10-21",
+   "start_kind": "bottom",
+   "start_price": 61.18,
+   "end_date": "2025-11-13",
+   "end_kind": "top",
+   "end_price": 68.71,
+   "open": 61.18,
+   "close": 68.71,
+   "high": 68.71,
+   "low": 61.18,
+   "span_bars": 17,
+   "pre_gap": 15,
+   "post_gap": 2,
+   "seg_true_high": 69.16,
+   "seg_true_low": 60.6,
+   "body_up": true
+  },
+  {
+   "idx": 8,
+   "year": "2025",
+   "cross_date": "2025-11-24",
+   "cross_type": "死叉",
+   "start_date": "2025-11-13",
+   "start_kind": "top",
+   "start_price": 68.71,
+   "end_date": "2026-02-13",
+   "end_kind": "bottom",
+   "end_price": 84.96,
+   "open": 68.71,
+   "close": 84.96,
+   "high": 84.96,
+   "low": 68.71,
+   "span_bars": 64,
+   "pre_gap": 7,
+   "post_gap": 57,
+   "seg_true_high": 89.98,
+   "seg_true_low": 62.26,
+   "body_up": true
+  },
+  {
+   "idx": 9,
+   "year": "2025",
+   "cross_date": "2025-12-01",
+   "cross_type": "金叉",
+   "start_date": "2025-11-24",
+   "start_kind": "bottom",
+   "start_price": 62.79,
+   "end_date": "2026-01-29",
+   "end_kind": "top",
+   "end_price": 87.6,
+   "open": 62.79,
+   "close": 87.6,
+   "high": 87.6,
+   "low": 62.79,
+   "span_bars": 46,
+   "pre_gap": 5,
+   "post_gap": 41,
+   "seg_true_high": 89.98,
+   "seg_true_low": 62.26,
+   "body_up": true
+  },
+  {
+   "idx": 10,
+   "year": "2026",
+   "cross_date": "2026-03-20",
+   "cross_type": "死叉",
+   "start_date": "2026-03-03",
+   "start_kind": "top",
+   "start_price": 91.09,
+   "end_date": "2026-03-24",
+   "end_kind": "bottom",
+   "end_price": 75.13,
+   "open": 91.09,
+   "close": 75.13,
+   "high": 91.09,
+   "low": 75.13,
+   "span_bars": 15,
+   "pre_gap": 13,
+   "post_gap": 2,
+   "seg_true_high": 97.0,
+   "seg_true_low": 73.36,
+   "body_up": false
+  },
+  {
+   "idx": 11,
+   "year": "2026",
+   "cross_date": "2026-04-07",
+   "cross_type": "金叉",
+   "start_date": "2026-03-24",
+   "start_kind": "bottom",
+   "start_price": 75.13,
+   "end_date": "2026-04-14",
+   "end_kind": "top",
+   "end_price": 90.68,
+   "open": 75.13,
+   "close": 90.68,
+   "high": 90.68,
+   "low": 75.13,
+   "span_bars": 14,
+   "pre_gap": 9,
+   "post_gap": 5,
+   "seg_true_high": 93.14,
+   "seg_true_low": 73.55,
+   "body_up": true
+  },
+  {
+   "idx": 12,
+   "year": "2026",
+   "cross_date": "2026-05-12",
+   "cross_type": "死叉",
+   "start_date": "2026-04-30",
+   "start_kind": "top",
+   "start_price": 89.54,
+   "end_date": "2026-06-11",
+   "end_kind": "bottom",
+   "end_price": 67.15,
+   "open": 89.54,
+   "close": 67.15,
+   "high": 89.54,
+   "low": 67.15,
+   "span_bars": 27,
+   "pre_gap": 5,
+   "post_gap": 22,
+   "seg_true_high": 90.71,
+   "seg_true_low": 65.9,
+   "body_up": false
+  },
+  {
+   "idx": 13,
+   "year": "2026",
+   "cross_date": "2026-08-10",
+   "cross_type": "金叉",
+   "start_date": "2026-07-01",
+   "start_kind": "bottom",
+   "start_price": 68.29,
+   "end_date": "2026-09-09",
+   "end_kind": "top",
+   "end_price": 78.87,
+   "open": 68.29,
+   "close": 78.87,
+   "high": 78.87,
+   "low": 68.29,
+   "span_bars": 50,
+   "pre_gap": 28,
+   "post_gap": 22,
+   "seg_true_high": 79.28,
+   "seg_true_low": 66.0,
+   "body_up": true
+  },
+  {
+   "idx": 14,
+   "year": "2026",
+   "cross_date": "2026-08-18",
+   "cross_type": "死叉",
+   "start_date": "2026-07-30",
+   "start_kind": "top",
+   "start_price": 76.56,
+   "end_date": "2026-10-15",
+   "end_kind": "bottom",
+   "end_price": 64.95,
+   "open": 76.56,
+   "close": 64.95,
+   "high": 76.56,
+   "low": 64.95,
+   "span_bars": 49,
+   "pre_gap": 13,
+   "post_gap": 36,
+   "seg_true_high": 79.28,
+   "seg_true_low": 64.2,
+   "body_up": false
+  },
+  {
+   "idx": 15,
+   "year": "2026",
+   "cross_date": "2026-08-20",
+   "cross_type": "金叉",
+   "start_date": "2026-08-17",
+   "start_kind": "bottom",
+   "start_price": 73.13,
+   "end_date": "2026-09-09",
+   "end_kind": "top",
+   "end_price": 78.87,
+   "open": 73.13,
+   "close": 78.87,
+   "high": 78.87,
+   "low": 73.13,
+   "span_bars": 17,
+   "pre_gap": 3,
+   "post_gap": 14,
+   "seg_true_high": 79.28,
+   "seg_true_low": 71.63,
+   "body_up": true
+  },
+  {
+   "idx": 16,
+   "year": "2026",
+   "cross_date": "2026-09-17",
+   "cross_type": "死叉",
+   "start_date": "2026-09-09",
+   "start_kind": "top",
+   "start_price": 78.87,
+   "end_date": "2026-10-15",
+   "end_kind": "bottom",
+   "end_price": 64.95,
+   "open": 78.87,
+   "close": 64.95,
+   "high": 78.87,
+   "low": 64.95,
+   "span_bars": 20,
+   "pre_gap": 6,
+   "post_gap": 14,
+   "seg_true_high": 79.06,
+   "seg_true_low": 64.2,
+   "body_up": false
+  }
+ ],
+ "lines": {
+  "high_points": [
+   {
+    "idx": 1,
+    "date": "2024-04-10",
+    "price": 87.42,
+    "cross": "2024-02-23",
+    "type": "金叉"
+   },
+   {
+    "idx": 2,
+    "date": "2024-05-30",
+    "price": 88.87,
+    "cross": "2024-06-20",
+    "type": "死叉"
+   },
+   {
+    "idx": 3,
+    "date": "2024-10-08",
+    "price": 93.75,
+    "cross": "2024-09-25",
+    "type": "金叉"
+   },
+   {
+    "idx": 4,
+    "date": "2024-11-08",
+    "price": 81.56,
+    "cross": "2024-11-25",
+    "type": "死叉"
+   },
+   {
+    "idx": 5,
+    "date": "2025-07-30",
+    "price": 63.84,
+    "cross": "2025-07-18",
+    "type": "金叉"
+   },
+   {
+    "idx": 6,
+    "date": "2025-10-10",
+    "price": 67.73,
+    "cross": "2025-10-20",
+    "type": "死叉"
+   },
+   {
+    "idx": 7,
+    "date": "2025-11-13",
+    "price": 68.71,
+    "cross": "2025-11-11",
+    "type": "金叉"
+   },
+   {
+    "idx": 8,
+    "date": "2025-11-13",
+    "price": 84.96,
+    "cross": "2025-11-24",
+    "type": "死叉"
+   },
+   {
+    "idx": 9,
+    "date": "2026-01-29",
+    "price": 87.6,
+    "cross": "2025-12-01",
+    "type": "金叉"
+   },
+   {
+    "idx": 10,
+    "date": "2026-03-03",
+    "price": 91.09,
+    "cross": "2026-03-20",
+    "type": "死叉"
+   },
+   {
+    "idx": 11,
+    "date": "2026-04-14",
+    "price": 90.68,
+    "cross": "2026-04-07",
+    "type": "金叉"
+   },
+   {
+    "idx": 12,
+    "date": "2026-04-30",
+    "price": 89.54,
+    "cross": "2026-05-12",
+    "type": "死叉"
+   },
+   {
+    "idx": 13,
+    "date": "2026-09-09",
+    "price": 78.87,
+    "cross": "2026-08-10",
+    "type": "金叉"
+   },
+   {
+    "idx": 14,
+    "date": "2026-07-30",
+    "price": 76.56,
+    "cross": "2026-08-18",
+    "type": "死叉"
+   },
+   {
+    "idx": 15,
+    "date": "2026-09-09",
+    "price": 78.87,
+    "cross": "2026-08-20",
+    "type": "金叉"
+   },
+   {
+    "idx": 16,
+    "date": "2026-09-09",
+    "price": 78.87,
+    "cross": "2026-09-17",
+    "type": "死叉"
+   }
+  ],
+  "low_points": [
+   {
+    "idx": 1,
+    "date": "2024-02-02",
+    "price": 67.71,
+    "cross": "2024-02-23",
+    "type": "金叉"
+   },
+   {
+    "idx": 2,
+    "date": "2024-07-10",
+    "price": 77.75,
+    "cross": "2024-06-20",
+    "type": "死叉"
+   },
+   {
+    "idx": 3,
+    "date": "2024-08-27",
+    "price": 69.55,
+    "cross": "2024-09-25",
+    "type": "金叉"
+   },
+   {
+    "idx": 4,
+    "date": "2024-12-05",
+    "price": 72.33,
+    "cross": "2024-11-25",
+    "type": "死叉"
+   },
+   {
+    "idx": 5,
+    "date": "2025-06-23",
+    "price": 52.53,
+    "cross": "2025-07-18",
+    "type": "金叉"
+   },
+   {
+    "idx": 6,
+    "date": "2025-10-21",
+    "price": 61.18,
+    "cross": "2025-10-20",
+    "type": "死叉"
+   },
+   {
+    "idx": 7,
+    "date": "2025-10-21",
+    "price": 61.18,
+    "cross": "2025-11-11",
+    "type": "金叉"
+   },
+   {
+    "idx": 8,
+    "date": "2026-02-13",
+    "price": 68.71,
+    "cross": "2025-11-24",
+    "type": "死叉"
+   },
+   {
+    "idx": 9,
+    "date": "2025-11-24",
+    "price": 62.79,
+    "cross": "2025-12-01",
+    "type": "金叉"
+   },
+   {
+    "idx": 10,
+    "date": "2026-03-24",
+    "price": 75.13,
+    "cross": "2026-03-20",
+    "type": "死叉"
+   },
+   {
+    "idx": 11,
+    "date": "2026-03-24",
+    "price": 75.13,
+    "cross": "2026-04-07",
+    "type": "金叉"
+   },
+   {
+    "idx": 12,
+    "date": "2026-06-11",
+    "price": 67.15,
+    "cross": "2026-05-12",
+    "type": "死叉"
+   },
+   {
+    "idx": 13,
+    "date": "2026-07-01",
+    "price": 68.29,
+    "cross": "2026-08-10",
+    "type": "金叉"
+   },
+   {
+    "idx": 14,
+    "date": "2026-10-15",
+    "price": 64.95,
+    "cross": "2026-08-18",
+    "type": "死叉"
+   },
+   {
+    "idx": 15,
+    "date": "2026-08-17",
+    "price": 73.13,
+    "cross": "2026-08-20",
+    "type": "金叉"
+   },
+   {
+    "idx": 16,
+    "date": "2026-10-15",
+    "price": 64.95,
+    "cross": "2026-09-17",
+    "type": "死叉"
+   }
+  ]
+ }
+}

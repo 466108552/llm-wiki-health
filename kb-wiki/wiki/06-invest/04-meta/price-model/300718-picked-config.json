@@ -1,0 +1,72 @@
+{
+ "symbol": "300718",
+ "name": "长盛轴承",
+ "chosen": {
+  "key": "tight|只做①|near6|006",
+  "near": 6,
+  "exit": "006",
+  "entry": "只做①",
+  "n": 9,
+  "win": 44.4,
+  "ret": 325.62,
+  "mdd": 24.04,
+  "calmar": 13.54,
+  "expo": 32.1,
+  "hold": 78.7,
+  "conc_ex_top1_year": 6.6,
+  "max_year_share": 0.979,
+  "nyears": 4,
+  "neighbor_spread_pp": 9.9,
+  "J1_platform": true,
+  "J2_concentration": false,
+  "J3_not_boundary": true,
+  "pass": false
+ },
+ "reason": "只做① 稳健最优（状态型可用）",
+ "only1_best": {
+  "key": "tight|只做①|near6|006",
+  "n": 9,
+  "win": 44.4,
+  "ret": 325.62,
+  "mdd": 24.04,
+  "calmar": 13.54,
+  "pass": false
+ },
+ "or3_best": {
+  "key": "tight|三条OR|near5|009a",
+  "n": 27,
+  "win": 37.0,
+  "ret": 117.94,
+  "mdd": 45.82,
+  "calmar": 2.57,
+  "pass": false
+ },
+ "ret_champion": {
+  "key": "tight|三条OR|near12|006",
+  "n": 19,
+  "win": 52.6,
+  "ret": 526.19,
+  "mdd": 36.78,
+  "calmar": 14.31,
+  "conc_ex_top1_year": 78.5,
+  "neighbor_spread_pp": 48.3,
+  "pass": false
+ },
+ "main_cfg": {
+  "near": 6,
+  "exit": "006",
+  "pair": [
+   1,
+   4
+  ],
+  "entry": "only1",
+  "label": "只做① · near6 · 006",
+  "expect": [
+   9,
+   325.62
+  ],
+  "expect_mdd": 24.04,
+  "expect_calmar": 13.54
+ },
+ "disclosure": "机器定档（非用户指定）：只做① 稳健最优（状态型可用）；收益冠军 tight|三条OR|near12|006 +526.19% 因 剔最大年 78.5pp 集中度 未选。"
+}

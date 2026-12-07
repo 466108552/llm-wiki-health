@@ -1,8 +1,8 @@
 {
   "code": "688387",
   "name": "信科移动-U",
-  "as_of": "2026-11-29T16:04:31+08:00",
-  "close_used": 9.93,
+  "as_of": "2026-12-06T16:56:18+08:00",
+  "close_used": 10.64,
   "years": [
     {
       "year": 2023,
@@ -12,7 +12,7 @@
       "roe_pct": -5.31,
       "net_profit_yi": -3.57,
       "implied_pe": null,
-      "implied_pb": 5.18,
+      "implied_pb": 5.55,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -26,7 +26,7 @@
       "roe_pct": -4.35,
       "net_profit_yi": -2.79,
       "implied_pe": null,
-      "implied_pb": 5.41,
+      "implied_pb": 5.8,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -40,7 +40,7 @@
       "roe_pct": -4.39,
       "net_profit_yi": -2.7,
       "implied_pe": null,
-      "implied_pb": 5.66,
+      "implied_pb": 6.06,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -54,11 +54,11 @@
       "roe_pct": -1.08,
       "net_profit_yi": -0.63,
       "implied_pe": null,
-      "implied_pb": 5.64,
+      "implied_pb": 6.05,
       "revision": {
-        "tag": "下修",
-        "delta_pct": -133.333,
-        "prev_eps": -0.0075
+        "tag": "持平",
+        "delta_pct": 0.0,
+        "prev_eps": -0.0175
       }
     },
     {
@@ -68,12 +68,12 @@
       "bvps": 1.825,
       "roe_pct": 2.46,
       "net_profit_yi": 1.51,
-      "implied_pe": 220.67,
-      "implied_pb": 5.44,
+      "implied_pe": 236.44,
+      "implied_pb": 5.83,
       "revision": {
-        "tag": "下修",
-        "delta_pct": -10.0,
-        "prev_eps": 0.05
+        "tag": "持平",
+        "delta_pct": 0.0,
+        "prev_eps": 0.045
       }
     },
     {
@@ -83,12 +83,12 @@
       "bvps": 1.95,
       "roe_pct": 5.76,
       "net_profit_yi": 3.7,
-      "implied_pe": 93.09,
-      "implied_pb": 5.09,
+      "implied_pe": 99.75,
+      "implied_pb": 5.46,
       "revision": {
-        "tag": "下修",
-        "delta_pct": -8.571,
-        "prev_eps": 0.116666666667
+        "tag": "持平",
+        "delta_pct": 0.0,
+        "prev_eps": 0.106666666667
       }
     }
   ],
@@ -105,7 +105,7 @@
     },
     {
       "window": "3月内",
-      "org_count": 4.67,
+      "org_count": 5,
       "rating": "买入"
     },
     {
@@ -128,27 +128,8 @@
     "note": "已实现为年初至今累计，与全年预测同口径比较；季度间不均衡时完成度不代表线性进度"
   },
   "revision_summary": {
-    "count": 3,
-    "detail": [
-      {
-        "year": 2026,
-        "tag": "下修",
-        "delta_pct": -133.333,
-        "prev_eps": -0.0075
-      },
-      {
-        "year": 2027,
-        "tag": "下修",
-        "delta_pct": -10.0,
-        "prev_eps": 0.05
-      },
-      {
-        "year": 2028,
-        "tag": "下修",
-        "delta_pct": -8.571,
-        "prev_eps": 0.116666666667
-      }
-    ],
+    "count": 0,
+    "detail": [],
     "rule": "|修正幅度| ≤ 0.5% 记持平（避免四舍五入被读成上修）"
   },
   "forecast_inst_count": 3,

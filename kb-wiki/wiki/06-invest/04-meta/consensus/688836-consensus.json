@@ -1,0 +1,196 @@
+{
+  "code": "688836",
+  "name": "宇树科技-W",
+  "as_of": "2026-12-06T16:56:51+08:00",
+  "close_used": 761.38,
+  "years": [
+    {
+      "year": 2023,
+      "mark": "A",
+      "eps": -0.0276,
+      "bvps": 155.3596,
+      "roe_pct": -3.66,
+      "net_profit_yi": -0.11,
+      "implied_pe": null,
+      "implied_pb": 4.9,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2024,
+      "mark": "A",
+      "eps": 0.2361,
+      "bvps": 495.4613,
+      "roe_pct": 10.46,
+      "net_profit_yi": 0.95,
+      "implied_pe": 3225.47,
+      "implied_pb": 1.54,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2025,
+      "mark": "A",
+      "eps": 0.6878,
+      "bvps": 7.1553,
+      "roe_pct": 13.52,
+      "net_profit_yi": 2.78,
+      "implied_pe": 1106.9,
+      "implied_pb": 106.41,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2026,
+      "mark": "E",
+      "eps": 1.4638,
+      "bvps": 22.6725,
+      "roe_pct": 9.74,
+      "net_profit_yi": 5.92,
+      "implied_pe": 520.16,
+      "implied_pb": 33.58,
+      "revision": {
+        "tag": "下修",
+        "delta_pct": -6.768,
+        "prev_eps": 1.57
+      }
+    },
+    {
+      "year": 2027,
+      "mark": "E",
+      "eps": 2.3675,
+      "bvps": 25.2425,
+      "roe_pct": 12.98,
+      "net_profit_yi": 9.57,
+      "implied_pe": 321.6,
+      "implied_pb": 30.16,
+      "revision": {
+        "tag": "下修",
+        "delta_pct": -5.072,
+        "prev_eps": 2.494
+      }
+    },
+    {
+      "year": 2028,
+      "mark": "E",
+      "eps": 3.4337,
+      "bvps": 29.0725,
+      "roe_pct": 15.83,
+      "net_profit_yi": 13.89,
+      "implied_pe": 221.73,
+      "implied_pb": 26.19,
+      "revision": {
+        "tag": "下修",
+        "delta_pct": -6.641,
+        "prev_eps": 3.678
+      }
+    }
+  ],
+  "rating": [
+    {
+      "window": "1月内",
+      "org_count": 4.67,
+      "rating": "买入"
+    },
+    {
+      "window": "2月内",
+      "org_count": 4.6,
+      "rating": "买入"
+    },
+    {
+      "window": "3月内",
+      "org_count": 4.5,
+      "rating": "增持"
+    },
+    {
+      "window": "6月内",
+      "org_count": 4.5,
+      "rating": "增持"
+    },
+    {
+      "window": "1年内",
+      "org_count": 4.5,
+      "rating": "增持"
+    }
+  ],
+  "progress": {
+    "year": 2026,
+    "as_of_report": "2026-09-30",
+    "realized_cum_yi": 3.87,
+    "full_year_forecast_yi": 5.92,
+    "completion_pct": 65.4,
+    "note": "已实现为年初至今累计，与全年预测同口径比较；季度间不均衡时完成度不代表线性进度"
+  },
+  "revision_summary": {
+    "count": 3,
+    "detail": [
+      {
+        "year": 2026,
+        "tag": "下修",
+        "delta_pct": -6.768,
+        "prev_eps": 1.57
+      },
+      {
+        "year": 2027,
+        "tag": "下修",
+        "delta_pct": -5.072,
+        "prev_eps": 2.494
+      },
+      {
+        "year": 2028,
+        "tag": "下修",
+        "delta_pct": -6.641,
+        "prev_eps": 3.678
+      }
+    ],
+    "rule": "|修正幅度| ≤ 0.5% 记持平（避免四舍五入被读成上修）"
+  },
+  "forecast_inst_count": 6,
+  "warnings": [
+    {
+      "notice_date": "2026-08-14",
+      "report_date": "2026-06-30",
+      "metric": "扣除非经常性损益后的净利润",
+      "amount_lower_yi": 2.36,
+      "amount_upper_yi": 2.83,
+      "yoy_lower_pct": -21.97,
+      "yoy_upper_pct": -6.43,
+      "content": "预计2026年1-6月扣除非经常性损益后的净利润盈利:23,600万元至28,300万元,同比上年下降:6.43%至21.97%。"
+    },
+    {
+      "notice_date": "2026-08-14",
+      "report_date": "2026-06-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 2.58,
+      "amount_upper_yi": 3.06,
+      "yoy_lower_pct": 905.63,
+      "yoy_upper_pct": 1055.52,
+      "content": "预计2026年1-6月归属于上市公司股东的净利润盈利:25,800万元至30,600万元。"
+    },
+    {
+      "notice_date": "2026-08-14",
+      "report_date": "2026-06-30",
+      "metric": "营业收入",
+      "amount_lower_yi": 10.52,
+      "amount_upper_yi": 11.28,
+      "yoy_lower_pct": 35.62,
+      "yoy_upper_pct": 45.41,
+      "content": "预计2026年1-6月营业收入:105,200万元至112,800万元,同比上年增长:35.62%至45.41%。"
+    }
+  ],
+  "gates": {
+    "no_target_price": "R1：隐含 PE/PB 为现价÷预期值的客观换算，不是目标估值",
+    "no_direction": "R5：一致预期是市场看法的记录，不是本库判断"
+  },
+  "caveats": [
+    "一致预期为卖方覆盖机构均值，覆盖家数少的年份代表性弱（见 forecast_inst_count）",
+    "隐含 PE 用当前收盘价，价格变动后需重跑",
+    "业绩预告区间为公告原文，正式财报可能落在区间外（预告修正/审计调整）"
+  ]
+}

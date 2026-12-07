@@ -1,8 +1,8 @@
 {
   "code": "603610",
   "name": "麒盛科技",
-  "as_of": "2026-11-29T18:31:14+08:00",
-  "close_used": 9.17,
+  "as_of": "2026-12-06T16:56:30+08:00",
+  "close_used": 9.33,
   "years": [
     {
       "year": 2023,
@@ -11,8 +11,8 @@
       "bvps": 9.13,
       "roe_pct": 6.44,
       "net_profit_yi": 2.06,
-      "implied_pe": 15.74,
-      "implied_pb": 1.0,
+      "implied_pe": 16.01,
+      "implied_pb": 1.02,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -25,8 +25,8 @@
       "bvps": 8.562,
       "roe_pct": 5.01,
       "net_profit_yi": 1.56,
-      "implied_pe": 20.74,
-      "implied_pb": 1.07,
+      "implied_pe": 21.11,
+      "implied_pb": 1.09,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -39,8 +39,8 @@
       "bvps": 8.8114,
       "roe_pct": 3.4,
       "net_profit_yi": 1.05,
-      "implied_pe": 30.85,
-      "implied_pb": 1.04,
+      "implied_pe": 31.38,
+      "implied_pb": 1.06,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -53,12 +53,12 @@
       "bvps": 9.115,
       "roe_pct": 6.09,
       "net_profit_yi": 1.95,
-      "implied_pe": 16.52,
-      "implied_pb": 1.01,
+      "implied_pe": 16.81,
+      "implied_pb": 1.02,
       "revision": {
-        "tag": "上修",
-        "delta_pct": 2.147,
-        "prev_eps": 0.543333333333
+        "tag": "持平",
+        "delta_pct": 0.0,
+        "prev_eps": 0.555
       }
     },
     {
@@ -68,12 +68,12 @@
       "bvps": 9.67,
       "roe_pct": 7.75,
       "net_profit_yi": 2.64,
-      "implied_pe": 12.23,
-      "implied_pb": 0.95,
+      "implied_pe": 12.44,
+      "implied_pb": 0.96,
       "revision": {
-        "tag": "上修",
-        "delta_pct": 4.167,
-        "prev_eps": 0.72
+        "tag": "持平",
+        "delta_pct": 0.0,
+        "prev_eps": 0.75
       }
     },
     {
@@ -83,12 +83,12 @@
       "bvps": 10.44,
       "roe_pct": 10.13,
       "net_profit_yi": 3.72,
-      "implied_pe": 8.69,
-      "implied_pb": 0.88,
+      "implied_pe": 8.84,
+      "implied_pb": 0.89,
       "revision": {
-        "tag": "上修",
-        "delta_pct": 5.5,
-        "prev_eps": 1
+        "tag": "持平",
+        "delta_pct": 0.0,
+        "prev_eps": 1.055
       }
     }
   ],
@@ -119,29 +119,17 @@
       "rating": "增持"
     }
   ],
-  "progress": null,
+  "progress": {
+    "year": 2026,
+    "as_of_report": "2026-09-30",
+    "realized_cum_yi": 0.09,
+    "full_year_forecast_yi": 1.95,
+    "completion_pct": 4.6,
+    "note": "已实现为年初至今累计，与全年预测同口径比较；季度间不均衡时完成度不代表线性进度"
+  },
   "revision_summary": {
-    "count": 3,
-    "detail": [
-      {
-        "year": 2026,
-        "tag": "上修",
-        "delta_pct": 2.147,
-        "prev_eps": 0.543333333333
-      },
-      {
-        "year": 2027,
-        "tag": "上修",
-        "delta_pct": 4.167,
-        "prev_eps": 0.72
-      },
-      {
-        "year": 2028,
-        "tag": "上修",
-        "delta_pct": 5.5,
-        "prev_eps": 1
-      }
-    ],
+    "count": 0,
+    "detail": [],
     "rule": "|修正幅度| ≤ 0.5% 记持平（避免四舍五入被读成上修）"
   },
   "forecast_inst_count": 1,

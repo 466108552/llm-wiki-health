@@ -1,0 +1,95 @@
+{
+  "code": "688836",
+  "date": "2026-12-02",
+  "built_at": "2026-12-02T19:24:13+08:00",
+  "units": "价格 元CNY / 量 手 / 幅度 %",
+  "source": {
+    "file": "04-meta/quotes/688836-daily.csv",
+    "adjust": "前复权（东财 push2his klt=101 fqt=1）",
+    "method": "收盘价简单均线 SMA，无前置填充，不使用未来数据"
+  },
+  "params": {
+    "qiankun_ma": [
+      5,
+      12,
+      72
+    ],
+    "stage_ma": [
+      20,
+      60
+    ],
+    "vol_ma": [
+      5,
+      20
+    ],
+    "slope_back": 5
+  },
+  "coverage": {
+    "bars": 70,
+    "first_date": "2026-08-19",
+    "last_date": "2026-12-02",
+    "ma72_first_valid_date": null,
+    "ma72_valid_points": 0
+  },
+  "snapshot": {
+    "close": 761.38,
+    "ma5": {
+      "value": 756.536,
+      "slope_5d_pct": 14.63,
+      "price_vs_pct": 0.64
+    },
+    "ma12": {
+      "value": 692.56,
+      "slope_5d_pct": 1.91,
+      "price_vs_pct": 9.94
+    },
+    "ma72": {
+      "value": null,
+      "slope_5d_pct": null,
+      "price_vs_pct": null
+    },
+    "ma20": {
+      "value": 699.709,
+      "slope_5d_pct": 3.97,
+      "price_vs_pct": 8.81
+    },
+    "ma60": {
+      "value": 580.5628,
+      "slope_5d_pct": 2.52,
+      "price_vs_pct": 31.15
+    }
+  },
+  "alignment": {
+    "tag": "不足样本",
+    "detail": "72日线尚未成型（日K不足 72 根）",
+    "since": null,
+    "evidence_src": "SELF-DEFINED（阈值口径为脚本约定，非原书原文）"
+  },
+  "cross": {
+    "ma5_ma12": {
+      "type": "金叉",
+      "date": "2026-11-26",
+      "bars_ago": 4
+    },
+    "ma12_ma72": null
+  },
+  "stage_aux": {
+    "vol_ma5_over_ma20": 3.71,
+    "window_20d": [
+      "2026-11-05",
+      "2026-12-02"
+    ],
+    "high_20d": 877.0,
+    "low_20d": 577.0,
+    "high_prev_20d": 739.03,
+    "low_prev_20d": 404.03,
+    "price_basis": "日内最高/最低价（非收盘价），前复权"
+  },
+  "caveats": [
+    "5/12/72 为九法所需均线，一手原文见 SRC-20261129-QK-002（乾坤九法看短线 4.09.pdf p1）",
+    "原文只写「72多、12多、5多」这一句定性，未给量化阈值；斜率/排列/交叉的阈值均为脚本约定（SELF-DEFINED）",
+    "排列/斜率/金叉死叉的定性阈值是脚本约定，原表未给出可量化定义",
+    "日K共 70 根，MA72 自 None 起才有值，之前区间不可用",
+    "均线只描述已发生的位置关系，不含方向预测；阶段判定权在人（R6.2）"
+  ]
+}

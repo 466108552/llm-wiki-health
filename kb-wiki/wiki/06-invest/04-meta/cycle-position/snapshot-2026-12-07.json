@@ -1,0 +1,72 @@
+{
+  "snapshot_date": "2026-12-07",
+  "source": "westock-mcp data_macro cn_core",
+  "vintage": {
+    "GDP_REAL_GDP_CUR_YOY": "2026Q3 当季",
+    "VAD_IAV_CUM_YOY": "2026-10 累计",
+    "PMI_PMI_MANU": "2026-11",
+    "CONSUMP": "2026-10 累计",
+    "INV": "2026-10 累计",
+    "CPI_PPI": "2026-10",
+    "FINANCING": "2026-10",
+    "CURV": "2026-10",
+    "CURP": "2026-12-04",
+    "YTM_YIELD_10Y": "2026-12-04",
+    "CAPU": "2026Q3",
+    "PROFIT": "2026-10 累计"
+  },
+  "growth": {
+    "GDP_REAL_GDP_CUR_YOY": 4.5,
+    "GDP_REAL_GDP_CUM_YOY": 4.6,
+    "VAD_IAV_CUM_YOY": 5.3,
+    "PMI_PMI_MANU": 49.4,
+    "PMI_PMI_MANU_ORDER_NEW": 49.4,
+    "PMI_PMI_COMPREHENSIVE_CCZS": 50,
+    "CONSUMP_CONSUMP_CUR_YOY": 0.4,
+    "CONSUMP_CAR_CUM_YOY": -15.5,
+    "INV_INV_MANU_CUM_YOY": -4.9,
+    "INV_REALESTATE_AMT_CUR_YOY": -34.249504,
+    "INV_REALESTATE_NEW_CUM_YOY": -24.4,
+    "INV_REALESTATE_SALED_CUM_YOY": -13.7
+  },
+  "inflation": {
+    "PPI_PPI_YOY": 5.7,
+    "PPI_PPI_YOY_PRODUCE": 7.4,
+    "PPI_PPI_YOY_CONSUM": 1.4,
+    "PPI_PPI_YOY_FOOD": -1.6,
+    "YTM_YIELD_10Y": 1.5606,
+    "YTM_YIELD_30Y": 2.0475,
+    "CURP_SHIBOR_OVERNIGHT": 1.255
+  },
+  "inventory": {
+    "PMI_MANU_PRODUCT_INVENTORY": 48.9,
+    "PMI_MANU_RAW_INVTRY": 47.8,
+    "PMI_MANU_RAW_PURCH": 49.5,
+    "INV_INV_REALESTATE_FORSALE": 74412,
+    "INV_REALESTATE_FORSALE_YOY": -1.57924
+  },
+  "credit": {
+    "FINANCING_SR_SIZE_YOY": 7.2,
+    "FINANCING_SR_INC_YOY": -7.420591,
+    "FINANCING_SR_INC_LOAN_YOY": -24.886573,
+    "CURV_M1_YOY": 4.4,
+    "CURV_M2_YOY": 7.1,
+    "CURV_SCISSORS_M1_M2": -2.7,
+    "INV_RE_CAP_LOAN_CUM_YOY": -33.4
+  },
+  "capacity": {
+    "CAPU_CAPU": 73.060881,
+    "CAPU_CAPU_CHG": -1.539119,
+    "CAPU_CAPU_AUTO": 66.234154,
+    "CAPU_CAPU_COAL": 64.768076,
+    "CAPU_CAPU_FERR": 75.11786,
+    "CAPU_CAPU_ICT": 80.247311
+  },
+  "profit": {
+    "PROFIT_PROFIT_CUM_YOY": 16,
+    "PROFIT_PROFIT_CUM_YOY_COAL": 61.4,
+    "PROFIT_PROFIT_CUM_YOY_META": 71.7,
+    "PROFIT_PROFIT_CUM_YOY_CHEM": 50.3,
+    "PROFIT_PROFIT_CUM_YOY_OIL": 22.8
+  }
+}

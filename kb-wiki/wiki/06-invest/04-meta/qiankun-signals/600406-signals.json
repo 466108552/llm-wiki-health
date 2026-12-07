@@ -1,118 +1,121 @@
 {
   "code": "600406",
-  "date": "2026-11-27",
-  "built_at": "2026-11-29T19:12:23+08:00",
+  "date": "2026-12-02",
+  "built_at": "2026-12-02T19:30:09+08:00",
   "units": "价格 元CNY / 量 手 / 幅度 %",
   "facts": {
     "prev_close": {
-      "value": 24.59,
-      "date": "2026-11-26"
+      "value": 24.4,
+      "date": "2026-12-01"
     },
     "open": {
-      "value": 24.69,
-      "gap_vs_prev_close_pct": 0.41,
-      "position": "开高"
+      "value": 24.34,
+      "gap_vs_prev_close_pct": -0.25,
+      "position": "开平"
     },
     "first_bar_5min": {
-      "dt": "2026-11-27 09:35",
-      "open": 24.69,
-      "close": 24.24,
+      "dt": "2026-12-02 09:35",
+      "open": 24.34,
+      "close": 24.27,
       "direction": "黑",
-      "volume_lots": 36251.0,
-      "volume_vs_5d_avg_ratio": 0.71,
+      "volume_lots": 36102.0,
+      "volume_vs_5d_avg_ratio": 0.74,
       "volume_tag": "量萎缩",
-      "avg_5d_first_bar_volume": 51160.0,
+      "avg_5d_first_bar_volume": 49096.0,
       "compare_days": [
-        "2026-11-20",
-        "2026-11-23",
         "2026-11-24",
         "2026-11-25",
-        "2026-11-26"
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-30"
       ]
     },
     "close": {
-      "value": 24.81,
-      "vs_prev_close_pct": 0.89,
-      "tag": "收红"
+      "value": 24.26,
+      "vs_prev_close_pct": -0.57,
+      "tag": "收黑"
     },
-    "high": 24.92,
-    "low": 24.22,
-    "volume_lots": 583040.0
+    "high": 24.47,
+    "low": 24.11,
+    "volume_lots": 396364.0
   },
   "pattern": {
-    "grid": "开高黑",
+    "grid": "开平黑",
     "volume": "量萎缩",
-    "close": "收红",
-    "composite": "开高黑 · 量萎缩 · 收红"
+    "close": "收黑",
+    "composite": "开平黑 · 量萎缩 · 收黑"
   },
   "ma_structure": {
-    "date": "2026-11-27",
+    "date": "2026-12-02",
     "as_of_match": true,
     "lines": {
       "ma5": {
-        "value": 24.728,
-        "slope_5d_pct": 0.46,
-        "price_vs_pct": 0.33
+        "value": 24.506,
+        "slope_5d_pct": -1.2,
+        "price_vs_pct": -1.0
       },
       "ma12": {
-        "value": 24.4292,
-        "slope_5d_pct": 2.11,
-        "price_vs_pct": 1.56
+        "value": 24.6375,
+        "slope_5d_pct": 1.86,
+        "price_vs_pct": -1.53
       },
       "ma72": {
-        "value": 23.1097,
-        "slope_5d_pct": 0.21,
-        "price_vs_pct": 7.36
+        "value": 23.1458,
+        "slope_5d_pct": 0.25,
+        "price_vs_pct": 4.81
       },
       "ma20": {
-        "value": 24.0915,
-        "slope_5d_pct": 1.34,
-        "price_vs_pct": 2.98
+        "value": 24.1925,
+        "slope_5d_pct": 1.04,
+        "price_vs_pct": 0.28
       },
       "ma60": {
-        "value": 23.083,
-        "slope_5d_pct": 0.6,
-        "price_vs_pct": 7.48
+        "value": 23.161,
+        "slope_5d_pct": 0.57,
+        "price_vs_pct": 4.75
       }
     },
     "alignment": {
-      "tag": "多头排列",
-      "detail": "MA5 > MA12 > MA72，三线依次向上",
-      "since": "2026-11-18",
+      "tag": "交织转弱",
+      "detail": "MA5 已下穿 MA12，但 MA12 仍在 MA72 上方 —— 多头排列已被破坏",
+      "since": null,
       "evidence_src": "SELF-DEFINED（阈值口径为脚本约定，非原书原文）"
     },
     "cross": {
       "ma5_ma12": {
-        "type": "金叉",
-        "date": "2026-11-18",
-        "bars_ago": 7
+        "type": "死叉",
+        "date": "2026-12-01",
+        "bars_ago": 1
       },
       "ma12_ma72": {
         "type": "金叉",
         "date": "2026-10-27",
-        "bars_ago": 23
+        "bars_ago": 26
       }
     },
-    "stage_hint": "上涨格局候选（5>12>72 三线多头）——仍须结构/量能/指数三组指标确认",
+    "stage_hint": "多头排列已被破坏（MA5 下穿 MA12，MA12 仍站在 MA72 上方）",
     "evidence_src": "5/12/72 = 一手原文 SRC-20261129-QK-002；量化阈值 = SELF-DEFINED",
     "note": "均线只给「阶段前提」的客观读数，阶段结论仍由人判定（R6.2）"
   },
   "matched_rules": [
     {
       "opens": [
-        "开高黑"
+        "开低红",
+        "开平红",
+        "开平十字",
+        "开低十字",
+        "开低黑",
+        "开平黑"
       ],
       "vols": [
-        "量萎缩",
-        "量微缩"
+        "量萎缩"
       ],
       "closes": [
-        "收红",
         "收黑"
       ],
-      "result": "6 准备进攻",
-      "need": "上涨格局",
-      "gate": "support"
+      "result": "3 持续建仓",
+      "need": null,
+      "gate": "free"
     }
   ],
   "thresholds": {

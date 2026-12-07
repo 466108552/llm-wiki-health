@@ -1,0 +1,118 @@
+{
+  "name": "汇川技术",
+  "as_of": "2026-12-02",
+  "built_at": "2026-12-02T19:18:34+08:00",
+  "current_week": {
+    "week": "2026W49",
+    "close": 54.38,
+    "open": 54.8,
+    "body_pct": -0.77,
+    "note": "进行中（未收盘）"
+  },
+  "anchor": {
+    "week": "2026W42",
+    "date": "2026-10-16",
+    "low": 48.5,
+    "kind": "swing_low",
+    "weeks_back": 7
+  },
+  "window": {
+    "start": "2026W42",
+    "end": "2026W49",
+    "closed_weeks": 7,
+    "red": 4,
+    "green": 3,
+    "doji": 0,
+    "red_share": 0.571,
+    "green_share": 0.429,
+    "share_diff_pct": 14.3
+  },
+  "volume": {
+    "red_avg": 1930038.25,
+    "green_avg": 1312685.0,
+    "ratio": 1.47,
+    "vol_unit": "手(lots)或接口原单位，同标的内部可比",
+    "zero_volume_red": 0,
+    "zero_volume_green": 0,
+    "ignore_zero_volume": false
+  },
+  "score": {
+    "quantity": 1,
+    "volume": 1,
+    "total": 2,
+    "label": "多方强势",
+    "thresholds": {
+      "share_diff": 0.1,
+      "vol_ratio_up": 1.2,
+      "vol_ratio_dn": 0.83
+    }
+  },
+  "compliance": "R1 不荐股：仅为方向参考指标，不进九法/价值闸门，不输出买卖指令",
+  "weekly_rows": [
+    {
+      "week": "2026W42",
+      "date": "2026-10-16",
+      "color": "绿",
+      "body_pct": -1.45,
+      "close": 49.7,
+      "volume": 1148717.0
+    },
+    {
+      "week": "2026W43",
+      "date": "2026-10-23",
+      "color": "红",
+      "body_pct": 7.67,
+      "close": 53.5,
+      "volume": 1734187.0
+    },
+    {
+      "week": "2026W44",
+      "date": "2026-10-30",
+      "color": "红",
+      "body_pct": 3.51,
+      "close": 55.39,
+      "volume": 2762094.0
+    },
+    {
+      "week": "2026W45",
+      "date": "2026-11-06",
+      "color": "红",
+      "body_pct": 2.29,
+      "close": 56.66,
+      "volume": 1738961.0
+    },
+    {
+      "week": "2026W46",
+      "date": "2026-11-13",
+      "color": "绿",
+      "body_pct": -6.93,
+      "close": 53.45,
+      "volume": 1561733.0
+    },
+    {
+      "week": "2026W47",
+      "date": "2026-11-20",
+      "color": "绿",
+      "body_pct": -1.48,
+      "close": 52.66,
+      "volume": 1227605.0
+    },
+    {
+      "week": "2026W48",
+      "date": "2026-11-27",
+      "color": "红",
+      "body_pct": 4.78,
+      "close": 55.2,
+      "volume": 1484911.0
+    },
+    {
+      "week": "2026W49",
+      "date": "2026-12-02",
+      "color": "绿",
+      "body_pct": -0.77,
+      "close": 54.38,
+      "volume": 1079465.0
+    }
+  ],
+  "kind": "stock"
+}

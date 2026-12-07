@@ -1,0 +1,539 @@
+{
+  "meta": {
+    "rulebook": "PL-RULEBOOK-001（QK-TR-19 / QK-TR-20）",
+    "src": "SRC-20261205-DAILYLINE-001",
+    "generated_by": "scripts/probe_daily_kline_rules.py",
+    "note": "判读层，不进回测/不产买卖点；缺口与 AVWAP 均在 hfq 后复权空间计算。"
+  },
+  "symbols": {
+    "600406": {
+      "code": "600406",
+      "data": {
+        "raw_bars": 3960,
+        "raw_range": [
+          "2010-01-04",
+          "2026-12-04"
+        ],
+        "quote_bars": 503,
+        "amount_bars": 502,
+        "skipped_no_amount": [
+          "2026-12-01"
+        ]
+      },
+      "QK-TR-19": {
+        "price_space": "hfq（后复权），raw 仅用于换算展示",
+        "up_gaps": 66,
+        "down_gaps": 37,
+        "filled": 99,
+        "open": 4,
+        "median_bars_to_fill": 3,
+        "price_space_check": {
+          "overlap_bars": 503,
+          "hfq_gaps": 13,
+          "qfq_gaps": 13,
+          "raw_gaps": 14,
+          "full_raw_wide_gt20pct": [
+            {
+              "date": "2010-03-24",
+              "width_pct": 74.55,
+              "raw_dir": "down",
+              "hfq_gap": null,
+              "vanished_or_flipped": true
+            },
+            {
+              "date": "2011-03-25",
+              "width_pct": 86.88,
+              "raw_dir": "down",
+              "hfq_gap": "up",
+              "vanished_or_flipped": true
+            },
+            {
+              "date": "2012-04-05",
+              "width_pct": 48.48,
+              "raw_dir": "down",
+              "hfq_gap": null,
+              "vanished_or_flipped": true
+            },
+            {
+              "date": "2013-06-06",
+              "width_pct": 30.85,
+              "raw_dir": "down",
+              "hfq_gap": null,
+              "vanished_or_flipped": true
+            },
+            {
+              "date": "2023-06-21",
+              "width_pct": 20.24,
+              "raw_dir": "down",
+              "hfq_gap": null,
+              "vanished_or_flipped": true
+            }
+          ],
+          "note": "hfq 消掉除权断层；raw 的 >20% 宽缺口是送转/分红假缺口，不入池"
+        },
+        "recent_gaps": [
+          {
+            "dir": "down",
+            "date": "2026-04-13",
+            "lower": 1176.52,
+            "upper": 1178.53,
+            "width_pct": 0.171,
+            "lower_raw": 26.041,
+            "upper_raw": 26.032,
+            "fill_date": "2026-04-14",
+            "bars_to_fill": 1
+          },
+          {
+            "dir": "up",
+            "date": "2026-04-15",
+            "lower": 1186.54,
+            "upper": 1189.75,
+            "width_pct": 0.271,
+            "lower_raw": 26.241,
+            "upper_raw": 26.389,
+            "fill_date": "2026-04-27",
+            "bars_to_fill": 8
+          },
+          {
+            "dir": "down",
+            "date": "2026-04-27",
+            "lower": 1197.36,
+            "upper": 1197.76,
+            "width_pct": 0.033,
+            "lower_raw": 26.522,
+            "upper_raw": 26.496,
+            "fill_date": "2026-04-29",
+            "bars_to_fill": 2
+          },
+          {
+            "dir": "up",
+            "date": "2026-05-25",
+            "lower": 1173.32,
+            "upper": 1182.53,
+            "width_pct": 0.785,
+            "lower_raw": 25.91,
+            "upper_raw": 26.162,
+            "fill_date": "2026-05-26",
+            "bars_to_fill": 1
+          },
+          {
+            "dir": "down",
+            "date": "2026-06-03",
+            "lower": 1115.6,
+            "upper": 1116.4,
+            "width_pct": 0.072,
+            "lower_raw": 24.499,
+            "upper_raw": 24.47,
+            "fill_date": "2026-07-23",
+            "bars_to_fill": 35
+          },
+          {
+            "dir": "down",
+            "date": "2026-06-08",
+            "lower": 1069.51,
+            "upper": 1073.12,
+            "width_pct": 0.338,
+            "lower_raw": 23.345,
+            "upper_raw": 23.348,
+            "fill_date": "2026-06-15",
+            "bars_to_fill": 5
+          },
+          {
+            "dir": "down",
+            "date": "2026-07-09",
+            "lower": 1053.16,
+            "upper": 1054.36,
+            "width_pct": 0.114,
+            "lower_raw": 22.459,
+            "upper_raw": 22.36,
+            "fill_date": "2026-07-17",
+            "bars_to_fill": 6
+          },
+          {
+            "dir": "up",
+            "date": "2026-08-03",
+            "lower": 1132.11,
+            "upper": 1133.72,
+            "width_pct": 0.142,
+            "lower_raw": 24.41,
+            "upper_raw": 24.541,
+            "fill_date": "2026-08-05",
+            "bars_to_fill": 2
+          }
+        ],
+        "recent_open": [
+          {
+            "dir": "up",
+            "date": "2010-02-10",
+            "lower": 142.93,
+            "upper": 143.48,
+            "width_pct": 0.385,
+            "lower_raw": 51.178,
+            "upper_raw": 51.393,
+            "fill_date": null,
+            "bars_to_fill": null
+          },
+          {
+            "dir": "up",
+            "date": "2010-03-22",
+            "lower": 163.31,
+            "upper": 163.42,
+            "width_pct": 0.067,
+            "lower_raw": 58.559,
+            "upper_raw": 58.617,
+            "fill_date": null,
+            "bars_to_fill": null
+          },
+          {
+            "dir": "up",
+            "date": "2013-04-10",
+            "lower": 254.35,
+            "upper": 255.51,
+            "width_pct": 0.456,
+            "lower_raw": 15.13,
+            "upper_raw": 15.208,
+            "fill_date": null,
+            "bars_to_fill": null
+          },
+          {
+            "dir": "up",
+            "date": "2018-08-28",
+            "lower": 383.83,
+            "upper": 389.87,
+            "width_pct": 1.574,
+            "lower_raw": 15.049,
+            "upper_raw": 15.364,
+            "fill_date": null,
+            "bars_to_fill": null
+          }
+        ]
+      },
+      "QK-TR-20": {
+        "price_space": "hfq；VWAP = amount/(volume_lots×100)×(hfq.close/raw.close)",
+        "anchors": {
+          "month": {
+            "count": 26,
+            "latest": {
+              "date": "2026-12-02",
+              "anchor": "2026-12-02",
+              "key": "2026-12",
+              "days": 1,
+              "avwap": 1132.167745490765,
+              "close": 1131.79
+            }
+          },
+          "year": {
+            "count": 3,
+            "latest": {
+              "date": "2026-12-02",
+              "anchor": "2026-01-05",
+              "key": "2026",
+              "days": 220,
+              "avwap": 1159.3264571789675,
+              "close": 1131.79
+            }
+          }
+        }
+      },
+      "assertions": [
+        {
+          "id": "A1-raw",
+          "ok": true,
+          "detail": "raw 3960 根，升序且无重复=True"
+        },
+        {
+          "id": "A1-hfq",
+          "ok": true,
+          "detail": "hfq 3960 根，升序且无重复=True"
+        },
+        {
+          "id": "A2",
+          "ok": true,
+          "detail": "VWAP 越界 raw 0/502、hfq 0/502（跳过无金额日 1）"
+        },
+        {
+          "id": "A3",
+          "ok": true,
+          "detail": "缺口区间非法 0、回补日不晚于缺口日 0"
+        },
+        {
+          "id": "A4",
+          "ok": true,
+          "detail": "锚点日 AVWAP≠当日 VWAP 的条目 0"
+        },
+        {
+          "id": "A5",
+          "ok": true,
+          "detail": "最近 20 日截断重算不一致 0"
+        },
+        {
+          "id": "A6",
+          "ok": true,
+          "detail": "AVWAP 越出参与日 hfq 价格区间 0"
+        }
+      ],
+      "all_ok": true
+    },
+    "600309": {
+      "code": "600309",
+      "data": {
+        "raw_bars": 3970,
+        "raw_range": [
+          "2010-01-04",
+          "2026-12-04"
+        ],
+        "quote_bars": 250,
+        "amount_bars": 250,
+        "skipped_no_amount": []
+      },
+      "QK-TR-19": {
+        "price_space": "hfq（后复权），raw 仅用于换算展示",
+        "up_gaps": 81,
+        "down_gaps": 66,
+        "filled": 141,
+        "open": 6,
+        "median_bars_to_fill": 4,
+        "price_space_check": {
+          "overlap_bars": 250,
+          "hfq_gaps": 9,
+          "qfq_gaps": 9,
+          "raw_gaps": 10,
+          "full_raw_wide_gt20pct": [
+            {
+              "date": "2011-05-12",
+              "width_pct": 27.71,
+              "raw_dir": "down",
+              "hfq_gap": null,
+              "vanished_or_flipped": true
+            }
+          ],
+          "note": "hfq 消掉除权断层；raw 的 >20% 宽缺口是送转/分红假缺口，不入池"
+        },
+        "recent_gaps": [
+          {
+            "dir": "up",
+            "date": "2026-02-25",
+            "lower": 2613.65,
+            "upper": 2623.94,
+            "width_pct": 0.394,
+            "lower_raw": 87.367,
+            "upper_raw": 88.101,
+            "fill_date": "2026-03-04",
+            "bars_to_fill": 5
+          },
+          {
+            "dir": "down",
+            "date": "2026-03-04",
+            "lower": 2685.64,
+            "upper": 2699.19,
+            "width_pct": 0.505,
+            "lower_raw": 90.389,
+            "upper_raw": 90.427,
+            "fill_date": "2026-03-06",
+            "bars_to_fill": 2
+          },
+          {
+            "dir": "down",
+            "date": "2026-03-23",
+            "lower": 2352.29,
+            "upper": 2353.04,
+            "width_pct": 0.032,
+            "lower_raw": 76.975,
+            "upper_raw": 76.636,
+            "fill_date": "2026-03-25",
+            "bars_to_fill": 2
+          },
+          {
+            "dir": "up",
+            "date": "2026-03-25",
+            "lower": 2328.96,
+            "upper": 2335.48,
+            "width_pct": 0.28,
+            "lower_raw": 75.874,
+            "upper_raw": 76.679,
+            "fill_date": "2026-05-27",
+            "bars_to_fill": 41
+          },
+          {
+            "dir": "down",
+            "date": "2026-05-18",
+            "lower": 2461.65,
+            "upper": 2464.16,
+            "width_pct": 0.102,
+            "lower_raw": 81.412,
+            "upper_raw": 81.164,
+            "fill_date": null,
+            "bars_to_fill": null
+          },
+          {
+            "dir": "down",
+            "date": "2026-08-13",
+            "lower": 2328.46,
+            "upper": 2332.22,
+            "width_pct": 0.161,
+            "lower_raw": 74.826,
+            "upper_raw": 74.561,
+            "fill_date": "2026-08-20",
+            "bars_to_fill": 5
+          },
+          {
+            "dir": "down",
+            "date": "2026-10-15",
+            "lower": 2123.53,
+            "upper": 2134.32,
+            "width_pct": 0.508,
+            "lower_raw": 65.921,
+            "upper_raw": 65.934,
+            "fill_date": "2026-10-16",
+            "bars_to_fill": 1
+          },
+          {
+            "dir": "up",
+            "date": "2026-10-27",
+            "lower": 2173.7,
+            "upper": 2196.27,
+            "width_pct": 1.038,
+            "lower_raw": 67.76,
+            "upper_raw": 69.037,
+            "fill_date": "2026-11-16",
+            "bars_to_fill": 14
+          }
+        ],
+        "recent_open": [
+          {
+            "dir": "up",
+            "date": "2016-06-15",
+            "lower": 425.61,
+            "upper": 427.5,
+            "width_pct": 0.444,
+            "lower_raw": 16.378,
+            "upper_raw": 16.666,
+            "fill_date": null,
+            "bars_to_fill": null
+          },
+          {
+            "dir": "up",
+            "date": "2017-06-07",
+            "lower": 666.33,
+            "upper": 666.83,
+            "width_pct": 0.075,
+            "lower_raw": 22.82,
+            "upper_raw": 23.061,
+            "fill_date": null,
+            "bars_to_fill": null
+          },
+          {
+            "dir": "up",
+            "date": "2017-06-26",
+            "lower": 772.93,
+            "upper": 779.95,
+            "width_pct": 0.908,
+            "lower_raw": 27.075,
+            "upper_raw": 27.422,
+            "fill_date": null,
+            "bars_to_fill": null
+          },
+          {
+            "dir": "up",
+            "date": "2019-01-09",
+            "lower": 857.21,
+            "upper": 857.71,
+            "width_pct": 0.058,
+            "lower_raw": 28.917,
+            "upper_raw": 29.222,
+            "fill_date": null,
+            "bars_to_fill": null
+          },
+          {
+            "dir": "up",
+            "date": "2020-03-25",
+            "lower": 1173.51,
+            "upper": 1193.57,
+            "width_pct": 1.709,
+            "lower_raw": 39.495,
+            "upper_raw": 40.49,
+            "fill_date": null,
+            "bars_to_fill": null
+          },
+          {
+            "dir": "down",
+            "date": "2026-05-18",
+            "lower": 2461.65,
+            "upper": 2464.16,
+            "width_pct": 0.102,
+            "lower_raw": 81.412,
+            "upper_raw": 81.164,
+            "fill_date": null,
+            "bars_to_fill": null
+          }
+        ]
+      },
+      "QK-TR-20": {
+        "price_space": "hfq；VWAP = amount/(volume_lots×100)×(hfq.close/raw.close)",
+        "anchors": {
+          "month": {
+            "count": 14,
+            "latest": {
+              "date": "2026-12-04",
+              "anchor": "2026-12-01",
+              "key": "2026-12",
+              "days": 4,
+              "avwap": 2197.1234846288853,
+              "close": 2151.62
+            }
+          },
+          "year": {
+            "count": 2,
+            "latest": {
+              "date": "2026-12-04",
+              "anchor": "2026-01-05",
+              "key": "2026",
+              "days": 223,
+              "avwap": 2394.394572446093,
+              "close": 2151.62
+            }
+          }
+        }
+      },
+      "assertions": [
+        {
+          "id": "A1-raw",
+          "ok": true,
+          "detail": "raw 3970 根，升序且无重复=True"
+        },
+        {
+          "id": "A1-hfq",
+          "ok": true,
+          "detail": "hfq 3970 根，升序且无重复=True"
+        },
+        {
+          "id": "A2",
+          "ok": true,
+          "detail": "VWAP 越界 raw 0/250、hfq 0/250（跳过无金额日 0）"
+        },
+        {
+          "id": "A3",
+          "ok": true,
+          "detail": "缺口区间非法 0、回补日不晚于缺口日 0"
+        },
+        {
+          "id": "A4",
+          "ok": true,
+          "detail": "锚点日 AVWAP≠当日 VWAP 的条目 0"
+        },
+        {
+          "id": "A5",
+          "ok": true,
+          "detail": "最近 20 日截断重算不一致 0"
+        },
+        {
+          "id": "A6",
+          "ok": true,
+          "detail": "AVWAP 越出参与日 hfq 价格区间 0"
+        }
+      ],
+      "all_ok": true
+    }
+  },
+  "all_ok": true
+}

@@ -1,0 +1,61 @@
+{
+ "meta": {
+  "sym": "600309",
+  "created": "2026-12-05",
+  "label": "三条OR(价>M72) · near2 · 009a",
+  "entry_id": "or3",
+  "near": 2,
+  "exit": "009a",
+  "pair": "M1×M4",
+  "gate": 72,
+  "scope": "当前档实测：入场锚点悬崖 + 集中度（含局部趋势过滤 gate）"
+ },
+ "active": {
+  "pair": "M1×M4",
+  "n": 27,
+  "win": 51.9,
+  "ret": 697.21,
+  "mdd": 20.41,
+  "expo": 70.2
+ },
+ "anchors": {
+  "M1×M3": {
+   "n": 27,
+   "win": 51.9,
+   "ret": 697.96,
+   "mdd": 20.55,
+   "expo": 70.6,
+   "calmar": 33.96,
+   "is_active": false
+  },
+  "M1×M4": {
+   "n": 27,
+   "win": 51.9,
+   "ret": 697.21,
+   "mdd": 20.41,
+   "expo": 70.2,
+   "calmar": 34.16,
+   "is_active": true
+  },
+  "M1×M5": {
+   "n": 26,
+   "win": 50.0,
+   "ret": 459.48,
+   "mdd": 27.6,
+   "expo": 67.1,
+   "calmar": 16.65,
+   "is_active": false
+  }
+ },
+ "concentration": {
+  "n": 27,
+  "neg_count": 13,
+  "drop_top": {
+   "1": 368.86,
+   "2": 201.13,
+   "3": 109.06,
+   "5": 16.79,
+   "8": -31.54
+  }
+ }
+}

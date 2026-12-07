@@ -1,0 +1,211 @@
+{
+  "code": "pt01801120",
+  "name": "食品饮料",
+  "level": "sw1",
+  "sector_code": "sw1_pt01801120",
+  "source": {
+    "provider": "westock MCP data_kline",
+    "period": "week",
+    "limit": 600,
+    "segments": [
+      "end=2026-12-02 limit=260",
+      "end=2021-12-01 limit=260",
+      "end=2016-12-01 limit=90"
+    ],
+    "universe_fetch": "2026-12-02T15:58:42+08:00",
+    "raw": "04-meta/quotes/sector-week/all-week.json"
+  },
+  "data_quality": {
+    "bars": 600,
+    "volume_zero_bars": 356,
+    "volume_valid_from": "2022W10",
+    "volume_note": "2021-12-03 之前板块指数接口 volume=0；量能比只用 volume>0 的周",
+    "low_imputed": [],
+    "low_imputed_note": "low<=0 按 min(open, close, high) 回填，避免假摆动低点"
+  },
+  "as_of": "2026-12-03",
+  "built_at": "2026-12-04T17:10:26+08:00",
+  "current_week": {
+    "week": "2026W49",
+    "close": 15001.46,
+    "open": 14690.73,
+    "body_pct": 2.12,
+    "note": "进行中（未收盘）"
+  },
+  "anchor": {
+    "week": "2026W40",
+    "date": "2026-09-30",
+    "low": 13347.07,
+    "kind": "swing_low",
+    "weeks_back": 10
+  },
+  "window": {
+    "start": "2026W40",
+    "end": "2026W49",
+    "closed_weeks": 10,
+    "red": 8,
+    "green": 2,
+    "doji": 0,
+    "red_share": 0.8,
+    "green_share": 0.2,
+    "share_diff_pct": 60.0
+  },
+  "volume": {
+    "red_avg": 71289601.5,
+    "green_avg": 76274350.0,
+    "ratio": 0.935,
+    "vol_unit": "手(lots)或接口原单位，同标的内部可比",
+    "zero_volume_red": 0,
+    "zero_volume_green": 0,
+    "ignore_zero_volume": true
+  },
+  "score": {
+    "quantity": 1,
+    "volume": 0,
+    "total": 1,
+    "label": "偏多",
+    "thresholds": {
+      "share_diff": 0.1,
+      "vol_ratio_up": 1.2,
+      "vol_ratio_dn": 0.83
+    }
+  },
+  "doji": {
+    "threshold_body_pct": 0.5,
+    "vol_ratio_shrink": 0.8,
+    "vol_ratio_expand": 1.2,
+    "vol_lookback_weeks": 5,
+    "count": 2,
+    "items": [
+      {
+        "week": "2026W43",
+        "date": "2026-10-23",
+        "body_pct": -0.065,
+        "volume": 73333800.0,
+        "prior_avg": 54564460.0,
+        "vol_ratio": 1.344,
+        "vol_state": "放量",
+        "pos_pct": 31.1,
+        "zone": "低位",
+        "direction_hint": "下探承接参考(中性偏多)"
+      },
+      {
+        "week": "2026W48",
+        "date": "2026-11-27",
+        "body_pct": 0.312,
+        "volume": 83113000.0,
+        "prior_avg": 86049320.0,
+        "vol_ratio": 0.966,
+        "vol_state": "平量",
+        "pos_pct": 81.5,
+        "zone": "高位",
+        "direction_hint": "高位平量·方向待定"
+      }
+    ],
+    "latest": {
+      "week": "2026W48",
+      "date": "2026-11-27",
+      "body_pct": 0.312,
+      "volume": 83113000.0,
+      "prior_avg": 86049320.0,
+      "vol_ratio": 0.966,
+      "vol_state": "平量",
+      "pos_pct": 81.5,
+      "zone": "高位",
+      "direction_hint": "高位平量·方向待定"
+    },
+    "direction_hint": "最近十字星 2026W48：高位平量·方向待定",
+    "note": "十字星（实体≤0.5%）+ 是否缩量 + 窗口内位置 → 方向参考标签；SELF-DEFINED 机械近似，须人工看图确认，不进数量/量能投票、不判买卖点"
+  },
+  "compliance": "R1 不荐股：仅为方向参考指标，不进九法/价值闸门，不输出买卖指令",
+  "weekly_rows": [
+    {
+      "week": "2026W40",
+      "date": "2026-09-30",
+      "color": "红",
+      "body_pct": 1.3,
+      "close": 13618.21,
+      "volume": 40433800.0
+    },
+    {
+      "week": "2026W41",
+      "date": "2026-10-09",
+      "color": "红",
+      "body_pct": 0.96,
+      "close": 13705.26,
+      "volume": 34130400.0
+    },
+    {
+      "week": "2026W42",
+      "date": "2026-10-16",
+      "color": "红",
+      "body_pct": 2.0,
+      "close": 13964.02,
+      "volume": 72396100.0
+    },
+    {
+      "week": "2026W43",
+      "date": "2026-10-23",
+      "color": "绿",
+      "body_pct": -0.07,
+      "close": 13885.15,
+      "volume": 73333800.0
+    },
+    {
+      "week": "2026W44",
+      "date": "2026-10-30",
+      "color": "红",
+      "body_pct": 3.74,
+      "close": 14341.39,
+      "volume": 85920900.0
+    },
+    {
+      "week": "2026W45",
+      "date": "2026-11-06",
+      "color": "红",
+      "body_pct": 3.29,
+      "close": 14898.96,
+      "volume": 111843100.0
+    },
+    {
+      "week": "2026W46",
+      "date": "2026-11-13",
+      "color": "绿",
+      "body_pct": -1.05,
+      "close": 14668.79,
+      "volume": 79214900.0
+    },
+    {
+      "week": "2026W47",
+      "date": "2026-11-20",
+      "color": "红",
+      "body_pct": 1.59,
+      "close": 14825.21,
+      "volume": 79933900.0
+    },
+    {
+      "week": "2026W48",
+      "date": "2026-11-27",
+      "color": "红",
+      "body_pct": 0.31,
+      "close": 14756.6,
+      "volume": 83113000.0
+    },
+    {
+      "week": "2026W49",
+      "date": "2026-12-02",
+      "color": "红",
+      "body_pct": 2.03,
+      "close": 14989.34,
+      "volume": 62545612.0
+    },
+    {
+      "week": "2026W49",
+      "date": "2026-12-03",
+      "color": "红",
+      "body_pct": 2.12,
+      "close": 15001.46,
+      "volume": 80183505.0
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+ "symbol": "600862",
+ "name": "中航高科",
+ "chosen": {
+  "key": "tight|只做①|near12|009",
+  "near": 12,
+  "exit": "009",
+  "entry": "只做①",
+  "n": 71,
+  "win": 40.8,
+  "ret": 266.05,
+  "mdd": 35.25,
+  "calmar": 7.55,
+  "expo": 63.8,
+  "hold": 31.2,
+  "conc_ex_top1_year": 91.6,
+  "max_year_share": 0.51,
+  "nyears": 14,
+  "neighbor_spread_pp": 39.0,
+  "J1_platform": true,
+  "J2_concentration": true,
+  "J3_not_boundary": true,
+  "pass": true
+ },
+ "reason": "只做① 稳健最优（状态型可用）",
+ "only1_best": {
+  "key": "tight|只做①|near12|009",
+  "n": 71,
+  "win": 40.8,
+  "ret": 266.05,
+  "mdd": 35.25,
+  "calmar": 7.55,
+  "pass": true
+ },
+ "or3_best": {
+  "key": "tight|三条OR|near8|008",
+  "n": 83,
+  "win": 38.6,
+  "ret": 153.66,
+  "mdd": 52.36,
+  "calmar": 2.93,
+  "pass": false
+ },
+ "ret_champion": {
+  "key": "tight|三条OR|near10|009a",
+  "n": 54,
+  "win": 44.4,
+  "ret": 2059.42,
+  "mdd": 36.38,
+  "calmar": 56.61,
+  "conc_ex_top1_year": 303.3,
+  "neighbor_spread_pp": 210.2,
+  "pass": false
+ },
+ "main_cfg": {
+  "near": 12,
+  "exit": "009",
+  "pair": [
+   1,
+   4
+  ],
+  "entry": "only1",
+  "label": "只做① · near12 · 009",
+  "expect": [
+   71,
+   266.05
+  ],
+  "expect_mdd": 35.25,
+  "expect_calmar": 7.55
+ },
+ "disclosure": "机器定档（非用户指定）：只做① 稳健最优（状态型可用）；收益冠军 tight|三条OR|near10|009a +2059.42% 因 邻域极差 210.2pp>50 悬崖 未选。"
+}

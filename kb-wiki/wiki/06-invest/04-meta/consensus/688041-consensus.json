@@ -1,8 +1,8 @@
 {
   "code": "688041",
   "name": "海光信息",
-  "as_of": "2026-11-29T16:04:34+08:00",
-  "close_used": 186.37,
+  "as_of": "2026-12-06T16:56:32+08:00",
+  "close_used": 205.13,
   "years": [
     {
       "year": 2023,
@@ -11,8 +11,8 @@
       "bvps": 8.0475,
       "roe_pct": 7.11,
       "net_profit_yi": 12.63,
-      "implied_pe": 342.86,
-      "implied_pb": 23.16,
+      "implied_pe": 377.37,
+      "implied_pb": 25.49,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -25,8 +25,8 @@
       "bvps": 8.7126,
       "roe_pct": 9.92,
       "net_profit_yi": 19.31,
-      "implied_pe": 224.28,
-      "implied_pb": 21.39,
+      "implied_pe": 246.86,
+      "implied_pb": 23.54,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -39,8 +39,8 @@
       "bvps": 9.6773,
       "roe_pct": 11.87,
       "net_profit_yi": 25.45,
-      "implied_pe": 170.18,
-      "implied_pb": 19.26,
+      "implied_pe": 187.31,
+      "implied_pb": 21.2,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -53,12 +53,12 @@
       "bvps": 11.3907,
       "roe_pct": 17.14,
       "net_profit_yi": 43.92,
-      "implied_pe": 98.42,
-      "implied_pb": 16.36,
+      "implied_pe": 108.33,
+      "implied_pb": 18.01,
       "revision": {
-        "tag": "持平",
-        "delta_pct": -0.466,
-        "prev_eps": 1.9025
+        "tag": "下修",
+        "delta_pct": -0.562,
+        "prev_eps": 1.904347826087
       }
     },
     {
@@ -68,12 +68,12 @@
       "bvps": 13.9813,
       "roe_pct": 21.73,
       "net_profit_yi": 68.32,
-      "implied_pe": 63.23,
-      "implied_pb": 13.33,
+      "implied_pe": 69.6,
+      "implied_pb": 14.67,
       "revision": {
         "tag": "持平",
-        "delta_pct": 0.176,
-        "prev_eps": 2.942083333333
+        "delta_pct": -0.327,
+        "prev_eps": 2.956956521739
       }
     },
     {
@@ -83,12 +83,12 @@
       "bvps": 17.7153,
       "roe_pct": 24.75,
       "net_profit_yi": 98.55,
-      "implied_pe": 43.77,
-      "implied_pb": 10.52,
+      "implied_pe": 48.18,
+      "implied_pb": 11.58,
       "revision": {
         "tag": "持平",
-        "delta_pct": 0.438,
-        "prev_eps": 4.239166666667
+        "delta_pct": -0.287,
+        "prev_eps": 4.27
       }
     }
   ],
@@ -128,8 +128,15 @@
     "note": "已实现为年初至今累计，与全年预测同口径比较；季度间不均衡时完成度不代表线性进度"
   },
   "revision_summary": {
-    "count": 0,
-    "detail": [],
+    "count": 1,
+    "detail": [
+      {
+        "year": 2026,
+        "tag": "下修",
+        "delta_pct": -0.562,
+        "prev_eps": 1.904347826087
+      }
+    ],
     "rule": "|修正幅度| ≤ 0.5% 记持平（避免四舍五入被读成上修）"
   },
   "forecast_inst_count": 14,

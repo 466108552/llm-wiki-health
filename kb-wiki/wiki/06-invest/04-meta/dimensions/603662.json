@@ -1,0 +1,97 @@
+{
+ "code": "603662",
+ "name": "柯力传感",
+ "built_at": "2026-12-02T22:50:05+08:00",
+ "pool_size": 131,
+ "composite": 63.13644673162324,
+ "n_dims": 9,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 85.38461538461539,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.69005146
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 63.86217948717948,
+   "confidence": "high",
+   "raw": {
+    "rev_cagr3": 13.691100730932359,
+    "np_cagr3": 9.396236073403653,
+    "rev_yoy_latest": 21.9932
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 88.20512820512822,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 43.6659,
+    "nm_avg3": 26.652866666666664,
+    "roe_avg3": 11.700000000000001
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 39.48717948717948,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 0.7966666666666665,
+    "deduct_avg3": 64.15333333333334,
+    "ar_gap_inv": 10.953200000000002
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 70.76923076923077,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -22.72
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 47.69230769230769,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -31.45,
+    "net_debt_ratio_inv": -9.38026981450253
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 81.15384615384616,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": 17.7244,
+    "growth_premium": 6.320033741337538
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 44.50372208436724,
+   "confidence": "high",
+   "raw": {
+    "pe_cheap": 51.4,
+    "pb_cheap": 54.0
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 47.16981132075472,
+   "confidence": "low",
+   "raw": {
+    "buyback_incentive_n": 22
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": null,
+   "confidence": "none",
+   "raw": {}
+  }
+ }
+}

@@ -1,18 +1,10 @@
 {
-  "fetch_time": "2026-11-29T18:53:13+08:00",
+  "fetch_time": "2026-12-01T21:16:15+08:00",
   "codes": [
-    "002281",
-    "688027",
-    "688048",
-    "300516",
-    "300620"
+    "301606"
   ],
   "sources": {
-    "002281": "未登记",
-    "688027": "未登记",
-    "688048": "未登记",
-    "300516": "未登记",
-    "300620": "未登记"
+    "301606": "未登记"
   },
   "apis": {
     "行情": "https://push2.eastmoney.com/api/qt/stock/get",
@@ -25,9 +17,9 @@
   "single_quarter_note": "单季差分不在本脚本，见 scripts/fetch_quarters.py → 04-meta/quarters/",
   "parquet_enabled": true,
   "outputs": [
-    "quotes: CSV + parquet (118 行，其中保留旧行 113)",
-    "peers: CSV + parquet (2490 行，其中保留旧行 2188)",
-    "statements: CSV + parquet (118 行，其中保留旧行 113)",
+    "quotes: CSV + parquet (119 行，其中保留旧行 118)",
+    "peers: CSV + parquet (2428 行，其中保留旧行 2366)",
+    "statements: CSV + parquet (119 行，其中保留旧行 118)",
     "valuation-reconcile.csv",
     "anchor-reconcile.csv"
   ],

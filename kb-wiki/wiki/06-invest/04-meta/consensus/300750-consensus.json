@@ -1,8 +1,8 @@
 {
   "code": "300750",
   "name": "宁德时代",
-  "as_of": "2026-11-29T16:04:26+08:00",
-  "close_used": 215.89,
+  "as_of": "2026-12-06T16:56:04+08:00",
+  "close_used": 212.8,
   "years": [
     {
       "year": 2023,
@@ -11,8 +11,8 @@
       "bvps": 44.9434,
       "roe_pct": 24.04,
       "net_profit_yi": 441.21,
-      "implied_pe": 22.64,
-      "implied_pb": 4.8,
+      "implied_pe": 22.32,
+      "implied_pb": 4.73,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -25,8 +25,8 @@
       "bvps": 56.0763,
       "roe_pct": 24.13,
       "net_profit_yi": 507.45,
-      "implied_pe": 19.69,
-      "implied_pb": 3.85,
+      "implied_pe": 19.4,
+      "implied_pb": 3.79,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -39,8 +39,8 @@
       "bvps": 73.8655,
       "roe_pct": 24.91,
       "net_profit_yi": 722.01,
-      "implied_pe": 13.84,
-      "implied_pb": 2.92,
+      "implied_pe": 13.64,
+      "implied_pb": 2.88,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -53,12 +53,12 @@
       "bvps": 86.28,
       "roe_pct": 22.8,
       "net_profit_yi": 898.4,
-      "implied_pe": 11.11,
-      "implied_pb": 2.5,
+      "implied_pe": 10.95,
+      "implied_pb": 2.47,
       "revision": {
-        "tag": "下修",
-        "delta_pct": -1.043,
-        "prev_eps": 19.642555555556
+        "tag": "持平",
+        "delta_pct": -0.416,
+        "prev_eps": 19.518972972973
       }
     },
     {
@@ -68,12 +68,12 @@
       "bvps": 101.6599,
       "roe_pct": 23.22,
       "net_profit_yi": 1073.7,
-      "implied_pe": 9.29,
-      "implied_pb": 2.12,
+      "implied_pe": 9.16,
+      "implied_pb": 2.09,
       "revision": {
         "tag": "下修",
-        "delta_pct": -1.828,
-        "prev_eps": 23.662666666667
+        "delta_pct": -0.898,
+        "prev_eps": 23.440702702703
       }
     },
     {
@@ -83,12 +83,12 @@
       "bvps": 125.7367,
       "roe_pct": 23.46,
       "net_profit_yi": 1286.23,
-      "implied_pe": 7.76,
-      "implied_pb": 1.72,
+      "implied_pe": 7.65,
+      "implied_pb": 1.69,
       "revision": {
         "tag": "下修",
-        "delta_pct": -1.947,
-        "prev_eps": 28.382314285714
+        "delta_pct": -0.998,
+        "prev_eps": 28.110305555556
       }
     }
   ],
@@ -128,25 +128,19 @@
     "note": "已实现为年初至今累计，与全年预测同口径比较；季度间不均衡时完成度不代表线性进度"
   },
   "revision_summary": {
-    "count": 3,
+    "count": 2,
     "detail": [
-      {
-        "year": 2026,
-        "tag": "下修",
-        "delta_pct": -1.043,
-        "prev_eps": 19.642555555556
-      },
       {
         "year": 2027,
         "tag": "下修",
-        "delta_pct": -1.828,
-        "prev_eps": 23.662666666667
+        "delta_pct": -0.898,
+        "prev_eps": 23.440702702703
       },
       {
         "year": 2028,
         "tag": "下修",
-        "delta_pct": -1.947,
-        "prev_eps": 28.382314285714
+        "delta_pct": -0.998,
+        "prev_eps": 28.110305555556
       }
     ],
     "rule": "|修正幅度| ≤ 0.5% 记持平（避免四舍五入被读成上修）"

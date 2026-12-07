@@ -1,22 +1,22 @@
 {
  "code": "300308",
  "name": "中际旭创",
- "built_at": "2026-11-29T18:59:48+08:00",
- "pool_size": 85,
- "composite": 69.01334187529709,
+ "built_at": "2026-12-02T22:50:05+08:00",
+ "pool_size": 131,
+ "composite": 69.28932751368951,
  "n_dims": 10,
  "dims": {
   "m1": {
    "name": "生意结构",
-   "score": 7.142857142857142,
+   "score": 5.384615384615385,
    "confidence": "low",
    "raw": {
-    "seg_hhi_inv": 0.02108205999999979
+    "seg_hhi_inv": 0.021082059999999903
    }
   },
   "m2": {
    "name": "成长性",
-   "score": 97.75132275132275,
+   "score": 97.67628205128204,
    "confidence": "high",
    "raw": {
     "rev_cagr3": 58.2898902514156,
@@ -26,17 +26,17 @@
   },
   "m3": {
    "name": "盈利能力",
-   "score": 89.68253968253968,
+   "score": 89.48717948717949,
    "confidence": "high",
    "raw": {
     "gm_avg3": 36.277633333333334,
-    "nm_avg3": 24.463700000000003,
+    "nm_avg3": 24.4637,
     "roe_avg3": 30.55
    }
   },
   "m4": {
    "name": "盈利质量",
-   "score": 69.44444444444446,
+   "score": 67.43589743589745,
    "confidence": "high",
    "raw": {
     "ocf_np_avg3": 0.8300000000000001,
@@ -46,7 +46,7 @@
   },
   "m5": {
    "name": "资产效率",
-   "score": 71.42857142857143,
+   "score": 69.23076923076923,
    "confidence": "low",
    "raw": {
     "capex_ocf_inv": -25.33
@@ -54,7 +54,7 @@
   },
   "m6": {
    "name": "财务安全",
-   "score": 93.45238095238095,
+   "score": 92.30769230769232,
    "confidence": "high",
    "raw": {
     "debt_ratio_inv": -23.46,
@@ -63,34 +63,34 @@
   },
   "m7": {
    "name": "相对竞争",
-   "score": 86.9047619047619,
+   "score": 86.15384615384616,
    "confidence": "high",
    "raw": {
-    "gm_premium": 10.912666666666663,
-    "growth_premium": 50.91343446019063
+    "gm_premium": 10.336133333333333,
+    "growth_premium": 50.918823261820776
    }
   },
   "m8": {
    "name": "估值位置",
-   "score": 65.82747853239657,
+   "score": 75.86435070306038,
    "confidence": "high",
    "raw": {
-    "pe_cheap": 87.6,
-    "pb_cheap": 82.3
+    "pe_cheap": 88.3,
+    "pb_cheap": 85.7
    }
   },
   "m9": {
    "name": "资本行为",
-   "score": 70.03752345215759,
+   "score": 69.54681713983425,
    "confidence": "high",
    "raw": {
     "dividend_n": 3,
-    "buyback_incentive_n": 39
+    "buyback_incentive_n": 41
    }
   },
   "m10": {
    "name": "证伪强度",
-   "score": 38.46153846153847,
+   "score": 39.80582524271844,
    "confidence": "high",
    "raw": {
     "anchor_n": 2,

@@ -198,8 +198,8 @@ evidence_src: MIXED（§1.1 原文 SRC-20261129-QK-002 / §1.2 与 §二 自建�
 
 | 判据 | 结果 | 实测 |
 |------|:---:|------|
-| 三线交织（两两差距 < 3.0%） | ✅ | |MA5−MA12|/MA12 = 2.30%；|MA12−MA72|/MA72 = 0.36% |
-| MA20/60 缠绕（< 3.0%）（加强项） | ✅ | |MA20−MA60|/MA60 = 2.83% |
+| 三线交织（两两差距 < 3.0%） | ✅ | \|MA5−MA12\|/MA12 = 2.30%；\|MA12−MA72\|/MA72 = 0.36% |
+| MA20/60 缠绕（< 3.0%）（加强项） | ✅ | \|MA20−MA60\|/MA60 = 2.83% |
 | 结构：不创新高也不创新低（振幅收敛） | ❌ | 20日高 26.48 vs 前高 24.15；20日低 20.58 vs 前低 19.35 |
 | 量能 < 0.8（明显缩量） | ❌ | MA5量/MA20量 = 0.91x |
 | 指数横盘 | ✅ | 沪深300 近20日 +1.95%（2026-10-30→2026-11-27）；个股同期 +5.51% / 超额 +3.56% |
@@ -256,3 +256,5 @@ evidence_src: MIXED（§1.1 原文 SRC-20261129-QK-002 / §1.2 与 §二 自建�
 - [[wiki/06-invest/11-qiankun/00-principles|定位声明]] · [[wiki/06-invest/11-qiankun/01-concepts/three-factors|三要素]] · [[wiki/06-invest/11-qiankun/01-concepts/nine-patterns|九种格局]] · [[wiki/06-invest/11-qiankun/02-signals/signal-dictionary|判读信号辞典]]
 - [[wiki/06-invest/11-qiankun/01-concepts/market-regime|大盘格局与仓位对照（原表存疑）]] · [[wiki/06-invest/11-qiankun/03-entry/002241-歌尔股份|歌尔九法入场页]]
 - 数据：[[wiki/06-invest/04-meta/source-registry|来源登记]]
+
+- 🚨 **规则权威入口**：[[wiki/06-invest/11-qiankun/01-concepts/jiufa-rulebook|乾坤九法规则手册（PL-RULEBOOK-003）]]——本页口径已固化为对应 QK-JF 规则卡，冲突以手册为准。

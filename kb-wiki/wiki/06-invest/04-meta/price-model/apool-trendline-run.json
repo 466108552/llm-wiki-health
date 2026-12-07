@@ -1,0 +1,352 @@
+{
+ "generated": "2026-12-06 18:55:45",
+ "results": {
+  "300124": {
+   "name": "汇川技术",
+   "steps": {
+    "fetch": "SKIP(exists)",
+    "grid": "SKIP(exists)",
+    "pick": "SKIP(exists)",
+    "trendline": "SKIP(exists)",
+    "dingdang": "SKIP(exists)",
+    "lookahead": "SKIP(exists)",
+    "oos": "SKIP(exists)",
+    "register": "ok",
+    "report": "OK",
+    "verify": "OK"
+   },
+   "done": true
+  },
+  "300750": {
+   "name": "宁德时代",
+   "steps": {
+    "fetch": "OK",
+    "grid": "OK",
+    "pick": "OK",
+    "trendline": "OK",
+    "dingdang": "OK",
+    "lookahead": "OK",
+    "oos": "OK",
+    "register": "ok",
+    "report": "OK",
+    "verify": "OK"
+   },
+   "done": true
+  },
+  "603986": {
+   "name": "兆易创新",
+   "steps": {
+    "fetch": "OK",
+    "grid": "OK",
+    "pick": "OK",
+    "trendline": "OK",
+    "dingdang": "OK",
+    "lookahead": "OK",
+    "oos": "OK",
+    "register": "ok",
+    "report": "OK",
+    "verify": "OK"
+   },
+   "done": true
+  },
+  "300502": {
+   "name": "新易盛",
+   "steps": {
+    "fetch": "OK",
+    "grid": "OK",
+    "pick": "OK",
+    "trendline": "OK",
+    "dingdang": "OK",
+    "lookahead": "OK",
+    "oos": "OK",
+    "register": "ok",
+    "report": "OK",
+    "verify": "CHECK(rc=0) [0.2s] 组             项数     不通过\nG1汇总         174       1\nG2逐日           5       0\nG3页面          27       0\nG4交易         153       0\nG5图面          13       0\nG6文本          16       0\n\n总计 388 项 | 不通过 1 项\n  ❌ [G1汇总] exit_sens[008_近压制+死叉M72].ret(复利)  src=1983.88 page=None calc=1983.34 \n→ /Users/mozw/Documents/githup/llm-wiki-health/kb-wiki/wiki/06-invest/04-meta/price-model/300502-page-verify.json\n"
+   },
+   "done": false
+  },
+  "002698": {
+   "name": "博实股份",
+   "steps": {
+    "fetch": "SKIP(exists)",
+    "grid": "OK",
+    "pick": "OK",
+    "trendline": "OK",
+    "dingdang": "OK",
+    "lookahead": "OK",
+    "oos": "OK",
+    "register": "ok",
+    "report": "OK",
+    "verify": "OK"
+   },
+   "done": true
+  },
+  "688255": {
+   "name": "凯尔达",
+   "steps": {
+    "fetch": "SKIP(exists)",
+    "grid": "SKIP(exists)",
+    "pick": "SKIP(exists)",
+    "trendline": "SKIP(exists)",
+    "dingdang": "SKIP(exists)",
+    "lookahead": "SKIP(exists)",
+    "oos": "SKIP(exists)",
+    "register": "ok",
+    "report": "FAIL(rc=1) [0.2s] 主图口径 → 三条OR · near2 · 009（机器定档·非用户指定）: 13 笔 / 38.5% / +84.63% / 回撤 37.93%\nTraceback (most recent call last):\n  File \"/Users/mozw/Documents/githup/llm-wiki-health/kb-wiki/scripts/build_600406_report.py\", line 3449, in <module>\n    main()\n    ~~~~^^\n  File \"/Users/mozw/Documents/githup/llm-wiki-health/kb-wiki/scripts/build_600406_report.py\", line 2120, in main\n    f\"首条可用双线 {d['init']['date']}。\")\n                    ~~~~~~~~~^^^^^^^^\nTypeError: 'NoneType' object is not subscriptable\n"
+   },
+   "abort": "report"
+  },
+  "002920": {
+   "name": "德赛西威",
+   "steps": {
+    "fetch": "OK",
+    "grid": "OK",
+    "pick": "OK",
+    "trendline": "OK",
+    "dingdang": "OK",
+    "lookahead": "OK",
+    "oos": "OK",
+    "register": "ok",
+    "report": "OK",
+    "verify": "OK"
+   },
+   "done": true
+  },
+  "603501": {
+   "name": "豪威集团",
+   "steps": {
+    "fetch": "OK",
+    "grid": "OK",
+    "pick": "OK",
+    "trendline": "OK",
+    "dingdang": "OK",
+    "lookahead": "OK",
+    "oos": "OK",
+    "register": "ok",
+    "report": "OK",
+    "verify": "OK"
+   },
+   "done": true
+  },
+  "920593": {
+   "name": "鼎智科技",
+   "steps": {
+    "fetch": "SKIP(exists)",
+    "grid": "SKIP(exists)",
+    "pick": "SKIP(exists)",
+    "trendline": "OK",
+    "dingdang": "OK",
+    "lookahead": "OK",
+    "oos": "OK",
+    "register": "ok",
+    "report": "OK",
+    "verify": "CHECK(rc=1) [0.1s] Traceback (most recent call last):\n  File \"/Users/mozw/Documents/githup/llm-wiki-health/kb-wiki/scripts/verify_600406_page.py\", line 356, in <module>\n    t0, ai = last.get(\"t0i\"), last.get(\"ai\")\n             ^^^^^^^^\nAttributeError: 'NoneType' object has no attribute 'get'\n"
+   },
+   "done": false
+  },
+  "600862": {
+   "name": "中航高科",
+   "steps": {
+    "fetch": "OK",
+    "grid": "OK",
+    "pick": "OK",
+    "trendline": "OK",
+    "dingdang": "OK",
+    "lookahead": "OK",
+    "oos": "OK",
+    "register": "ok",
+    "report": "OK",
+    "verify": "OK"
+   },
+   "done": true
+  },
+  "601965": {
+   "name": "中国汽研",
+   "steps": {
+    "fetch": "OK",
+    "grid": "OK",
+    "pick": "OK",
+    "trendline": "OK",
+    "dingdang": "OK",
+    "lookahead": "OK",
+    "oos": "OK",
+    "register": "ok",
+    "report": "OK",
+    "verify": "OK"
+   },
+   "done": true
+  },
+  "301606": {
+   "name": "绿联科技",
+   "steps": {
+    "fetch": "SKIP(exists)",
+    "grid": "SKIP(exists)",
+    "pick": "OK",
+    "trendline": "OK",
+    "dingdang": "OK",
+    "lookahead": "FAIL(rc=1) [0.1s] 🚨 301606 未在 PAGE 白名单且缺 /Users/mozw/Documents/githup/llm-wiki-health/kb-wiki/wiki/06-invest/04-meta/price-model/301606-picked-config.json（先跑 pick_main_config.py）\n"
+   },
+   "abort": "lookahead"
+  },
+  "002979": {
+   "name": "雷赛智能",
+   "steps": {
+    "fetch": "OK",
+    "grid": "OK",
+    "pick": "OK",
+    "trendline": "OK",
+    "dingdang": "OK",
+    "lookahead": "OK",
+    "oos": "OK",
+    "register": "ok",
+    "report": "OK",
+    "verify": "OK"
+   },
+   "done": true
+  },
+  "603662": {
+   "name": "柯力传感",
+   "steps": {
+    "fetch": "OK",
+    "grid": "OK",
+    "pick": "OK",
+    "trendline": "OK",
+    "dingdang": "OK",
+    "lookahead": "OK",
+    "oos": "OK",
+    "register": "ok",
+    "report": "OK",
+    "verify": "OK"
+   },
+   "done": true
+  },
+  "002050": {
+   "name": "三花智控",
+   "steps": {
+    "fetch": "OK",
+    "grid": "OK",
+    "pick": "OK",
+    "trendline": "OK",
+    "dingdang": "OK",
+    "lookahead": "OK",
+    "oos": "OK",
+    "register": "ok",
+    "report": "OK",
+    "verify": "OK"
+   },
+   "done": true
+  },
+  "688256": {
+   "name": "寒武纪",
+   "steps": {
+    "fetch": "OK",
+    "grid": "OK",
+    "pick": "OK",
+    "trendline": "OK",
+    "dingdang": "OK",
+    "lookahead": "OK",
+    "oos": "OK",
+    "register": "ok",
+    "report": "OK",
+    "verify": "OK"
+   },
+   "done": true
+  },
+  "300718": {
+   "name": "长盛轴承",
+   "steps": {
+    "fetch": "OK",
+    "grid": "OK",
+    "pick": "OK",
+    "trendline": "OK",
+    "dingdang": "OK",
+    "lookahead": "OK",
+    "oos": "OK",
+    "register": "ok",
+    "report": "OK",
+    "verify": "OK"
+   },
+   "done": true
+  },
+  "688510": {
+   "name": "航亚科技",
+   "steps": {
+    "fetch": "OK",
+    "grid": "OK",
+    "pick": "OK",
+    "trendline": "OK",
+    "dingdang": "OK",
+    "lookahead": "OK",
+    "oos": "OK",
+    "register": "ok",
+    "report": "OK",
+    "verify": "OK"
+   },
+   "done": true
+  },
+  "601100": {
+   "name": "恒立液压",
+   "steps": {
+    "fetch": "OK",
+    "grid": "OK",
+    "pick": "OK",
+    "trendline": "OK",
+    "dingdang": "OK",
+    "lookahead": "OK",
+    "oos": "OK",
+    "register": "ok",
+    "report": "OK",
+    "verify": "OK"
+   },
+   "done": true
+  },
+  "600522": {
+   "name": "中天科技",
+   "steps": {
+    "fetch": "OK",
+    "grid": "OK",
+    "pick": "OK",
+    "trendline": "OK",
+    "dingdang": "OK",
+    "lookahead": "OK",
+    "oos": "OK",
+    "register": "ok",
+    "report": "OK",
+    "verify": "OK"
+   },
+   "done": true
+  },
+  "002223": {
+   "name": "鱼跃医疗",
+   "steps": {
+    "fetch": "OK",
+    "grid": "OK",
+    "pick": "OK",
+    "trendline": "OK",
+    "dingdang": "OK",
+    "lookahead": "OK",
+    "oos": "OK",
+    "register": "ok",
+    "report": "OK",
+    "verify": "OK"
+   },
+   "done": true
+  },
+  "601179": {
+   "name": "中国西电",
+   "steps": {
+    "fetch": "OK",
+    "grid": "OK",
+    "pick": "OK",
+    "trendline": "OK",
+    "dingdang": "OK",
+    "lookahead": "OK",
+    "oos": "OK",
+    "register": "ok",
+    "report": "OK",
+    "verify": "OK"
+   },
+   "done": true
+  }
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "symbol": "603986",
+ "name": "兆易创新",
+ "chosen": {
+  "key": "tight|三条OR|near5|009",
+  "near": 5,
+  "exit": "009",
+  "entry": "三条OR",
+  "n": 29,
+  "win": 51.7,
+  "ret": 377.17,
+  "mdd": 59.45,
+  "calmar": 6.34,
+  "expo": 42.2,
+  "hold": 33.4,
+  "conc_ex_top1_year": 128.6,
+  "max_year_share": 0.534,
+  "nyears": 9,
+  "neighbor_spread_pp": 41.7,
+  "J1_platform": true,
+  "J2_concentration": true,
+  "J3_not_boundary": true,
+  "pass": true
+ },
+ "reason": "三条OR Calmar 6.34 显著高于只做① 3.07（>1.2×）且过三判据",
+ "only1_best": {
+  "key": "tight|只做①|near8|009a",
+  "n": 8,
+  "win": 37.5,
+  "ret": 107.65,
+  "mdd": 35.1,
+  "calmar": 3.07,
+  "pass": false
+ },
+ "or3_best": {
+  "key": "tight|三条OR|near5|009",
+  "n": 29,
+  "win": 51.7,
+  "ret": 377.17,
+  "mdd": 59.45,
+  "calmar": 6.34,
+  "pass": true
+ },
+ "ret_champion": {
+  "key": "tight|三条OR|near8|006",
+  "n": 19,
+  "win": 57.9,
+  "ret": 2341.74,
+  "mdd": 17.94,
+  "calmar": 130.53,
+  "conc_ex_top1_year": 172.3,
+  "neighbor_spread_pp": 304.9,
+  "pass": false
+ },
+ "main_cfg": {
+  "near": 5,
+  "exit": "009",
+  "pair": [
+   1,
+   4
+  ],
+  "entry": "or3",
+  "label": "三条OR · near5 · 009",
+  "expect": [
+   29,
+   377.17
+  ],
+  "expect_mdd": 59.45,
+  "expect_calmar": 6.34
+ },
+ "disclosure": "机器定档（非用户指定）：三条OR Calmar 6.34 显著高于只做① 3.07（>1.2×）且过三判据；收益冠军 tight|三条OR|near8|006 +2341.74% 因 邻域极差 304.9pp>50 悬崖；剔最大年 172.3pp 集中度 未选。"
+}

@@ -1,0 +1,109 @@
+{
+ "meta": {
+  "sym": "600406",
+  "asOf": "2026-12-04",
+  "poolMaxSkip": 4,
+  "pick": "widthgap(tau=0.15,shape_force=True)",
+  "entry": "M1×M3 near=4 仅做①",
+  "exit": "009/008",
+  "basis": "hfq",
+  "rule": "包络校验 = 压线在中间每个同类顶处线价 >= 顶价、撑线在中间每个同类底处线价 <= 底价；pen<0 记穿破、判无效。定价复用 B.pool_px（交易日索引 + slope），非插值近似。"
+ },
+ "pool": {
+  "total": 124,
+  "valid": 60,
+  "invalid": 64
+ },
+ "base": {
+  "n": 53,
+  "win": 54.7,
+  "ret": 286.56,
+  "excess": 65.1,
+  "mdd": 14.56,
+  "calmar": 19.68,
+  "expo": 58.2,
+  "avg_hold": 38.2,
+  "nCand": 124
+ },
+ "validOnly": {
+  "n": 42,
+  "win": 52.4,
+  "ret": 161.14,
+  "excess": -60.31,
+  "mdd": 21.39,
+  "calmar": 7.53,
+  "expo": 48.4,
+  "avg_hold": 40.1,
+  "nCand": 60
+ },
+ "invalidOnly": {
+  "n": 42,
+  "win": 54.8,
+  "ret": 291.42,
+  "excess": 69.97,
+  "mdd": 11.97,
+  "calmar": 24.35,
+  "expo": 47.8,
+  "avg_hold": 39.6,
+  "nCand": 64
+ },
+ "worst": [
+  {
+   "tag": "T8-T13",
+   "kind": "top",
+   "skip": 4,
+   "pen": -21.63,
+   "penAt": "2021-12-24"
+  },
+  {
+   "tag": "T8-T11",
+   "kind": "top",
+   "skip": 2,
+   "pen": -19.96,
+   "penAt": "2021-12-24"
+  },
+  {
+   "tag": "T8-T12",
+   "kind": "top",
+   "skip": 3,
+   "pen": -19.87,
+   "penAt": "2021-12-24"
+  },
+  {
+   "tag": "T6-T11",
+   "kind": "top",
+   "skip": 4,
+   "pen": -19.54,
+   "penAt": "2021-12-24"
+  },
+  {
+   "tag": "T7-T11",
+   "kind": "top",
+   "skip": 3,
+   "pen": -19.03,
+   "penAt": "2021-12-24"
+  },
+  {
+   "tag": "T7-T12",
+   "kind": "top",
+   "skip": 4,
+   "pen": -18.7,
+   "penAt": "2021-12-24"
+  },
+  {
+   "tag": "T9-T11",
+   "kind": "top",
+   "skip": 1,
+   "pen": -14.41,
+   "penAt": "2021-12-24"
+  },
+  {
+   "tag": "T9-T13",
+   "kind": "top",
+   "skip": 3,
+   "pen": -13.61,
+   "penAt": "2021-12-24"
+  }
+ ],
+ "verdict": "valid 只作图面可读性过滤，不进回测决策（② 收益 −130.70pp、回撤 +6.83pp、Calmar 25.39→11.17）"
+}

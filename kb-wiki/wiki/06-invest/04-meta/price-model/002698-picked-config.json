@@ -1,0 +1,72 @@
+{
+ "symbol": "002698",
+ "name": "博实股份",
+ "chosen": {
+  "key": "tight|只做①|near12|009",
+  "near": 12,
+  "exit": "009",
+  "entry": "只做①",
+  "n": 58,
+  "win": 41.4,
+  "ret": 218.01,
+  "mdd": 45.16,
+  "calmar": 4.83,
+  "expo": 56.6,
+  "hold": 33.5,
+  "conc_ex_top1_year": 91.7,
+  "max_year_share": 0.45,
+  "nyears": 12,
+  "neighbor_spread_pp": 15.8,
+  "J1_platform": true,
+  "J2_concentration": true,
+  "J3_not_boundary": true,
+  "pass": true
+ },
+ "reason": "只做① 稳健最优（状态型可用）",
+ "only1_best": {
+  "key": "tight|只做①|near12|009",
+  "n": 58,
+  "win": 41.4,
+  "ret": 218.01,
+  "mdd": 45.16,
+  "calmar": 4.83,
+  "pass": true
+ },
+ "or3_best": {
+  "key": "tight|三条OR|near12|009",
+  "n": 75,
+  "win": 34.7,
+  "ret": 67.26,
+  "mdd": 64.02,
+  "calmar": 1.05,
+  "pass": false
+ },
+ "ret_champion": {
+  "key": "tight|只做①|near10|008",
+  "n": 63,
+  "win": 49.2,
+  "ret": 400.62,
+  "mdd": 39.27,
+  "calmar": 10.2,
+  "conc_ex_top1_year": 85.7,
+  "neighbor_spread_pp": 177.0,
+  "pass": false
+ },
+ "main_cfg": {
+  "near": 12,
+  "exit": "009",
+  "pair": [
+   1,
+   4
+  ],
+  "entry": "only1",
+  "label": "只做① · near12 · 009",
+  "expect": [
+   58,
+   218.01
+  ],
+  "expect_mdd": 45.16,
+  "expect_calmar": 4.83
+ },
+ "disclosure": "机器定档（非用户指定）：只做① 稳健最优（状态型可用）；收益冠军 tight|只做①|near10|008 +400.62% 因 邻域极差 177.0pp>50 悬崖；剔最大年 85.7pp 集中度 未选。"
+}

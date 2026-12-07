@@ -1,0 +1,99 @@
+{
+ "code": "300024",
+ "name": "机器人",
+ "built_at": "2026-12-02T22:50:05+08:00",
+ "pool_size": 131,
+ "composite": 33.2100830770934,
+ "n_dims": 10,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 89.23076923076924,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.72053709
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 45.38461538461539,
+   "confidence": "low",
+   "raw": {
+    "rev_cagr3": 4.851248730549518,
+    "rev_yoy_latest": 9.8714
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 11.025641025641027,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 13.627866666666668,
+    "nm_avg3": -4.3427999999999995,
+    "roe_avg3": -4.1866666666666665
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 9.230769230769232,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": -1.0633333333333332,
+    "deduct_avg3": -45.04666666666665,
+    "ar_gap_inv": -12.178600000000001
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 26.153846153846157,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -97.5
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 18.846153846153847,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -66.05,
+    "net_debt_ratio_inv": -8.608702445121477
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 25.0,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": -12.313633333333334,
+    "growth_premium": -2.5198182590453033
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 55.38461538461539,
+   "confidence": "low",
+   "raw": {
+    "pb_cheap": 64.0
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 16.89296420384412,
+   "confidence": "high",
+   "raw": {
+    "dividend_n": 2,
+    "buyback_incentive_n": 7
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": 34.95145631067961,
+   "confidence": "high",
+   "raw": {
+    "anchor_n": 2,
+    "anchor_confirmed_ratio": 0.0
+   }
+  }
+ }
+}

@@ -1,121 +1,125 @@
 {
   "code": "600309",
-  "date": "2026-11-27",
-  "built_at": "2026-11-29T19:12:22+08:00",
+  "date": "2026-12-07",
+  "built_at": "2026-12-07T15:06:53+08:00",
   "units": "价格 元CNY / 量 手 / 幅度 %",
   "facts": {
     "prev_close": {
-      "value": 68.17,
-      "date": "2026-11-26"
+      "value": 66.91,
+      "date": "2026-12-04"
     },
     "open": {
-      "value": 68.22,
-      "gap_vs_prev_close_pct": 0.07,
-      "position": "开平"
+      "value": 67.24,
+      "gap_vs_prev_close_pct": 0.49,
+      "position": "开高"
     },
     "first_bar_5min": {
-      "dt": "2026-11-27 09:35",
-      "open": 68.22,
-      "close": 67.35,
+      "dt": "2026-12-07 09:35",
+      "open": 67.24,
+      "close": 66.12,
       "direction": "黑",
-      "volume_lots": 16906.0,
-      "volume_vs_5d_avg_ratio": 0.87,
-      "volume_tag": "量微缩",
-      "avg_5d_first_bar_volume": 19353.0,
+      "volume_lots": 23628.0,
+      "volume_vs_5d_avg_ratio": 1.1,
+      "volume_tag": "量微增",
+      "avg_5d_first_bar_volume": 21418.0,
       "compare_days": [
-        "2026-11-20",
-        "2026-11-23",
-        "2026-11-24",
-        "2026-11-25",
-        "2026-11-26"
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04"
       ]
     },
     "close": {
-      "value": 69.35,
-      "vs_prev_close_pct": 1.73,
-      "tag": "收红"
+      "value": 67.75,
+      "vs_prev_close_pct": 1.26,
+      "tag": "收红",
+      "intraday": false,
+      "stale": false
     },
-    "high": 69.39,
-    "low": 66.51,
-    "volume_lots": 331313.0
+    "high": 67.75,
+    "low": 65.81,
+    "volume_lots": 243824.0
   },
   "pattern": {
-    "grid": "开平黑",
-    "volume": "量微缩",
+    "grid": "开高黑",
+    "volume": "量微增",
     "close": "收红",
-    "composite": "开平黑 · 量微缩 · 收红"
+    "composite": "开高黑 · 量微增 · 收红"
   },
+  "intraday": null,
+  "stale": null,
+  "inferred": null,
   "ma_structure": {
-    "date": "2026-11-27",
+    "date": "2026-12-04",
+    "basis": "T-1",
+    "basis_note": "上一交易日收盘均线（开盘/盘中分析的正常口径）",
     "as_of_match": true,
     "lines": {
       "ma5": {
-        "value": 68.424,
-        "slope_5d_pct": -1.22,
-        "price_vs_pct": 1.35
+        "value": 68.76,
+        "slope_5d_pct": 0.49,
+        "price_vs_pct": -2.69
       },
       "ma12": {
-        "value": 68.79,
-        "slope_5d_pct": -2.13,
-        "price_vs_pct": 0.81
+        "value": 68.72,
+        "slope_5d_pct": -0.1,
+        "price_vs_pct": -2.63
       },
       "ma72": {
-        "value": 71.0794,
-        "slope_5d_pct": -0.63,
-        "price_vs_pct": -2.43
+        "value": 70.805,
+        "slope_5d_pct": -0.39,
+        "price_vs_pct": -5.5
       },
       "ma20": {
-        "value": 69.9295,
-        "slope_5d_pct": -0.51,
-        "price_vs_pct": -0.83
+        "value": 69.1585,
+        "slope_5d_pct": -1.1,
+        "price_vs_pct": -3.25
       },
       "ma60": {
-        "value": 70.6722,
-        "slope_5d_pct": -0.57,
-        "price_vs_pct": -1.87
+        "value": 70.0707,
+        "slope_5d_pct": -0.85,
+        "price_vs_pct": -4.51
       }
     },
     "alignment": {
-      "tag": "空头排列",
-      "detail": "MA5 < MA12 < MA72，三线依次向下",
-      "since": "2026-11-12",
+      "tag": "交织转强",
+      "detail": "MA5 已上穿 MA12，但 MA12 仍在 MA72 下方 —— 尚未成多头排列",
+      "since": null,
       "evidence_src": "SELF-DEFINED（阈值口径为脚本约定，非原书原文）"
     },
     "cross": {
       "ma5_ma12": {
-        "type": "死叉",
-        "date": "2026-11-12",
-        "bars_ago": 11
+        "type": "金叉",
+        "date": "2026-12-02",
+        "bars_ago": 2
       },
       "ma12_ma72": {
         "type": "死叉",
         "date": "2026-09-28",
-        "bars_ago": 39
+        "bars_ago": 44
       }
     },
-    "stage_hint": "下跌候选（5<12<72 三线空头）",
+    "stage_hint": "震荡反弹候选（MA5 已上穿 MA12，但 MA12 仍在 MA72 下方）",
     "evidence_src": "5/12/72 = 一手原文 SRC-20261129-QK-002；量化阈值 = SELF-DEFINED",
     "note": "均线只给「阶段前提」的客观读数，阶段结论仍由人判定（R6.2）"
   },
   "matched_rules": [
     {
       "opens": [
-        "开低红",
-        "开平红",
-        "开平十字",
-        "开低十字",
-        "开低黑",
-        "开平黑"
+        "开高黑"
       ],
       "vols": [
-        "量微缩"
+        "量微增",
+        "量放大"
       ],
       "closes": [
         "收红"
       ],
-      "result": "8 起攻阶段",
-      "need": null,
-      "gate": "free"
+      "result": "买入（市场乐观、主力洗盘结束、准备进攻）",
+      "need": "上涨格局",
+      "note": "工作表2 第14行原文；精确表无此条（精确表开高黑均以收黑为条件）",
+      "gate": "against"
     }
   ],
   "thresholds": {

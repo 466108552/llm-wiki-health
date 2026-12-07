@@ -1,8 +1,8 @@
 {
   "code": "600118",
   "name": "中国卫星",
-  "as_of": "2026-11-29T17:39:06+08:00",
-  "close_used": 49.69,
+  "as_of": "2026-12-06T16:56:24+08:00",
+  "close_used": 53.8,
   "years": [
     {
       "year": 2023,
@@ -11,8 +11,8 @@
       "bvps": 5.3587,
       "roe_pct": 2.5,
       "net_profit_yi": 1.58,
-      "implied_pe": 372.98,
-      "implied_pb": 9.27,
+      "implied_pe": 403.83,
+      "implied_pb": 10.04,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -25,8 +25,8 @@
       "bvps": 5.3624,
       "roe_pct": 0.44,
       "net_profit_yi": 0.28,
-      "implied_pe": 2104.96,
-      "implied_pb": 9.27,
+      "implied_pe": 2279.07,
+      "implied_pb": 10.03,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -39,8 +39,8 @@
       "bvps": 5.3828,
       "roe_pct": 0.56,
       "net_profit_yi": 0.36,
-      "implied_pe": 1652.51,
-      "implied_pb": 9.23,
+      "implied_pe": 1789.2,
+      "implied_pb": 9.99,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -53,8 +53,8 @@
       "bvps": 5.38,
       "roe_pct": 1.07,
       "net_profit_yi": 0.7,
-      "implied_pe": 828.17,
-      "implied_pb": 9.24,
+      "implied_pe": 896.67,
+      "implied_pb": 10.0,
       "revision": {
         "tag": "上修",
         "delta_pct": 50.0,
@@ -68,8 +68,8 @@
       "bvps": 5.44,
       "roe_pct": 1.36,
       "net_profit_yi": 0.9,
-      "implied_pe": 662.53,
-      "implied_pb": 9.13,
+      "implied_pe": 717.33,
+      "implied_pb": 9.89,
       "revision": {
         "tag": "上修",
         "delta_pct": 25.0,
@@ -83,8 +83,8 @@
       "bvps": 5.5,
       "roe_pct": 2.16,
       "net_profit_yi": 1.43,
-      "implied_pe": 414.08,
-      "implied_pb": 9.03,
+      "implied_pe": 448.33,
+      "implied_pb": 9.78,
       "revision": {
         "tag": "上修",
         "delta_pct": 14.286,
@@ -119,7 +119,14 @@
       "rating": "买入"
     }
   ],
-  "progress": null,
+  "progress": {
+    "year": 2026,
+    "as_of_report": "2026-09-30",
+    "realized_cum_yi": 0.85,
+    "full_year_forecast_yi": 0.7,
+    "completion_pct": 121.4,
+    "note": "已实现为年初至今累计，与全年预测同口径比较；季度间不均衡时完成度不代表线性进度"
+  },
   "revision_summary": {
     "count": 3,
     "detail": [

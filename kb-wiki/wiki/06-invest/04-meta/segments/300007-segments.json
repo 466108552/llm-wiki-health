@@ -1,0 +1,142 @@
+{
+  "code": "300007",
+  "name": "汉威科技",
+  "date": "2026-06-30",
+  "confidence": "medium",
+  "confidence_note": "东财 F10 转述年报/半年报「分部报告」，非一手 PDF；分部划分口径可能逐年调整，跨年比较须核年报原文",
+  "by_product": [
+    {
+      "code": "300007",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "智能仪表",
+      "revenue_yi": 6.15,
+      "revenue_ratio_pct": 57.65,
+      "cost_yi": 3.58,
+      "gross_margin_pct": 41.82,
+      "note": ""
+    },
+    {
+      "code": "300007",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "传感器",
+      "revenue_yi": 2.36,
+      "revenue_ratio_pct": 22.12,
+      "cost_yi": 1.72,
+      "gross_margin_pct": 27.24,
+      "note": ""
+    },
+    {
+      "code": "300007",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "智慧化综合解决方案",
+      "revenue_yi": 1.94,
+      "revenue_ratio_pct": 18.2,
+      "cost_yi": 1.24,
+      "gross_margin_pct": 35.92,
+      "note": ""
+    },
+    {
+      "code": "300007",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "其他",
+      "revenue_yi": 0.22,
+      "revenue_ratio_pct": 2.04,
+      "cost_yi": 0.12,
+      "gross_margin_pct": 43.29,
+      "note": ""
+    }
+  ],
+  "by_region": [
+    {
+      "code": "300007",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "国内",
+      "revenue_yi": 9.98,
+      "revenue_ratio_pct": 93.62,
+      "cost_yi": 6.29,
+      "gross_margin_pct": 37.0,
+      "note": ""
+    },
+    {
+      "code": "300007",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "国外",
+      "revenue_yi": 0.68,
+      "revenue_ratio_pct": 6.38,
+      "cost_yi": 0.37,
+      "gross_margin_pct": 45.54,
+      "note": ""
+    }
+  ],
+  "by_industry": [
+    {
+      "code": "300007",
+      "date": "2026-06-30",
+      "dim": "按行业",
+      "item": "物联网行业",
+      "revenue_yi": 10.66,
+      "revenue_ratio_pct": 100,
+      "cost_yi": 6.66,
+      "gross_margin_pct": 37.55,
+      "note": ""
+    }
+  ],
+  "overseas_revenue_ratio_pct": 6.38,
+  "domestic_revenue_ratio_pct": 93.62,
+  "blended_gross_margin_pct": 37.55,
+  "industry_gross_margin_pct": 37.55,
+  "margin_gap_pct": 0.0,
+  "margin_gap_ok": true,
+  "checks": [
+    {
+      "dim": "按产品",
+      "ratio_sum_pct": 100.01,
+      "ok": true
+    },
+    {
+      "dim": "按地区",
+      "ratio_sum_pct": 100.0,
+      "ok": true
+    },
+    {
+      "dim": "按行业",
+      "ratio_sum_pct": 100,
+      "ok": true
+    }
+  ],
+  "history_dates": [
+    "2026-06-30",
+    "2025-12-31",
+    "2025-06-30",
+    "2024-12-31",
+    "2024-06-30",
+    "2023-12-31",
+    "2023-06-30",
+    "2022-12-31",
+    "2022-06-30",
+    "2021-12-31",
+    "2021-06-30",
+    "2020-12-31",
+    "2020-06-30",
+    "2019-12-31",
+    "2019-06-30",
+    "2018-12-31",
+    "2018-06-30",
+    "2017-12-31",
+    "2017-06-30",
+    "2016-12-31",
+    "2016-06-30",
+    "2015-12-31"
+  ],
+  "caveats": [
+    "分部毛利率为公司披露口径，含分摊假设；不可与同业分部直接横比",
+    "「智能硬件」等合并口径可能跨年调整（如 AI 眼镜并入口径变化），趋势判断须回年报原文",
+    "占比合计与加权毛利率两项校验见 checks / margin_gap_pct，不通过则本摘要不可用于结论"
+  ]
+}

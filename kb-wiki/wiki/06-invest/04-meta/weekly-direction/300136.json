@@ -1,0 +1,158 @@
+{
+  "name": "信维通信",
+  "as_of": "2026-12-02",
+  "built_at": "2026-12-02T19:18:33+08:00",
+  "current_week": {
+    "week": "2026W49",
+    "close": 48.85,
+    "open": 42.91,
+    "body_pct": 13.84,
+    "note": "进行中（未收盘）"
+  },
+  "anchor": {
+    "week": "2026W37",
+    "date": "2026-09-11",
+    "low": 54.23,
+    "kind": "swing_low",
+    "weeks_back": 12
+  },
+  "window": {
+    "start": "2026W37",
+    "end": "2026W49",
+    "closed_weeks": 12,
+    "red": 5,
+    "green": 7,
+    "doji": 0,
+    "red_share": 0.417,
+    "green_share": 0.583,
+    "share_diff_pct": -16.7
+  },
+  "volume": {
+    "red_avg": 2538192.8,
+    "green_avg": 1787873.71,
+    "ratio": 1.42,
+    "vol_unit": "手(lots)或接口原单位，同标的内部可比",
+    "zero_volume_red": 0,
+    "zero_volume_green": 0,
+    "ignore_zero_volume": false
+  },
+  "score": {
+    "quantity": -1,
+    "volume": 1,
+    "total": 0,
+    "label": "中性",
+    "thresholds": {
+      "share_diff": 0.1,
+      "vol_ratio_up": 1.2,
+      "vol_ratio_dn": 0.83
+    }
+  },
+  "compliance": "R1 不荐股：仅为方向参考指标，不进九法/价值闸门，不输出买卖指令",
+  "weekly_rows": [
+    {
+      "week": "2026W37",
+      "date": "2026-09-11",
+      "color": "红",
+      "body_pct": 1.48,
+      "close": 56.83,
+      "volume": 1456002.0
+    },
+    {
+      "week": "2026W38",
+      "date": "2026-09-18",
+      "color": "红",
+      "body_pct": 5.05,
+      "close": 59.51,
+      "volume": 1512760.0
+    },
+    {
+      "week": "2026W39",
+      "date": "2026-09-24",
+      "color": "绿",
+      "body_pct": -5.37,
+      "close": 57.3,
+      "volume": 1525043.0
+    },
+    {
+      "week": "2026W40",
+      "date": "2026-09-30",
+      "color": "绿",
+      "body_pct": -8.88,
+      "close": 51.23,
+      "volume": 946010.0
+    },
+    {
+      "week": "2026W41",
+      "date": "2026-10-09",
+      "color": "绿",
+      "body_pct": -5.21,
+      "close": 49.47,
+      "volume": 877889.0
+    },
+    {
+      "week": "2026W42",
+      "date": "2026-10-16",
+      "color": "绿",
+      "body_pct": -10.49,
+      "close": 43.88,
+      "volume": 1447730.0
+    },
+    {
+      "week": "2026W43",
+      "date": "2026-10-23",
+      "color": "红",
+      "body_pct": 4.47,
+      "close": 45.59,
+      "volume": 1811084.0
+    },
+    {
+      "week": "2026W44",
+      "date": "2026-10-30",
+      "color": "绿",
+      "body_pct": -5.55,
+      "close": 42.52,
+      "volume": 2791342.0
+    },
+    {
+      "week": "2026W45",
+      "date": "2026-11-06",
+      "color": "绿",
+      "body_pct": -0.24,
+      "close": 42.3,
+      "volume": 2641595.0
+    },
+    {
+      "week": "2026W46",
+      "date": "2026-11-13",
+      "color": "红",
+      "body_pct": 5.31,
+      "close": 46.61,
+      "volume": 4292020.0
+    },
+    {
+      "week": "2026W47",
+      "date": "2026-11-20",
+      "color": "绿",
+      "body_pct": -24.75,
+      "close": 35.66,
+      "volume": 2285507.0
+    },
+    {
+      "week": "2026W48",
+      "date": "2026-11-27",
+      "color": "红",
+      "body_pct": 22.75,
+      "close": 42.9,
+      "volume": 3619098.0
+    },
+    {
+      "week": "2026W49",
+      "date": "2026-12-02",
+      "color": "红",
+      "body_pct": 13.84,
+      "close": 48.85,
+      "volume": 2872036.0
+    }
+  ],
+  "kind": "stock"
+}

@@ -1,0 +1,2618 @@
+{
+ "meta": {
+  "id": "PL-000001-001",
+  "pipeline": "PL-1",
+  "symbol": "000001",
+  "name": "上证指数",
+  "caliber": "P1",
+  "pick": "tight",
+  "ep_basis": "realhl",
+  "date_basis": "realdate",
+  "near": 7.0,
+  "pair": [
+   1,
+   5
+  ],
+  "or3": false,
+  "frozen": {
+   "ma_fast": 5,
+   "ma_slow": 72,
+   "ep_min_gap": 4,
+   "ep_confirm": 5,
+   "syn_gap": 2,
+   "pool_max_skip": 4,
+   "cost": 0.001,
+   "exit_vol_th": 1.5,
+   "exit_m12_window": 10,
+   "entry_vol_th": 1.5,
+   "trade_start": "2012-01-01"
+  },
+  "n_raw": 4108,
+  "n_hfq": 4108,
+  "range": [
+   "2010-01-04",
+   "2026-12-03"
+  ]
+ },
+ "structure": {
+  "n_eps_daily": 307,
+  "n_cross": 108,
+  "n_syn": 108,
+  "n_fractal": 66,
+  "n_stroke": 26,
+  "n_ep_syn": 27,
+  "n_abc": 25,
+  "pool_top": 55,
+  "pool_bottom": 50,
+  "n_line_days": 3399,
+  "first_line_date": "2012-12-04"
+ },
+ "audit": [
+  {
+   "name": "A1 合成K线非空且≤交叉数",
+   "pass": true,
+   "detail": "108 根 / 108 次交叉"
+  },
+  {
+   "name": "A2 端点价=真实high/low（realhl+realdate）",
+   "pass": true,
+   "detail": "27/27 = 100.0%（阈值 99%）"
+  },
+  {
+   "name": "A3 A→C 无时间倒退",
+   "pass": true,
+   "detail": "倒退 0 条"
+  },
+  {
+   "name": "A4 无前视（birth=C日，首线≥首ABC确认）",
+   "pass": true,
+   "detail": "birth匹配=True；首线 2012-12-04 vs 首ABC 2012-05-07"
+  },
+  {
+   "name": "A5 压制 ≥ 支撑",
+   "pass": true,
+   "detail": "违反 0/3399 个有效线日"
+  },
+  {
+   "name": "A6 收益序列(hfq)无负价",
+   "pass": true,
+   "detail": "负价 0 根"
+  },
+  {
+   "name": "A7 结构规模（ABC≥5 且有效线日≥300）",
+   "pass": true,
+   "detail": "ABC=25、有效线日=3399"
+  },
+  {
+   "name": "A8 候选池深度（顶/底各≥8 条）",
+   "pass": true,
+   "detail": "顶 55 + 底 50 = 105 条"
+  }
+ ],
+ "main": {
+  "n": 41,
+  "win": 46.3,
+  "ret": 126.04,
+  "mdd": 24.04,
+  "calmar": 5.24,
+  "avg_trade": 2.53,
+  "avg_hold": 61.1,
+  "expo": 69.1,
+  "bench": 68.9,
+  "excess": 57.15
+ },
+ "trades": [
+  {
+   "e": "2012-12-04",
+   "ep": 1975.14,
+   "x": "2013-03-12",
+   "xp": 2286.61,
+   "d": 62,
+   "r": 15.65,
+   "reason": "死叉M12+M12向下",
+   "entry_ds": 1.32,
+   "esrc": "近支撑+M1叉M5",
+   "exit_dr": -5.61
+  },
+  {
+   "e": "2014-01-22",
+   "ep": 2051.75,
+   "x": "2014-05-20",
+   "xp": 2008.12,
+   "d": 76,
+   "r": -2.22,
+   "reason": "死叉M12+M12向下",
+   "entry_ds": 3.36,
+   "esrc": "近支撑+M1叉M5",
+   "exit_dr": -0.74
+  },
+  {
+   "e": "2014-05-21",
+   "ep": 2024.95,
+   "x": "2015-02-02",
+   "xp": 3128.3,
+   "d": 174,
+   "r": 54.33,
+   "reason": "死叉M12+M12向下",
+   "entry_ds": 1.49,
+   "esrc": "近支撑+M1叉M5",
+   "exit_dr": 28.9
+  },
+  {
+   "e": "2016-06-27",
+   "ep": 2895.7,
+   "x": "2016-09-13",
+   "xp": 3023.51,
+   "d": 56,
+   "r": 4.31,
+   "reason": "死叉M12+M12向下",
+   "entry_ds": 1.95,
+   "esrc": "近支撑+M1叉M5",
+   "exit_dr": -20.04
+  },
+  {
+   "e": "2016-09-20",
+   "ep": 3023.0,
+   "x": "2017-01-16",
+   "xp": 3103.43,
+   "d": 78,
+   "r": 2.56,
+   "reason": "死叉M12+放量",
+   "entry_ds": 2.84,
+   "esrc": "近支撑+M1叉M5",
+   "exit_dr": -4.38
+  },
+  {
+   "e": "2017-01-18",
+   "ep": 3113.01,
+   "x": "2017-05-24",
+   "xp": 3064.08,
+   "d": 82,
+   "r": -1.67,
+   "reason": "死叉M12+M12向下",
+   "entry_ds": 1.26,
+   "esrc": "近支撑+M1叉M5",
+   "exit_dr": -1.27
+  },
+  {
+   "e": "2017-05-25",
+   "ep": 3107.83,
+   "x": "2018-03-08",
+   "xp": 3288.41,
+   "d": 192,
+   "r": 5.7,
+   "reason": "死叉M12+M12向下",
+   "entry_ds": 1.25,
+   "esrc": "近支撑+M1叉M5",
+   "exit_dr": -1.96
+  },
+  {
+   "e": "2018-03-20",
+   "ep": 3290.64,
+   "x": "2018-04-17",
+   "xp": 3066.8,
+   "d": 18,
+   "r": -6.9,
+   "reason": "死叉M12+M12向下",
+   "entry_ds": 0.15,
+   "esrc": "近支撑+M1叉M5",
+   "exit_dr": -8.69
+  },
+  {
+   "e": "2018-05-18",
+   "ep": 3193.3,
+   "x": "2018-09-05",
+   "xp": 2704.34,
+   "d": 77,
+   "r": -15.4,
+   "reason": "死叉M12+M12向下",
+   "entry_ds": 0.22,
+   "esrc": "近支撑+M1叉M5",
+   "exit_dr": -19.88
+  },
+  {
+   "e": "2019-01-04",
+   "ep": 2514.87,
+   "x": "2019-05-22",
+   "xp": 2891.7,
+   "d": 89,
+   "r": 14.87,
+   "reason": "死叉M12+M12向下",
+   "entry_ds": 3.03,
+   "esrc": "近支撑+M1叉M5",
+   "exit_dr": -15.05
+  },
+  {
+   "e": "2019-08-12",
+   "ep": 2814.99,
+   "x": "2019-10-23",
+   "xp": 2941.62,
+   "d": 46,
+   "r": 4.39,
+   "reason": "死叉M12+M12向下",
+   "entry_ds": 2.66,
+   "esrc": "近支撑+M1叉M5",
+   "exit_dr": -2.36
+  },
+  {
+   "e": "2019-10-25",
+   "ep": 2954.93,
+   "x": "2019-11-12",
+   "xp": 2914.82,
+   "d": 12,
+   "r": -1.46,
+   "reason": "死叉M12+M12向下",
+   "entry_ds": 4.0,
+   "esrc": "近支撑+M1叉M5",
+   "exit_dr": -2.63
+  },
+  {
+   "e": "2019-11-18",
+   "ep": 2909.2,
+   "x": "2020-03-12",
+   "xp": 2923.49,
+   "d": 76,
+   "r": 0.39,
+   "reason": "死叉M12+M12向下",
+   "entry_ds": 1.22,
+   "esrc": "近支撑+M1叉M5",
+   "exit_dr": -1.27
+  },
+  {
+   "e": "2020-03-24",
+   "ep": 2722.44,
+   "x": "2020-09-07",
+   "xp": 3292.59,
+   "d": 113,
+   "r": 20.82,
+   "reason": "死叉M12+M12向下",
+   "entry_ds": 0.36,
+   "esrc": "近支撑+M1叉M5",
+   "exit_dr": -4.8
+  },
+  {
+   "e": "2020-09-18",
+   "ep": 3338.09,
+   "x": "2020-09-25",
+   "xp": 3219.42,
+   "d": 5,
+   "r": -3.65,
+   "reason": "死叉M12+M12向下",
+   "entry_ds": 1.18,
+   "esrc": "近支撑+M1叉M5",
+   "exit_dr": -0.67
+  },
+  {
+   "e": "2020-11-03",
+   "ep": 3271.07,
+   "x": "2020-12-28",
+   "xp": 3397.28,
+   "d": 39,
+   "r": 3.75,
+   "reason": "死叉M12+M12向下",
+   "entry_ds": 1.79,
+   "esrc": "近支撑+M1叉M5",
+   "exit_dr": -1.61
+  },
+  {
+   "e": "2020-12-30",
+   "ep": 3414.45,
+   "x": "2021-03-25",
+   "xp": 3363.59,
+   "d": 55,
+   "r": -1.59,
+   "reason": "死叉M12+M12向下",
+   "entry_ds": 1.39,
+   "esrc": "近支撑+M1叉M5",
+   "exit_dr": -1.95
+  },
+  {
+   "e": "2021-03-26",
+   "ep": 3418.33,
+   "x": "2021-07-05",
+   "xp": 3534.32,
+   "d": 66,
+   "r": 3.29,
+   "reason": "死叉M12+M12向下",
+   "entry_ds": 1.11,
+   "esrc": "近支撑+M1叉M5",
+   "exit_dr": -3.71
+  },
+  {
+   "e": "2021-07-07",
+   "ep": 3553.72,
+   "x": "2021-07-26",
+   "xp": 3467.44,
+   "d": 13,
+   "r": -2.53,
+   "reason": "死叉M12+M12向下",
+   "entry_ds": 1.55,
+   "esrc": "近支撑+M1叉M5",
+   "exit_dr": -0.71
+  },
+  {
+   "e": "2021-08-02",
+   "ep": 3464.28,
+   "x": "2021-10-28",
+   "xp": 3518.42,
+   "d": 56,
+   "r": 1.46,
+   "reason": "死叉M12+M12向下",
+   "entry_ds": 5.81,
+   "esrc": "近支撑+M1叉M5",
+   "exit_dr": -1.75
+  },
+  {
+   "e": "2021-11-09",
+   "ep": 3507.0,
+   "x": "2022-01-05",
+   "xp": 3595.18,
+   "d": 40,
+   "r": 2.41,
+   "reason": "死叉M12+M12向下",
+   "entry_ds": 6.38,
+   "esrc": "近支撑+M1叉M5",
+   "exit_dr": -1.0
+  },
+  {
+   "e": "2022-02-07",
+   "ep": 3429.58,
+   "x": "2022-03-31",
+   "xp": 3252.2,
+   "d": 38,
+   "r": -5.27,
+   "reason": "死叉M12+M12向下",
+   "entry_ds": 3.4,
+   "esrc": "近支撑+M1叉M5",
+   "exit_dr": -0.61
+  },
+  {
+   "e": "2022-04-14",
+   "ep": 3225.64,
+   "x": "2022-08-02",
+   "xp": 3186.27,
+   "d": 74,
+   "r": -1.32,
+   "reason": "死叉M12+M12向下",
+   "entry_ds": 3.72,
+   "esrc": "近支撑+M1叉M5",
+   "exit_dr": -3.44
+  },
+  {
+   "e": "2022-08-05",
+   "ep": 3227.03,
+   "x": "2022-09-19",
+   "xp": 3115.6,
+   "d": 30,
+   "r": -3.55,
+   "reason": "死叉M12+M12向下",
+   "entry_ds": 2.3,
+   "esrc": "近支撑+M1叉M5",
+   "exit_dr": -3.64
+  },
+  {
+   "e": "2022-09-27",
+   "ep": 3093.86,
+   "x": "2022-10-25",
+   "xp": 2976.28,
+   "d": 15,
+   "r": -3.9,
+   "reason": "死叉M12+M12向下",
+   "entry_ds": 0.39,
+   "esrc": "近支撑+M1叉M5",
+   "exit_dr": -6.73
+  },
+  {
+   "e": "2022-11-01",
+   "ep": 2969.2,
+   "x": "2023-03-30",
+   "xp": 3261.25,
+   "d": 101,
+   "r": 9.73,
+   "reason": "死叉M12+M12向下",
+   "entry_ds": 1.16,
+   "esrc": "近支撑+M1叉M5",
+   "exit_dr": -0.07
+  },
+  {
+   "e": "2023-04-12",
+   "ep": 3327.18,
+   "x": "2023-05-15",
+   "xp": 3310.74,
+   "d": 20,
+   "r": -0.59,
+   "reason": "死叉M12+M12向下",
+   "entry_ds": 2.38,
+   "esrc": "近支撑+M1叉M5",
+   "exit_dr": -0.99
+  },
+  {
+   "e": "2023-05-18",
+   "ep": 3297.32,
+   "x": "2023-06-12",
+   "xp": 3228.83,
+   "d": 17,
+   "r": -2.18,
+   "reason": "死叉M12+M12向下",
+   "entry_ds": 1.05,
+   "esrc": "近支撑+M1叉M5",
+   "exit_dr": -0.69
+  },
+  {
+   "e": "2023-06-29",
+   "ep": 3182.38,
+   "x": "2023-07-12",
+   "xp": 3196.13,
+   "d": 9,
+   "r": 0.33,
+   "reason": "死叉M12+M12向下",
+   "entry_ds": 0.77,
+   "esrc": "近支撑+M1叉M5",
+   "exit_dr": -0.54
+  },
+  {
+   "e": "2023-07-13",
+   "ep": 3236.48,
+   "x": "2023-07-18",
+   "xp": 3197.82,
+   "d": 3,
+   "r": -1.29,
+   "reason": "死叉M12+M12向下",
+   "entry_ds": 0.63,
+   "esrc": "近支撑+M1叉M5",
+   "exit_dr": -0.44
+  },
+  {
+   "e": "2023-07-25",
+   "ep": 3231.52,
+   "x": "2024-01-09",
+   "xp": 2893.25,
+   "d": 113,
+   "r": -10.56,
+   "reason": "死叉M12+M12向下",
+   "entry_ds": 0.29,
+   "esrc": "近支撑+M1叉M5",
+   "exit_dr": -0.46
+  },
+  {
+   "e": "2024-01-15",
+   "ep": 2886.29,
+   "x": "2024-02-02",
+   "xp": 2730.15,
+   "d": 14,
+   "r": -5.5,
+   "reason": "死叉M12+M12向下",
+   "entry_ds": 1.4,
+   "esrc": "近支撑+M1叉M5",
+   "exit_dr": -5.94
+  },
+  {
+   "e": "2024-02-06",
+   "ep": 2789.49,
+   "x": "2024-04-12",
+   "xp": 3019.47,
+   "d": 40,
+   "r": 8.14,
+   "reason": "死叉M12+M12向下",
+   "entry_ds": 6.72,
+   "esrc": "近支撑+M1叉M5",
+   "exit_dr": -3.87
+  },
+  {
+   "e": "2024-04-15",
+   "ep": 3057.38,
+   "x": "2024-07-08",
+   "xp": 2922.45,
+   "d": 56,
+   "r": -4.51,
+   "reason": "死叉M12+M12向下",
+   "entry_ds": 3.39,
+   "esrc": "近支撑+M1叉M5",
+   "exit_dr": -6.28
+  },
+  {
+   "e": "2024-07-09",
+   "ep": 2959.37,
+   "x": "2024-07-24",
+   "xp": 2901.95,
+   "d": 11,
+   "r": -2.04,
+   "reason": "死叉M12+M12向下",
+   "entry_ds": 0.03,
+   "esrc": "近支撑+M1叉M5",
+   "exit_dr": -6.79
+  },
+  {
+   "e": "2024-07-31",
+   "ep": 2938.75,
+   "x": "2024-08-23",
+   "xp": 2854.37,
+   "d": 17,
+   "r": -2.97,
+   "reason": "死叉M12+M12向下",
+   "entry_ds": 1.35,
+   "esrc": "近支撑+M1叉M5",
+   "exit_dr": -0.62
+  },
+  {
+   "e": "2024-08-30",
+   "ep": 2842.21,
+   "x": "2025-01-02",
+   "xp": 3262.56,
+   "d": 81,
+   "r": 14.67,
+   "reason": "死叉M12+M12向下",
+   "entry_ds": 1.82,
+   "esrc": "近支撑+M1叉M5",
+   "exit_dr": -0.17
+  },
+  {
+   "e": "2025-01-08",
+   "ep": 3230.17,
+   "x": "2025-12-15",
+   "xp": 3867.92,
+   "d": 226,
+   "r": 19.62,
+   "reason": "死叉M12+M12向下",
+   "entry_ds": 0.62,
+   "esrc": "近支撑+M1叉M5",
+   "exit_dr": -0.24
+  },
+  {
+   "e": "2025-12-17",
+   "ep": 3870.28,
+   "x": "2026-09-29",
+   "xp": 3830.45,
+   "d": 190,
+   "r": -1.13,
+   "reason": "死叉M12+M12向下",
+   "entry_ds": 2.39,
+   "esrc": "近支撑+M1叉M5",
+   "exit_dr": -1.93
+  },
+  {
+   "e": "2026-10-20",
+   "ep": 3735.37,
+   "x": "2026-11-17",
+   "xp": 3584.58,
+   "d": 20,
+   "r": -4.13,
+   "reason": "死叉M12+M12向下",
+   "entry_ds": 0.56,
+   "esrc": "近支撑+M1叉M5",
+   "exit_dr": -0.67
+  },
+  {
+   "e": "2026-11-27",
+   "ep": 3606.49,
+   "x": "2026-12-03",
+   "xp": 3664.02,
+   "d": 4,
+   "r": 1.49,
+   "reason": "期末强平",
+   "entry_ds": 0.89,
+   "esrc": "近支撑+M1叉M5",
+   "exit_dr": null
+  }
+ ],
+ "near_scan": {
+  "1": {
+   "n": 28,
+   "win": 32.1,
+   "ret": -25.65,
+   "mdd": 33.52,
+   "calmar": -0.77,
+   "avg_trade": -0.82,
+   "avg_hold": 44.6,
+   "expo": 34.5,
+   "bench": 68.9,
+   "excess": -94.55,
+   "pre": {
+    "n": 5,
+    "win": 40.0,
+    "sum_r": -22.3
+   },
+   "post": {
+    "n": 23,
+    "win": 30.4,
+    "sum_r": -0.54
+   },
+   "smooth_win": 40.0,
+   "smooth_ret": 48.52,
+   "marg": null
+  },
+  "2": {
+   "n": 36,
+   "win": 44.4,
+   "ret": 86.77,
+   "mdd": 27.86,
+   "calmar": 3.11,
+   "avg_trade": 2.31,
+   "avg_hold": 57.5,
+   "expo": 57.1,
+   "bench": 68.9,
+   "excess": 17.87,
+   "pre": {
+    "n": 10,
+    "win": 60.0,
+    "sum_r": 58.95
+   },
+   "post": {
+    "n": 26,
+    "win": 38.5,
+    "sum_r": 24.09
+   },
+   "smooth_win": 40.4,
+   "smooth_ret": 58.79,
+   "marg": {
+    "dn": 8,
+    "new_n": 20,
+    "lost_n": 12,
+    "new_win": 50.0,
+    "new_avg": 4.43,
+    "dwin": 12.3,
+    "dret": 112.42
+   }
+  },
+  "3": {
+   "n": 39,
+   "win": 43.6,
+   "ret": 84.43,
+   "mdd": 29.19,
+   "calmar": 2.89,
+   "avg_trade": 2.1,
+   "avg_hold": 58.5,
+   "expo": 63.0,
+   "bench": 68.9,
+   "excess": 15.53,
+   "pre": {
+    "n": 11,
+    "win": 63.6,
+    "sum_r": 61.48
+   },
+   "post": {
+    "n": 28,
+    "win": 35.7,
+    "sum_r": 20.43
+   },
+   "smooth_win": 40.6,
+   "smooth_ret": 64.99,
+   "marg": {
+    "dn": 3,
+    "new_n": 7,
+    "lost_n": 4,
+    "new_win": 42.9,
+    "new_avg": -0.02,
+    "dwin": -0.8,
+    "dret": -2.34
+   }
+  },
+  "4": {
+   "n": 41,
+   "win": 41.5,
+   "ret": 89.6,
+   "mdd": 35.39,
+   "calmar": 2.53,
+   "avg_trade": 2.09,
+   "avg_hold": 59.1,
+   "expo": 67.0,
+   "bench": 68.9,
+   "excess": 20.71,
+   "pre": {
+    "n": 13,
+    "win": 61.5,
+    "sum_r": 74.45
+   },
+   "post": {
+    "n": 28,
+    "win": 32.1,
+    "sum_r": 11.26
+   },
+   "smooth_win": 43.0,
+   "smooth_ret": 90.03,
+   "marg": {
+    "dn": 2,
+    "new_n": 6,
+    "lost_n": 4,
+    "new_win": 16.7,
+    "new_avg": -0.0,
+    "dwin": -2.1,
+    "dret": 5.17
+   }
+  },
+  "5": {
+   "n": 41,
+   "win": 41.5,
+   "ret": 89.81,
+   "mdd": 35.39,
+   "calmar": 2.54,
+   "avg_trade": 2.09,
+   "avg_hold": 59.3,
+   "expo": 67.1,
+   "bench": 68.9,
+   "excess": 20.92,
+   "pre": {
+    "n": 13,
+    "win": 61.5,
+    "sum_r": 74.55
+   },
+   "post": {
+    "n": 28,
+    "win": 32.1,
+    "sum_r": 11.26
+   },
+   "smooth_win": 43.4,
+   "smooth_ret": 97.89,
+   "marg": {
+    "dn": 0,
+    "new_n": 1,
+    "lost_n": 1,
+    "new_win": 0.0,
+    "new_avg": -1.46,
+    "dwin": 0.0,
+    "dret": 0.21
+   }
+  },
+  "6": {
+   "n": 41,
+   "win": 43.9,
+   "ret": 99.56,
+   "mdd": 32.08,
+   "calmar": 3.1,
+   "avg_trade": 2.21,
+   "avg_hold": 60.1,
+   "expo": 68.1,
+   "bench": 68.9,
+   "excess": 30.67,
+   "pre": {
+    "n": 13,
+    "win": 61.5,
+    "sum_r": 74.55
+   },
+   "post": {
+    "n": 28,
+    "win": 35.7,
+    "sum_r": 16.22
+   },
+   "smooth_win": 44.4,
+   "smooth_ret": 105.77,
+   "marg": {
+    "dn": 0,
+    "new_n": 1,
+    "lost_n": 1,
+    "new_win": 100.0,
+    "new_avg": 1.46,
+    "dwin": 2.4,
+    "dret": 9.75
+   }
+  },
+  "7": {
+   "n": 41,
+   "win": 46.3,
+   "ret": 126.04,
+   "mdd": 24.04,
+   "calmar": 5.24,
+   "avg_trade": 2.53,
+   "avg_hold": 61.1,
+   "expo": 69.1,
+   "bench": 68.9,
+   "excess": 57.15,
+   "pre": {
+    "n": 13,
+    "win": 61.5,
+    "sum_r": 74.55
+   },
+   "post": {
+    "n": 28,
+    "win": 39.3,
+    "sum_r": 29.0
+   },
+   "smooth_win": 45.9,
+   "smooth_ret": 112.28,
+   "marg": {
+    "dn": 0,
+    "new_n": 2,
+    "lost_n": 2,
+    "new_win": 100.0,
+    "new_avg": 5.28,
+    "dwin": 2.4,
+    "dret": 26.48
+   }
+  },
+  "8": {
+   "n": 41,
+   "win": 48.8,
+   "ret": 123.85,
+   "mdd": 27.02,
+   "calmar": 4.58,
+   "avg_trade": 2.51,
+   "avg_hold": 64.8,
+   "expo": 73.3,
+   "bench": 68.9,
+   "excess": 54.95,
+   "pre": {
+    "n": 13,
+    "win": 69.2,
+    "sum_r": 78.13
+   },
+   "post": {
+    "n": 28,
+    "win": 39.3,
+    "sum_r": 24.7
+   },
+   "smooth_win": 47.3,
+   "smooth_ret": 118.74,
+   "marg": {
+    "dn": 0,
+    "new_n": 3,
+    "lost_n": 3,
+    "new_win": 66.7,
+    "new_avg": -1.93,
+    "dwin": 2.5,
+    "dret": -2.19
+   }
+  },
+  "9": {
+   "n": 41,
+   "win": 48.8,
+   "ret": 122.13,
+   "mdd": 27.58,
+   "calmar": 4.43,
+   "avg_trade": 2.49,
+   "avg_hold": 64.9,
+   "expo": 73.4,
+   "bench": 68.9,
+   "excess": 53.24,
+   "pre": {
+    "n": 13,
+    "win": 69.2,
+    "sum_r": 78.13
+   },
+   "post": {
+    "n": 28,
+    "win": 39.3,
+    "sum_r": 24.0
+   },
+   "smooth_win": 48.3,
+   "smooth_ret": 123.26,
+   "marg": {
+    "dn": 0,
+    "new_n": 1,
+    "lost_n": 1,
+    "new_win": 0.0,
+    "new_avg": -9.69,
+    "dwin": 0.0,
+    "dret": -1.72
+   }
+  },
+  "10": {
+   "n": 41,
+   "win": 48.8,
+   "ret": 122.13,
+   "mdd": 27.58,
+   "calmar": 4.43,
+   "avg_trade": 2.49,
+   "avg_hold": 64.9,
+   "expo": 73.4,
+   "bench": 68.9,
+   "excess": 53.24,
+   "pre": {
+    "n": 13,
+    "win": 69.2,
+    "sum_r": 78.13
+   },
+   "post": {
+    "n": 28,
+    "win": 39.3,
+    "sum_r": 24.0
+   },
+   "smooth_win": 49.0,
+   "smooth_ret": 123.33,
+   "marg": {
+    "dn": 0,
+    "new_n": 0,
+    "lost_n": 0,
+    "new_win": null,
+    "new_avg": null,
+    "dwin": 0.0,
+    "dret": 0.0
+   }
+  },
+  "11": {
+   "n": 41,
+   "win": 48.8,
+   "ret": 122.13,
+   "mdd": 27.58,
+   "calmar": 4.43,
+   "avg_trade": 2.49,
+   "avg_hold": 64.9,
+   "expo": 73.4,
+   "bench": 68.9,
+   "excess": 53.24,
+   "pre": {
+    "n": 13,
+    "win": 69.2,
+    "sum_r": 78.13
+   },
+   "post": {
+    "n": 28,
+    "win": 39.3,
+    "sum_r": 24.0
+   },
+   "smooth_win": 49.3,
+   "smooth_ret": 123.83,
+   "marg": {
+    "dn": 0,
+    "new_n": 0,
+    "lost_n": 0,
+    "new_win": null,
+    "new_avg": null,
+    "dwin": 0.0,
+    "dret": 0.0
+   }
+  },
+  "12": {
+   "n": 42,
+   "win": 50.0,
+   "ret": 126.41,
+   "mdd": 27.58,
+   "calmar": 4.58,
+   "avg_trade": 2.48,
+   "avg_hold": 64.2,
+   "expo": 74.5,
+   "bench": 68.9,
+   "excess": 57.51,
+   "pre": {
+    "n": 14,
+    "win": 71.4,
+    "sum_r": 80.05
+   },
+   "post": {
+    "n": 28,
+    "win": 39.3,
+    "sum_r": 24.0
+   },
+   "smooth_win": 49.5,
+   "smooth_ret": 125.49,
+   "marg": {
+    "dn": 1,
+    "new_n": 1,
+    "lost_n": 0,
+    "new_win": 100.0,
+    "new_avg": 1.92,
+    "dwin": 1.2,
+    "dret": 4.28
+   }
+  },
+  "13": {
+   "n": 42,
+   "win": 50.0,
+   "ret": 126.34,
+   "mdd": 27.58,
+   "calmar": 4.58,
+   "avg_trade": 2.48,
+   "avg_hold": 64.6,
+   "expo": 75.0,
+   "bench": 68.9,
+   "excess": 57.44,
+   "pre": {
+    "n": 14,
+    "win": 71.4,
+    "sum_r": 80.05
+   },
+   "post": {
+    "n": 28,
+    "win": 39.3,
+    "sum_r": 23.97
+   },
+   "smooth_win": 49.8,
+   "smooth_ret": 127.15,
+   "marg": {
+    "dn": 0,
+    "new_n": 1,
+    "lost_n": 1,
+    "new_win": 100.0,
+    "new_avg": 3.72,
+    "dwin": 0.0,
+    "dret": -0.07
+   }
+  },
+  "14": {
+   "n": 42,
+   "win": 50.0,
+   "ret": 130.43,
+   "mdd": 27.58,
+   "calmar": 4.73,
+   "avg_trade": 2.52,
+   "avg_hold": 64.7,
+   "expo": 75.1,
+   "bench": 68.9,
+   "excess": 61.53,
+   "pre": {
+    "n": 14,
+    "win": 71.4,
+    "sum_r": 80.05
+   },
+   "post": {
+    "n": 28,
+    "win": 39.3,
+    "sum_r": 25.71
+   },
+   "smooth_win": 50.0,
+   "smooth_ret": 128.81,
+   "marg": {
+    "dn": 0,
+    "new_n": 1,
+    "lost_n": 1,
+    "new_win": 0.0,
+    "new_avg": -1.91,
+    "dwin": 0.0,
+    "dret": 4.09
+   }
+  },
+  "15": {
+   "n": 42,
+   "win": 50.0,
+   "ret": 130.43,
+   "mdd": 27.58,
+   "calmar": 4.73,
+   "avg_trade": 2.52,
+   "avg_hold": 64.7,
+   "expo": 75.1,
+   "bench": 68.9,
+   "excess": 61.53,
+   "pre": {
+    "n": 14,
+    "win": 71.4,
+    "sum_r": 80.05
+   },
+   "post": {
+    "n": 28,
+    "win": 39.3,
+    "sum_r": 25.71
+   },
+   "smooth_win": 49.8,
+   "smooth_ret": 129.07,
+   "marg": {
+    "dn": 0,
+    "new_n": 0,
+    "lost_n": 0,
+    "new_win": null,
+    "new_avg": null,
+    "dwin": 0.0,
+    "dret": 0.0
+   }
+  },
+  "16": {
+   "n": 42,
+   "win": 50.0,
+   "ret": 130.43,
+   "mdd": 27.58,
+   "calmar": 4.73,
+   "avg_trade": 2.52,
+   "avg_hold": 64.7,
+   "expo": 75.1,
+   "bench": 68.9,
+   "excess": 61.53,
+   "pre": {
+    "n": 14,
+    "win": 71.4,
+    "sum_r": 80.05
+   },
+   "post": {
+    "n": 28,
+    "win": 39.3,
+    "sum_r": 25.71
+   },
+   "smooth_win": 48.5,
+   "smooth_ret": 121.26,
+   "marg": {
+    "dn": 0,
+    "new_n": 0,
+    "lost_n": 0,
+    "new_win": null,
+    "new_avg": null,
+    "dwin": 0.0,
+    "dret": 0.0
+   }
+  },
+  "17": {
+   "n": 43,
+   "win": 48.8,
+   "ret": 127.74,
+   "mdd": 27.58,
+   "calmar": 4.63,
+   "avg_trade": 2.43,
+   "avg_hold": 63.4,
+   "expo": 75.3,
+   "bench": 68.9,
+   "excess": 58.84,
+   "pre": {
+    "n": 15,
+    "win": 66.7,
+    "sum_r": 78.88
+   },
+   "post": {
+    "n": 28,
+    "win": 39.3,
+    "sum_r": 25.71
+   },
+   "smooth_win": 47.2,
+   "smooth_ret": 112.15,
+   "marg": {
+    "dn": 1,
+    "new_n": 1,
+    "lost_n": 0,
+    "new_win": 0.0,
+    "new_avg": -1.17,
+    "dwin": -1.2,
+    "dret": -2.69
+   }
+  },
+  "18": {
+   "n": 46,
+   "win": 43.5,
+   "ret": 87.26,
+   "mdd": 27.58,
+   "calmar": 3.16,
+   "avg_trade": 1.86,
+   "avg_hold": 61.3,
+   "expo": 77.9,
+   "bench": 68.9,
+   "excess": 18.37,
+   "pre": {
+    "n": 18,
+    "win": 50.0,
+    "sum_r": 59.89
+   },
+   "post": {
+    "n": 28,
+    "win": 39.3,
+    "sum_r": 25.71
+   },
+   "smooth_win": 45.9,
+   "smooth_ret": 103.04,
+   "marg": {
+    "dn": 3,
+    "new_n": 4,
+    "lost_n": 1,
+    "new_win": 0.0,
+    "new_avg": -4.41,
+    "dwin": -5.3,
+    "dret": -40.48
+   }
+  },
+  "19": {
+   "n": 46,
+   "win": 43.5,
+   "ret": 84.89,
+   "mdd": 27.58,
+   "calmar": 3.08,
+   "avg_trade": 1.83,
+   "avg_hold": 61.5,
+   "expo": 78.1,
+   "bench": 68.9,
+   "excess": 16.0,
+   "pre": {
+    "n": 18,
+    "win": 50.0,
+    "sum_r": 58.64
+   },
+   "post": {
+    "n": 28,
+    "win": 39.3,
+    "sum_r": 25.71
+   },
+   "smooth_win": 44.6,
+   "smooth_ret": 93.93,
+   "marg": {
+    "dn": 0,
+    "new_n": 1,
+    "lost_n": 1,
+    "new_win": 0.0,
+    "new_avg": -2.25,
+    "dwin": 0.0,
+    "dret": -2.37
+   }
+  },
+  "20": {
+   "n": 46,
+   "win": 43.5,
+   "ret": 84.89,
+   "mdd": 27.58,
+   "calmar": 3.08,
+   "avg_trade": 1.83,
+   "avg_hold": 61.5,
+   "expo": 78.1,
+   "bench": 68.9,
+   "excess": 16.0,
+   "pre": {
+    "n": 18,
+    "win": 50.0,
+    "sum_r": 58.64
+   },
+   "post": {
+    "n": 28,
+    "win": 39.3,
+    "sum_r": 25.71
+   },
+   "smooth_win": 43.5,
+   "smooth_ret": 85.36,
+   "marg": {
+    "dn": 0,
+    "new_n": 0,
+    "lost_n": 0,
+    "new_win": null,
+    "new_avg": null,
+    "dwin": 0.0,
+    "dret": 0.0
+   }
+  },
+  "21": {
+   "n": 46,
+   "win": 43.5,
+   "ret": 84.89,
+   "mdd": 27.58,
+   "calmar": 3.08,
+   "avg_trade": 1.83,
+   "avg_hold": 61.5,
+   "expo": 78.1,
+   "bench": 68.9,
+   "excess": 16.0,
+   "pre": {
+    "n": 18,
+    "win": 50.0,
+    "sum_r": 58.64
+   },
+   "post": {
+    "n": 28,
+    "win": 39.3,
+    "sum_r": 25.71
+   },
+   "smooth_win": 43.3,
+   "smooth_ret": 83.57,
+   "marg": {
+    "dn": 0,
+    "new_n": 0,
+    "lost_n": 0,
+    "new_win": null,
+    "new_avg": null,
+    "dwin": 0.0,
+    "dret": 0.0
+   }
+  },
+  "22": {
+   "n": 46,
+   "win": 43.5,
+   "ret": 84.89,
+   "mdd": 27.58,
+   "calmar": 3.08,
+   "avg_trade": 1.83,
+   "avg_hold": 61.5,
+   "expo": 78.1,
+   "bench": 68.9,
+   "excess": 16.0,
+   "pre": {
+    "n": 18,
+    "win": 50.0,
+    "sum_r": 58.64
+   },
+   "post": {
+    "n": 28,
+    "win": 39.3,
+    "sum_r": 25.71
+   },
+   "smooth_win": 43.1,
+   "smooth_ret": 82.24,
+   "marg": {
+    "dn": 0,
+    "new_n": 0,
+    "lost_n": 0,
+    "new_win": null,
+    "new_avg": null,
+    "dwin": 0.0,
+    "dret": 0.0
+   }
+  },
+  "23": {
+   "n": 47,
+   "win": 42.6,
+   "ret": 78.27,
+   "mdd": 27.58,
+   "calmar": 2.84,
+   "avg_trade": 1.72,
+   "avg_hold": 60.3,
+   "expo": 78.3,
+   "bench": 68.9,
+   "excess": 9.38,
+   "pre": {
+    "n": 19,
+    "win": 47.4,
+    "sum_r": 55.06
+   },
+   "post": {
+    "n": 28,
+    "win": 39.3,
+    "sum_r": 25.71
+   },
+   "smooth_win": 43.0,
+   "smooth_ret": 80.92,
+   "marg": {
+    "dn": 1,
+    "new_n": 1,
+    "lost_n": 0,
+    "new_win": 0.0,
+    "new_avg": -3.58,
+    "dwin": -0.9,
+    "dret": -6.62
+   }
+  },
+  "24": {
+   "n": 47,
+   "win": 42.6,
+   "ret": 78.27,
+   "mdd": 27.58,
+   "calmar": 2.84,
+   "avg_trade": 1.72,
+   "avg_hold": 60.3,
+   "expo": 78.3,
+   "bench": 68.9,
+   "excess": 9.38,
+   "pre": {
+    "n": 19,
+    "win": 47.4,
+    "sum_r": 55.06
+   },
+   "post": {
+    "n": 28,
+    "win": 39.3,
+    "sum_r": 25.71
+   },
+   "smooth_win": 42.8,
+   "smooth_ret": 79.59,
+   "marg": {
+    "dn": 0,
+    "new_n": 0,
+    "lost_n": 0,
+    "new_win": null,
+    "new_avg": null,
+    "dwin": 0.0,
+    "dret": 0.0
+   }
+  },
+  "25": {
+   "n": 47,
+   "win": 42.6,
+   "ret": 78.27,
+   "mdd": 27.58,
+   "calmar": 2.84,
+   "avg_trade": 1.72,
+   "avg_hold": 60.3,
+   "expo": 78.3,
+   "bench": 68.9,
+   "excess": 9.38,
+   "pre": {
+    "n": 19,
+    "win": 47.4,
+    "sum_r": 55.06
+   },
+   "post": {
+    "n": 28,
+    "win": 39.3,
+    "sum_r": 25.71
+   },
+   "smooth_win": 42.6,
+   "smooth_ret": 78.27,
+   "marg": {
+    "dn": 0,
+    "new_n": 0,
+    "lost_n": 0,
+    "new_win": null,
+    "new_avg": null,
+    "dwin": 0.0,
+    "dret": 0.0
+   }
+  },
+  "26": {
+   "n": 47,
+   "win": 42.6,
+   "ret": 78.27,
+   "mdd": 27.58,
+   "calmar": 2.84,
+   "avg_trade": 1.72,
+   "avg_hold": 60.3,
+   "expo": 78.3,
+   "bench": 68.9,
+   "excess": 9.38,
+   "pre": {
+    "n": 19,
+    "win": 47.4,
+    "sum_r": 55.06
+   },
+   "post": {
+    "n": 28,
+    "win": 39.3,
+    "sum_r": 25.71
+   },
+   "smooth_win": 42.6,
+   "smooth_ret": 78.27,
+   "marg": {
+    "dn": 0,
+    "new_n": 0,
+    "lost_n": 0,
+    "new_win": null,
+    "new_avg": null,
+    "dwin": 0.0,
+    "dret": 0.0
+   }
+  },
+  "27": {
+   "n": 47,
+   "win": 42.6,
+   "ret": 78.27,
+   "mdd": 27.58,
+   "calmar": 2.84,
+   "avg_trade": 1.72,
+   "avg_hold": 60.3,
+   "expo": 78.3,
+   "bench": 68.9,
+   "excess": 9.38,
+   "pre": {
+    "n": 19,
+    "win": 47.4,
+    "sum_r": 55.06
+   },
+   "post": {
+    "n": 28,
+    "win": 39.3,
+    "sum_r": 25.71
+   },
+   "smooth_win": 42.6,
+   "smooth_ret": 78.27,
+   "marg": {
+    "dn": 0,
+    "new_n": 0,
+    "lost_n": 0,
+    "new_win": null,
+    "new_avg": null,
+    "dwin": 0.0,
+    "dret": 0.0
+   }
+  },
+  "28": {
+   "n": 47,
+   "win": 42.6,
+   "ret": 78.27,
+   "mdd": 27.58,
+   "calmar": 2.84,
+   "avg_trade": 1.72,
+   "avg_hold": 60.3,
+   "expo": 78.3,
+   "bench": 68.9,
+   "excess": 9.38,
+   "pre": {
+    "n": 19,
+    "win": 47.4,
+    "sum_r": 55.06
+   },
+   "post": {
+    "n": 28,
+    "win": 39.3,
+    "sum_r": 25.71
+   },
+   "smooth_win": 42.6,
+   "smooth_ret": 78.27,
+   "marg": {
+    "dn": 0,
+    "new_n": 0,
+    "lost_n": 0,
+    "new_win": null,
+    "new_avg": null,
+    "dwin": 0.0,
+    "dret": 0.0
+   }
+  },
+  "29": {
+   "n": 47,
+   "win": 42.6,
+   "ret": 78.27,
+   "mdd": 27.58,
+   "calmar": 2.84,
+   "avg_trade": 1.72,
+   "avg_hold": 60.3,
+   "expo": 78.3,
+   "bench": 68.9,
+   "excess": 9.38,
+   "pre": {
+    "n": 19,
+    "win": 47.4,
+    "sum_r": 55.06
+   },
+   "post": {
+    "n": 28,
+    "win": 39.3,
+    "sum_r": 25.71
+   },
+   "smooth_win": 42.8,
+   "smooth_ret": 79.3,
+   "marg": {
+    "dn": 0,
+    "new_n": 0,
+    "lost_n": 0,
+    "new_win": null,
+    "new_avg": null,
+    "dwin": 0.0,
+    "dret": 0.0
+   }
+  },
+  "30": {
+   "n": 47,
+   "win": 42.6,
+   "ret": 78.27,
+   "mdd": 27.58,
+   "calmar": 2.84,
+   "avg_trade": 1.72,
+   "avg_hold": 60.3,
+   "expo": 78.3,
+   "bench": 68.9,
+   "excess": 9.38,
+   "pre": {
+    "n": 19,
+    "win": 47.4,
+    "sum_r": 55.06
+   },
+   "post": {
+    "n": 28,
+    "win": 39.3,
+    "sum_r": 25.71
+   },
+   "smooth_win": 43.1,
+   "smooth_ret": 80.34,
+   "marg": {
+    "dn": 0,
+    "new_n": 0,
+    "lost_n": 0,
+    "new_win": null,
+    "new_avg": null,
+    "dwin": 0.0,
+    "dret": 0.0
+   }
+  },
+  "31": {
+   "n": 48,
+   "win": 43.8,
+   "ret": 83.44,
+   "mdd": 27.58,
+   "calmar": 3.03,
+   "avg_trade": 1.74,
+   "avg_hold": 60.4,
+   "expo": 80.0,
+   "bench": 68.9,
+   "excess": 14.54,
+   "pre": {
+    "n": 20,
+    "win": 50.0,
+    "sum_r": 57.96
+   },
+   "post": {
+    "n": 28,
+    "win": 39.3,
+    "sum_r": 25.71
+   },
+   "smooth_win": 43.3,
+   "smooth_ret": 82.32,
+   "marg": {
+    "dn": 1,
+    "new_n": 1,
+    "lost_n": 0,
+    "new_win": 100.0,
+    "new_avg": 2.9,
+    "dwin": 1.2,
+    "dret": 5.17
+   }
+  },
+  "32": {
+   "n": 48,
+   "win": 43.8,
+   "ret": 83.44,
+   "mdd": 27.58,
+   "calmar": 3.03,
+   "avg_trade": 1.74,
+   "avg_hold": 60.4,
+   "expo": 80.0,
+   "bench": 68.9,
+   "excess": 14.54,
+   "pre": {
+    "n": 20,
+    "win": 50.0,
+    "sum_r": 57.96
+   },
+   "post": {
+    "n": 28,
+    "win": 39.3,
+    "sum_r": 25.71
+   },
+   "smooth_win": 43.6,
+   "smooth_ret": 83.94,
+   "marg": {
+    "dn": 0,
+    "new_n": 0,
+    "lost_n": 0,
+    "new_win": null,
+    "new_avg": null,
+    "dwin": 0.0,
+    "dret": 0.0
+   }
+  },
+  "33": {
+   "n": 48,
+   "win": 43.8,
+   "ret": 88.2,
+   "mdd": 27.58,
+   "calmar": 3.2,
+   "avg_trade": 1.8,
+   "avg_hold": 60.8,
+   "expo": 80.5,
+   "bench": 68.9,
+   "excess": 19.3,
+   "pre": {
+    "n": 20,
+    "win": 50.0,
+    "sum_r": 60.67
+   },
+   "post": {
+    "n": 28,
+    "win": 39.3,
+    "sum_r": 25.71
+   },
+   "smooth_win": 43.8,
+   "smooth_ret": 85.55,
+   "marg": {
+    "dn": 0,
+    "new_n": 1,
+    "lost_n": 1,
+    "new_win": 100.0,
+    "new_avg": 7.02,
+    "dwin": 0.0,
+    "dret": 4.76
+   }
+  },
+  "34": {
+   "n": 48,
+   "win": 43.8,
+   "ret": 86.33,
+   "mdd": 27.58,
+   "calmar": 3.13,
+   "avg_trade": 1.78,
+   "avg_hold": 61.0,
+   "expo": 80.8,
+   "bench": 68.9,
+   "excess": 17.43,
+   "pre": {
+    "n": 20,
+    "win": 50.0,
+    "sum_r": 59.6
+   },
+   "post": {
+    "n": 28,
+    "win": 39.3,
+    "sum_r": 25.71
+   },
+   "smooth_win": 43.8,
+   "smooth_ret": 86.13,
+   "marg": {
+    "dn": 0,
+    "new_n": 1,
+    "lost_n": 1,
+    "new_win": 100.0,
+    "new_avg": 5.95,
+    "dwin": 0.0,
+    "dret": -1.87
+   }
+  },
+  "35": {
+   "n": 48,
+   "win": 43.8,
+   "ret": 86.33,
+   "mdd": 27.58,
+   "calmar": 3.13,
+   "avg_trade": 1.78,
+   "avg_hold": 61.0,
+   "expo": 80.8,
+   "bench": 68.9,
+   "excess": 17.43,
+   "pre": {
+    "n": 20,
+    "win": 50.0,
+    "sum_r": 59.6
+   },
+   "post": {
+    "n": 28,
+    "win": 39.3,
+    "sum_r": 25.71
+   },
+   "smooth_win": 43.8,
+   "smooth_ret": 86.7,
+   "marg": {
+    "dn": 0,
+    "new_n": 0,
+    "lost_n": 0,
+    "new_win": null,
+    "new_avg": null,
+    "dwin": 0.0,
+    "dret": 0.0
+   }
+  },
+  "36": {
+   "n": 48,
+   "win": 43.8,
+   "ret": 86.33,
+   "mdd": 27.58,
+   "calmar": 3.13,
+   "avg_trade": 1.78,
+   "avg_hold": 61.0,
+   "expo": 80.8,
+   "bench": 68.9,
+   "excess": 17.43,
+   "pre": {
+    "n": 20,
+    "win": 50.0,
+    "sum_r": 59.6
+   },
+   "post": {
+    "n": 28,
+    "win": 39.3,
+    "sum_r": 25.71
+   },
+   "smooth_win": 43.8,
+   "smooth_ret": 87.44,
+   "marg": {
+    "dn": 0,
+    "new_n": 0,
+    "lost_n": 0,
+    "new_win": null,
+    "new_avg": null,
+    "dwin": 0.0,
+    "dret": 0.0
+   }
+  },
+  "37": {
+   "n": 48,
+   "win": 43.8,
+   "ret": 86.33,
+   "mdd": 27.58,
+   "calmar": 3.13,
+   "avg_trade": 1.78,
+   "avg_hold": 61.0,
+   "expo": 80.8,
+   "bench": 68.9,
+   "excess": 17.43,
+   "pre": {
+    "n": 20,
+    "win": 50.0,
+    "sum_r": 59.6
+   },
+   "post": {
+    "n": 28,
+    "win": 39.3,
+    "sum_r": 25.71
+   },
+   "smooth_win": 43.8,
+   "smooth_ret": 88.35,
+   "marg": {
+    "dn": 0,
+    "new_n": 0,
+    "lost_n": 0,
+    "new_win": null,
+    "new_avg": null,
+    "dwin": 0.0,
+    "dret": 0.0
+   }
+  },
+  "38": {
+   "n": 48,
+   "win": 43.8,
+   "ret": 91.88,
+   "mdd": 27.58,
+   "calmar": 3.33,
+   "avg_trade": 1.83,
+   "avg_hold": 61.2,
+   "expo": 81.1,
+   "bench": 68.9,
+   "excess": 22.98,
+   "pre": {
+    "n": 20,
+    "win": 50.0,
+    "sum_r": 62.13
+   },
+   "post": {
+    "n": 28,
+    "win": 39.3,
+    "sum_r": 25.71
+   },
+   "smooth_win": 43.8,
+   "smooth_ret": 89.25,
+   "marg": {
+    "dn": 0,
+    "new_n": 1,
+    "lost_n": 1,
+    "new_win": 0.0,
+    "new_avg": -12.87,
+    "dwin": 0.0,
+    "dret": 5.55
+   }
+  },
+  "39": {
+   "n": 48,
+   "win": 43.8,
+   "ret": 90.86,
+   "mdd": 27.58,
+   "calmar": 3.29,
+   "avg_trade": 1.82,
+   "avg_hold": 61.4,
+   "expo": 81.3,
+   "bench": 68.9,
+   "excess": 21.97,
+   "pre": {
+    "n": 20,
+    "win": 50.0,
+    "sum_r": 61.66
+   },
+   "post": {
+    "n": 28,
+    "win": 39.3,
+    "sum_r": 25.71
+   },
+   "smooth_win": 43.8,
+   "smooth_ret": 89.98,
+   "marg": {
+    "dn": 0,
+    "new_n": 1,
+    "lost_n": 1,
+    "new_win": 0.0,
+    "new_avg": -13.34,
+    "dwin": 0.0,
+    "dret": -1.02
+   }
+  },
+  "40": {
+   "n": 48,
+   "win": 43.8,
+   "ret": 90.86,
+   "mdd": 27.58,
+   "calmar": 3.29,
+   "avg_trade": 1.82,
+   "avg_hold": 61.4,
+   "expo": 81.3,
+   "bench": 68.9,
+   "excess": 21.97,
+   "pre": {
+    "n": 20,
+    "win": 50.0,
+    "sum_r": 61.66
+   },
+   "post": {
+    "n": 28,
+    "win": 39.3,
+    "sum_r": 25.71
+   },
+   "smooth_win": 43.8,
+   "smooth_ret": 91.2,
+   "marg": {
+    "dn": 0,
+    "new_n": 0,
+    "lost_n": 0,
+    "new_win": null,
+    "new_avg": null,
+    "dwin": 0.0,
+    "dret": 0.0
+   }
+  }
+ },
+ "three_bands": {
+  "win": 16,
+  "bal": 30,
+  "ret": 14,
+  "distinct": 3
+ },
+ "pair_scan": [
+  {
+   "pair": "M1×M5",
+   "n": 41,
+   "win": 46.3,
+   "ret": 126.04,
+   "mdd": 24.04,
+   "calmar": 5.24,
+   "avg_trade": 2.53,
+   "avg_hold": 61.1,
+   "expo": 69.1,
+   "bench": 68.9,
+   "excess": 57.15
+  },
+  {
+   "pair": "M2×M5",
+   "n": 39,
+   "win": 46.2,
+   "ret": 112.66,
+   "mdd": 23.79,
+   "calmar": 4.74,
+   "avg_trade": 2.5,
+   "avg_hold": 62.2,
+   "expo": 67.0,
+   "bench": 68.9,
+   "excess": 43.76
+  },
+  {
+   "pair": "M3×M4",
+   "n": 39,
+   "win": 46.2,
+   "ret": 109.18,
+   "mdd": 24.85,
+   "calmar": 4.39,
+   "avg_trade": 2.47,
+   "avg_hold": 64.6,
+   "expo": 69.5,
+   "bench": 68.9,
+   "excess": 40.28
+  },
+  {
+   "pair": "M2×M4",
+   "n": 40,
+   "win": 45.0,
+   "ret": 111.34,
+   "mdd": 22.59,
+   "calmar": 4.93,
+   "avg_trade": 2.4,
+   "avg_hold": 62.6,
+   "expo": 69.1,
+   "bench": 68.9,
+   "excess": 42.44
+  },
+  {
+   "pair": "M3×M5",
+   "n": 40,
+   "win": 45.0,
+   "ret": 108.11,
+   "mdd": 24.4,
+   "calmar": 4.43,
+   "avg_trade": 2.38,
+   "avg_hold": 61.6,
+   "expo": 68.0,
+   "bench": 68.9,
+   "excess": 39.21
+  },
+  {
+   "pair": "M1×M3",
+   "n": 41,
+   "win": 43.9,
+   "ret": 124.9,
+   "mdd": 27.15,
+   "calmar": 4.6,
+   "avg_trade": 2.51,
+   "avg_hold": 62.6,
+   "expo": 70.8,
+   "bench": 68.9,
+   "excess": 56.0
+  },
+  {
+   "pair": "M1×M4",
+   "n": 41,
+   "win": 43.9,
+   "ret": 127.18,
+   "mdd": 26.45,
+   "calmar": 4.81,
+   "avg_trade": 2.53,
+   "avg_hold": 61.9,
+   "expo": 70.0,
+   "bench": 68.9,
+   "excess": 58.28
+  },
+  {
+   "pair": "M2×M3",
+   "n": 41,
+   "win": 43.9,
+   "ret": 122.83,
+   "mdd": 23.92,
+   "calmar": 5.14,
+   "avg_trade": 2.5,
+   "avg_hold": 62.4,
+   "expo": 70.6,
+   "bench": 68.9,
+   "excess": 53.93
+  },
+  {
+   "pair": "M1×M2",
+   "n": 42,
+   "win": 42.9,
+   "ret": 117.09,
+   "mdd": 28.97,
+   "calmar": 4.04,
+   "avg_trade": 2.36,
+   "avg_hold": 61.9,
+   "expo": 71.7,
+   "bench": 68.9,
+   "excess": 48.19
+  },
+  {
+   "pair": "M4×M5",
+   "n": 41,
+   "win": 41.5,
+   "ret": 80.11,
+   "mdd": 28.08,
+   "calmar": 2.85,
+   "avg_trade": 1.93,
+   "avg_hold": 60.5,
+   "expo": 68.4,
+   "bench": 68.9,
+   "excess": 11.22
+  }
+ ],
+ "yearly": [
+  {
+   "year": "2012",
+   "n": 1,
+   "win": 100.0,
+   "sum_r": 15.65
+  },
+  {
+   "year": "2014",
+   "n": 2,
+   "win": 50.0,
+   "sum_r": 52.11
+  },
+  {
+   "year": "2016",
+   "n": 2,
+   "win": 100.0,
+   "sum_r": 6.87
+  },
+  {
+   "year": "2017",
+   "n": 2,
+   "win": 50.0,
+   "sum_r": 4.03
+  },
+  {
+   "year": "2018",
+   "n": 2,
+   "win": 0.0,
+   "sum_r": -22.3
+  },
+  {
+   "year": "2019",
+   "n": 4,
+   "win": 75.0,
+   "sum_r": 18.19
+  },
+  {
+   "year": "2020",
+   "n": 4,
+   "win": 50.0,
+   "sum_r": 19.33
+  },
+  {
+   "year": "2021",
+   "n": 4,
+   "win": 75.0,
+   "sum_r": 4.63
+  },
+  {
+   "year": "2022",
+   "n": 5,
+   "win": 20.0,
+   "sum_r": -4.31
+  },
+  {
+   "year": "2023",
+   "n": 5,
+   "win": 20.0,
+   "sum_r": -14.29
+  },
+  {
+   "year": "2024",
+   "n": 6,
+   "win": 33.3,
+   "sum_r": 7.79
+  },
+  {
+   "year": "2025",
+   "n": 2,
+   "win": 50.0,
+   "sum_r": 18.49
+  },
+  {
+   "year": "2026",
+   "n": 2,
+   "win": 50.0,
+   "sum_r": -2.64
+  }
+ ],
+ "pool_comp": {
+  "top": {
+   "0": 13,
+   "1": 12,
+   "2": 11,
+   "3": 10,
+   "4": 9
+  },
+  "bottom": {
+   "0": 12,
+   "1": 11,
+   "2": 10,
+   "3": 9,
+   "4": 8
+  },
+  "adj": {
+   "top": 13,
+   "bottom": 12
+  },
+  "jump": {
+   "top": 42,
+   "bottom": 38
+  }
+ },
+ "exit_modes": {
+  "meta": {
+   "main_mode": "009a",
+   "main_name": "死叉M12 过滤",
+   "near": 7.0,
+   "pair": [
+    1,
+    5
+   ],
+   "or3": false,
+   "vol_th": 1.5,
+   "m12_window": 10,
+   "n_modes": 7,
+   "note": "固定画法+选线+入场，只改离场；收益 hfq、信号 raw、单边成本 0.1%、T+1"
+  },
+  "rows": [
+   {
+    "key": "006",
+    "name": "近压制 + 死叉M12",
+    "desc": "旧式唯一出口：MA5 死叉 MA12 <b>且</b>距压制 −near~0%（依赖线距，常被线距挡住 → 死扛）",
+    "n": 98,
+    "win": 46.9,
+    "ret": 93.71,
+    "mdd": 21.06,
+    "calmar": 4.45,
+    "avg_trade": 0.79,
+    "avg_hold": 20.2,
+    "expo": 54.7,
+    "bench": 68.9,
+    "excess": 24.82,
+    "is_main": false,
+    "reasons": {
+     "近压制+死叉M12": {
+      "n": 97,
+      "wins": 45,
+      "sum_r": 76.35,
+      "hold": 1977,
+      "win": 46.4,
+      "avg_r": 0.79,
+      "avg_hold": 20.4
+     },
+     "期末强平": {
+      "n": 1,
+      "wins": 1,
+      "sum_r": 1.49,
+      "hold": 4,
+      "win": 100.0,
+      "avg_r": 1.49,
+      "avg_hold": 4.0
+     }
+    },
+    "hold_max": 109,
+    "pre_n": 24,
+    "pre_win": 54.2,
+    "post_n": 74,
+    "post_win": 44.6,
+    "post_sum": 18.84
+   },
+   {
+    "key": "007",
+    "name": "006 + 跌破支撑",
+    "desc": "补确定性出口：收盘跌破支撑线（d_sup&lt;0）即走，不必等价格反向摸压制",
+    "n": 98,
+    "win": 46.9,
+    "ret": 93.71,
+    "mdd": 21.06,
+    "calmar": 4.45,
+    "avg_trade": 0.79,
+    "avg_hold": 20.2,
+    "expo": 54.7,
+    "bench": 68.9,
+    "excess": 24.82,
+    "is_main": false,
+    "reasons": {
+     "近压制+死叉M12": {
+      "n": 97,
+      "wins": 45,
+      "sum_r": 76.35,
+      "hold": 1977,
+      "win": 46.4,
+      "avg_r": 0.79,
+      "avg_hold": 20.4
+     },
+     "期末强平": {
+      "n": 1,
+      "wins": 1,
+      "sum_r": 1.49,
+      "hold": 4,
+      "win": 100.0,
+      "avg_r": 1.49,
+      "avg_hold": 4.0
+     }
+    },
+    "hold_max": 109,
+    "pre_n": 24,
+    "pre_win": 54.2,
+    "post_n": 74,
+    "post_win": 44.6,
+    "post_sum": 18.84
+   },
+   {
+    "key": "008",
+    "name": "006 + 死叉M72",
+    "desc": "加 MA5 死叉 MA72 无条件离场（不依赖任何线、不依赖距离）",
+    "n": 110,
+    "win": 47.3,
+    "ret": 83.25,
+    "mdd": 20.74,
+    "calmar": 4.01,
+    "avg_trade": 0.66,
+    "avg_hold": 17.6,
+    "expo": 53.5,
+    "bench": 68.9,
+    "excess": 14.36,
+    "is_main": false,
+    "reasons": {
+     "近压制+死叉M12": {
+      "n": 93,
+      "wins": 49,
+      "sum_r": 107.92,
+      "hold": 1699,
+      "win": 52.7,
+      "avg_r": 1.16,
+      "avg_hold": 18.3
+     },
+     "MA5死叉MA72": {
+      "n": 16,
+      "wins": 2,
+      "sum_r": -37.01,
+      "hold": 234,
+      "win": 12.5,
+      "avg_r": -2.31,
+      "avg_hold": 14.6
+     },
+     "期末强平": {
+      "n": 1,
+      "wins": 1,
+      "sum_r": 1.49,
+      "hold": 4,
+      "win": 100.0,
+      "avg_r": 1.49,
+      "avg_hold": 4.0
+     }
+    },
+    "hold_max": 67,
+    "pre_n": 31,
+    "pre_win": 51.6,
+    "post_n": 79,
+    "post_win": 45.6,
+    "post_sum": 16.05
+   },
+   {
+    "key": "009a",
+    "name": "死叉M12 过滤",
+    "desc": "死叉 MA12 当日：放量（量/前5日均量 ≥1.5）<b>或</b> MA12 向下（W=10）→ 走；缩量 + M12 向上视为洗盘持有",
+    "n": 41,
+    "win": 46.3,
+    "ret": 126.04,
+    "mdd": 24.04,
+    "calmar": 5.24,
+    "avg_trade": 2.53,
+    "avg_hold": 61.1,
+    "expo": 69.1,
+    "bench": 68.9,
+    "excess": 57.15,
+    "is_main": true,
+    "reasons": {
+     "死叉M12+M12向下": {
+      "n": 39,
+      "wins": 17,
+      "sum_r": 99.5,
+      "hold": 2422,
+      "win": 43.6,
+      "avg_r": 2.55,
+      "avg_hold": 62.1
+     },
+     "死叉M12+放量": {
+      "n": 1,
+      "wins": 1,
+      "sum_r": 2.56,
+      "hold": 78,
+      "win": 100.0,
+      "avg_r": 2.56,
+      "avg_hold": 78.0
+     },
+     "期末强平": {
+      "n": 1,
+      "wins": 1,
+      "sum_r": 1.49,
+      "hold": 4,
+      "win": 100.0,
+      "avg_r": 1.49,
+      "avg_hold": 4.0
+     }
+    },
+    "hold_max": 226,
+    "pre_n": 13,
+    "pre_win": 61.5,
+    "post_n": 28,
+    "post_win": 39.3,
+    "post_sum": 29.0
+   },
+   {
+    "key": "009",
+    "name": "009a + 死叉M72",
+    "desc": "死叉 M12 过滤 <b>＋</b> 死叉 M72 无条件（两个出口并存）",
+    "n": 64,
+    "win": 45.3,
+    "ret": 106.17,
+    "mdd": 21.23,
+    "calmar": 5.0,
+    "avg_trade": 1.44,
+    "avg_hold": 37.6,
+    "expo": 66.4,
+    "bench": 68.9,
+    "excess": 37.27,
+    "is_main": false,
+    "reasons": {
+     "死叉M12+M12向下": {
+      "n": 35,
+      "wins": 15,
+      "sum_r": 51.27,
+      "hold": 1290,
+      "win": 42.9,
+      "avg_r": 1.46,
+      "avg_hold": 36.9
+     },
+     "MA5死叉MA72": {
+      "n": 28,
+      "wins": 13,
+      "sum_r": 39.71,
+      "hold": 1111,
+      "win": 46.4,
+      "avg_r": 1.42,
+      "avg_hold": 39.7
+     },
+     "期末强平": {
+      "n": 1,
+      "wins": 1,
+      "sum_r": 1.49,
+      "hold": 4,
+      "win": 100.0,
+      "avg_r": 1.49,
+      "avg_hold": 4.0
+     }
+    },
+    "hold_max": 154,
+    "pre_n": 23,
+    "pre_win": 47.8,
+    "post_n": 41,
+    "post_win": 43.9,
+    "post_sum": 28.75
+   },
+   {
+    "key": "009a+s",
+    "name": "009a + 跌破支撑",
+    "desc": "死叉 M12 过滤 <b>＋</b> 跌破支撑（去掉 M72，看支撑线能否替代长周期出口）",
+    "n": 41,
+    "win": 46.3,
+    "ret": 126.04,
+    "mdd": 24.04,
+    "calmar": 5.24,
+    "avg_trade": 2.53,
+    "avg_hold": 61.1,
+    "expo": 69.1,
+    "bench": 68.9,
+    "excess": 57.15,
+    "is_main": false,
+    "reasons": {
+     "死叉M12+M12向下": {
+      "n": 39,
+      "wins": 17,
+      "sum_r": 99.5,
+      "hold": 2422,
+      "win": 43.6,
+      "avg_r": 2.55,
+      "avg_hold": 62.1
+     },
+     "死叉M12+放量": {
+      "n": 1,
+      "wins": 1,
+      "sum_r": 2.56,
+      "hold": 78,
+      "win": 100.0,
+      "avg_r": 2.56,
+      "avg_hold": 78.0
+     },
+     "期末强平": {
+      "n": 1,
+      "wins": 1,
+      "sum_r": 1.49,
+      "hold": 4,
+      "win": 100.0,
+      "avg_r": 1.49,
+      "avg_hold": 4.0
+     }
+    },
+    "hold_max": 226,
+    "pre_n": 13,
+    "pre_win": 61.5,
+    "post_n": 28,
+    "post_win": 39.3,
+    "post_sum": 29.0
+   },
+   {
+    "key": "全开",
+    "name": "009a + M72 + 跌破支撑",
+    "desc": "三出口并存（宁可多走，牺牲复利换回撤）",
+    "n": 64,
+    "win": 45.3,
+    "ret": 106.17,
+    "mdd": 21.23,
+    "calmar": 5.0,
+    "avg_trade": 1.44,
+    "avg_hold": 37.6,
+    "expo": 66.4,
+    "bench": 68.9,
+    "excess": 37.27,
+    "is_main": false,
+    "reasons": {
+     "死叉M12+M12向下": {
+      "n": 35,
+      "wins": 15,
+      "sum_r": 51.27,
+      "hold": 1290,
+      "win": 42.9,
+      "avg_r": 1.46,
+      "avg_hold": 36.9
+     },
+     "MA5死叉MA72": {
+      "n": 28,
+      "wins": 13,
+      "sum_r": 39.71,
+      "hold": 1111,
+      "win": 46.4,
+      "avg_r": 1.42,
+      "avg_hold": 39.7
+     },
+     "期末强平": {
+      "n": 1,
+      "wins": 1,
+      "sum_r": 1.49,
+      "hold": 4,
+      "win": 100.0,
+      "avg_r": 1.49,
+      "avg_hold": 4.0
+     }
+    },
+    "hold_max": 154,
+    "pre_n": 23,
+    "pre_win": 47.8,
+    "post_n": 41,
+    "post_win": 43.9,
+    "post_sum": 28.75
+   }
+  ],
+  "sens": {
+   "vol": [
+    {
+     "v": 0.5,
+     "n": 106,
+     "win": 48.1,
+     "ret": 70.13,
+     "mdd": 21.06
+    },
+    {
+     "v": 1.0,
+     "n": 61,
+     "win": 52.5,
+     "ret": 156.24,
+     "mdd": 26.0
+    },
+    {
+     "v": 1.5,
+     "n": 41,
+     "win": 46.3,
+     "ret": 126.04,
+     "mdd": 24.04
+    },
+    {
+     "v": 2.0,
+     "n": 40,
+     "win": 47.5,
+     "ret": 126.97,
+     "mdd": 24.04
+    },
+    {
+     "v": 3.0,
+     "n": 40,
+     "win": 47.5,
+     "ret": 126.97,
+     "mdd": 24.04
+    }
+   ],
+   "win": [
+    {
+     "v": 0,
+     "n": 3,
+     "win": 66.7,
+     "ret": 89.41,
+     "mdd": 17.09
+    },
+    {
+     "v": 3,
+     "n": 48,
+     "win": 47.9,
+     "ret": 175.13,
+     "mdd": 26.12
+    },
+    {
+     "v": 5,
+     "n": 38,
+     "win": 44.7,
+     "ret": 139.55,
+     "mdd": 24.97
+    },
+    {
+     "v": 10,
+     "n": 41,
+     "win": 46.3,
+     "ret": 126.04,
+     "mdd": 24.04
+    },
+    {
+     "v": 20,
+     "n": 42,
+     "win": 47.6,
+     "ret": 167.45,
+     "mdd": 23.12
+    },
+    {
+     "v": 40,
+     "n": 44,
+     "win": 54.5,
+     "ret": 192.71,
+     "mdd": 19.88
+    }
+   ]
+  },
+  "m72_diag": {
+   "key_off": "009a",
+   "key_on": "009",
+   "n_common": 41,
+   "n_cut": 17,
+   "n_saved": 8,
+   "n_lost": 9,
+   "sum_delta": -85.61,
+   "avg_delta": -5.04,
+   "hold_cut": 59.9,
+   "only_on": 23,
+   "reentry_n": 28,
+   "reentry_median": 3,
+   "reentry_le5": 20,
+   "reentry_r_on": 39.71,
+   "reentry_r_next": 88.87
+  },
+  "dsup": {
+   "min": 0.0,
+   "max": 149.31,
+   "n": 3399,
+   "n_neg": 0
+  }
+ },
+ "data_issues": []
+}

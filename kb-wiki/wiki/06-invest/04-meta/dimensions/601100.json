@@ -1,0 +1,95 @@
+{
+ "code": "601100",
+ "name": "恒立液压",
+ "built_at": "2026-12-02T22:50:05+08:00",
+ "pool_size": 131,
+ "composite": 64.24634253515302,
+ "n_dims": 8,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 68.46153846153847,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.60520529
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 62.03525641025641,
+   "confidence": "high",
+   "raw": {
+    "rev_cagr3": 10.104790004732212,
+    "np_cagr3": 5.284812698464547,
+    "rev_yoy_latest": 31.3585
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 91.28205128205127,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 42.049733333333336,
+    "nm_avg3": 26.554833333333335,
+    "roe_avg3": 17.376666666666665
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 52.82051282051282,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 0.9066666666666667,
+    "deduct_avg3": 93.42,
+    "ar_gap_inv": 1.868500000000001
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 53.84615384615385,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -51.03
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 90.38461538461539,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -24.97,
+    "net_debt_ratio_inv": 38.79576623697542
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 75.0,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": 16.108233333333335,
+    "growth_premium": 2.7337230151373912
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 20.140612076095948,
+   "confidence": "high",
+   "raw": {
+    "pe_cheap": 29.900000000000006,
+    "pb_cheap": 34.8
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": null,
+   "confidence": "none",
+   "raw": {}
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": null,
+   "confidence": "none",
+   "raw": {}
+  }
+ }
+}

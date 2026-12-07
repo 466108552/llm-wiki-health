@@ -1,0 +1,275 @@
+{
+ "symbol": "600406",
+ "sort_by": "calmar_mtm",
+ "rows": [
+  {
+   "label": "1.5",
+   "kw": {
+    "exit_vol_th": 1.5
+   },
+   "n": 30,
+   "win": 66.7,
+   "ret": 404.65,
+   "mdd_real": 12.83,
+   "mdd_mtm": 29.67,
+   "calmar_mtm": 13.64,
+   "two_side": 389.78,
+   "t1_close": 353.59,
+   "t1_open": 409.83,
+   "adj_pairs": 29,
+   "seg": [
+    {
+     "n": 12,
+     "ret": 69.81
+    },
+    {
+     "n": 18,
+     "ret": 197.22
+    }
+   ]
+  },
+  {
+   "label": "1.7",
+   "kw": {
+    "exit_vol_th": 1.7
+   },
+   "n": 29,
+   "win": 69.0,
+   "ret": 356.27,
+   "mdd_real": 17.01,
+   "mdd_mtm": 31.24,
+   "calmar_mtm": 11.41,
+   "two_side": 343.21,
+   "t1_close": 323.23,
+   "t1_open": 357.14,
+   "adj_pairs": 28,
+   "seg": [
+    {
+     "n": 11,
+     "ret": 53.51
+    },
+    {
+     "n": 18,
+     "ret": 197.22
+    }
+   ]
+  },
+  {
+   "label": "1.8",
+   "kw": {
+    "exit_vol_th": 1.8
+   },
+   "n": 29,
+   "win": 69.0,
+   "ret": 356.27,
+   "mdd_real": 17.01,
+   "mdd_mtm": 31.24,
+   "calmar_mtm": 11.41,
+   "two_side": 343.21,
+   "t1_close": 323.23,
+   "t1_open": 357.14,
+   "adj_pairs": 28,
+   "seg": [
+    {
+     "n": 11,
+     "ret": 53.51
+    },
+    {
+     "n": 18,
+     "ret": 197.22
+    }
+   ]
+  },
+  {
+   "label": "1.88",
+   "kw": {
+    "exit_vol_th": 1.88
+   },
+   "n": 29,
+   "win": 69.0,
+   "ret": 356.27,
+   "mdd_real": 17.01,
+   "mdd_mtm": 31.24,
+   "calmar_mtm": 11.41,
+   "two_side": 343.21,
+   "t1_close": 323.23,
+   "t1_open": 357.14,
+   "adj_pairs": 28,
+   "seg": [
+    {
+     "n": 11,
+     "ret": 53.51
+    },
+    {
+     "n": 18,
+     "ret": 197.22
+    }
+   ]
+  },
+  {
+   "label": "p90r250",
+   "kw": {
+    "exit_vol_pctl": [
+     0.9,
+     250
+    ]
+   },
+   "n": 29,
+   "win": 69.0,
+   "ret": 356.27,
+   "mdd_real": 17.01,
+   "mdd_mtm": 31.24,
+   "calmar_mtm": 11.41,
+   "two_side": 343.21,
+   "t1_close": 323.23,
+   "t1_open": 357.14,
+   "adj_pairs": 28,
+   "seg": [
+    {
+     "n": 11,
+     "ret": 53.51
+    },
+    {
+     "n": 18,
+     "ret": 197.22
+    }
+   ]
+  },
+  {
+   "label": "p95r250",
+   "kw": {
+    "exit_vol_pctl": [
+     0.95,
+     250
+    ]
+   },
+   "n": 29,
+   "win": 69.0,
+   "ret": 356.27,
+   "mdd_real": 17.01,
+   "mdd_mtm": 31.24,
+   "calmar_mtm": 11.41,
+   "two_side": 343.21,
+   "t1_close": 323.23,
+   "t1_open": 357.14,
+   "adj_pairs": 28,
+   "seg": [
+    {
+     "n": 11,
+     "ret": 53.51
+    },
+    {
+     "n": 18,
+     "ret": 197.22
+    }
+   ]
+  },
+  {
+   "label": "p95r500",
+   "kw": {
+    "exit_vol_pctl": [
+     0.95,
+     500
+    ]
+   },
+   "n": 29,
+   "win": 69.0,
+   "ret": 356.27,
+   "mdd_real": 17.01,
+   "mdd_mtm": 31.24,
+   "calmar_mtm": 11.41,
+   "two_side": 343.21,
+   "t1_close": 323.23,
+   "t1_open": 357.14,
+   "adj_pairs": 28,
+   "seg": [
+    {
+     "n": 11,
+     "ret": 53.51
+    },
+    {
+     "n": 18,
+     "ret": 197.22
+    }
+   ]
+  },
+  {
+   "label": "2.0",
+   "kw": {
+    "exit_vol_th": 2.0
+   },
+   "n": 28,
+   "win": 71.4,
+   "ret": 349.98,
+   "mdd_real": 17.01,
+   "mdd_mtm": 31.24,
+   "calmar_mtm": 11.2,
+   "two_side": 337.53,
+   "t1_close": 321.51,
+   "t1_open": 350.85,
+   "adj_pairs": 27,
+   "seg": [
+    {
+     "n": 11,
+     "ret": 53.51
+    },
+    {
+     "n": 17,
+     "ret": 193.11
+    }
+   ]
+  },
+  {
+   "label": "2.5",
+   "kw": {
+    "exit_vol_th": 2.5
+   },
+   "n": 27,
+   "win": 70.4,
+   "ret": 293.85,
+   "mdd_real": 17.01,
+   "mdd_mtm": 31.24,
+   "calmar_mtm": 9.41,
+   "two_side": 283.33,
+   "t1_close": 252.44,
+   "t1_open": 299.84,
+   "adj_pairs": 26,
+   "seg": [
+    {
+     "n": 11,
+     "ret": 53.51
+    },
+    {
+     "n": 16,
+     "ret": 156.55
+    }
+   ]
+  },
+  {
+   "label": "3.0",
+   "kw": {
+    "exit_vol_th": 3.0
+   },
+   "n": 27,
+   "win": 70.4,
+   "ret": 293.85,
+   "mdd_real": 17.01,
+   "mdd_mtm": 31.24,
+   "calmar_mtm": 9.41,
+   "two_side": 283.33,
+   "t1_close": 252.44,
+   "t1_open": 299.84,
+   "adj_pairs": 26,
+   "seg": [
+    {
+     "n": 11,
+     "ret": 53.51
+    },
+    {
+     "n": 16,
+     "ret": 156.55
+    }
+   ]
+  }
+ ]
+}

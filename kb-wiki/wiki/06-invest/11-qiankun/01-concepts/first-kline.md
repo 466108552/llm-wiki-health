@@ -71,3 +71,5 @@ PARTLINE(FirstO, FirstC>FirstO*1.0001, colorred,
 
 ## 五、关联
 - [[wiki/06-invest/11-qiankun/01-concepts/three-factors|三要素]] · [[wiki/06-invest/11-qiankun/01-concepts/nine-patterns|九种格局]] · [[wiki/06-invest/11-qiankun/02-signals/signal-dictionary|判读信号辞典]]
+
+- 🚨 **规则权威入口**：[[wiki/06-invest/11-qiankun/01-concepts/jiufa-rulebook|乾坤九法规则手册（PL-RULEBOOK-003）]]——本页口径已固化为对应 QK-JF 规则卡，冲突以手册为准。

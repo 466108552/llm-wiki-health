@@ -1,0 +1,88 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<title>600309 M72 趋势方向分层 · 信号命中率</title>
+<style>
+body{font-family:-apple-system,"PingFang SC",sans-serif;margin:0;background:#f6f7fb;color:#222}
+.wrap{max-width:1180px;margin:0 auto;padding:24px}
+h1{font-size:23px;margin:0 0 6px}h2{font-size:17px;margin:26px 0 10px;border-left:4px solid #2b5cff;padding-left:9px}
+.card{background:#fff;border:1px solid #e3e6ef;border-radius:8px;padding:14px 16px;margin:10px 0;overflow-x:auto}
+.boundary{background:#fff8e6;border:1px solid #f0d79a;border-radius:6px;padding:10px 13px;font-size:13px;line-height:1.7}
+table{border-collapse:collapse;width:100%;font-size:12.5px}th,td{border:1px solid #dfe3ee;padding:6px 8px;text-align:right}
+th{background:#f0f3fa;font-weight:600}td.l,th.l{text-align:left}
+.badge{display:inline-block;padding:1px 7px;border-radius:9px;font-size:11px}
+.up{color:#c0392b;font-weight:600}.dn{color:#1a7a3c;font-weight:600}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:12px 0}
+.kpi{background:#fff;border:1px solid #e3e6ef;border-radius:8px;padding:11px}
+.kpi .v{font-size:19px;font-weight:700;color:#2b5cff}.kpi .l{font-size:11.5px;color:#666;line-height:1.5}
+.note{font-size:12px;color:#666;margin-top:7px;line-height:1.6}
+.chart{height:340px}select{font-size:13px;padding:4px 8px}
+</style><script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script></head>
+<body><div class="wrap">
+<h1>600309 M72 趋势方向分层：金叉/死叉信号命中率</h1>
+<div class="boundary"><b>口径</b>：M72 方向 = MA72[t] − MA72[t−W]（W=5/10/20 三档），>0 记「M72向上」、≤0 记「M72向下」，当日收盘确认无前视。命中=信号后 N 根收盘方向（金叉看涨、死叉看跌）。<b>主口径为前复权</b>（ADJ-001 约定，含分红），不复权仅作对照。样本 2024-01-01 起，每组 n 很小，需与基准对照后解读。非买卖建议。</div>
+<div class="kpis" id="kpis"></div>
+
+<h2>① 交叉发生在什么 M72 状态下</h2>
+<div class="card"><table id="t0"></table>
+<div class="note">金叉多数发生在 M72 仍向下时，死叉多数发生在 M72 仍向上时——MA5 穿越时慢线往往尚未转向，这正是「后知后觉」的结构性来源。</div></div>
+
+<h2>② 信号后 N 日命中率（分层 × 基准）</h2>
+<div class="card">
+<label>W=<select id="selW"></select>　N=<select id="selN"></select></label>
+<table id="t1"></table></div>
+<div class="card" id="c1" style="height:360px"></div>
+<div class="note">「基准」=同样 M72 状态下、非交叉日的任意日起 N 根方向命中率。信号的增量=分层命中率−基准。n&lt;5 的组标 ⚠ 小样本。</div>
+
+<h2>③ 完整交易回合（金叉买→死叉卖）按入场 M72 方向</h2>
+<div class="card"><table id="t2"></table>
+<div class="note">完整回合的胜率分层差异很小，且各组样本仅 3~6 笔——M72 方向对「整段持仓的输赢」几乎没有筛选力。</div></div>
+
+<h2>④ 分年稳定性（前复权 W=10 / N=20）</h2>
+<div class="card"><table id="t3"></table></div>
+
+<h2>⑤ 结论</h2><div class="card" id="final"></div>
+<div class="note">数据源：腾讯 fqkline qfq（前复权）、新浪 getKLineData（不复权），均截至 2026-12-02。成本单边 0.1%（仅完整回合计）。样本仅 2024 起 8~9 笔信号，多重分组下有假阳性风险，不构成投资建议。</div>
+</div><script>
+const D={"meta":{"purpose":"M72斜率方向分层信号命中率","primary":"腾讯qfq前复权","control":"新浪不复权","W":[5,10,20],"N":[10,20,40,60],"note":"非买卖建议 R1/R5/R6"},"W":[5,10,20],"N":[10,20,40,60],"TYPES":["金叉","死叉"],"DIRS":["M72向上","M72向下"],"by_W":{"5":{"10":{"金叉":{"M72向上":{"hit":2,"n":4},"M72向下":{"hit":3,"n":5}},"死叉":{"M72向上":{"hit":3,"n":7},"M72向下":{"hit":1,"n":2}}},"20":{"金叉":{"M72向上":{"hit":2,"n":4},"M72向下":{"hit":1,"n":5}},"死叉":{"M72向上":{"hit":3,"n":7},"M72向下":{"hit":1,"n":2}}},"40":{"金叉":{"M72向上":{"hit":2,"n":4},"M72向下":{"hit":2,"n":5}},"死叉":{"M72向上":{"hit":4,"n":7},"M72向下":{"hit":2,"n":2}}},"60":{"金叉":{"M72向上":{"hit":2,"n":4},"M72向下":{"hit":2,"n":5}},"死叉":{"M72向上":{"hit":5,"n":7},"M72向下":{"hit":2,"n":2}}}},"10":{"10":{"金叉":{"M72向上":{"hit":2,"n":4},"M72向下":{"hit":3,"n":5}},"死叉":{"M72向上":{"hit":4,"n":8},"M72向下":{"hit":0,"n":1}}},"20":{"金叉":{"M72向上":{"hit":2,"n":4},"M72向下":{"hit":1,"n":5}},"死叉":{"M72向上":{"hit":4,"n":8},"M72向下":{"hit":0,"n":1}}},"40":{"金叉":{"M72向上":{"hit":2,"n":4},"M72向下":{"hit":2,"n":5}},"死叉":{"M72向上":{"hit":5,"n":8},"M72向下":{"hit":1,"n":1}}},"60":{"金叉":{"M72向上":{"hit":2,"n":4},"M72向下":{"hit":2,"n":5}},"死叉":{"M72向上":{"hit":6,"n":8},"M72向下":{"hit":1,"n":1}}}},"20":{"10":{"金叉":{"M72向上":{"hit":2,"n":3},"M72向下":{"hit":3,"n":6}},"死叉":{"M72向上":{"hit":2,"n":5},"M72向下":{"hit":2,"n":4}}},"20":{"金叉":{"M72向上":{"hit":2,"n":3},"M72向下":{"hit":1,"n":6}},"死叉":{"M72向上":{"hit":2,"n":5},"M72向下":{"hit":2,"n":4}}},"40":{"金叉":{"M72向上":{"hit":2,"n":3},"M72向下":{"hit":2,"n":6}},"死叉":{"M72向上":{"hit":2,"n":5},"M72向下":{"hit":4,"n":4}}},"60":{"金叉":{"M72向上":{"hit":2,"n":3},"M72向下":{"hit":2,"n":6}},"死叉":{"M72向上":{"hit":3,"n":5},"M72向下":{"hit":4,"n":4}}}}},"baseline":{"5":{"10":{"M72向上":{"hit":168,"n":373,"rate":45.0},"M72向下":{"hit":212,"n":422,"rate":50.2}},"20":{"M72向上":{"hit":151,"n":370,"rate":40.8},"M72向下":{"hit":201,"n":417,"rate":48.2}},"40":{"M72向上":{"hit":115,"n":365,"rate":31.5},"M72向下":{"hit":200,"n":402,"rate":49.8}},"60":{"M72向上":{"hit":122,"n":350,"rate":34.9},"M72向下":{"hit":197,"n":398,"rate":49.5}}},"10":{"10":{"M72向上":{"hit":164,"n":367,"rate":44.7},"M72向下":{"hit":211,"n":423,"rate":49.9}},"20":{"M72向上":{"hit":156,"n":363,"rate":43.0},"M72向下":{"hit":191,"n":419,"rate":45.6}},"40":{"M72向上":{"hit":111,"n":359,"rate":30.9},"M72向下":{"hit":199,"n":403,"rate":49.4}},"60":{"M72向上":{"hit":119,"n":345,"rate":34.5},"M72向下":{"hit":200,"n":398,"rate":50.3}}},"20":{"10":{"M72向上":{"hit":160,"n":351,"rate":45.6},"M72向下":{"hit":208,"n":429,"rate":48.5}},"20":{"M72向上":{"hit":147,"n":351,"rate":41.9},"M72向下":{"hit":197,"n":421,"rate":46.8}},"40":{"M72向上":{"hit":107,"n":347,"rate":30.8},"M72向下":{"hit":199,"n":405,"rate":49.1}},"60":{"M72向上":{"hit":114,"n":340,"rate":33.5},"M72向下":{"hit":205,"n":393,"rate":52.2}}}},"rounds":[{"W":5,"dir":"M72向上","n":4,"wins":1,"win_rate":25.0,"avg":-0.76,"sum":-3.06},{"W":5,"dir":"M72向下","n":5,"wins":2,"win_rate":40.0,"avg":-1.15,"sum":-5.73},{"W":10,"dir":"M72向上","n":4,"wins":1,"win_rate":25.0,"avg":-0.76,"sum":-3.06},{"W":10,"dir":"M72向下","n":5,"wins":2,"win_rate":40.0,"avg":-1.15,"sum":-5.73},{"W":20,"dir":"M72向上","n":3,"wins":1,"win_rate":33.3,"avg":0.58,"sum":1.74},{"W":20,"dir":"M72向下","n":6,"wins":2,"win_rate":33.3,"avg":-1.75,"sum":-10.53}],"yearly":[{"label":"金叉·M72向上","2024":"0/0","2025":"2/2","2026":"0/2"},{"label":"金叉·M72向下","2024":"0/2","2025":"1/1","2026":"0/2"},{"label":"死叉·M72向上","2024":"1/2","2025":"0/2","2026":"3/4"},{"label":"死叉·M72向下","2024":"0/0","2025":"0/0","2026":"0/1"}],"summary":{"gold":9,"dead":9,"gold_down":5,"dead_up":8},"final":"<p><b>直接回答「成功率多少」</b>（前复权，M72 方向用 W=10 斜率，信号后 20 日）：</p><table style='width:auto'><tr><th class='l'>信号×M72状态</th><th>命中/样本</th><th>命中率</th><th>同状态基准</th><th>增量</th></tr><tr><td class='l'>金叉·M72向上</td><td>2/4</td><td>50%</td><td>43.0%</td><td>+7pp</td></tr><tr><td class='l'>金叉·M72向下</td><td>1/5</td><td>20%</td><td>45.6%</td><td>-26pp</td></tr><tr><td class='l'>死叉·M72向上</td><td>4/8</td><td>50%</td><td>43.0%</td><td>+7pp</td></tr><tr><td class='l'>死叉·M72向下</td><td>0/1</td><td>0%</td><td>45.6%</td><td>-46pp</td></tr></table><p><b>读法</b>：①金叉在 M72 向上时 20 日命中 50%，同状态基准 43%，增量仅 +7pp 且 n=4；金叉在 M72 向下时 20 日命中 20%，远低于基准 46%——<b>M72 向下时的金叉最不可靠</b>（2024/2026 多次假突破）。②死叉在 M72 向下时 40/60 日命中 100%，但 n=1~4，无法定论；死叉在 M72 向上时 60 日 75%，高于基准 34%，方向识别优于随机。③<b>完整回合分层无改善</b>：M72 向上 25~33%、向下 33~40%，差异在样本噪声内。</p><p><b>反直觉基准</b>：该股 2024–2026 样本里，M72 向上时任意日 20 日后上涨仅 41~43%，M72 向下反而 46~48%——说明「M72 向上」在这三年多里常对应反弹末端而非趋势初期。用 M72 方向做多头过滤不成立，做空头过滤（死叉时 M72 已向下）有一定信息但样本太少。</p><p><b>边界</b>：每组 n=1~8，W=5/10/20 三档结论会跳（如金叉 M72 向上 20 日命中 50~67%），分年也不稳定（金叉 M72 向上 2025 年 2/2、2026 年 0/2）。结论是<b>「M72 方向有弱区分度、不足以单独作为过滤器」</b>，不能当高胜率模型使用。</p>"};
+const pc=(h,n)=>n?Math.round(100*h/n):0;
+let Wv=10,Nv=20;
+const init=()=>{
+ document.getElementById('selW').innerHTML=D.W.map(w=>'<option value="'+w+'"'+(w===10?' selected':'')+'>'+w+'</option>').join('');
+ document.getElementById('selN').innerHTML=D.N.map(n=>'<option value="'+n+'"'+(n===20?' selected':'')+'>'+n+'</option>').join('');
+ document.getElementById('selW').onchange=e=>{Wv=+e.target.value;render()};
+ document.getElementById('selN').onchange=e=>{Nv=+e.target.value;render()};
+};
+function render(){
+ const S=D.by_W[String(Wv)][String(Nv)];
+ document.getElementById('t1').innerHTML='<tr><th class="l">信号</th><th class="l">M72状态</th><th>命中</th><th>样本 n</th><th>命中率</th><th>同状态基准</th><th>增量</th></tr>'+
+  D.TYPES.flatMap(tp=>D.DIRS.map(dr=>{const s=S[tp][dr],b=D.baseline[String(Wv)][String(Nv)][dr];
+   return '<tr><td class="l">'+tp+'</td><td class="l">'+dr+'</td><td>'+s.hit+'</td><td>'+s.n+'</td><td>'+(s.n?pc(s.hit,s.n)+'%':'—')+(s.n<5?' ⚠':'')+'</td><td>'+b.rate+'%</td><td class="'+(s.n&&pc(s.hit,s.n)-b.rate>0?'up':'dn')+'">'+(s.n?(pc(s.hit,s.n)-b.rate>0?'+':'')+(pc(s.hit,s.n)-b.rate)+'pp':'—')+'</td></tr>'})).join('');
+ (function(){
+  const cats=D.TYPES.flatMap(tp=>D.DIRS.map(dr=>tp+'\n'+dr));
+  const sig=D.TYPES.flatMap(tp=>D.DIRS.map(dr=>pc(S[tp][dr].hit,S[tp][dr].n)));
+  const base=D.TYPES.flatMap(tp=>D.DIRS.map(dr=>D.baseline[String(Wv)][String(Nv)][dr].rate));
+  echarts.init(document.getElementById('c1')).dispose();
+  const c=echarts.init(document.getElementById('c1'));
+  c.setOption({title:{text:'W='+Wv+' / N='+Nv+' 信号命中率 vs 同状态基准',left:'center',textStyle:{fontSize:13}},
+   tooltip:{trigger:'axis',valueFormatter:v=>v+'%'},legend:{data:['信号','基准'],top:24},
+   grid:{left:50,right:20,top:58,bottom:64},
+   xAxis:{type:'category',data:cats,axisLabel:{fontSize:10,interval:0,lineHeight:13}},
+   yAxis:{type:'value',max:105,axisLabel:{formatter:'{value}%'},splitLine:{lineStyle:{type:'dashed'}}},
+   series:[{name:'信号',type:'bar',data:sig,itemStyle:{color:'#2b5cff'},label:{show:true,position:'top',fontSize:10,formatter:p=>p.value+'%'}},
+           {name:'基准',type:'bar',data:base,itemStyle:{color:'#b8c0d4'},label:{show:true,position:'top',fontSize:10,formatter:p=>p.value+'%'}}]});
+ })();
+}
+document.getElementById('kpis').innerHTML=[
+ ['金叉总数',D.summary.gold+' 次','前复权 2024起'],
+ ['死叉总数',D.summary.dead+' 次','前复权 2024起'],
+ ['金叉时 M72 向下',D.summary.gold_down+'/'+D.summary.gold,'慢线尚未转向'],
+ ['死叉时 M72 向上',D.summary.dead_up+'/'+D.summary.dead,'慢线尚未转向']
+].map(x=>'<div class="kpi"><div class="v">'+x[1]+'</div><div class="l">'+x[0]+'<br>'+x[2]+'</div></div>').join('');
+document.getElementById('t0').innerHTML='<tr><th class="l">交叉</th><th>M72向上</th><th>M72向下</th></tr>'+
+ D.TYPES.map(tp=>{const a=D.W['10']['20'][tp];return '<tr><td class="l">'+tp+'</td><td>'+a['M72向上'].n+'</td><td>'+a['M72向下'].n+'</td></tr>'}).join('');
+document.getElementById('t2').innerHTML='<tr><th class="l">W</th><th class="l">M72状态</th><th>n</th><th>胜</th><th>胜率</th><th>平均收益</th><th>合计</th></tr>'+
+ D.rounds.map(r=>'<tr><td class="l">'+r.W+'</td><td class="l">'+r.dir+'</td><td>'+r.n+'</td><td>'+r.wins+'</td><td>'+r.win_rate+'%</td><td>'+r.avg+'%</td><td>'+r.sum+'%</td></tr>').join('');
+document.getElementById('t3').innerHTML='<tr><th class="l">信号×状态</th><th>2024</th><th>2025</th><th>2026</th></tr>'+
+ D.yearly.map(r=>'<tr><td class="l">'+r.label+'</td>'+['2024','2025','2026'].map(y=>'<td>'+r[y]+'</td>').join('')+'</tr>').join('');
+document.getElementById('final').innerHTML=D.final;
+init();render();
+</script></body></html>

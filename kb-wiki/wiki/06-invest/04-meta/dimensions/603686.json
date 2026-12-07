@@ -1,0 +1,98 @@
+{
+ "code": "603686",
+ "name": "福龙马",
+ "built_at": "2026-12-02T22:50:05+08:00",
+ "pool_size": 131,
+ "composite": 43.29399512916197,
+ "n_dims": 9,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 43.84615384615385,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.46542749000000005
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 28.482905982905987,
+   "confidence": "high",
+   "raw": {
+    "rev_cagr3": -1.0160749943927572,
+    "np_cagr3": -15.755789531223098,
+    "rev_yoy_latest": 6.5531
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 41.53846153846154,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 22.299966666666666,
+    "nm_avg3": 4.742,
+    "roe_avg3": 5.38
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 52.05128205128205,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 2.4833333333333334,
+    "deduct_avg3": 89.62333333333333,
+    "ar_gap_inv": -16.9069
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 60.0,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -42.97
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 37.69230769230769,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -47.81,
+    "net_debt_ratio_inv": -2.441656549305275
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 30.769230769230774,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": -3.641533333333335,
+    "growth_premium": -8.38714198398758
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 40.504549214226635,
+   "confidence": "high",
+   "raw": {
+    "pe_cheap": 51.2,
+    "pb_cheap": 48.1
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 54.76106506788926,
+   "confidence": "high",
+   "raw": {
+    "dividend_n": 3,
+    "buyback_incentive_n": 8
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": null,
+   "confidence": "none",
+   "raw": {}
+  }
+ }
+}

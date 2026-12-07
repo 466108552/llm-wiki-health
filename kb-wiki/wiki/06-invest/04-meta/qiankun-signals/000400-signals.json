@@ -1,78 +1,78 @@
 {
   "code": "000400",
-  "date": "2026-11-27",
-  "built_at": "2026-11-29T19:12:17+08:00",
+  "date": "2026-12-02",
+  "built_at": "2026-12-02T19:30:09+08:00",
   "units": "价格 元CNY / 量 手 / 幅度 %",
   "facts": {
     "prev_close": {
-      "value": 25.9,
-      "date": "2026-11-26"
+      "value": 26.67,
+      "date": "2026-12-01"
     },
     "open": {
-      "value": 25.71,
-      "gap_vs_prev_close_pct": -0.73,
-      "position": "开低"
+      "value": 26.67,
+      "gap_vs_prev_close_pct": 0.0,
+      "position": "开平"
     },
     "first_bar_5min": {
-      "dt": "2026-11-27 09:35",
-      "open": 25.71,
-      "close": 25.44,
+      "dt": "2026-12-02 09:35",
+      "open": 26.67,
+      "close": 25.98,
       "direction": "黑",
-      "volume_lots": 20868.0,
-      "volume_vs_5d_avg_ratio": 0.97,
-      "volume_tag": "量微缩",
-      "avg_5d_first_bar_volume": 21463.0,
+      "volume_lots": 25361.0,
+      "volume_vs_5d_avg_ratio": 0.69,
+      "volume_tag": "量萎缩",
+      "avg_5d_first_bar_volume": 36811.0,
       "compare_days": [
-        "2026-11-20",
-        "2026-11-23",
         "2026-11-24",
         "2026-11-25",
-        "2026-11-26"
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-30"
       ]
     },
     "close": {
-      "value": 26.12,
-      "vs_prev_close_pct": 0.85,
-      "tag": "收红"
+      "value": 26.05,
+      "vs_prev_close_pct": -2.32,
+      "tag": "收黑"
     },
-    "high": 26.24,
-    "low": 25.41,
-    "volume_lots": 226763.0
+    "high": 26.69,
+    "low": 25.81,
+    "volume_lots": 213826.0
   },
   "pattern": {
-    "grid": "开低黑",
-    "volume": "量微缩",
-    "close": "收红",
-    "composite": "开低黑 · 量微缩 · 收红"
+    "grid": "开平黑",
+    "volume": "量萎缩",
+    "close": "收黑",
+    "composite": "开平黑 · 量萎缩 · 收黑"
   },
   "ma_structure": {
-    "date": "2026-11-27",
+    "date": "2026-12-02",
     "as_of_match": true,
     "lines": {
       "ma5": {
-        "value": 25.912,
-        "slope_5d_pct": 0.0,
-        "price_vs_pct": 0.8
+        "value": 26.318,
+        "slope_5d_pct": 1.95,
+        "price_vs_pct": -1.02
       },
       "ma12": {
-        "value": 25.635,
-        "slope_5d_pct": 1.98,
-        "price_vs_pct": 1.89
+        "value": 26.0417,
+        "slope_5d_pct": 2.55,
+        "price_vs_pct": 0.03
       },
       "ma72": {
-        "value": 22.5658,
-        "slope_5d_pct": 0.99,
-        "price_vs_pct": 15.75
+        "value": 22.7486,
+        "slope_5d_pct": 1.25,
+        "price_vs_pct": 14.51
       },
       "ma20": {
-        "value": 25.2265,
-        "slope_5d_pct": 3.48,
-        "price_vs_pct": 3.54
+        "value": 25.5395,
+        "slope_5d_pct": 2.84,
+        "price_vs_pct": 2.0
       },
       "ma60": {
-        "value": 22.6797,
-        "slope_5d_pct": 1.5,
-        "price_vs_pct": 15.17
+        "value": 22.9318,
+        "slope_5d_pct": 1.7,
+        "price_vs_pct": 13.6
       }
     },
     "alignment": {
@@ -85,12 +85,12 @@
       "ma5_ma12": {
         "type": "金叉",
         "date": "2026-09-29",
-        "bars_ago": 38
+        "bars_ago": 41
       },
       "ma12_ma72": {
         "type": "金叉",
         "date": "2026-10-19",
-        "bars_ago": 29
+        "bars_ago": 32
       }
     },
     "stage_hint": "上涨格局候选（5>12>72 三线多头）——仍须结构/量能/指数三组指标确认",
@@ -108,12 +108,12 @@
         "开平黑"
       ],
       "vols": [
-        "量微缩"
+        "量萎缩"
       ],
       "closes": [
-        "收红"
+        "收黑"
       ],
-      "result": "8 起攻阶段",
+      "result": "3 持续建仓",
       "need": null,
       "gate": "free"
     }

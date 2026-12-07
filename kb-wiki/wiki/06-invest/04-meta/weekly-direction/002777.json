@@ -1,0 +1,126 @@
+{
+  "name": "久远银海",
+  "as_of": "2026-12-02",
+  "built_at": "2026-12-02T19:18:33+08:00",
+  "current_week": {
+    "week": "2026W49",
+    "close": 11.56,
+    "open": 11.2,
+    "body_pct": 3.21,
+    "note": "进行中（未收盘）"
+  },
+  "anchor": {
+    "week": "2026W41",
+    "date": "2026-10-09",
+    "low": 12.28,
+    "kind": "swing_low",
+    "weeks_back": 8
+  },
+  "window": {
+    "start": "2026W41",
+    "end": "2026W49",
+    "closed_weeks": 8,
+    "red": 4,
+    "green": 4,
+    "doji": 0,
+    "red_share": 0.5,
+    "green_share": 0.5,
+    "share_diff_pct": 0.0
+  },
+  "volume": {
+    "red_avg": 757368.0,
+    "green_avg": 508226.75,
+    "ratio": 1.49,
+    "vol_unit": "手(lots)或接口原单位，同标的内部可比",
+    "zero_volume_red": 0,
+    "zero_volume_green": 0,
+    "ignore_zero_volume": false
+  },
+  "score": {
+    "quantity": 0,
+    "volume": 1,
+    "total": 1,
+    "label": "偏多",
+    "thresholds": {
+      "share_diff": 0.1,
+      "vol_ratio_up": 1.2,
+      "vol_ratio_dn": 0.83
+    }
+  },
+  "compliance": "R1 不荐股：仅为方向参考指标，不进九法/价值闸门，不输出买卖指令",
+  "weekly_rows": [
+    {
+      "week": "2026W41",
+      "date": "2026-10-09",
+      "color": "红",
+      "body_pct": 3.01,
+      "close": 13.0,
+      "volume": 118638.0
+    },
+    {
+      "week": "2026W42",
+      "date": "2026-10-16",
+      "color": "绿",
+      "body_pct": -3.3,
+      "close": 12.59,
+      "volume": 364764.0
+    },
+    {
+      "week": "2026W43",
+      "date": "2026-10-23",
+      "color": "红",
+      "body_pct": 8.0,
+      "close": 13.5,
+      "volume": 1966405.0
+    },
+    {
+      "week": "2026W44",
+      "date": "2026-10-30",
+      "color": "绿",
+      "body_pct": -15.71,
+      "close": 11.27,
+      "volume": 1036611.0
+    },
+    {
+      "week": "2026W45",
+      "date": "2026-11-06",
+      "color": "红",
+      "body_pct": 6.28,
+      "close": 12.19,
+      "volume": 549015.0
+    },
+    {
+      "week": "2026W46",
+      "date": "2026-11-13",
+      "color": "绿",
+      "body_pct": -2.53,
+      "close": 11.95,
+      "volume": 339835.0
+    },
+    {
+      "week": "2026W47",
+      "date": "2026-11-20",
+      "color": "绿",
+      "body_pct": -12.86,
+      "close": 10.37,
+      "volume": 291697.0
+    },
+    {
+      "week": "2026W48",
+      "date": "2026-11-27",
+      "color": "红",
+      "body_pct": 9.11,
+      "close": 11.14,
+      "volume": 395414.0
+    },
+    {
+      "week": "2026W49",
+      "date": "2026-12-02",
+      "color": "红",
+      "body_pct": 3.21,
+      "close": 11.56,
+      "volume": 275508.0
+    }
+  ],
+  "kind": "stock"
+}

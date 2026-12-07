@@ -1,0 +1,72 @@
+{
+ "symbol": "002050",
+ "name": "三花智控",
+ "chosen": {
+  "key": "tight|只做①|near10|009a",
+  "near": 10,
+  "exit": "009a",
+  "entry": "只做①",
+  "n": 25,
+  "win": 44.0,
+  "ret": 319.72,
+  "mdd": 42.73,
+  "calmar": 7.48,
+  "expo": 57.9,
+  "hold": 81.2,
+  "conc_ex_top1_year": 130.1,
+  "max_year_share": 0.442,
+  "nyears": 12,
+  "neighbor_spread_pp": 34.7,
+  "J1_platform": true,
+  "J2_concentration": true,
+  "J3_not_boundary": true,
+  "pass": true
+ },
+ "reason": "只做① 稳健最优（状态型可用）",
+ "only1_best": {
+  "key": "tight|只做①|near10|009a",
+  "n": 25,
+  "win": 44.0,
+  "ret": 319.72,
+  "mdd": 42.73,
+  "calmar": 7.48,
+  "pass": true
+ },
+ "or3_best": {
+  "key": "tight|三条OR|near12|008",
+  "n": 90,
+  "win": 44.4,
+  "ret": 222.61,
+  "mdd": 34.78,
+  "calmar": 6.4,
+  "pass": true
+ },
+ "ret_champion": {
+  "key": "tight|只做①|near15|009",
+  "n": 51,
+  "win": 56.9,
+  "ret": 2069.54,
+  "mdd": 35.05,
+  "calmar": 59.05,
+  "conc_ex_top1_year": 325.7,
+  "neighbor_spread_pp": null,
+  "pass": false
+ },
+ "main_cfg": {
+  "near": 10,
+  "exit": "009a",
+  "pair": [
+   1,
+   4
+  ],
+  "entry": "only1",
+  "label": "只做① · near10 · 009a",
+  "expect": [
+   25,
+   319.72
+  ],
+  "expect_mdd": 42.73,
+  "expect_calmar": 7.48
+ },
+ "disclosure": "机器定档（非用户指定）：只做① 稳健最优（状态型可用）；收益冠军 tight|只做①|near15|009 +2069.54% 因 邻域极差 Nonepp>50 悬崖 未选。"
+}

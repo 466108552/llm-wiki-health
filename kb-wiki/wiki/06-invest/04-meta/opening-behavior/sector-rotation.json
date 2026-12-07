@@ -1,0 +1,186 @@
+{
+ "meta": {
+  "method": "PL-SECTORROT-001-A 板块间轮动",
+  "built_at": "2026-12-04T19:37:04",
+  "data": "申万一级31行业周K(600根) + 上证000001 raw 日线聚周线；ISO周去重",
+  "universe_n": 31,
+  "range": [
+   "2015-04-10",
+   "2026-12-03"
+  ],
+  "n_weeks": 597,
+  "top_k": 5,
+  "stat_note": "z=二项原始值；z_conservative 按 sqrt(fw+1) 折减重叠窗口自相关，仅作方向性参考；|z_conservative|>1.96 才算稳健显著"
+ },
+ "dispersion_around_market": {
+  "n_weeks": 596,
+  "avg_disp_pct": 2.148,
+  "by_market_move": {
+   "up>0.5%": {
+    "n": 251,
+    "avg_disp_pct": 2.221
+   },
+   "down<-0.5%": {
+    "n": 225,
+    "avg_disp_pct": 2.176
+   },
+   "flat": {
+    "n": 120,
+    "avg_disp_pct": 1.943
+   }
+  },
+  "note": "31行业围绕大盘中线：横截面超额离散度；大盘大涨时离散略升"
+ },
+ "momentum_full_sample": {
+  "lb12w_fw4w": {
+   "n": 581,
+   "lead_win_rate_pct": 49.4,
+   "lead_avg_excess_pct": -0.21,
+   "lag_avg_excess_pct": -0.18,
+   "gap_pp": -0.03,
+   "z": -0.29,
+   "z_conservative": -0.13
+  },
+  "lb12w_fw12w": {
+   "n": 573,
+   "lead_win_rate_pct": 50.8,
+   "lead_avg_excess_pct": -0.69,
+   "lag_avg_excess_pct": -0.53,
+   "gap_pp": -0.16,
+   "z": 0.38,
+   "z_conservative": 0.11
+  },
+  "lb24w_fw12w": {
+   "n": 561,
+   "lead_win_rate_pct": 56.3,
+   "lead_avg_excess_pct": -0.34,
+   "lag_avg_excess_pct": -1.31,
+   "gap_pp": 0.97,
+   "z": 3.0,
+   "z_conservative": 0.83
+  },
+  "lb52w_fw12w": {
+   "n": 533,
+   "lead_win_rate_pct": 60.0,
+   "lead_avg_excess_pct": 0.2,
+   "lag_avg_excess_pct": -1.17,
+   "gap_pp": 1.37,
+   "z": 4.63,
+   "z_conservative": 1.28
+  },
+  "lb52w_fw26w": {
+   "n": 519,
+   "lead_win_rate_pct": 61.1,
+   "lead_avg_excess_pct": 0.59,
+   "lag_avg_excess_pct": -2.3,
+   "gap_pp": 2.89,
+   "z": 5.05,
+   "z_conservative": 0.97
+  }
+ },
+ "momentum_by_market_position": {
+  "low<30%": {
+   "n": 263,
+   "lead_win_rate_pct": 64.6,
+   "lead_avg_excess_pct": 0.44,
+   "lag_avg_excess_pct": -1.08,
+   "gap_pp": 1.52,
+   "z": 4.75,
+   "z_conservative": 1.32
+  },
+  "mid30-70%": {
+   "n": 151,
+   "lead_win_rate_pct": 45.7,
+   "lead_avg_excess_pct": -1.76,
+   "lag_avg_excess_pct": -0.82,
+   "gap_pp": -0.94,
+   "z": -1.06,
+   "z_conservative": -0.29
+  },
+  "high>70%": {
+   "n": 147,
+   "lead_win_rate_pct": 52.4,
+   "lead_avg_excess_pct": -0.29,
+   "lag_avg_excess_pct": -2.23,
+   "gap_pp": 1.94,
+   "z": 0.58,
+   "z_conservative": 0.16
+  }
+ },
+ "market_startup_segments": {
+  "n": 11,
+  "lead_win_rate_pct": 63.6,
+  "lead_avg_excess_pct": 1.16,
+  "lag_avg_excess_pct": -3.05,
+  "z": 0.9,
+  "cases": [
+   {
+    "date": "2017-01-06",
+    "mkt_fwd12w_pct": 2.1,
+    "lead_excess_pct": -3.08,
+    "lag_excess_pct": -2.85
+   },
+   {
+    "date": "2017-06-30",
+    "mkt_fwd12w_pct": 4.9,
+    "lead_excess_pct": 0.13,
+    "lag_excess_pct": 0.99
+   },
+   {
+    "date": "2018-01-05",
+    "mkt_fwd12w_pct": -6.8,
+    "lead_excess_pct": 0.09,
+    "lag_excess_pct": 4.51
+   },
+   {
+    "date": "2019-06-21",
+    "mkt_fwd12w_pct": 1.0,
+    "lead_excess_pct": 1.92,
+    "lag_excess_pct": -2.89
+   },
+   {
+    "date": "2020-02-21",
+    "mkt_fwd12w_pct": -5.8,
+    "lead_excess_pct": 7.21,
+    "lag_excess_pct": 3.01
+   },
+   {
+    "date": "2020-11-06",
+    "mkt_fwd12w_pct": 5.0,
+    "lead_excess_pct": 3.8,
+    "lag_excess_pct": -16.55
+   },
+   {
+    "date": "2021-04-02",
+    "mkt_fwd12w_pct": 3.5,
+    "lead_excess_pct": -0.83,
+    "lag_excess_pct": -4.11
+   },
+   {
+    "date": "2021-08-27",
+    "mkt_fwd12w_pct": 1.1,
+    "lead_excess_pct": 2.95,
+    "lag_excess_pct": 0.8
+   },
+   {
+    "date": "2023-07-28",
+    "mkt_fwd12w_pct": -8.2,
+    "lead_excess_pct": -4.03,
+    "lag_excess_pct": -3.4
+   },
+   {
+    "date": "2025-01-17",
+    "mkt_fwd12w_pct": -0.1,
+    "lead_excess_pct": 1.03,
+    "lag_excess_pct": -0.12
+   },
+   {
+    "date": "2026-04-17",
+    "mkt_fwd12w_pct": -1.4,
+    "lead_excess_pct": 3.61,
+    "lag_excess_pct": -12.97
+   }
+  ],
+  "note": "周线启动段样本少；与低位分层对照看抢跑是否在趋势初期领先"
+ }
+}

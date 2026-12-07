@@ -1,0 +1,86 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<title>600309 复权口径核对 · 截图(前复权) vs 回测(不复权)</title>
+<style>
+body{font-family:-apple-system,"PingFang SC",sans-serif;margin:0;background:#f6f7fb;color:#222}
+.wrap{max-width:1180px;margin:0 auto;padding:24px}
+h1{font-size:23px;margin:0 0 6px}h2{font-size:17px;margin:26px 0 10px;border-left:4px solid #2b5cff;padding-left:9px}
+.card{background:#fff;border:1px solid #e3e6ef;border-radius:8px;padding:14px 16px;margin:10px 0;overflow-x:auto}
+.boundary{background:#fff8e6;border:1px solid #f0d79a;border-radius:6px;padding:10px 13px;font-size:13px;line-height:1.7}
+table{border-collapse:collapse;width:100%;font-size:12.5px}th,td{border:1px solid #dfe3ee;padding:6px 8px;text-align:right}
+th{background:#f0f3fa;font-weight:600}td.l,th.l{text-align:left}
+.badge{display:inline-block;padding:1px 7px;border-radius:9px;font-size:11px}
+.ok{background:#e6f6ec;color:#1a7a3c}.warn{background:#fff0e6;color:#b45309}
+.up{color:#c0392b;font-weight:600}.dn{color:#1a7a3c;font-weight:600}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:12px 0}
+.kpi{background:#fff;border:1px solid #e3e6ef;border-radius:8px;padding:11px}
+.kpi .v{font-size:19px;font-weight:700;color:#2b5cff}.kpi .l{font-size:11.5px;color:#666;line-height:1.5}
+.note{font-size:12px;color:#666;margin-top:7px;line-height:1.6}
+.chart{height:320px}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script></head>
+<body><div class="wrap">
+<h1>600309 复权口径核对：截图(前复权) vs 回测(不复权)</h1>
+<div class="boundary"><b>缘由</b>：用户截图 2024-09-25 显示 <b>开 77.75 / 收 74.93 / 高 78.77 / 低 74.78</b>，而回测 JSON 用 80.54 / 77.72 / 81.56 / 77.57。经腾讯 fqkline 接口验证：<b>截图=前复权(qfq)</b>，逐位一致；<b>回测=不复权(raw)</b>，新浪 getKLineData。<b>两者都是正确数据，只是复权口径不同</b>。本页核对买卖价差异，并量化口径对回测结论的影响。非买卖建议。</div>
+
+<div class="kpis" id="kpis"></div>
+
+<h2>① 截图当日逐字段核对</h2>
+<div class="card"><table id="t1"></table>
+<div class="note">前复权价 = 不复权价 − 该日之后的累计分红回补。成交量两口径同源，完全一致。</div></div>
+
+<h2>② 8 笔买卖价：不复权 vs 前复权</h2>
+<div class="card"><table id="t2"></table>
+<div class="note">差额 = 不复权价 − 前复权价 = 该时点之后的累计分红，随时间递减至 0（2026-09 后无新分红）。买卖价在各自口径内部自洽，收益率差异来自分红回补与交叉日期微调。</div></div>
+
+<h2>③ 同一策略双口径回测对比</h2>
+<div class="card"><table id="t3"></table></div>
+<div class="card" id="c1" style="height:360px"></div>
+<div class="note" id="concl"></div>
+
+<h2>④ 两口径 MA5×MA72 交叉日期差异</h2>
+<div class="card"><table id="t4"></table>
+<div class="note">复权改变均线相对位置：前复权多出 2026-11-09 金叉 / 11-12 死叉一轮；2024-06 与 2026-09 死叉各后移 1 个交易日。</div></div>
+
+<h2>⑤ 结论</h2><div class="card" id="final"></div>
+<div class="note">数据源：新浪财经 getKLineData（不复权）、腾讯财经 fqkline qfq（前复权），均截至 2026-12-02。成本单边 0.1%，金叉收盘买 / 死叉收盘卖，只做多。样本仅 2024 起 8~9 笔，参数与口径敏感，不构成投资建议。</div>
+</div><script>
+const D={"meta":{"purpose":"复权口径核对：用户截图(前复权) vs 回测(不复权)","raw_source":"新浪 getKLineData（不复权）","qfq_source":"腾讯 fqkline qfq（前复权）","shot_date":"2024-09-25","note":"非买卖建议 R1/R5/R6"},"shot_check":[["开盘",77.75,77.75,80.54,2.7900000000000063,"<span class=\"badge ok\">截图=前复权</span>"],["收盘",74.93,74.93,77.72,2.789999999999992,"<span class=\"badge ok\">截图=前复权</span>"],["最高",78.77,78.77,81.56,2.7900000000000063,"<span class=\"badge ok\">截图=前复权</span>"],["最低",74.78,74.78,77.57,2.789999999999992,"<span class=\"badge ok\">截图=前复权</span>"],["成交量(万手)",24.69,24.69,24.69,0,"<span class=\"badge ok\">两口径同源</span>"]],"px_compare":[["买","2024-02-23",77.62,72.69,4.93,"该日后累计分红回补"],["卖","2024-06-20",84.04,80.73,3.31,"该日后累计分红回补"],["买","2024-09-25",77.72,74.93,2.79,"该日后累计分红回补"],["卖","2024-11-25",73.0,70.21,2.79,"该日后累计分红回补"],["买","2025-07-18",59.72,57.66,2.06,"该日后累计分红回补"],["卖","2025-10-20",60.86,58.8,2.06,"该日后累计分红回补"],["买","2025-11-11",67.95,65.89,2.06,"该日后累计分红回补"],["卖","2025-11-24",62.79,60.73,2.06,"该日后累计分红回补"],["买","2025-12-01",67.96,65.9,2.06,"该日后累计分红回补"],["卖","2026-03-20",77.0,74.94,2.06,"该日后累计分红回补"],["买","2026-04-07",86.27,84.21,2.06,"该日后累计分红回补"],["卖","2026-05-12",83.29,81.23,2.06,"该日后累计分红回补"],["买","2026-08-10",78.01,77.2,0.81,"该日后累计分红回补"],["卖","2026-08-18",73.27,72.46,0.81,"该日后累计分红回补"],["买","2026-08-20",75.16,74.35,0.81,"该日后累计分红回补"],["卖","2026-09-17",70.33,70.33,0.0,"无后续分红"]],"metrics_raw":{"n_trades":8,"win_rate":37.5,"total_return":-8.66,"benchmark_return":-9.18,"excess":0.52,"max_drawdown":30.94,"exposure":43.1,"expectancy":-0.965,"avg_hold_days":38.0},"metrics_qfq":{"n_trades":9,"win_rate":33.3,"total_return":-9.73,"benchmark_return":-2.84,"excess":-6.89,"max_drawdown":33.14,"exposure":43.8,"expectancy":-0.977,"avg_hold_days":34.3},"metrics_qfq_nextopen":{"n_trades":9,"win_rate":33.3,"total_return":-11.87,"benchmark_return":-2.84,"excess":-9.03,"max_drawdown":34.15,"exposure":43.8,"expectancy":-1.256,"avg_hold_days":34.3},"cross_diff":[["2024-06-20死叉","仅不复权","对应前复权中后移 1 个交易日"],["2024-06-21死叉","仅前复权","复权改变均线相对位置，多出一轮短交易"],["2026-09-17死叉","仅不复权","对应前复权中后移 1 个交易日"],["2026-09-18死叉","仅前复权","复权改变均线相对位置，多出一轮短交易"],["2026-11-09金叉","仅前复权","复权改变均线相对位置，多出一轮短交易"],["2026-11-12死叉","仅前复权","复权改变均线相对位置，多出一轮短交易"]],"concl":"<p><b>关键发现：复权口径改变结论。</b>原报告用<b>不复权</b>：策略 -8.66% vs 基准 -9.18%，超额 <b>+0.52pp</b>（看似略跑赢）。换成截图所用的<b>前复权</b>：策略 -9.73% vs 基准 -2.84%，超额 <b>-6.89pp</b>（明显跑输）。</p><p><b>原因</b>：前复权把分红加回价格序列，买入持有基准从 -9.18% 抬升到 -2.84%（+6.34pp）；策略只在场 43.8% 时间，分红回补只吃到一部分，且多出一轮亏损短交易（2026-11-09→11-12，−4.80%）。<b>原报告那 +0.52pp 的「微弱优势」是基准漏算分红造成的假象。</b></p><p>换次日开盘成交，前复权版本进一步恶化到 -11.87%（超额 -9.03pp）。</p>","final":"<p><b>对你最初问题的回答</b>：核对无误——8 笔交易在<b>各自口径内部</b>买价/卖价都等于对应交叉日收盘价，16/16 精确一致。但你截图看的是<b>前复权</b>，回测用的是<b>不复权</b>，所以绝对价格差 2.79~4.94 元；两套价格都对，不能混用。</p><p><b>对结论的影响</b>：原报告「金叉入场死叉出场」的全部收益数字都基于不复权，未计入 2024–2026 的现金分红。按前复权（含分红回补）重算，<b>胜率 37.5%→33.3%、总收益 -8.66%→-9.73%、超额 +0.52pp→-6.89pp</b>，「跑赢基准」不再成立。真实投资应以前复权口径评估。</p><p><b>口径建议</b>：后续所有收益/胜率回测统一用<b>前复权</b>（含分红），不复权仅用于交叉信号与结构分析的价格展示。两者不可混算收益率。</p>"};
+const f2=x=>x==null?'—':Number(x).toFixed(2);
+document.getElementById('kpis').innerHTML=[
+ ['截图价核对','前复权 ✅','与腾讯 qfq 逐位一致'],
+ ['回测口径','不复权','新浪 getKLineData'],
+ ['2024-09-25 差额','−2.79 元','不复权 77.72 → 前复权 74.93'],
+ ['超额结论','+0.52 → −6.89pp','换口径后由胜转负']
+].map(x=>'<div class="kpi"><div class="v">'+x[1]+'</div><div class="l">'+x[0]+'<br>'+x[2]+'</div></div>').join('');
+
+document.getElementById('t1').innerHTML='<tr><th class="l">字段</th><th>截图(前复权)</th><th>腾讯qfq</th><th>回测(不复权)</th><th>差额(raw−qfq)</th><th>核对</th></tr>'+
+ D.shot_check.map(r=>'<tr><td class="l">'+r[0]+'</td><td>'+f2(r[1])+'</td><td>'+f2(r[2])+'</td><td>'+f2(r[3])+'</td><td>'+f2(r[4])+'</td><td>'+r[5]+'</td></tr>').join('');
+
+document.getElementById('t2').innerHTML='<tr><th class="l">方向</th><th class="l">信号日</th><th>不复权价</th><th>前复权价</th><th>差额</th><th class="l">说明</th></tr>'+
+ D.px_compare.map(r=>'<tr><td class="l"><span class="badge '+(r[0]==='买'?'up':'dn')+'">'+r[0]+'</span></td><td class="l">'+r[1]+'</td><td>'+f2(r[2])+'</td><td>'+f2(r[3])+'</td><td>'+f2(r[4])+'</td><td class="l">'+r[5]+'</td></tr>').join('');
+
+const keys=[['胜率','win_rate','%'],['策略总收益','total_return','%'],['买入持有基准','benchmark_return','%'],['超额','excess','pp'],['最大回撤','max_drawdown','%'],['在场时间','exposure','%'],['交易笔数','n_trades','']];
+document.getElementById('t3').innerHTML='<tr><th class="l">指标</th><th>不复权(原报告)</th><th>前复权(截图口径)</th><th>差异</th></tr>'+
+ keys.map(k=>{const a=D.metrics_raw[k[1]],b=D.metrics_qfq[k[1]],d=b-a;
+  return '<tr><td class="l">'+k[0]+'</td><td>'+f2(a)+k[2]+'</td><td>'+f2(b)+k[2]+'</td><td class="'+(d>0?'up':'dn')+'">'+(d>0?'+':'')+f2(d)+k[2]+'</td></tr>'}).join('');
+
+(function(){
+ const kk=['win_rate','total_return','benchmark_return','excess'];
+ const nm=['胜率','策略收益','基准收益','超额'];
+ echarts.init(document.getElementById('c1')).setOption({
+  title:{text:'双口径核心指标对比（不复权 vs 前复权）',left:'center',textStyle:{fontSize:13}},
+  tooltip:{trigger:'axis',valueFormatter:v=>v+'%'},legend:{data:['不复权','前复权'],top:24},
+  grid:{left:50,right:20,top:58,bottom:36},
+  xAxis:{type:'category',data:nm,axisLabel:{fontSize:11}},
+  yAxis:{type:'value',axisLabel:{formatter:'{value}%'},splitLine:{lineStyle:{type:'dashed'}}},
+  series:[{name:'不复权',type:'bar',data:kk.map(k=>D.metrics_raw[k]),itemStyle:{color:'#8fa4d8'},label:{show:true,position:'top',fontSize:10,formatter:p=>p.value+'%'}},
+          {name:'前复权',type:'bar',data:kk.map(k=>D.metrics_qfq[k]),itemStyle:{color:'#2b5cff'},label:{show:true,position:'top',fontSize:10,formatter:p=>p.value+'%'}}]
+ });
+})();
+
+document.getElementById('t4').innerHTML='<tr><th class="l">日期+类型</th><th class="l">存在于</th><th class="l">说明</th></tr>'+
+ D.cross_diff.map(r=>'<tr><td class="l">'+r[0]+'</td><td class="l">'+r[1]+'</td><td class="l">'+r[2]+'</td></tr>').join('');
+
+document.getElementById('concl').innerHTML=D.concl;
+document.getElementById('final').innerHTML=D.final;
+</script></body></html>

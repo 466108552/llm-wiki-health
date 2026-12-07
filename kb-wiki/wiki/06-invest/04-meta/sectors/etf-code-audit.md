@@ -2,8 +2,8 @@
 title: "ETF 锚点代码核验 — 外部方案 33 条锚点的逐条对账"
 aliases: [ETF代码核验, 锚点核验, etf-code-audit]
 tags: [kind:index, invest:foundation, meta:decision]
-created: 2026-11-29
-updated: 2026-11-29
+created: 2026-12-01
+updated: 2026-12-01
 status: published
 type: index
 layer: L4
@@ -136,4 +136,4 @@ generated_by: scripts/build_etf_anchors.py
 - [[wiki/06-invest/04-meta/universe/universe.csv\|标的池]] · [[wiki/06-invest/00-dashboard\|总览仪表盘]]
 - `config/etf-anchors-audit.csv` —— 本文的人工核验清单（改判据改这里，不改脚本）
 
-> 数据时点：2026-11-29T19:25:22+08:00　|　ETF 全集 1684 只　|　重跑：`python3 scripts/build_etf_anchors.py`
+> 数据时点：2026-12-01T23:54:19+08:00　|　ETF 全集 1684 只　|　重跑：`python3 scripts/build_etf_anchors.py`

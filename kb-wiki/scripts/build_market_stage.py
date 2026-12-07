@@ -347,9 +347,39 @@ def evaluate(code: str, target: str | None = None,
     up_dirs = all(v is not None and v > 0 for v in slopes.values())
     dn_dirs = all(v is not None and v < 0 for v in slopes.values())
 
-    spread_5_12 = abs(lines["ma5"] - lines["ma12"]) / lines["ma12"] * 100
-    spread_12_72 = abs(lines["ma12"] - lines["ma72"]) / lines["ma72"] * 100
-    spread_20_60 = abs(lines["ma20"] - lines["ma60"]) / lines["ma60"] * 100
+    # 新股/次新股样本不足时 ma72 或 ma60 可能为 None（如 688836 仅 70 根日K，
+    # 2026-12-02 实证）→ 该项 spread 记 None 并由下游按「缺数据」处理，不崩溃。
+    def _spread(a, b):
+        if a is None or b is None or b == 0:
+            return None
+        return abs(a - b) / b * 100
+
+    spread_5_12 = _spread(lines["ma5"], lines["ma12"])
+    spread_12_72 = _spread(lines["ma12"], lines["ma72"])
+    spread_20_60 = _spread(lines["ma20"], lines["ma60"])
+
+    def _spread_fmt(x) -> str:
+        return f"{x:.2f}%" if x is not None else "缺(样本不足)"
+
+    def _spread_ok(x) -> bool | None:
+        return None if x is None else x < TH["ma_spread_pct"]
+
+    def _n(x, plus=False) -> str:
+        """None 安全格式化：新股样本不足时 slope/ma 可为 None，不得崩脚本。"""
+        if x is None:
+            return "缺"
+        return f"{x:+.2f}%" if plus else f"{x:.2f}"
+
+    def _chain(a, b, c, op) -> bool | None:
+        """三线排列 None 安全：任一均线无效（新股样本不足）→ 缺数据，不判 False。"""
+        if a is None or b is None or c is None:
+            return None
+        return (a > b > c) if op == ">" else (a < b < c)
+
+    def _above(price, *mas) -> bool | None:
+        if price is None or any(m is None for m in mas):
+            return None
+        return all(price > m for m in mas)
 
     hi, lo = aux["high_20d"], aux["low_20d"]
     phi, plo = aux["high_prev_20d"], aux["low_prev_20d"]
@@ -386,9 +416,9 @@ def evaluate(code: str, target: str | None = None,
         "priority": 1, "stage": "上涨格局",
         "checks": [
             chk("三线方向皆多（原文口径）", up_dirs,
-                f"MA5 {slopes['ma5']:+.2f}% / MA12 {slopes['ma12']:+.2f}% / MA72 {slopes['ma72']:+.2f}%"),
-            chk("三线多头排列", lines["ma5"] > lines["ma12"] > lines["ma72"],
-                f"MA5 {lines['ma5']:.2f} / MA12 {lines['ma12']:.2f} / MA72 {lines['ma72']:.2f}", "加强"),
+                f"MA5 {_n(slopes['ma5'], True)} / MA12 {_n(slopes['ma12'], True)} / MA72 {_n(slopes['ma72'], True)}"),
+            chk("三线多头排列", _chain(lines["ma5"], lines["ma12"], lines["ma72"], ">"),
+                f"MA5 {_n(lines['ma5'])} / MA12 {_n(lines['ma12'])} / MA72 {_n(lines['ma72'])}", "加强"),
             chk("结构：创20日新高或回撤未破前低", new_high or hold_low,
                 f"20日高 {hi} / 前高 {phi}（{'创新高' if new_high else '未创新高'}）；"
                 f"20日低 {lo} / 前低 {plo}（{'未破前低' if hold_low else '已破前低'}）"),
@@ -396,9 +426,9 @@ def evaluate(code: str, target: str | None = None,
                 f"MA5量/MA20量 = {vol_txt}"),
             chk("指数同步（指数向上或个股强于指数）", idx_up, idx_fmt()),
             chk("价格相对三线位置（价站上≠线向上）",
-                close > lines["ma5"] and close > lines["ma12"] and close > lines["ma72"],
-                f"收盘 {close} vs MA5 {lines['ma5']:.2f} / MA12 {lines['ma12']:.2f} / "
-                f"MA72 {lines['ma72']:.2f}（价站上≠线向上）", "记录"),
+                _above(close, lines["ma5"], lines["ma12"], lines["ma72"]),
+                f"收盘 {close} vs MA5 {_n(lines['ma5'])} / MA12 {_n(lines['ma12'])} / "
+                f"MA72 {_n(lines['ma72'])}（价站上≠线向上）", "记录"),
         ],
     })
 
@@ -407,9 +437,9 @@ def evaluate(code: str, target: str | None = None,
         "priority": 2, "stage": "下跌格局",
         "checks": [
             chk("三线方向皆空", dn_dirs,
-                f"MA5 {slopes['ma5']:+.2f}% / MA12 {slopes['ma12']:+.2f}% / MA72 {slopes['ma72']:+.2f}%"),
-            chk("三线空头排列", lines["ma5"] < lines["ma12"] < lines["ma72"],
-                f"MA5 {lines['ma5']:.2f} / MA12 {lines['ma12']:.2f} / MA72 {lines['ma72']:.2f}", "加强"),
+                f"MA5 {_n(slopes['ma5'], True)} / MA12 {_n(slopes['ma12'], True)} / MA72 {_n(slopes['ma72'], True)}"),
+            chk("三线空头排列", _chain(lines["ma5"], lines["ma12"], lines["ma72"], "<"),
+                f"MA5 {_n(lines['ma5'])} / MA12 {_n(lines['ma12'])} / MA72 {_n(lines['ma72'])}", "加强"),
             chk("结构：创20日新低或反弹未过前高", new_low or hold_high,
                 f"20日低 {lo} / 前低 {plo}（{'创新低' if new_low else '未创新低'}）；"
                 f"20日高 {hi} / 前高 {phi}（{'未过前高' if hold_high else '已过前高'}）"),
@@ -425,12 +455,12 @@ def evaluate(code: str, target: str | None = None,
         "priority": 3, "stage": "震荡反弹",
         "checks": [
             chk("三线未成多头（MA5 < MA12）且中期已转多或短期转强",
-                (lines["ma5"] < lines["ma12"] and just_golden) or (slopes["ma5"] or 0) > 0,
-                f"MA5 {lines['ma5']:.2f} vs MA12 {lines['ma12']:.2f}；"
+                (lambda a, b: None if a is None or b is None else (a < b and just_golden) or (slopes["ma5"] or 0) > 0)(lines["ma5"], lines["ma12"]),
+                f"MA5 {_n(lines['ma5'])} vs MA12 {_n(lines['ma12'])}；"
                 f"MA12×MA72 最近 {m12_x['type'] if m12_x else '无交叉'}"
                 + (f" @ {m12_x['date']}（{m12_x['bars_ago']} 根前）" if m12_x else "")
-                + f"；MA5 斜率 {slopes['ma5']:+.2f}%"),
-            chk("MA20 斜率转正（辅助）", (slopes["ma20"] or 0) > 0, f"MA20 斜率 {slopes['ma20']:+.2f}%"),
+                + f"；MA5 斜率 {_n(slopes['ma5'], True)}"),
+            chk("MA20 斜率转正（辅助）", (slopes["ma20"] or 0) > 0, f"MA20 斜率 {_n(slopes['ma20'], True)}"),
             chk("自 20 日低点回升但未创 20 日新高", close > lo and not new_high,
                 f"收盘 {close} vs 20日低 {lo}；20日高 {hi} vs 前高 {phi}"),
             chk("量能未极端缩量（0.8–1.5）", None if v is None else 0.8 <= v <= 1.5,
@@ -444,10 +474,10 @@ def evaluate(code: str, target: str | None = None,
         "priority": 4, "stage": "震荡洗盘",
         "checks": [
             chk(f"三线交织（两两差距 < {TH['ma_spread_pct']}%）",
-                spread_5_12 < TH["ma_spread_pct"] and spread_12_72 < TH["ma_spread_pct"],
-                f"|MA5−MA12|/MA12 = {spread_5_12:.2f}%；|MA12−MA72|/MA72 = {spread_12_72:.2f}%"),
-            chk(f"MA20/60 缠绕（< {TH['ma_spread_pct']}%）", spread_20_60 < TH["ma_spread_pct"],
-                f"|MA20−MA60|/MA60 = {spread_20_60:.2f}%", "加强"),
+                (lambda a, b: None if a is None or b is None else a < TH["ma_spread_pct"] and b < TH["ma_spread_pct"])(spread_5_12, spread_12_72),
+                f"|MA5−MA12|/MA12 = {_spread_fmt(spread_5_12)}；|MA12−MA72|/MA72 = {_spread_fmt(spread_12_72)}"),
+            chk(f"MA20/60 缠绕（< {TH['ma_spread_pct']}%）", _spread_ok(spread_20_60),
+                f"|MA20−MA60|/MA60 = {_spread_fmt(spread_20_60)}", "加强"),
             chk("结构：不创新高也不创新低（振幅收敛）", (not new_high) and (not new_low),
                 f"20日高 {hi} vs 前高 {phi}；20日低 {lo} vs 前低 {plo}"),
             chk(f"量能 < {TH['vol_shrink']}（明显缩量）", None if v is None else v < TH["vol_shrink"],
@@ -461,9 +491,10 @@ def evaluate(code: str, target: str | None = None,
         "priority": 5, "stage": "震荡整理",
         "checks": [
             chk("三线交织（间距不限）或轻微空头",
-                (spread_5_12 < TH["ma_spread_pct"] and spread_12_72 < TH["ma_spread_pct"])
-                or (lines["ma5"] < lines["ma12"] and not dn_dirs),
-                f"排列 {alignment.get('tag')}；间距 {spread_5_12:.2f}% / {spread_12_72:.2f}%"),
+                (lambda a, b: None if a is None or b is None else
+                 (a < TH["ma_spread_pct"] and b < TH["ma_spread_pct"])
+                 or (lines["ma5"] < lines["ma12"] and not dn_dirs))(spread_5_12, spread_12_72),
+                f"排列 {alignment.get('tag')}；间距 {_spread_fmt(spread_5_12)} / {_spread_fmt(spread_12_72)}"),
             chk("区间震荡（高低点无收敛，不判）", None, "定性项，本库不做量化（记录不否决）", "记录"),
             chk(f"量能 {TH['vol_flat'][0]}–{TH['vol_flat'][1]}（平稳）",
                 None if v is None else TH["vol_flat"][0] <= v <= TH["vol_flat"][1],

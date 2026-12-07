@@ -16,9 +16,9 @@ confidence: high
 
 | 模板 | 用途 |
 |------|------|
-| [[wiki/06-invest/10-chan/04-templates/concept|concept]] | 核心概念页 |
-| [[wiki/06-invest/10-chan/04-templates/tracking|tracking]] | 个股缠论追踪页 |
-| [[wiki/06-invest/10-chan/04-templates/review|review]] | 月度技术面复盘页 |
+| [[wiki/06-invest/10-chan/04-templates/concept\|concept]] | 核心概念页 |
+| [[wiki/06-invest/10-chan/04-templates/tracking\|tracking]] | 个股缠论追踪页 |
+| [[wiki/06-invest/10-chan/04-templates/review\|review]] | 月度技术面复盘页 |
 
 ## 关联
 - [[wiki/06-invest/10-chan/_index|缠论域入口]]

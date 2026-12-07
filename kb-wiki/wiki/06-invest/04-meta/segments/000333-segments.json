@@ -1,0 +1,185 @@
+{
+  "code": "000333",
+  "name": "美的集团",
+  "date": "2026-06-30",
+  "confidence": "medium",
+  "confidence_note": "东财 F10 转述年报/半年报「分部报告」，非一手 PDF；分部划分口径可能逐年调整，跨年比较须核年报原文",
+  "by_product": [
+    {
+      "code": "000333",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "智能家居业务",
+      "revenue_yi": 1743.41,
+      "revenue_ratio_pct": 67.04,
+      "cost_yi": 1256.14,
+      "gross_margin_pct": 27.95,
+      "note": ""
+    },
+    {
+      "code": "000333",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "商业及工业解决方案",
+      "revenue_yi": 666.66,
+      "revenue_ratio_pct": 25.64,
+      "cost_yi": 527.76,
+      "gross_margin_pct": 20.84,
+      "note": ""
+    },
+    {
+      "code": "000333",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "其中:商业及工业解决方案-楼宇科技",
+      "revenue_yi": 216.25,
+      "revenue_ratio_pct": 8.32,
+      "cost_yi": 152.21,
+      "gross_margin_pct": 29.61,
+      "note": ""
+    },
+    {
+      "code": "000333",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "其他",
+      "revenue_yi": 190.36,
+      "revenue_ratio_pct": 7.32,
+      "cost_yi": 159.77,
+      "gross_margin_pct": 16.07,
+      "note": ""
+    },
+    {
+      "code": "000333",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "其中:商业及工业解决方案-机器人与自动化",
+      "revenue_yi": 166.21,
+      "revenue_ratio_pct": 6.39,
+      "cost_yi": 131.47,
+      "gross_margin_pct": 20.9,
+      "note": ""
+    },
+    {
+      "code": "000333",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "其中:商业及工业解决方案-其他业务",
+      "revenue_yi": 152.82,
+      "revenue_ratio_pct": 5.88,
+      "cost_yi": 132.07,
+      "gross_margin_pct": 13.58,
+      "note": ""
+    },
+    {
+      "code": "000333",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "其中:商业及工业解决方案-工业技术",
+      "revenue_yi": 131.38,
+      "revenue_ratio_pct": 5.05,
+      "cost_yi": 112.0,
+      "gross_margin_pct": 14.75,
+      "note": ""
+    }
+  ],
+  "by_region": [
+    {
+      "code": "000333",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "国内",
+      "revenue_yi": 1469.15,
+      "revenue_ratio_pct": 56.5,
+      "cost_yi": 1109.73,
+      "gross_margin_pct": 24.46,
+      "note": ""
+    },
+    {
+      "code": "000333",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "海外",
+      "revenue_yi": 1131.27,
+      "revenue_ratio_pct": 43.5,
+      "cost_yi": 833.94,
+      "gross_margin_pct": 26.28,
+      "note": ""
+    }
+  ],
+  "by_industry": [
+    {
+      "code": "000333",
+      "date": "2026-06-30",
+      "dim": "按行业",
+      "item": "制造业",
+      "revenue_yi": 2334.83,
+      "revenue_ratio_pct": 89.79,
+      "cost_yi": 1714.97,
+      "gross_margin_pct": 26.55,
+      "note": ""
+    },
+    {
+      "code": "000333",
+      "date": "2026-06-30",
+      "dim": "按行业",
+      "item": "其他业务",
+      "revenue_yi": 265.59,
+      "revenue_ratio_pct": 10.21,
+      "cost_yi": 228.69,
+      "gross_margin_pct": 13.89,
+      "note": ""
+    }
+  ],
+  "overseas_revenue_ratio_pct": 43.5,
+  "domestic_revenue_ratio_pct": 56.5,
+  "blended_gross_margin_pct": 24.36,
+  "industry_gross_margin_pct": 25.26,
+  "margin_gap_pct": -0.9,
+  "margin_gap_ok": true,
+  "checks": [
+    {
+      "dim": "按产品",
+      "ratio_sum_pct": 125.64,
+      "ok": false
+    },
+    {
+      "dim": "按地区",
+      "ratio_sum_pct": 100.0,
+      "ok": true
+    },
+    {
+      "dim": "按行业",
+      "ratio_sum_pct": 100.0,
+      "ok": true
+    }
+  ],
+  "history_dates": [
+    "2026-06-30",
+    "2025-12-31",
+    "2025-09-30",
+    "2025-06-30",
+    "2024-12-31",
+    "2024-06-30",
+    "2023-12-31",
+    "2023-06-30",
+    "2022-12-31",
+    "2022-06-30",
+    "2021-12-31",
+    "2021-06-30",
+    "2020-12-31",
+    "2020-06-30",
+    "2019-12-31",
+    "2019-06-30",
+    "2018-12-31",
+    "2018-06-30",
+    "2017-12-31",
+    "2017-06-30",
+    "2016-12-31"
+  ],
+  "caveats": [
+    "分部毛利率为公司披露口径，含分摊假设；不可与同业分部直接横比",
+    "「智能硬件」等合并口径可能跨年调整（如 AI 眼镜并入口径变化），趋势判断须回年报原文",
+    "占比合计与加权毛利率两项校验见 checks / margin_gap_pct，不通过则本摘要不可用于结论"
+  ]
+}

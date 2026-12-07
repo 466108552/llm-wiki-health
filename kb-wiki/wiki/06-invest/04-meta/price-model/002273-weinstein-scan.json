@@ -1,0 +1,730 @@
+{
+ "meta": {
+  "rule": "温斯坦四阶段（Stage Analysis）局部接法证伪",
+  "src": "SRC-20261205-WEINSTEIN-001",
+  "stage_ma": "MA150 ≈ 30周均线；斜率窗口 20 日",
+  "note": "W1/W4 只约束②③ ⇒ only1 档天然无作用域，判 SCOPE_OK 不判无效"
+ },
+ "symbols": {
+  "002273": {
+   "symbol": "002273",
+   "params": {
+    "near": 6.0,
+    "pair": [
+     1,
+     4
+    ],
+    "or3": false,
+    "exit": "007",
+    "start": "2012-01-04",
+    "rs_bench": "399001"
+   },
+   "baseline": {
+    "n": 44,
+    "win": 47.7,
+    "ret": 574.14,
+    "mdd": 38.79,
+    "calmar": 14.8,
+    "expo": 66.6,
+    "avg_hold": 53.8
+   },
+   "tests": [
+    {
+     "group": "①W1_Stage2过滤",
+     "name": "只在Stage2(价>MA150且MA150上倾)允许②③",
+     "kw": {
+      "stage_entry": "stage2"
+     },
+     "kpi": {
+      "n": 44,
+      "win": 47.7,
+      "ret": 574.14,
+      "mdd": 38.79,
+      "calmar": 14.8,
+      "expo": 66.6,
+      "avg_hold": 53.8
+     },
+     "delta_ret": 0.0,
+     "delta_mdd": 0.0,
+     "same_trades": 44
+    },
+    {
+     "group": "②W2_Stage4禁仓",
+     "name": "Stage4内禁止一切新开仓",
+     "kw": {
+      "stage_block": "stage4"
+     },
+     "kpi": {
+      "n": 36,
+      "win": 47.2,
+      "ret": 168.95,
+      "mdd": 39.38,
+      "calmar": 4.29,
+      "expo": 51.4,
+      "avg_hold": 50.8
+     },
+     "delta_ret": -405.19,
+     "delta_mdd": 0.59,
+     "same_trades": 32
+    },
+    {
+     "group": "③W3_①仓Stage4离场",
+     "name": "①仓进入Stage4即离场",
+     "kw": {
+      "stage_exit1": true
+     },
+     "kpi": {
+      "n": 98,
+      "win": 43.9,
+      "ret": 9.38,
+      "mdd": 65.06,
+      "calmar": 0.14,
+      "expo": 34.6,
+      "avg_hold": 12.6
+     },
+     "delta_ret": -564.76,
+     "delta_mdd": 26.27,
+     "same_trades": 23
+    },
+    {
+     "group": "④W4_RS过滤",
+     "name": "只在RS(个股/399001)>MA60且上倾时允许②③",
+     "kw": {
+      "stage_entry": "rs",
+      "rs_close": "<bench-series>",
+      "rs_ma": 60
+     },
+     "kpi": {
+      "n": 44,
+      "win": 47.7,
+      "ret": 574.14,
+      "mdd": 38.79,
+      "calmar": 14.8,
+      "expo": 66.6,
+      "avg_hold": 53.8
+     },
+     "delta_ret": 0.0,
+     "delta_mdd": 0.0,
+     "same_trades": 44
+    },
+    {
+     "group": "④W4_RS过滤",
+     "name": "只在RS(个股/399001)>MA100且上倾时允许②③",
+     "kw": {
+      "stage_entry": "rs",
+      "rs_close": "<bench-series>",
+      "rs_ma": 100
+     },
+     "kpi": {
+      "n": 44,
+      "win": 47.7,
+      "ret": 574.14,
+      "mdd": 38.79,
+      "calmar": 14.8,
+      "expo": 66.6,
+      "avg_hold": 53.8
+     },
+     "delta_ret": 0.0,
+     "delta_mdd": 0.0,
+     "same_trades": 44
+    },
+    {
+     "group": "④W4_RS过滤",
+     "name": "只在RS(个股/399001)>MA150且上倾时允许②③",
+     "kw": {
+      "stage_entry": "rs",
+      "rs_close": "<bench-series>",
+      "rs_ma": 150
+     },
+     "kpi": {
+      "n": 44,
+      "win": 47.7,
+      "ret": 574.14,
+      "mdd": 38.79,
+      "calmar": 14.8,
+      "expo": 66.6,
+      "avg_hold": 53.8
+     },
+     "delta_ret": 0.0,
+     "delta_mdd": 0.0,
+     "same_trades": 44
+    },
+    {
+     "group": "④W4_RS过滤",
+     "name": "只在RS(个股/399001)>MA200且上倾时允许②③",
+     "kw": {
+      "stage_entry": "rs",
+      "rs_close": "<bench-series>",
+      "rs_ma": 200
+     },
+     "kpi": {
+      "n": 44,
+      "win": 47.7,
+      "ret": 574.14,
+      "mdd": 38.79,
+      "calmar": 14.8,
+      "expo": 66.6,
+      "avg_hold": 53.8
+     },
+     "delta_ret": 0.0,
+     "delta_mdd": 0.0,
+     "same_trades": 44
+    },
+    {
+     "group": "⑤W5_MA邻域·W2",
+     "name": "Stage4禁仓·MA100",
+     "kw": {
+      "stage_block": "stage4",
+      "stage_ma": 100
+     },
+     "kpi": {
+      "n": 35,
+      "win": 51.4,
+      "ret": 281.26,
+      "mdd": 34.88,
+      "calmar": 8.06,
+      "expo": 50.6,
+      "avg_hold": 51.5
+     },
+     "delta_ret": -292.88,
+     "delta_mdd": -3.91,
+     "same_trades": 33
+    },
+    {
+     "group": "⑥W5_MA邻域·W3",
+     "name": "①仓Stage4离场·MA100",
+     "kw": {
+      "stage_exit1": true,
+      "stage_ma": 100
+     },
+     "kpi": {
+      "n": 98,
+      "win": 41.8,
+      "ret": 9.02,
+      "mdd": 64.4,
+      "calmar": 0.14,
+      "expo": 28.6,
+      "avg_hold": 10.4
+     },
+     "delta_ret": -565.12,
+     "delta_mdd": 25.61,
+     "same_trades": 24
+    },
+    {
+     "group": "⑤W5_MA邻域·W2",
+     "name": "Stage4禁仓·MA120",
+     "kw": {
+      "stage_block": "stage4",
+      "stage_ma": 120
+     },
+     "kpi": {
+      "n": 35,
+      "win": 48.6,
+      "ret": 173.47,
+      "mdd": 34.88,
+      "calmar": 4.97,
+      "expo": 51.8,
+      "avg_hold": 52.7
+     },
+     "delta_ret": -400.67,
+     "delta_mdd": -3.91,
+     "same_trades": 30
+    },
+    {
+     "group": "⑥W5_MA邻域·W3",
+     "name": "①仓Stage4离场·MA120",
+     "kw": {
+      "stage_exit1": true,
+      "stage_ma": 120
+     },
+     "kpi": {
+      "n": 99,
+      "win": 44.4,
+      "ret": 8.76,
+      "mdd": 63.65,
+      "calmar": 0.14,
+      "expo": 30.2,
+      "avg_hold": 10.9
+     },
+     "delta_ret": -565.38,
+     "delta_mdd": 24.86,
+     "same_trades": 22
+    },
+    {
+     "group": "⑤W5_MA邻域·W2",
+     "name": "Stage4禁仓·MA150",
+     "kw": {
+      "stage_block": "stage4",
+      "stage_ma": 150
+     },
+     "kpi": {
+      "n": 36,
+      "win": 47.2,
+      "ret": 168.95,
+      "mdd": 39.38,
+      "calmar": 4.29,
+      "expo": 51.4,
+      "avg_hold": 50.8
+     },
+     "delta_ret": -405.19,
+     "delta_mdd": 0.59,
+     "same_trades": 32
+    },
+    {
+     "group": "⑥W5_MA邻域·W3",
+     "name": "①仓Stage4离场·MA150",
+     "kw": {
+      "stage_exit1": true,
+      "stage_ma": 150
+     },
+     "kpi": {
+      "n": 98,
+      "win": 43.9,
+      "ret": 9.38,
+      "mdd": 65.06,
+      "calmar": 0.14,
+      "expo": 34.6,
+      "avg_hold": 12.6
+     },
+     "delta_ret": -564.76,
+     "delta_mdd": 26.27,
+     "same_trades": 23
+    },
+    {
+     "group": "⑤W5_MA邻域·W2",
+     "name": "Stage4禁仓·MA180",
+     "kw": {
+      "stage_block": "stage4",
+      "stage_ma": 180
+     },
+     "kpi": {
+      "n": 36,
+      "win": 44.4,
+      "ret": 101.73,
+      "mdd": 39.38,
+      "calmar": 2.58,
+      "expo": 52.0,
+      "avg_hold": 51.4
+     },
+     "delta_ret": -472.41,
+     "delta_mdd": 0.59,
+     "same_trades": 31
+    },
+    {
+     "group": "⑥W5_MA邻域·W3",
+     "name": "①仓Stage4离场·MA180",
+     "kw": {
+      "stage_exit1": true,
+      "stage_ma": 180
+     },
+     "kpi": {
+      "n": 95,
+      "win": 46.3,
+      "ret": 22.39,
+      "mdd": 66.03,
+      "calmar": 0.34,
+      "expo": 39.4,
+      "avg_hold": 14.8
+     },
+     "delta_ret": -551.75,
+     "delta_mdd": 27.24,
+     "same_trades": 22
+    },
+    {
+     "group": "⑤W5_MA邻域·W2",
+     "name": "Stage4禁仓·MA200",
+     "kw": {
+      "stage_block": "stage4",
+      "stage_ma": 200
+     },
+     "kpi": {
+      "n": 34,
+      "win": 47.1,
+      "ret": 124.45,
+      "mdd": 39.38,
+      "calmar": 3.16,
+      "expo": 50.7,
+      "avg_hold": 53.1
+     },
+     "delta_ret": -449.69,
+     "delta_mdd": 0.59,
+     "same_trades": 30
+    },
+    {
+     "group": "⑥W5_MA邻域·W3",
+     "name": "①仓Stage4离场·MA200",
+     "kw": {
+      "stage_exit1": true,
+      "stage_ma": 200
+     },
+     "kpi": {
+      "n": 95,
+      "win": 45.3,
+      "ret": 12.7,
+      "mdd": 72.95,
+      "calmar": 0.17,
+      "expo": 37.5,
+      "avg_hold": 14.0
+     },
+     "delta_ret": -561.44,
+     "delta_mdd": 34.16,
+     "same_trades": 23
+    }
+   ],
+   "verdict": {
+    "①W1_Stage2过滤": {
+     "n": 1,
+     "pos": 0,
+     "zero": 1,
+     "neg": 0,
+     "best": 0.0,
+     "worst": 0.0,
+     "verdict": "无作用域（全 0 变化）"
+    },
+    "②W2_Stage4禁仓": {
+     "n": 1,
+     "pos": 0,
+     "zero": 0,
+     "neg": 1,
+     "best": -405.19,
+     "worst": -405.19,
+     "verdict": "全负 ⇒ 证伪"
+    },
+    "③W3_①仓Stage4离场": {
+     "n": 1,
+     "pos": 0,
+     "zero": 0,
+     "neg": 1,
+     "best": -564.76,
+     "worst": -564.76,
+     "verdict": "全负 ⇒ 证伪"
+    },
+    "④W4_RS过滤": {
+     "n": 4,
+     "pos": 0,
+     "zero": 4,
+     "neg": 0,
+     "best": 0.0,
+     "worst": 0.0,
+     "verdict": "无作用域（全 0 变化）"
+    }
+   },
+   "plateau_gap": {
+    "⑤W5_MA邻域·W2": 179.53,
+    "⑥W5_MA邻域·W3": 13.63
+   },
+   "rep_yearly": {
+    "②W2_Stage4禁仓": {
+     "name": "Stage4内禁止一切新开仓",
+     "delta_ret": -405.19,
+     "yearly": [
+      {
+       "year": "2013",
+       "n_base": 1,
+       "n_cand": 1,
+       "ret_base": 1.88,
+       "ret_cand": 1.88,
+       "delta": 0.0
+      },
+      {
+       "year": "2014",
+       "n_base": 1,
+       "n_cand": 0,
+       "ret_base": 118.4,
+       "ret_cand": 0.0,
+       "delta": -118.4
+      },
+      {
+       "year": "2015",
+       "n_base": 0,
+       "n_cand": 1,
+       "ret_base": 0.0,
+       "ret_cand": -4.08,
+       "delta": -4.1
+      },
+      {
+       "year": "2016",
+       "n_base": 2,
+       "n_cand": 1,
+       "ret_base": -20.09,
+       "ret_cand": -17.49,
+       "delta": 2.6
+      },
+      {
+       "year": "2017",
+       "n_base": 2,
+       "n_cand": 2,
+       "ret_base": -18.11,
+       "ret_cand": -18.11,
+       "delta": 0.0
+      },
+      {
+       "year": "2019",
+       "n_base": 3,
+       "n_cand": 3,
+       "ret_base": 44.59,
+       "ret_cand": 44.59,
+       "delta": 0.0
+      },
+      {
+       "year": "2020",
+       "n_base": 2,
+       "n_cand": 1,
+       "ret_base": -28.93,
+       "ret_cand": -15.57,
+       "delta": 13.4
+      },
+      {
+       "year": "2021",
+       "n_base": 5,
+       "n_cand": 5,
+       "ret_base": 33.26,
+       "ret_cand": 33.26,
+       "delta": 0.0
+      },
+      {
+       "year": "2022",
+       "n_base": 10,
+       "n_cand": 7,
+       "ret_base": 27.39,
+       "ret_cand": -2.82,
+       "delta": -30.2
+      },
+      {
+       "year": "2023",
+       "n_base": 7,
+       "n_cand": 5,
+       "ret_base": 0.1,
+       "ret_cand": -4.45,
+       "delta": -4.5
+      },
+      {
+       "year": "2024",
+       "n_base": 4,
+       "n_cand": 4,
+       "ret_base": 62.58,
+       "ret_cand": 62.58,
+       "delta": 0.0
+      },
+      {
+       "year": "2025",
+       "n_base": 4,
+       "n_cand": 4,
+       "ret_base": 43.51,
+       "ret_cand": 43.51,
+       "delta": 0.0
+      },
+      {
+       "year": "2026",
+       "n_base": 3,
+       "n_cand": 2,
+       "ret_base": 13.63,
+       "ret_cand": 15.56,
+       "delta": 1.9
+      }
+     ]
+    },
+    "③W3_①仓Stage4离场": {
+     "name": "①仓进入Stage4即离场",
+     "delta_ret": -564.76,
+     "yearly": [
+      {
+       "year": "2013",
+       "n_base": 1,
+       "n_cand": 1,
+       "ret_base": 1.88,
+       "ret_cand": 1.88,
+       "delta": 0.0
+      },
+      {
+       "year": "2014",
+       "n_base": 1,
+       "n_cand": 1,
+       "ret_base": 118.4,
+       "ret_cand": -0.55,
+       "delta": -119.0
+      },
+      {
+       "year": "2015",
+       "n_base": 0,
+       "n_cand": 1,
+       "ret_base": 0.0,
+       "ret_cand": -51.36,
+       "delta": -51.4
+      },
+      {
+       "year": "2016",
+       "n_base": 2,
+       "n_cand": 6,
+       "ret_base": -20.09,
+       "ret_cand": -9.32,
+       "delta": 10.8
+      },
+      {
+       "year": "2017",
+       "n_base": 2,
+       "n_cand": 2,
+       "ret_base": -18.11,
+       "ret_cand": -14.65,
+       "delta": 3.5
+      },
+      {
+       "year": "2018",
+       "n_base": 0,
+       "n_cand": 5,
+       "ret_base": 0.0,
+       "ret_cand": -3.3,
+       "delta": -3.3
+      },
+      {
+       "year": "2019",
+       "n_base": 3,
+       "n_cand": 4,
+       "ret_base": 44.59,
+       "ret_cand": 22.85,
+       "delta": -21.7
+      },
+      {
+       "year": "2020",
+       "n_base": 2,
+       "n_cand": 4,
+       "ret_base": -28.93,
+       "ret_cand": -17.13,
+       "delta": 11.8
+      },
+      {
+       "year": "2021",
+       "n_base": 5,
+       "n_cand": 13,
+       "ret_base": 33.26,
+       "ret_cand": 18.52,
+       "delta": -14.7
+      },
+      {
+       "year": "2022",
+       "n_base": 10,
+       "n_cand": 15,
+       "ret_base": 27.39,
+       "ret_cand": 23.04,
+       "delta": -4.4
+      },
+      {
+       "year": "2023",
+       "n_base": 7,
+       "n_cand": 20,
+       "ret_base": 0.1,
+       "ret_cand": -6.56,
+       "delta": -6.7
+      },
+      {
+       "year": "2024",
+       "n_base": 4,
+       "n_cand": 8,
+       "ret_base": 62.58,
+       "ret_cand": 61.76,
+       "delta": -0.8
+      },
+      {
+       "year": "2025",
+       "n_base": 4,
+       "n_cand": 10,
+       "ret_base": 43.51,
+       "ret_cand": 4.85,
+       "delta": -38.7
+      },
+      {
+       "year": "2026",
+       "n_base": 3,
+       "n_cand": 8,
+       "ret_base": 13.63,
+       "ret_cand": 26.04,
+       "delta": 12.4
+      }
+     ]
+    }
+   },
+   "guard": [
+    {
+     "group": "①W1_Stage2过滤",
+     "n": 1,
+     "verdict": "SCOPE_OK",
+     "distinct": 1,
+     "max_same": 1,
+     "names": [
+      "只在Stage2(价>MA150且MA150上倾)允许②③"
+     ],
+     "all_zero": true,
+     "note": "只做①（or3=False）⇒ ②③ 放量入场不存在，Stage2 过滤无对象（不是「规则无效」）"
+    },
+    {
+     "group": "②W2_Stage4禁仓",
+     "n": 1,
+     "verdict": "OK",
+     "distinct": 1,
+     "max_same": 1,
+     "names": [
+      "Stage4内禁止一切新开仓"
+     ],
+     "all_zero": false
+    },
+    {
+     "group": "③W3_①仓Stage4离场",
+     "n": 1,
+     "verdict": "OK",
+     "distinct": 1,
+     "max_same": 1,
+     "names": [
+      "①仓进入Stage4即离场"
+     ],
+     "all_zero": false
+    },
+    {
+     "group": "④W4_RS过滤",
+     "n": 4,
+     "verdict": "SCOPE_OK",
+     "distinct": 1,
+     "max_same": 4,
+     "names": [
+      "只在RS(个股/399001)>MA60且上倾时允许②③",
+      "只在RS(个股/399001)>MA100且上倾时允许②③",
+      "只在RS(个股/399001)>MA150且上倾时允许②③",
+      "只在RS(个股/399001)>MA200且上倾时允许②③"
+     ],
+     "all_zero": true,
+     "note": "只做① ⇒ 没有 ②③ 仓位，RS 过滤无对象（不是「规则无效」）"
+    },
+    {
+     "group": "⑤W5_MA邻域·W2",
+     "n": 5,
+     "verdict": "OK",
+     "distinct": 5,
+     "max_same": 1,
+     "names": [
+      "Stage4禁仓·MA100",
+      "Stage4禁仓·MA120",
+      "Stage4禁仓·MA150",
+      "Stage4禁仓·MA180",
+      "Stage4禁仓·MA200"
+     ],
+     "all_zero": false
+    },
+    {
+     "group": "⑥W5_MA邻域·W3",
+     "n": 5,
+     "verdict": "OK",
+     "distinct": 5,
+     "max_same": 1,
+     "names": [
+      "①仓Stage4离场·MA100",
+      "①仓Stage4离场·MA120",
+      "①仓Stage4离场·MA150",
+      "①仓Stage4离场·MA180",
+      "①仓Stage4离场·MA200"
+     ],
+     "all_zero": false
+    }
+   ],
+   "guard_ok": true
+  }
+ }
+}

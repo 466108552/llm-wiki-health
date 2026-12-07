@@ -1,14 +1,14 @@
 {
  "code": "688041",
  "name": "海光信息",
- "built_at": "2026-11-29T18:59:48+08:00",
- "pool_size": 85,
- "composite": 67.17803582677632,
+ "built_at": "2026-12-02T22:50:06+08:00",
+ "pool_size": 131,
+ "composite": 66.16946648144655,
  "n_dims": 10,
  "dims": {
   "m1": {
    "name": "生意结构",
-   "score": 6.5476190476190474,
+   "score": 5.6993006993007,
    "confidence": "high",
    "raw": {
     "seg_hhi_inv": 0.00039991999999999805,
@@ -17,7 +17,7 @@
   },
   "m2": {
    "name": "成长性",
-   "score": 91.40211640211639,
+   "score": 92.68162393162395,
    "confidence": "high",
    "raw": {
     "rev_cagr3": 41.031481132573354,
@@ -27,7 +27,7 @@
   },
   "m3": {
    "name": "盈利能力",
-   "score": 84.52380952380953,
+   "score": 86.66666666666667,
    "confidence": "high",
    "raw": {
     "gm_avg3": 60.40573333333333,
@@ -37,7 +37,7 @@
   },
   "m4": {
    "name": "盈利质量",
-   "score": 57.93650793650793,
+   "score": 56.41025641025641,
    "confidence": "high",
    "raw": {
     "ocf_np_avg3": 0.6566666666666666,
@@ -47,7 +47,7 @@
   },
   "m5": {
    "name": "资产效率",
-   "score": 38.69047619047619,
+   "score": 37.13286713286713,
    "confidence": "high",
    "raw": {
     "inv_days_inv": -335.9,
@@ -56,7 +56,7 @@
   },
   "m6": {
    "name": "财务安全",
-   "score": 66.66666666666666,
+   "score": 64.61538461538461,
    "confidence": "high",
    "raw": {
     "debt_ratio_inv": -24.97,
@@ -65,34 +65,34 @@
   },
   "m7": {
    "name": "相对竞争",
-   "score": 95.83333333333333,
+   "score": 96.92307692307693,
    "confidence": "high",
    "raw": {
-    "gm_premium": 35.040766666666656,
-    "growth_premium": 33.655025341348384
+    "gm_premium": 34.464233333333326,
+    "growth_premium": 33.66041414297853
    }
   },
   "m8": {
    "name": "估值位置",
-   "score": 53.03473848555816,
+   "score": 46.488833746898266,
    "confidence": "high",
    "raw": {
-    "pe_cheap": 92.3,
-    "pb_cheap": 48.2
+    "pe_cheap": 80.4,
+    "pb_cheap": 39.3
    }
   },
   "m9": {
    "name": "资本行为",
-   "score": 91.24765478424015,
+   "score": 90.12519837771117,
    "confidence": "high",
    "raw": {
     "dividend_n": 3,
-    "buyback_incentive_n": 46
+    "buyback_incentive_n": 47
    }
   },
   "m10": {
    "name": "证伪强度",
-   "score": 85.8974358974359,
+   "score": 84.95145631067962,
    "confidence": "high",
    "raw": {
     "anchor_n": 5,

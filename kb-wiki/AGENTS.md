@@ -367,6 +367,8 @@ draft → reviewing → published → deprecated（弃用保留溯源，不物�
 | `搜索 xxx` | `python3 scripts/kb_search.py "xxx"` | 术语展开 + 多源检索 |
 | `归档` / `整理 inbox` | 按 §3.4 执行 | inbox → 类型目录 |
 | `趋势 {指标}` | 检索该指标所有记录页 → 按日期列表 | 指标趋势视图 |
+| `守门` / `死代码检查` / `零变化` | `python3 scripts/_probe_guard.py --selftest` + `python3 scripts/probe_deadswitch.py` | 探针守门自检 8/8；引擎参数覆盖审计（DEAD/UNTESTED 硬失败，SCOPE/KNOWN-DEAD 须写原因）。**任何探针出现「零变化/一批结果全等」先跑这个，再写结论** |
+| `前视` / `T+N` / `重跑复核` | `python3 scripts/probe_lookahead.py --symbol {S}` + `python3 scripts/probe_param_oos.py --symbol {S}` | 逐日 walk-forward 重建（结构一致率 + 虚增 pp）+ 参数两段方向（ROBUST/IN-SAMPLE/SCOPE，含**边际组**：叠在当前档之上）。**任何「T 日不可用 T+N」的结论必须先跑这两个**；**任何「某维度加 X pp」的结论必须先看边际组 + 邻域平台** |
 | `复盘 {成员}` | 汇总该成员最近 12 个月 exams/labs/visits | 年度健康复盘 |
 
 ---

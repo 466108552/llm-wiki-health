@@ -1,0 +1,286 @@
+[
+  {
+    "date": "2026-12-04",
+    "generated_at": "2026-12-04T17:07:58+08:00",
+    "vintage": {
+      "GDP_REAL_GDP_CUR_YOY": "2026Q3 当季",
+      "VAD_IAV_CUM_YOY": "2026-10 累计",
+      "PMI_PMI_MANU": "2026-11",
+      "CONSUMP": "2026-10 累计",
+      "INV": "2026-10 累计",
+      "CPI_PPI": "2026-10",
+      "FINANCING": "2026-10",
+      "CURV": "2026-10",
+      "CURP": "2026-12-03",
+      "YTM_YIELD_10Y": "2026-12-03",
+      "CAPU": "2026Q3",
+      "PROFIT": "2026-10 累计"
+    },
+    "growth_score": -3,
+    "growth_state": "低增长",
+    "growth_rows": [
+      {
+        "field": "GDP_REAL_GDP_CUR_YOY",
+        "label": "GDP当季实际同比",
+        "val": 4.5,
+        "sign": 1,
+        "unit": "%",
+        "line": 0.0,
+        "passed": true
+      },
+      {
+        "field": "VAD_IAV_CUM_YOY",
+        "label": "工业增加值累计同比",
+        "val": 5.3,
+        "sign": 1,
+        "unit": "%",
+        "line": 0.0,
+        "passed": true
+      },
+      {
+        "field": "PMI_PMI_MANU",
+        "label": "制造业PMI",
+        "val": 49.4,
+        "sign": -1,
+        "unit": "",
+        "line": 50.0,
+        "passed": false
+      },
+      {
+        "field": "PMI_PMI_COMPREHENSIVE_CCZS",
+        "label": "综合PMI",
+        "val": 50.0,
+        "sign": 0,
+        "unit": "",
+        "line": 50.0,
+        "passed": false
+      },
+      {
+        "field": "CONSUMP_CONSUMP_CUR_YOY",
+        "label": "社零当月同比",
+        "val": 0.4,
+        "sign": 1,
+        "unit": "%",
+        "line": 0.0,
+        "passed": true
+      },
+      {
+        "field": "CONSUMP_CAR_CUM_YOY",
+        "label": "汽车消费累计同比",
+        "val": -15.5,
+        "sign": -1,
+        "unit": "%",
+        "line": 0.0,
+        "passed": false
+      },
+      {
+        "field": "INV_INV_MANU_CUM_YOY",
+        "label": "制造业投资累计同比",
+        "val": -4.9,
+        "sign": -1,
+        "unit": "%",
+        "line": 0.0,
+        "passed": false
+      },
+      {
+        "field": "INV_REALESTATE_AMT_CUR_YOY",
+        "label": "地产投资当月同比",
+        "val": -34.249504,
+        "sign": -1,
+        "unit": "%",
+        "line": 0.0,
+        "passed": false
+      },
+      {
+        "field": "INV_REALESTATE_NEW_CUM_YOY",
+        "label": "地产新开工累计同比",
+        "val": -24.4,
+        "sign": -1,
+        "unit": "%",
+        "line": 0.0,
+        "passed": false
+      },
+      {
+        "field": "INV_REALESTATE_SALED_CUM_YOY",
+        "label": "地产销售累计同比",
+        "val": -13.7,
+        "sign": -1,
+        "unit": "%",
+        "line": 0.0,
+        "passed": false
+      }
+    ],
+    "ppi_yoy": 5.7,
+    "ppi_produce_yoy": 7.4,
+    "ytm10": 1.5578,
+    "inflation_state": "高通胀",
+    "stage": "滞涨",
+    "checks": [
+      [
+        "库存",
+        "产成品库存PMI",
+        48.9,
+        "去库"
+      ],
+      [
+        "信贷",
+        "社融增量同比",
+        -7.420591,
+        "边际收紧"
+      ],
+      [
+        "产能",
+        "产能利用率",
+        73.1,
+        "中性"
+      ]
+    ],
+    "pool": "防御池",
+    "pool_detail": "必选消费 / 现金 / 上游资源",
+    "logic": "低增长 + 高通胀 → 盈利估值双杀",
+    "confirmed": "滞涨",
+    "note": "首期判定，无历史序列，待下周确认"
+  },
+  {
+    "date": "2026-12-07",
+    "generated_at": "2026-12-07T10:07:05+08:00",
+    "vintage": {
+      "GDP_REAL_GDP_CUR_YOY": "2026Q3 当季",
+      "VAD_IAV_CUM_YOY": "2026-10 累计",
+      "PMI_PMI_MANU": "2026-11",
+      "CONSUMP": "2026-10 累计",
+      "INV": "2026-10 累计",
+      "CPI_PPI": "2026-10",
+      "FINANCING": "2026-10",
+      "CURV": "2026-10",
+      "CURP": "2026-12-04",
+      "YTM_YIELD_10Y": "2026-12-04",
+      "CAPU": "2026Q3",
+      "PROFIT": "2026-10 累计"
+    },
+    "growth_score": -3,
+    "growth_state": "低增长",
+    "growth_rows": [
+      {
+        "field": "GDP_REAL_GDP_CUR_YOY",
+        "label": "GDP当季实际同比",
+        "val": 4.5,
+        "sign": 1,
+        "unit": "%",
+        "line": 0.0,
+        "passed": true
+      },
+      {
+        "field": "VAD_IAV_CUM_YOY",
+        "label": "工业增加值累计同比",
+        "val": 5.3,
+        "sign": 1,
+        "unit": "%",
+        "line": 0.0,
+        "passed": true
+      },
+      {
+        "field": "PMI_PMI_MANU",
+        "label": "制造业PMI",
+        "val": 49.4,
+        "sign": -1,
+        "unit": "",
+        "line": 50.0,
+        "passed": false
+      },
+      {
+        "field": "PMI_PMI_COMPREHENSIVE_CCZS",
+        "label": "综合PMI",
+        "val": 50,
+        "sign": 0,
+        "unit": "",
+        "line": 50.0,
+        "passed": false
+      },
+      {
+        "field": "CONSUMP_CONSUMP_CUR_YOY",
+        "label": "社零当月同比",
+        "val": 0.4,
+        "sign": 1,
+        "unit": "%",
+        "line": 0.0,
+        "passed": true
+      },
+      {
+        "field": "CONSUMP_CAR_CUM_YOY",
+        "label": "汽车消费累计同比",
+        "val": -15.5,
+        "sign": -1,
+        "unit": "%",
+        "line": 0.0,
+        "passed": false
+      },
+      {
+        "field": "INV_INV_MANU_CUM_YOY",
+        "label": "制造业投资累计同比",
+        "val": -4.9,
+        "sign": -1,
+        "unit": "%",
+        "line": 0.0,
+        "passed": false
+      },
+      {
+        "field": "INV_REALESTATE_AMT_CUR_YOY",
+        "label": "地产投资当月同比",
+        "val": -34.249504,
+        "sign": -1,
+        "unit": "%",
+        "line": 0.0,
+        "passed": false
+      },
+      {
+        "field": "INV_REALESTATE_NEW_CUM_YOY",
+        "label": "地产新开工累计同比",
+        "val": -24.4,
+        "sign": -1,
+        "unit": "%",
+        "line": 0.0,
+        "passed": false
+      },
+      {
+        "field": "INV_REALESTATE_SALED_CUM_YOY",
+        "label": "地产销售累计同比",
+        "val": -13.7,
+        "sign": -1,
+        "unit": "%",
+        "line": 0.0,
+        "passed": false
+      }
+    ],
+    "ppi_yoy": 5.7,
+    "ppi_produce_yoy": 7.4,
+    "ytm10": 1.5606,
+    "inflation_state": "高通胀",
+    "stage": "滞涨",
+    "checks": [
+      [
+        "库存",
+        "产成品库存PMI",
+        48.9,
+        "去库"
+      ],
+      [
+        "信贷",
+        "社融增量同比",
+        -7.420591,
+        "边际收紧"
+      ],
+      [
+        "产能",
+        "产能利用率",
+        73.060881,
+        "中性"
+      ]
+    ],
+    "pool": "防御池",
+    "pool_detail": "必选消费 / 现金 / 上游资源",
+    "logic": "低增长 + 高通胀 → 盈利估值双杀",
+    "confirmed": "滞涨",
+    "note": "连续 2 期同一阶段，确认"
+  }
+]

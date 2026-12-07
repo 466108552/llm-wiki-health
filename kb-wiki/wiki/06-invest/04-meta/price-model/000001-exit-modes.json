@@ -1,0 +1,463 @@
+{
+ "meta": {
+  "main_mode": "009a",
+  "main_name": "死叉M12 过滤",
+  "near": 7.0,
+  "pair": [
+   1,
+   5
+  ],
+  "or3": false,
+  "vol_th": 1.5,
+  "m12_window": 10,
+  "n_modes": 7,
+  "note": "固定画法+选线+入场，只改离场；收益 hfq、信号 raw、单边成本 0.1%、T+1"
+ },
+ "rows": [
+  {
+   "key": "006",
+   "name": "近压制 + 死叉M12",
+   "desc": "旧式唯一出口：MA5 死叉 MA12 <b>且</b>距压制 −near~0%（依赖线距，常被线距挡住 → 死扛）",
+   "n": 98,
+   "win": 46.9,
+   "ret": 93.71,
+   "mdd": 21.06,
+   "calmar": 4.45,
+   "avg_trade": 0.79,
+   "avg_hold": 20.2,
+   "expo": 54.7,
+   "bench": 68.9,
+   "excess": 24.82,
+   "is_main": false,
+   "reasons": {
+    "近压制+死叉M12": {
+     "n": 97,
+     "wins": 45,
+     "sum_r": 76.35,
+     "hold": 1977,
+     "win": 46.4,
+     "avg_r": 0.79,
+     "avg_hold": 20.4
+    },
+    "期末强平": {
+     "n": 1,
+     "wins": 1,
+     "sum_r": 1.49,
+     "hold": 4,
+     "win": 100.0,
+     "avg_r": 1.49,
+     "avg_hold": 4.0
+    }
+   },
+   "hold_max": 109,
+   "pre_n": 24,
+   "pre_win": 54.2,
+   "post_n": 74,
+   "post_win": 44.6,
+   "post_sum": 18.84
+  },
+  {
+   "key": "007",
+   "name": "006 + 跌破支撑",
+   "desc": "补确定性出口：收盘跌破支撑线（d_sup&lt;0）即走，不必等价格反向摸压制",
+   "n": 98,
+   "win": 46.9,
+   "ret": 93.71,
+   "mdd": 21.06,
+   "calmar": 4.45,
+   "avg_trade": 0.79,
+   "avg_hold": 20.2,
+   "expo": 54.7,
+   "bench": 68.9,
+   "excess": 24.82,
+   "is_main": false,
+   "reasons": {
+    "近压制+死叉M12": {
+     "n": 97,
+     "wins": 45,
+     "sum_r": 76.35,
+     "hold": 1977,
+     "win": 46.4,
+     "avg_r": 0.79,
+     "avg_hold": 20.4
+    },
+    "期末强平": {
+     "n": 1,
+     "wins": 1,
+     "sum_r": 1.49,
+     "hold": 4,
+     "win": 100.0,
+     "avg_r": 1.49,
+     "avg_hold": 4.0
+    }
+   },
+   "hold_max": 109,
+   "pre_n": 24,
+   "pre_win": 54.2,
+   "post_n": 74,
+   "post_win": 44.6,
+   "post_sum": 18.84
+  },
+  {
+   "key": "008",
+   "name": "006 + 死叉M72",
+   "desc": "加 MA5 死叉 MA72 无条件离场（不依赖任何线、不依赖距离）",
+   "n": 110,
+   "win": 47.3,
+   "ret": 83.25,
+   "mdd": 20.74,
+   "calmar": 4.01,
+   "avg_trade": 0.66,
+   "avg_hold": 17.6,
+   "expo": 53.5,
+   "bench": 68.9,
+   "excess": 14.36,
+   "is_main": false,
+   "reasons": {
+    "近压制+死叉M12": {
+     "n": 93,
+     "wins": 49,
+     "sum_r": 107.92,
+     "hold": 1699,
+     "win": 52.7,
+     "avg_r": 1.16,
+     "avg_hold": 18.3
+    },
+    "MA5死叉MA72": {
+     "n": 16,
+     "wins": 2,
+     "sum_r": -37.01,
+     "hold": 234,
+     "win": 12.5,
+     "avg_r": -2.31,
+     "avg_hold": 14.6
+    },
+    "期末强平": {
+     "n": 1,
+     "wins": 1,
+     "sum_r": 1.49,
+     "hold": 4,
+     "win": 100.0,
+     "avg_r": 1.49,
+     "avg_hold": 4.0
+    }
+   },
+   "hold_max": 67,
+   "pre_n": 31,
+   "pre_win": 51.6,
+   "post_n": 79,
+   "post_win": 45.6,
+   "post_sum": 16.05
+  },
+  {
+   "key": "009a",
+   "name": "死叉M12 过滤",
+   "desc": "死叉 MA12 当日：放量（量/前5日均量 ≥1.5）<b>或</b> MA12 向下（W=10）→ 走；缩量 + M12 向上视为洗盘持有",
+   "n": 41,
+   "win": 46.3,
+   "ret": 126.04,
+   "mdd": 24.04,
+   "calmar": 5.24,
+   "avg_trade": 2.53,
+   "avg_hold": 61.1,
+   "expo": 69.1,
+   "bench": 68.9,
+   "excess": 57.15,
+   "is_main": true,
+   "reasons": {
+    "死叉M12+M12向下": {
+     "n": 39,
+     "wins": 17,
+     "sum_r": 99.5,
+     "hold": 2422,
+     "win": 43.6,
+     "avg_r": 2.55,
+     "avg_hold": 62.1
+    },
+    "死叉M12+放量": {
+     "n": 1,
+     "wins": 1,
+     "sum_r": 2.56,
+     "hold": 78,
+     "win": 100.0,
+     "avg_r": 2.56,
+     "avg_hold": 78.0
+    },
+    "期末强平": {
+     "n": 1,
+     "wins": 1,
+     "sum_r": 1.49,
+     "hold": 4,
+     "win": 100.0,
+     "avg_r": 1.49,
+     "avg_hold": 4.0
+    }
+   },
+   "hold_max": 226,
+   "pre_n": 13,
+   "pre_win": 61.5,
+   "post_n": 28,
+   "post_win": 39.3,
+   "post_sum": 29.0
+  },
+  {
+   "key": "009",
+   "name": "009a + 死叉M72",
+   "desc": "死叉 M12 过滤 <b>＋</b> 死叉 M72 无条件（两个出口并存）",
+   "n": 64,
+   "win": 45.3,
+   "ret": 106.17,
+   "mdd": 21.23,
+   "calmar": 5.0,
+   "avg_trade": 1.44,
+   "avg_hold": 37.6,
+   "expo": 66.4,
+   "bench": 68.9,
+   "excess": 37.27,
+   "is_main": false,
+   "reasons": {
+    "死叉M12+M12向下": {
+     "n": 35,
+     "wins": 15,
+     "sum_r": 51.27,
+     "hold": 1290,
+     "win": 42.9,
+     "avg_r": 1.46,
+     "avg_hold": 36.9
+    },
+    "MA5死叉MA72": {
+     "n": 28,
+     "wins": 13,
+     "sum_r": 39.71,
+     "hold": 1111,
+     "win": 46.4,
+     "avg_r": 1.42,
+     "avg_hold": 39.7
+    },
+    "期末强平": {
+     "n": 1,
+     "wins": 1,
+     "sum_r": 1.49,
+     "hold": 4,
+     "win": 100.0,
+     "avg_r": 1.49,
+     "avg_hold": 4.0
+    }
+   },
+   "hold_max": 154,
+   "pre_n": 23,
+   "pre_win": 47.8,
+   "post_n": 41,
+   "post_win": 43.9,
+   "post_sum": 28.75
+  },
+  {
+   "key": "009a+s",
+   "name": "009a + 跌破支撑",
+   "desc": "死叉 M12 过滤 <b>＋</b> 跌破支撑（去掉 M72，看支撑线能否替代长周期出口）",
+   "n": 41,
+   "win": 46.3,
+   "ret": 126.04,
+   "mdd": 24.04,
+   "calmar": 5.24,
+   "avg_trade": 2.53,
+   "avg_hold": 61.1,
+   "expo": 69.1,
+   "bench": 68.9,
+   "excess": 57.15,
+   "is_main": false,
+   "reasons": {
+    "死叉M12+M12向下": {
+     "n": 39,
+     "wins": 17,
+     "sum_r": 99.5,
+     "hold": 2422,
+     "win": 43.6,
+     "avg_r": 2.55,
+     "avg_hold": 62.1
+    },
+    "死叉M12+放量": {
+     "n": 1,
+     "wins": 1,
+     "sum_r": 2.56,
+     "hold": 78,
+     "win": 100.0,
+     "avg_r": 2.56,
+     "avg_hold": 78.0
+    },
+    "期末强平": {
+     "n": 1,
+     "wins": 1,
+     "sum_r": 1.49,
+     "hold": 4,
+     "win": 100.0,
+     "avg_r": 1.49,
+     "avg_hold": 4.0
+    }
+   },
+   "hold_max": 226,
+   "pre_n": 13,
+   "pre_win": 61.5,
+   "post_n": 28,
+   "post_win": 39.3,
+   "post_sum": 29.0
+  },
+  {
+   "key": "全开",
+   "name": "009a + M72 + 跌破支撑",
+   "desc": "三出口并存（宁可多走，牺牲复利换回撤）",
+   "n": 64,
+   "win": 45.3,
+   "ret": 106.17,
+   "mdd": 21.23,
+   "calmar": 5.0,
+   "avg_trade": 1.44,
+   "avg_hold": 37.6,
+   "expo": 66.4,
+   "bench": 68.9,
+   "excess": 37.27,
+   "is_main": false,
+   "reasons": {
+    "死叉M12+M12向下": {
+     "n": 35,
+     "wins": 15,
+     "sum_r": 51.27,
+     "hold": 1290,
+     "win": 42.9,
+     "avg_r": 1.46,
+     "avg_hold": 36.9
+    },
+    "MA5死叉MA72": {
+     "n": 28,
+     "wins": 13,
+     "sum_r": 39.71,
+     "hold": 1111,
+     "win": 46.4,
+     "avg_r": 1.42,
+     "avg_hold": 39.7
+    },
+    "期末强平": {
+     "n": 1,
+     "wins": 1,
+     "sum_r": 1.49,
+     "hold": 4,
+     "win": 100.0,
+     "avg_r": 1.49,
+     "avg_hold": 4.0
+    }
+   },
+   "hold_max": 154,
+   "pre_n": 23,
+   "pre_win": 47.8,
+   "post_n": 41,
+   "post_win": 43.9,
+   "post_sum": 28.75
+  }
+ ],
+ "sens": {
+  "vol": [
+   {
+    "v": 0.5,
+    "n": 106,
+    "win": 48.1,
+    "ret": 70.13,
+    "mdd": 21.06
+   },
+   {
+    "v": 1.0,
+    "n": 61,
+    "win": 52.5,
+    "ret": 156.24,
+    "mdd": 26.0
+   },
+   {
+    "v": 1.5,
+    "n": 41,
+    "win": 46.3,
+    "ret": 126.04,
+    "mdd": 24.04
+   },
+   {
+    "v": 2.0,
+    "n": 40,
+    "win": 47.5,
+    "ret": 126.97,
+    "mdd": 24.04
+   },
+   {
+    "v": 3.0,
+    "n": 40,
+    "win": 47.5,
+    "ret": 126.97,
+    "mdd": 24.04
+   }
+  ],
+  "win": [
+   {
+    "v": 0,
+    "n": 3,
+    "win": 66.7,
+    "ret": 89.41,
+    "mdd": 17.09
+   },
+   {
+    "v": 3,
+    "n": 48,
+    "win": 47.9,
+    "ret": 175.13,
+    "mdd": 26.12
+   },
+   {
+    "v": 5,
+    "n": 38,
+    "win": 44.7,
+    "ret": 139.55,
+    "mdd": 24.97
+   },
+   {
+    "v": 10,
+    "n": 41,
+    "win": 46.3,
+    "ret": 126.04,
+    "mdd": 24.04
+   },
+   {
+    "v": 20,
+    "n": 42,
+    "win": 47.6,
+    "ret": 167.45,
+    "mdd": 23.12
+   },
+   {
+    "v": 40,
+    "n": 44,
+    "win": 54.5,
+    "ret": 192.71,
+    "mdd": 19.88
+   }
+  ]
+ },
+ "m72_diag": {
+  "key_off": "009a",
+  "key_on": "009",
+  "n_common": 41,
+  "n_cut": 17,
+  "n_saved": 8,
+  "n_lost": 9,
+  "sum_delta": -85.61,
+  "avg_delta": -5.04,
+  "hold_cut": 59.9,
+  "only_on": 23,
+  "reentry_n": 28,
+  "reentry_median": 3,
+  "reentry_le5": 20,
+  "reentry_r_on": 39.71,
+  "reentry_r_next": 88.87
+ },
+ "dsup": {
+  "min": 0.0,
+  "max": 149.31,
+  "n": 3399,
+  "n_neg": 0
+ }
+}

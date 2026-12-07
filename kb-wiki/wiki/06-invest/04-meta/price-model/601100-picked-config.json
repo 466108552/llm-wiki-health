@@ -1,0 +1,72 @@
+{
+ "symbol": "601100",
+ "name": "恒立液压",
+ "chosen": {
+  "key": "tight|三条OR|near10|009a",
+  "near": 10,
+  "exit": "009a",
+  "entry": "三条OR",
+  "n": 37,
+  "win": 48.6,
+  "ret": 589.6,
+  "mdd": 33.31,
+  "calmar": 17.7,
+  "expo": 69.9,
+  "hold": 67.7,
+  "conc_ex_top1_year": 177.7,
+  "max_year_share": 0.307,
+  "nyears": 14,
+  "neighbor_spread_pp": 38.3,
+  "J1_platform": true,
+  "J2_concentration": true,
+  "J3_not_boundary": true,
+  "pass": true
+ },
+ "reason": "三条OR Calmar 17.7 显著高于只做① 12.83（>1.2×）且过三判据",
+ "only1_best": {
+  "key": "tight|只做①|near10|009",
+  "n": 45,
+  "win": 48.9,
+  "ret": 387.48,
+  "mdd": 30.2,
+  "calmar": 12.83,
+  "pass": true
+ },
+ "or3_best": {
+  "key": "tight|三条OR|near10|009a",
+  "n": 37,
+  "win": 48.6,
+  "ret": 589.6,
+  "mdd": 33.31,
+  "calmar": 17.7,
+  "pass": true
+ },
+ "ret_champion": {
+  "key": "tight|三条OR|near5|009a",
+  "n": 36,
+  "win": 50.0,
+  "ret": 680.76,
+  "mdd": 27.11,
+  "calmar": 25.11,
+  "conc_ex_top1_year": 187.8,
+  "neighbor_spread_pp": 350.8,
+  "pass": false
+ },
+ "main_cfg": {
+  "near": 10,
+  "exit": "009a",
+  "pair": [
+   1,
+   4
+  ],
+  "entry": "or3",
+  "label": "三条OR · near10 · 009a",
+  "expect": [
+   37,
+   589.6
+  ],
+  "expect_mdd": 33.31,
+  "expect_calmar": 17.7
+ },
+ "disclosure": "机器定档（非用户指定）：三条OR Calmar 17.7 显著高于只做① 12.83（>1.2×）且过三判据；收益冠军 tight|三条OR|near5|009a +680.76% 因 邻域极差 350.8pp>50 悬崖 未选。"
+}

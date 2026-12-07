@@ -1,14 +1,14 @@
 {
  "code": "600699",
  "name": "均胜电子",
- "built_at": "2026-11-29T18:59:48+08:00",
- "pool_size": 85,
- "composite": 45.969777647662056,
+ "built_at": "2026-12-02T22:50:05+08:00",
+ "pool_size": 131,
+ "composite": 43.93747420941877,
  "n_dims": 9,
  "dims": {
   "m1": {
    "name": "生意结构",
-   "score": 54.761904761904766,
+   "score": 51.53846153846153,
    "confidence": "low",
    "raw": {
     "seg_hhi_inv": 0.50907356
@@ -16,7 +16,7 @@
   },
   "m2": {
    "name": "成长性",
-   "score": 51.05820105820106,
+   "score": 51.74679487179487,
    "confidence": "high",
    "raw": {
     "rev_cagr3": 7.107300577476461,
@@ -26,17 +26,17 @@
   },
   "m3": {
    "name": "盈利能力",
-   "score": 33.333333333333336,
+   "score": 33.589743589743584,
    "confidence": "high",
    "raw": {
     "gm_avg3": 16.327233333333332,
     "nm_avg3": 2.4132666666666664,
-    "roe_avg3": 8.233333333333334
+    "roe_avg3": 8.233333333333333
    }
   },
   "m4": {
    "name": "盈利质量",
-   "score": 75.7936507936508,
+   "score": 75.8974358974359,
    "confidence": "high",
    "raw": {
     "ocf_np_avg3": 4.153333333333333,
@@ -46,7 +46,7 @@
   },
   "m5": {
    "name": "资产效率",
-   "score": 40.476190476190474,
+   "score": 38.46153846153847,
    "confidence": "low",
    "raw": {
     "capex_ocf_inv": -79.81
@@ -54,7 +54,7 @@
   },
   "m6": {
    "name": "财务安全",
-   "score": 10.714285714285715,
+   "score": 9.230769230769232,
    "confidence": "high",
    "raw": {
     "debt_ratio_inv": -64.8,
@@ -63,29 +63,29 @@
   },
   "m7": {
    "name": "相对竞争",
-   "score": 32.142857142857146,
+   "score": 31.53846153846154,
    "confidence": "high",
    "raw": {
-    "gm_premium": -9.037733333333339,
-    "growth_premium": -0.2691552137485065
+    "gm_premium": -9.61426666666667,
+    "growth_premium": -0.26376641211836027
    }
   },
   "m8": {
    "name": "估值位置",
-   "score": 39.978532396565186,
+   "score": 30.21505376344086,
    "confidence": "high",
    "raw": {
-    "pe_cheap": 41.8,
-    "pb_cheap": 73.1
+    "pe_cheap": 31.400000000000006,
+    "pb_cheap": 50.0
    }
   },
   "m9": {
    "name": "资本行为",
-   "score": 75.46904315196997,
+   "score": 73.21900899312291,
    "confidence": "high",
    "raw": {
     "dividend_n": 3,
-    "buyback_incentive_n": 29
+    "buyback_incentive_n": 30
    }
   },
   "m10": {

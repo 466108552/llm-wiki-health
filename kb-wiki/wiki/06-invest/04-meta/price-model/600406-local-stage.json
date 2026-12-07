@@ -1,0 +1,462 @@
+{
+ "symbol": "600406",
+ "params": {
+  "near": 5.0,
+  "pair": [
+   1,
+   4
+  ],
+  "or3": false,
+  "exit": "009a",
+  "start": "2012-01-04"
+ },
+ "baseline": {
+  "n": 30,
+  "win": 66.7,
+  "ret": 404.65,
+  "mdd": 12.83,
+  "calmar": 31.53,
+  "expo": 66.3,
+  "avg_hold": 76.9
+ },
+ "candidate": {
+  "rule": "只在 价 > M72 时允许 ②③ 放量入场（① 回踩支撑不受限）",
+  "kpi": {
+   "n": 30,
+   "win": 66.7,
+   "ret": 404.65,
+   "mdd": 12.83,
+   "calmar": 31.53,
+   "expo": 66.3,
+   "avg_hold": 76.9
+  },
+  "delta_ret": 0.0,
+  "delta_mdd": 0.0,
+  "same_trades": 30,
+  "lost": [],
+  "gain": [],
+  "lost_sum": 0,
+  "gain_sum": 0,
+  "lost_neg": 0
+ },
+ "neighbourhood_ma": {
+  "grid": {
+   "30": {
+    "n": 30,
+    "ret": 404.65,
+    "mdd": 12.83,
+    "calmar": 31.53,
+    "delta": 0.0,
+    "delta_mdd": 0.0
+   },
+   "40": {
+    "n": 30,
+    "ret": 404.65,
+    "mdd": 12.83,
+    "calmar": 31.53,
+    "delta": 0.0,
+    "delta_mdd": 0.0
+   },
+   "50": {
+    "n": 30,
+    "ret": 404.65,
+    "mdd": 12.83,
+    "calmar": 31.53,
+    "delta": 0.0,
+    "delta_mdd": 0.0
+   },
+   "60": {
+    "n": 30,
+    "ret": 404.65,
+    "mdd": 12.83,
+    "calmar": 31.53,
+    "delta": 0.0,
+    "delta_mdd": 0.0
+   },
+   "66": {
+    "n": 30,
+    "ret": 404.65,
+    "mdd": 12.83,
+    "calmar": 31.53,
+    "delta": 0.0,
+    "delta_mdd": 0.0
+   },
+   "72": {
+    "n": 30,
+    "ret": 404.65,
+    "mdd": 12.83,
+    "calmar": 31.53,
+    "delta": 0.0,
+    "delta_mdd": 0.0
+   },
+   "78": {
+    "n": 30,
+    "ret": 404.65,
+    "mdd": 12.83,
+    "calmar": 31.53,
+    "delta": 0.0,
+    "delta_mdd": 0.0
+   },
+   "90": {
+    "n": 30,
+    "ret": 404.65,
+    "mdd": 12.83,
+    "calmar": 31.53,
+    "delta": 0.0,
+    "delta_mdd": 0.0
+   },
+   "120": {
+    "n": 30,
+    "ret": 404.65,
+    "mdd": 12.83,
+    "calmar": 31.53,
+    "delta": 0.0,
+    "delta_mdd": 0.0
+   },
+   "150": {
+    "n": 30,
+    "ret": 404.65,
+    "mdd": 12.83,
+    "calmar": 31.53,
+    "delta": 0.0,
+    "delta_mdd": 0.0
+   }
+  },
+  "pos_cells": 0,
+  "total": 10,
+  "pos_rate": 0.0,
+  "no_scope": true,
+  "note": "only1 档无 ②③ 仓位 ⇒ 规则无作用域（全部 0 变化，非 0 收益差）",
+  "platform_30_78_all_pos": false,
+  "peak_n": "30",
+  "m72_is_peak": false
+ },
+ "yearly": [
+  {
+   "year": "2014",
+   "n_base": 1,
+   "n_cand": 1,
+   "ret_base": 9.14,
+   "ret_cand": 9.14,
+   "delta": 0.0
+  },
+  {
+   "year": "2015",
+   "n_base": 2,
+   "n_cand": 2,
+   "ret_base": -4.7,
+   "ret_cand": -4.7,
+   "delta": 0.0
+  },
+  {
+   "year": "2016",
+   "n_base": 2,
+   "n_cand": 2,
+   "ret_base": 30.45,
+   "ret_cand": 30.45,
+   "delta": 0.0
+  },
+  {
+   "year": "2017",
+   "n_base": 1,
+   "n_cand": 1,
+   "ret_base": 5.12,
+   "ret_cand": 5.12,
+   "delta": 0.0
+  },
+  {
+   "year": "2018",
+   "n_base": 3,
+   "n_cand": 3,
+   "ret_base": 21.06,
+   "ret_cand": 21.06,
+   "delta": 0.0
+  },
+  {
+   "year": "2019",
+   "n_base": 3,
+   "n_cand": 3,
+   "ret_base": -1.65,
+   "ret_cand": -1.65,
+   "delta": 0.0
+  },
+  {
+   "year": "2020",
+   "n_base": 2,
+   "n_cand": 2,
+   "ret_base": 64.06,
+   "ret_cand": 64.06,
+   "delta": 0.0
+  },
+  {
+   "year": "2021",
+   "n_base": 1,
+   "n_cand": 1,
+   "ret_base": 69.36,
+   "ret_cand": 69.36,
+   "delta": 0.0
+  },
+  {
+   "year": "2022",
+   "n_base": 2,
+   "n_cand": 2,
+   "ret_base": 1.17,
+   "ret_cand": 1.17,
+   "delta": 0.0
+  },
+  {
+   "year": "2023",
+   "n_base": 3,
+   "n_cand": 3,
+   "ret_base": 0.12,
+   "ret_cand": 0.12,
+   "delta": 0.0
+  },
+  {
+   "year": "2024",
+   "n_base": 5,
+   "n_cand": 5,
+   "ret_base": -0.08,
+   "ret_cand": -0.08,
+   "delta": 0.0
+  },
+  {
+   "year": "2025",
+   "n_base": 4,
+   "n_cand": 4,
+   "ret_base": -1.03,
+   "ret_cand": -1.03,
+   "delta": 0.0
+  },
+  {
+   "year": "2026",
+   "n_base": 1,
+   "n_cand": 1,
+   "ret_base": 6.78,
+   "ret_cand": 6.78,
+   "delta": 0.0
+  }
+ ],
+ "momentum_control": {
+  "rule": "只在 M72 向上(20日)时允许②③",
+  "kpi": {
+   "n": 30,
+   "win": 66.7,
+   "ret": 404.65,
+   "mdd": 12.83
+  },
+  "delta_ret": 0.0
+ },
+ "rejected": {
+  "D1_win_threshold": [
+   {
+    "rule": "浮盈≥8%且M72转下(w=10..40)",
+    "deltas": [
+     -124.96,
+     -100.38,
+     -16.73,
+     -31.74,
+     63.06
+    ],
+    "pos_cells": 1,
+    "total": 5
+   },
+   {
+    "rule": "浮盈≥10%且M72转下(w=10..40)",
+    "deltas": [
+     -77.83,
+     -71.09,
+     35.2,
+     35.2,
+     108.77
+    ],
+    "pos_cells": 3,
+    "total": 5
+   },
+   {
+    "rule": "浮盈≥12%且M72转下(w=10..40)",
+    "deltas": [
+     42.06,
+     -57.65,
+     131.28,
+     189.43,
+     284.02
+    ],
+    "pos_cells": 4,
+    "total": 5
+   },
+   {
+    "rule": "浮盈≥15%且M72转下(w=10..40)",
+    "deltas": [
+     227.29,
+     227.29,
+     244.42,
+     294.48,
+     501.19
+    ],
+    "pos_cells": 5,
+    "total": 5
+   },
+   {
+    "rule": "浮盈≥20%且M72转下(w=10..40)",
+    "deltas": [
+     69.79,
+     69.79,
+     151.68,
+     55.5,
+     55.5
+    ],
+    "pos_cells": 5,
+    "total": 5
+   },
+   {
+    "rule": "浮盈≥25%且M72转下(w=10..40)",
+    "deltas": [
+     -116.25,
+     -116.25,
+     -116.25,
+     -116.25,
+     -116.25
+    ],
+    "pos_cells": 0,
+    "total": 5
+   },
+   {
+    "rule": "浮盈≥30%且M72转下(w=10..40)",
+    "deltas": [
+     -116.25,
+     -116.25,
+     -116.25,
+     -116.25,
+     -116.25
+    ],
+    "pos_cells": 0,
+    "total": 5
+   }
+  ],
+  "D2_loss_never_stop": {
+   "note": "dead_streak>=2 永不成立 ⇒ 等价亏损不止损",
+   "cases": [
+    {
+     "loss_th": 2,
+     "n": 66,
+     "ret": 168.2,
+     "delta": -236.45
+    },
+    {
+     "loss_th": 3,
+     "n": 55,
+     "ret": 182.01,
+     "delta": -222.64
+    },
+    {
+     "loss_th": 5,
+     "n": 38,
+     "ret": 284.45,
+     "delta": -120.2
+    },
+    {
+     "loss_th": 8,
+     "n": 35,
+     "ret": 289.0,
+     "delta": -115.65
+    },
+    {
+     "loss_th": 10,
+     "n": 33,
+     "ret": 268.14,
+     "delta": -136.51
+    },
+    {
+     "loss_th": 15,
+     "n": 32,
+     "ret": 268.6,
+     "delta": -136.05
+    },
+    {
+     "loss_th": 20,
+     "n": 30,
+     "ret": 404.65,
+     "delta": 0.0
+    }
+   ]
+  },
+  "D3_plain_delay": [
+   {
+    "delay": 1,
+    "n": 17,
+    "ret": 432.54,
+    "delta": 27.89
+   },
+   {
+    "delay": 2,
+    "n": 13,
+    "ret": 173.81,
+    "delta": -230.84
+   },
+   {
+    "delay": 3,
+    "n": 9,
+    "ret": 366.82,
+    "delta": -37.83
+   }
+  ],
+  "D4_hold_delay": [
+   {
+    "hold_min": 60,
+    "n": 13,
+    "ret": 335.59,
+    "delta": -69.06
+   },
+   {
+    "hold_min": 90,
+    "n": 16,
+    "ret": 322.86,
+    "delta": -81.79
+   },
+   {
+    "hold_min": 120,
+    "n": 23,
+    "ret": 222.9,
+    "delta": -181.75
+   }
+  ]
+ },
+ "guard": {
+  "D1 浮盈阈值(7×5格)": {
+   "n": 35,
+   "all_zero": false,
+   "all_equal": false,
+   "distinct": 22,
+   "spread": 626.15
+  },
+  "D2 止损阈值窗": {
+   "n": 7,
+   "all_zero": false,
+   "all_equal": false,
+   "distinct": 7,
+   "spread": 236.45
+  },
+  "D3 纯延迟": {
+   "n": 3,
+   "all_zero": false,
+   "all_equal": false,
+   "distinct": 3,
+   "spread": 258.73
+  },
+  "D4 持仓时长延迟": {
+   "n": 3,
+   "all_zero": false,
+   "all_equal": false,
+   "distinct": 3,
+   "spread": 112.69
+  },
+  "邻域 MA_n": {
+   "n": 10,
+   "all_zero": true,
+   "all_equal": true,
+   "distinct": 1,
+   "spread": 0.0
+  }
+ }
+}

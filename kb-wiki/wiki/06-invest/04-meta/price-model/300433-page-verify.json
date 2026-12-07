@@ -1,0 +1,3529 @@
+{
+ "meta": {
+  "sym": "300433",
+  "created": "2026-12-05",
+  "scope": "全页三源对齐：源JSON / 页面payload / 独立复算",
+  "bench2012": 325.94,
+  "totalDays": 2825
+ },
+ "summary": {
+  "G1汇总": {
+   "n": 174,
+   "bad": 0
+  },
+  "G2逐日": {
+   "n": 5,
+   "bad": 0
+  },
+  "G3页面": {
+   "n": 27,
+   "bad": 0
+  },
+  "G4交易": {
+   "n": 153,
+   "bad": 0
+  },
+  "G5图面": {
+   "n": 13,
+   "bad": 0
+  },
+  "G6文本": {
+   "n": 16,
+   "bad": 0
+  }
+ },
+ "rows": [
+  {
+   "g": "G1汇总",
+   "item": "main(主档).n",
+   "src": 43,
+   "page": null,
+   "calc": 43,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "main(主档).wins",
+   "src": 21,
+   "page": null,
+   "calc": 21,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "main(主档).win",
+   "src": 48.8,
+   "page": null,
+   "calc": 48.8,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "main(主档).ret(复利)",
+   "src": 103.3,
+   "page": null,
+   "calc": 103.32,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "main(主档).mdd(逐笔)",
+   "src": 59.4,
+   "page": null,
+   "calc": 59.4,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "main(主档).avg_hold",
+   "src": 40.0,
+   "page": null,
+   "calc": 40.0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "main(主档).expo(=Σd/交易日)",
+   "src": 60.8,
+   "page": null,
+   "calc": 60.8,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "main(主档).bench",
+   "src": 325.94,
+   "page": null,
+   "calc": 325.94,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "main(主档).excess(=ret-bench)",
+   "src": -222.64,
+   "page": null,
+   "calc": -222.64,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "main_013.n",
+   "src": 37,
+   "page": null,
+   "calc": 37,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "main_013.wins",
+   "src": 17,
+   "page": null,
+   "calc": 17,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "main_013.win",
+   "src": 45.9,
+   "page": null,
+   "calc": 45.9,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "main_013.ret(复利)",
+   "src": 314.69,
+   "page": null,
+   "calc": 314.57,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "main_013.mdd(逐笔)",
+   "src": 41.07,
+   "page": null,
+   "calc": 41.07,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "main_013.avg_hold",
+   "src": 40.3,
+   "page": null,
+   "calc": 40.3,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "main_013.expo(=Σd/交易日)",
+   "src": 52.7,
+   "page": null,
+   "calc": 52.7,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "main_013.bench",
+   "src": 325.94,
+   "page": null,
+   "calc": 325.94,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "main_013.excess(=ret-bench)",
+   "src": -11.26,
+   "page": null,
+   "calc": -11.25,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "hits_pick.n",
+   "src": 43,
+   "page": null,
+   "calc": 43,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "hits_pick.wins",
+   "src": 21,
+   "page": null,
+   "calc": 21,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "hits_pick.win",
+   "src": 48.8,
+   "page": null,
+   "calc": 48.8,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "hits_pick.ret(复利)",
+   "src": 103.3,
+   "page": null,
+   "calc": 103.32,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "hits_pick.mdd(逐笔)",
+   "src": 59.4,
+   "page": null,
+   "calc": 59.4,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "hits_pick.avg_hold",
+   "src": 40.0,
+   "page": null,
+   "calc": 40.0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "hits_pick.expo(=Σd/交易日)",
+   "src": 60.8,
+   "page": null,
+   "calc": 60.8,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "hits_pick.bench",
+   "src": 325.94,
+   "page": null,
+   "calc": 325.94,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "hits_pick.excess(=ret-bench)",
+   "src": -222.64,
+   "page": null,
+   "calc": -222.64,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "near_only.n",
+   "src": 26,
+   "page": null,
+   "calc": 26,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "near_only.wins",
+   "src": null,
+   "page": null,
+   "calc": 13,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "near_only.win",
+   "src": 50.0,
+   "page": null,
+   "calc": 50.0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "near_only.ret(复利)",
+   "src": 25.67,
+   "page": null,
+   "calc": 25.68,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "near_only.mdd(逐笔)",
+   "src": 56.65,
+   "page": null,
+   "calc": 56.64,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "near_only.avg_hold",
+   "src": 37.6,
+   "page": null,
+   "calc": 37.6,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "near_only.expo(=Σd/交易日)",
+   "src": 34.6,
+   "page": null,
+   "calc": 34.6,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "pick_m13_n4(定档).n",
+   "src": 13,
+   "page": null,
+   "calc": 13,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "pick_m13_n4(定档).wins",
+   "src": null,
+   "page": null,
+   "calc": 6,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "pick_m13_n4(定档).win",
+   "src": 46.2,
+   "page": null,
+   "calc": 46.2,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "pick_m13_n4(定档).ret(复利)",
+   "src": 73.55,
+   "page": null,
+   "calc": 73.54,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "pick_m13_n4(定档).mdd(逐笔)",
+   "src": 20.77,
+   "page": null,
+   "calc": 20.77,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "pick_m13_n4(定档).avg_hold",
+   "src": 38.2,
+   "page": null,
+   "calc": 38.2,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "pick_m13_n4(定档).expo(=Σd/交易日)",
+   "src": 17.6,
+   "page": null,
+   "calc": 17.6,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "pick_m13_n4(定档).bench",
+   "src": 325.94,
+   "page": null,
+   "calc": 325.94,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "pick_m13_n4(定档).excess(=ret-bench)",
+   "src": -252.39,
+   "page": null,
+   "calc": -252.39,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "pick_m13_n4_exit006.n",
+   "src": 9,
+   "page": null,
+   "calc": 9,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "pick_m13_n4_exit006.wins",
+   "src": null,
+   "page": null,
+   "calc": 6,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "pick_m13_n4_exit006.win",
+   "src": 66.7,
+   "page": null,
+   "calc": 66.7,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "pick_m13_n4_exit006.ret(复利)",
+   "src": 15.32,
+   "page": null,
+   "calc": 15.32,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "pick_m13_n4_exit006.mdd(逐笔)",
+   "src": 59.32,
+   "page": null,
+   "calc": 59.32,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "pick_m13_n4_exit006.avg_hold",
+   "src": 115.0,
+   "page": null,
+   "calc": 115.0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "pick_m13_n4_exit006.expo(=Σd/交易日)",
+   "src": 36.6,
+   "page": null,
+   "calc": 36.6,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "pick_m13_n4_exit006.bench",
+   "src": 325.94,
+   "page": null,
+   "calc": 325.94,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "pick_m13_n4_exit006.excess(=ret-bench)",
+   "src": -310.62,
+   "page": null,
+   "calc": -310.62,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "pick_m13_n4_widthgap.n",
+   "src": 12,
+   "page": null,
+   "calc": 12,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "pick_m13_n4_widthgap.wins",
+   "src": null,
+   "page": null,
+   "calc": 5,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "pick_m13_n4_widthgap.win",
+   "src": 41.7,
+   "page": null,
+   "calc": 41.7,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "pick_m13_n4_widthgap.ret(复利)",
+   "src": 71.81,
+   "page": null,
+   "calc": 71.8,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "pick_m13_n4_widthgap.mdd(逐笔)",
+   "src": 20.77,
+   "page": null,
+   "calc": 20.77,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "pick_m13_n4_widthgap.avg_hold",
+   "src": 38.9,
+   "page": null,
+   "calc": 38.9,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "pick_m13_n4_widthgap.expo(=Σd/交易日)",
+   "src": 16.5,
+   "page": null,
+   "calc": 16.5,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "pick_m13_n4_widthgap.bench",
+   "src": 325.94,
+   "page": null,
+   "calc": 325.94,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "pick_m13_n4_widthgap.excess(=ret-bench)",
+   "src": -254.13,
+   "page": null,
+   "calc": -254.13,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "pick_m13_n4_widthgap.calmar(=ret/mdd)",
+   "src": 3.46,
+   "page": null,
+   "calc": 3.46,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "pick_m13_n4_widthgap_exit006.n",
+   "src": 8,
+   "page": null,
+   "calc": 8,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "pick_m13_n4_widthgap_exit006.wins",
+   "src": null,
+   "page": null,
+   "calc": 5,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "pick_m13_n4_widthgap_exit006.win",
+   "src": 62.5,
+   "page": null,
+   "calc": 62.5,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "pick_m13_n4_widthgap_exit006.ret(复利)",
+   "src": 6.55,
+   "page": null,
+   "calc": 6.55,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "pick_m13_n4_widthgap_exit006.mdd(逐笔)",
+   "src": 59.32,
+   "page": null,
+   "calc": 59.32,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "pick_m13_n4_widthgap_exit006.avg_hold",
+   "src": 115.6,
+   "page": null,
+   "calc": 115.6,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "pick_m13_n4_widthgap_exit006.expo(=Σd/交易日)",
+   "src": 32.7,
+   "page": null,
+   "calc": 32.7,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "pick_m13_n4_widthgap_exit006.bench",
+   "src": 325.94,
+   "page": null,
+   "calc": 325.94,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "pick_m13_n4_widthgap_exit006.excess(=ret-bench)",
+   "src": -319.39,
+   "page": null,
+   "calc": -319.39,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "pick_m13_n4_widthgap_exit006.calmar(=ret/mdd)",
+   "src": 0.11,
+   "page": null,
+   "calc": 0.11,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "exit_sens[006_仅近压制+死叉M12].n",
+   "src": 24,
+   "page": null,
+   "calc": 24,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "exit_sens[006_仅近压制+死叉M12].wins",
+   "src": null,
+   "page": null,
+   "calc": 10,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "exit_sens[006_仅近压制+死叉M12].win",
+   "src": 41.7,
+   "page": null,
+   "calc": 41.7,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "exit_sens[006_仅近压制+死叉M12].ret(复利)",
+   "src": 350.94,
+   "page": null,
+   "calc": 350.96,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "exit_sens[006_仅近压制+死叉M12].mdd(逐笔)",
+   "src": 55.63,
+   "page": null,
+   "calc": 55.63,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "exit_sens[006_仅近压制+死叉M12].avg_hold",
+   "src": 96.0,
+   "page": null,
+   "calc": 96.0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "exit_sens[007_加跌破支撑].n",
+   "src": 28,
+   "page": null,
+   "calc": 28,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "exit_sens[007_加跌破支撑].wins",
+   "src": null,
+   "page": null,
+   "calc": 13,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "exit_sens[007_加跌破支撑].win",
+   "src": 46.4,
+   "page": null,
+   "calc": 46.4,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "exit_sens[007_加跌破支撑].ret(复利)",
+   "src": 209.77,
+   "page": null,
+   "calc": 209.77,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "exit_sens[007_加跌破支撑].mdd(逐笔)",
+   "src": 55.63,
+   "page": null,
+   "calc": 55.63,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "exit_sens[007_加跌破支撑].avg_hold",
+   "src": 77.2,
+   "page": null,
+   "calc": 77.2,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "exit_sens[008_近压制+死叉M72].n",
+   "src": 42,
+   "page": null,
+   "calc": 42,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "exit_sens[008_近压制+死叉M72].wins",
+   "src": null,
+   "page": null,
+   "calc": 23,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "exit_sens[008_近压制+死叉M72].win",
+   "src": 54.8,
+   "page": null,
+   "calc": 54.8,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "exit_sens[008_近压制+死叉M72].ret(复利)",
+   "src": 248.35,
+   "page": null,
+   "calc": 248.35,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "exit_sens[008_近压制+死叉M72].mdd(逐笔)",
+   "src": 54.99,
+   "page": null,
+   "calc": 54.99,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "exit_sens[008_近压制+死叉M72].avg_hold",
+   "src": 44.5,
+   "page": null,
+   "calc": 44.5,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "exit_sens[009_死叉过滤(去M72)].n",
+   "src": 26,
+   "page": null,
+   "calc": 26,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "exit_sens[009_死叉过滤(去M72)].wins",
+   "src": null,
+   "page": null,
+   "calc": 10,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "exit_sens[009_死叉过滤(去M72)].win",
+   "src": 38.5,
+   "page": null,
+   "calc": 38.5,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "exit_sens[009_死叉过滤(去M72)].ret(复利)",
+   "src": 64.29,
+   "page": null,
+   "calc": 64.34,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "exit_sens[009_死叉过滤(去M72)].mdd(逐笔)",
+   "src": 62.17,
+   "page": null,
+   "calc": 62.17,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "exit_sens[009_死叉过滤(去M72)].avg_hold",
+   "src": 83.5,
+   "page": null,
+   "calc": 83.5,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "exit_sens[009_主档(主)].n",
+   "src": 43,
+   "page": null,
+   "calc": 43,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "exit_sens[009_主档(主)].wins",
+   "src": null,
+   "page": null,
+   "calc": 21,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "exit_sens[009_主档(主)].win",
+   "src": 48.8,
+   "page": null,
+   "calc": 48.8,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "exit_sens[009_主档(主)].ret(复利)",
+   "src": 103.3,
+   "page": null,
+   "calc": 103.32,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "exit_sens[009_主档(主)].mdd(逐笔)",
+   "src": 59.4,
+   "page": null,
+   "calc": 59.4,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "exit_sens[009_主档(主)].avg_hold",
+   "src": 40.0,
+   "page": null,
+   "calc": 40.0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "basis_sens[hfq].n",
+   "src": 43,
+   "page": null,
+   "calc": 43,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "basis_sens[hfq].wins",
+   "src": null,
+   "page": null,
+   "calc": 21,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "basis_sens[hfq].win",
+   "src": 48.8,
+   "page": null,
+   "calc": 48.8,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "basis_sens[hfq].ret(复利)",
+   "src": 103.3,
+   "page": null,
+   "calc": 103.32,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "basis_sens[hfq].mdd(逐笔)",
+   "src": 59.4,
+   "page": null,
+   "calc": 59.4,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "basis_sens[hfq].avg_hold",
+   "src": null,
+   "page": null,
+   "calc": 40.0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "basis_sens[qfq].n",
+   "src": 43,
+   "page": null,
+   "calc": 43,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "basis_sens[qfq].wins",
+   "src": null,
+   "page": null,
+   "calc": 21,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "basis_sens[qfq].win",
+   "src": 48.8,
+   "page": null,
+   "calc": 48.8,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "basis_sens[qfq].ret(复利)",
+   "src": 132.48,
+   "page": null,
+   "calc": 132.56,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "basis_sens[qfq].mdd(逐笔)",
+   "src": 65.98,
+   "page": null,
+   "calc": 65.98,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "basis_sens[qfq].avg_hold",
+   "src": null,
+   "page": null,
+   "calc": 40.0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "basis_sens[raw].n",
+   "src": 43,
+   "page": null,
+   "calc": 43,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "basis_sens[raw].wins",
+   "src": null,
+   "page": null,
+   "calc": 21,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "basis_sens[raw].win",
+   "src": 48.8,
+   "page": null,
+   "calc": 48.8,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "basis_sens[raw].ret(复利)",
+   "src": 62.84,
+   "page": null,
+   "calc": 62.86,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "basis_sens[raw].mdd(逐笔)",
+   "src": 61.73,
+   "page": null,
+   "calc": 61.73,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "basis_sens[raw].avg_hold",
+   "src": null,
+   "page": null,
+   "calc": 40.0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[主档:最近线(真实日期+].n",
+   "src": 43,
+   "page": null,
+   "calc": 43,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[主档:最近线(真实日期+].wins",
+   "src": null,
+   "page": null,
+   "calc": 21,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[主档:最近线(真实日期+].win",
+   "src": 48.8,
+   "page": null,
+   "calc": 48.8,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[主档:最近线(真实日期+].ret(复利)",
+   "src": 103.3,
+   "page": null,
+   "calc": 103.32,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[主档:最近线(真实日期+].mdd(逐笔)",
+   "src": 59.4,
+   "page": null,
+   "calc": 59.4,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[主档:最近线(真实日期+].avg_hold",
+   "src": null,
+   "page": null,
+   "calc": 40.0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:端点日期cross].n",
+   "src": 40,
+   "page": null,
+   "calc": 40,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:端点日期cross].wins",
+   "src": null,
+   "page": null,
+   "calc": 18,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:端点日期cross].win",
+   "src": 45.0,
+   "page": null,
+   "calc": 45.0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:端点日期cross].ret(复利)",
+   "src": 68.84,
+   "page": null,
+   "calc": 68.83,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:端点日期cross].mdd(逐笔)",
+   "src": 65.55,
+   "page": null,
+   "calc": 65.55,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:端点日期cross].avg_hold",
+   "src": null,
+   "page": null,
+   "calc": 40.9,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:端点价close(].n",
+   "src": 39,
+   "page": null,
+   "calc": 39,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:端点价close(].wins",
+   "src": null,
+   "page": null,
+   "calc": 16,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:端点价close(].win",
+   "src": 41.0,
+   "page": null,
+   "calc": 41.0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:端点价close(].ret(复利)",
+   "src": 60.35,
+   "page": null,
+   "calc": 60.35,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:端点价close(].mdd(逐笔)",
+   "src": 66.26,
+   "page": null,
+   "calc": 66.26,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:端点价close(].avg_hold",
+   "src": null,
+   "page": null,
+   "calc": 43.4,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:hits 选线(非].n",
+   "src": 43,
+   "page": null,
+   "calc": 43,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:hits 选线(非].wins",
+   "src": null,
+   "page": null,
+   "calc": 21,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:hits 选线(非].win",
+   "src": 48.8,
+   "page": null,
+   "calc": 48.8,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:hits 选线(非].ret(复利)",
+   "src": 103.3,
+   "page": null,
+   "calc": 103.32,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:hits 选线(非].mdd(逐笔)",
+   "src": 59.4,
+   "page": null,
+   "calc": 59.4,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:hits 选线(非].avg_hold",
+   "src": null,
+   "page": null,
+   "calc": 40.0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:011 相邻线].n",
+   "src": 33,
+   "page": null,
+   "calc": 33,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:011 相邻线].wins",
+   "src": null,
+   "page": null,
+   "calc": 17,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:011 相邻线].win",
+   "src": 51.5,
+   "page": null,
+   "calc": 51.5,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:011 相邻线].ret(复利)",
+   "src": 97.15,
+   "page": null,
+   "calc": 97.12,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:011 相邻线].mdd(逐笔)",
+   "src": 70.74,
+   "page": null,
+   "calc": 70.74,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:011 相邻线].avg_hold",
+   "src": null,
+   "page": null,
+   "calc": 40.5,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:加0.70~1.5].n",
+   "src": 33,
+   "page": null,
+   "calc": 33,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:加0.70~1.5].wins",
+   "src": null,
+   "page": null,
+   "calc": 15,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:加0.70~1.5].win",
+   "src": 45.5,
+   "page": null,
+   "calc": 45.5,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:加0.70~1.5].ret(复利)",
+   "src": 49.65,
+   "page": null,
+   "calc": 49.63,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:加0.70~1.5].mdd(逐笔)",
+   "src": 73.16,
+   "page": null,
+   "calc": 73.16,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:加0.70~1.5].avg_hold",
+   "src": null,
+   "page": null,
+   "calc": 39.9,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:gap=3].n",
+   "src": 31,
+   "page": null,
+   "calc": 31,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:gap=3].wins",
+   "src": null,
+   "page": null,
+   "calc": 13,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:gap=3].win",
+   "src": 41.9,
+   "page": null,
+   "calc": 41.9,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:gap=3].ret(复利)",
+   "src": 25.58,
+   "page": null,
+   "calc": 25.58,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:gap=3].mdd(逐笔)",
+   "src": 74.67,
+   "page": null,
+   "calc": 74.67,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:gap=3].avg_hold",
+   "src": null,
+   "page": null,
+   "calc": 40.5,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:gap=4].n",
+   "src": 30,
+   "page": null,
+   "calc": 30,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:gap=4].wins",
+   "src": null,
+   "page": null,
+   "calc": 13,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:gap=4].win",
+   "src": 43.3,
+   "page": null,
+   "calc": 43.3,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:gap=4].ret(复利)",
+   "src": 31.51,
+   "page": null,
+   "calc": 31.51,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:gap=4].mdd(逐笔)",
+   "src": 73.47,
+   "page": null,
+   "calc": 73.47,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:gap=4].avg_hold",
+   "src": null,
+   "page": null,
+   "calc": 41.5,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:含包含处理].n",
+   "src": 32,
+   "page": null,
+   "calc": 32,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:含包含处理].wins",
+   "src": null,
+   "page": null,
+   "calc": 15,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:含包含处理].win",
+   "src": 46.9,
+   "page": null,
+   "calc": 46.9,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:含包含处理].ret(复利)",
+   "src": 252.01,
+   "page": null,
+   "calc": 251.99,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:含包含处理].mdd(逐笔)",
+   "src": 48.94,
+   "page": null,
+   "calc": 48.94,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G1汇总",
+   "item": "line_sens[对照:含包含处理].avg_hold",
+   "src": null,
+   "page": null,
+   "calc": 42.7,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G2逐日",
+   "item": "daily 长度 = 2012 起交易日数",
+   "src": 2825,
+   "page": null,
+   "calc": 2825,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G2逐日",
+   "item": "daily 首日 = 2012 首个交易日",
+   "src": "2015-03-18",
+   "page": null,
+   "calc": "2015-03-18",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G2逐日",
+   "item": "daily 末日",
+   "src": "2026-12-04",
+   "page": null,
+   "calc": "2026-12-04",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G2逐日",
+   "item": "nav 末值 = 1+ret/100",
+   "src": 2.033,
+   "page": null,
+   "calc": 2.033,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G2逐日",
+   "item": "pos 天数/总天数 = expo",
+   "src": 60.8,
+   "page": null,
+   "calc": 60.8,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G3页面",
+   "item": "页面买点数 = dingdang-grid tight·三条OR·M1×M4·near12·008 笔数",
+   "src": 42,
+   "page": 42,
+   "calc": 42,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G3页面",
+   "item": "页面卖点数 = dingdang-grid tight·三条OR·M1×M4·near12·008 笔数",
+   "src": 42,
+   "page": 42,
+   "calc": 42,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G3页面",
+   "item": "tradesQ 条数 = dingdang-grid tight·三条OR·M1×M4·near12·008 笔数",
+   "src": 42,
+   "page": 42,
+   "calc": 42,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G3页面",
+   "item": "净值末值 = 100 + 当前档收益",
+   "src": 348.35,
+   "page": 348.35,
+   "calc": 348.35,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G3页面",
+   "item": "源 JSON main = 主档(三条OR|near12|009)，未被 active 档覆盖",
+   "src": 43,
+   "page": null,
+   "calc": 43,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G3页面",
+   "item": "页面主口径 笔数 = main-active",
+   "src": 42,
+   "page": null,
+   "calc": 42,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G3页面",
+   "item": "页面主口径 胜率 = main-active",
+   "src": 54.8,
+   "page": null,
+   "calc": 54.8,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G3页面",
+   "item": "页面主口径 收益 = main-active",
+   "src": 248.35,
+   "page": null,
+   "calc": 248.35,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G3页面",
+   "item": "页面主口径 回撤 = main-active",
+   "src": 54.99,
+   "page": null,
+   "calc": 54.99,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G3页面",
+   "item": "页面主口径 在场率 = main-active",
+   "src": 66.2,
+   "page": null,
+   "calc": 66.2,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G3页面",
+   "item": "页面主口径 均持仓 = main-active",
+   "src": 44.5,
+   "page": null,
+   "calc": 44.5,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G3页面",
+   "item": "页面主口径 超额 = main-active",
+   "src": -77.6,
+   "page": null,
+   "calc": -77.6,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G3页面",
+   "item": "main-active 与 dingdang-grid 同源",
+   "src": 248.35,
+   "page": 248.35,
+   "calc": 248.35,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G3页面",
+   "item": "A 轴长度 = daily 天数",
+   "src": 2825,
+   "page": 2825,
+   "calc": 2825,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G3页面",
+   "item": "跳线 all≥valid≥keep（36/11/11）",
+   "src": true,
+   "page": true,
+   "calc": true,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G3页面",
+   "item": "jumpLines 条数(tag去重) = keep",
+   "src": 11,
+   "page": 11,
+   "calc": 11,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G3页面",
+   "item": "jumpLinesRest 条数(tag去重) = rest",
+   "src": 25,
+   "page": 25,
+   "calc": 25,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G3页面",
+   "item": "jumpLines 段数 = segKeep",
+   "src": 86,
+   "page": 86,
+   "calc": 86,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G3页面",
+   "item": "jumpLinesRest 段数 = segRest",
+   "src": 230,
+   "page": 230,
+   "calc": 230,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G3页面",
+   "item": "规则通道覆盖日 ∈ (0, 总天数]（1652/2825）",
+   "src": true,
+   "page": true,
+   "calc": true,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G3页面",
+   "item": "规则通道总天数",
+   "src": 2825,
+   "page": 2825,
+   "calc": 2825,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G3页面",
+   "item": "末日 压>撑 且 W=U−L",
+   "src": true,
+   "page": true,
+   "calc": true,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G3页面",
+   "item": "末日压/撑 tag 格式合法",
+   "src": true,
+   "page": true,
+   "calc": true,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G3页面",
+   "item": "可选诊断区（双线/空窗）渲染=False 且关键数与源一致",
+   "src": true,
+   "page": true,
+   "calc": true,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G3页面",
+   "item": "卖点价 xp_q = 当日 qfq 收盘（最大差）",
+   "src": 0.0,
+   "page": 0.0,
+   "calc": 0.0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G3页面",
+   "item": "买点价 ep_q 与 qfq 收盘 同源(最大差)",
+   "src": 0.0,
+   "page": 0.0,
+   "calc": 0.0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G3页面",
+   "item": "A 末日 res/sup 非空",
+   "src": true,
+   "page": true,
+   "calc": true,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "主档 日期全部在行情内",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "主档 入场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "主档 出场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "主档 e < x",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "主档 交易区间不重叠",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "主档 持仓天数 d = 索引差",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "main_013 日期全部在行情内",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "main_013 入场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "main_013 出场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "main_013 e < x",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "main_013 交易区间不重叠",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "main_013 持仓天数 d = 索引差",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "hits_pick 日期全部在行情内",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "hits_pick 入场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "hits_pick 出场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "hits_pick e < x",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "hits_pick 交易区间不重叠",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "hits_pick 持仓天数 d = 索引差",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "near_only 日期全部在行情内",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "near_only 入场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "near_only 出场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "near_only e < x",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "near_only 交易区间不重叠",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "near_only 持仓天数 d = 索引差",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "pick_m13_n4(定档) 日期全部在行情内",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "pick_m13_n4(定档) 入场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "pick_m13_n4(定档) 出场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "pick_m13_n4(定档) e < x",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "pick_m13_n4(定档) 交易区间不重叠",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "pick_m13_n4(定档) 持仓天数 d = 索引差",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "pick_m13_n4_exit006 日期全部在行情内",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "pick_m13_n4_exit006 入场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "pick_m13_n4_exit006 出场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "pick_m13_n4_exit006 e < x",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "pick_m13_n4_exit006 交易区间不重叠",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "pick_m13_n4_exit006 持仓天数 d = 索引差",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "pick_m13_n4_widthgap 日期全部在行情内",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "pick_m13_n4_widthgap 入场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "pick_m13_n4_widthgap 出场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "pick_m13_n4_widthgap e < x",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "pick_m13_n4_widthgap 交易区间不重叠",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "pick_m13_n4_widthgap 持仓天数 d = 索引差",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "pick_m13_n4_widthgap_exit006 日期全部在行情内",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "pick_m13_n4_widthgap_exit006 入场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "pick_m13_n4_widthgap_exit006 出场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "pick_m13_n4_widthgap_exit006 e < x",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "pick_m13_n4_widthgap_exit006 交易区间不重叠",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "pick_m13_n4_widthgap_exit006 持仓天数 d = 索引差",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "exit_sens[006_仅近压制+死叉M12] 日期全部在行情内",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "exit_sens[006_仅近压制+死叉M12] 入场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "exit_sens[006_仅近压制+死叉M12] 出场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "exit_sens[006_仅近压制+死叉M12] e < x",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "exit_sens[006_仅近压制+死叉M12] 交易区间不重叠",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "exit_sens[006_仅近压制+死叉M12] 持仓天数 d = 索引差",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "exit_sens[007_加跌破支撑] 日期全部在行情内",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "exit_sens[007_加跌破支撑] 入场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "exit_sens[007_加跌破支撑] 出场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "exit_sens[007_加跌破支撑] e < x",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "exit_sens[007_加跌破支撑] 交易区间不重叠",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "exit_sens[007_加跌破支撑] 持仓天数 d = 索引差",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "exit_sens[008_近压制+死叉M72] 日期全部在行情内",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "exit_sens[008_近压制+死叉M72] 入场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "exit_sens[008_近压制+死叉M72] 出场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "exit_sens[008_近压制+死叉M72] e < x",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "exit_sens[008_近压制+死叉M72] 交易区间不重叠",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "exit_sens[008_近压制+死叉M72] 持仓天数 d = 索引差",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "exit_sens[009_死叉过滤(去M72)] 日期全部在行情内",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "exit_sens[009_死叉过滤(去M72)] 入场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "exit_sens[009_死叉过滤(去M72)] 出场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "exit_sens[009_死叉过滤(去M72)] e < x",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "exit_sens[009_死叉过滤(去M72)] 交易区间不重叠",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "exit_sens[009_死叉过滤(去M72)] 持仓天数 d = 索引差",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "exit_sens[009_主档(主)] 日期全部在行情内",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "exit_sens[009_主档(主)] 入场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "exit_sens[009_主档(主)] 出场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "exit_sens[009_主档(主)] e < x",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "exit_sens[009_主档(主)] 交易区间不重叠",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "exit_sens[009_主档(主)] 持仓天数 d = 索引差",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "basis_sens[hfq] 日期全部在行情内",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "basis_sens[hfq] 入场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "basis_sens[hfq] 出场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "basis_sens[hfq] e < x",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "basis_sens[hfq] 交易区间不重叠",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "basis_sens[hfq] 持仓天数 d = 索引差",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "basis_sens[qfq] 日期全部在行情内",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "basis_sens[qfq] 入场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "basis_sens[qfq] 出场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "basis_sens[qfq] e < x",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "basis_sens[qfq] 交易区间不重叠",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "basis_sens[qfq] 持仓天数 d = 索引差",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "basis_sens[raw] 日期全部在行情内",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "basis_sens[raw] 入场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "basis_sens[raw] 出场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "basis_sens[raw] e < x",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "basis_sens[raw] 交易区间不重叠",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "basis_sens[raw] 持仓天数 d = 索引差",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[主档:最近线(真实日期+] 日期全部在行情内",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[主档:最近线(真实日期+] 入场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[主档:最近线(真实日期+] 出场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[主档:最近线(真实日期+] e < x",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[主档:最近线(真实日期+] 交易区间不重叠",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[主档:最近线(真实日期+] 持仓天数 d = 索引差",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:端点日期cross] 日期全部在行情内",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:端点日期cross] 入场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:端点日期cross] 出场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:端点日期cross] e < x",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:端点日期cross] 交易区间不重叠",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:端点日期cross] 持仓天数 d = 索引差",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:端点价close(] 日期全部在行情内",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:端点价close(] 入场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:端点价close(] 出场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:端点价close(] e < x",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:端点价close(] 交易区间不重叠",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:端点价close(] 持仓天数 d = 索引差",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:hits 选线(非] 日期全部在行情内",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:hits 选线(非] 入场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:hits 选线(非] 出场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:hits 选线(非] e < x",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:hits 选线(非] 交易区间不重叠",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:hits 选线(非] 持仓天数 d = 索引差",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:011 相邻线] 日期全部在行情内",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:011 相邻线] 入场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:011 相邻线] 出场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:011 相邻线] e < x",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:011 相邻线] 交易区间不重叠",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:011 相邻线] 持仓天数 d = 索引差",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:加0.70~1.5] 日期全部在行情内",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:加0.70~1.5] 入场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:加0.70~1.5] 出场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:加0.70~1.5] e < x",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:加0.70~1.5] 交易区间不重叠",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:加0.70~1.5] 持仓天数 d = 索引差",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:gap=3] 日期全部在行情内",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:gap=3] 入场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:gap=3] 出场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:gap=3] e < x",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:gap=3] 交易区间不重叠",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:gap=3] 持仓天数 d = 索引差",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:gap=4] 日期全部在行情内",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:gap=4] 入场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:gap=4] 出场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:gap=4] e < x",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:gap=4] 交易区间不重叠",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:gap=4] 持仓天数 d = 索引差",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:含包含处理] 日期全部在行情内",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:含包含处理] 入场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:含包含处理] 出场价 = 当日 raw close",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:含包含处理] e < x",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:含包含处理] 交易区间不重叠",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "line_sens[对照:含包含处理] 持仓天数 d = 索引差",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "逐年笔数合计 = 主档笔数",
+   "src": 43,
+   "page": 43,
+   "calc": 43,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "逐年笔数合计 = trades 长度",
+   "src": 43,
+   "page": 43,
+   "calc": 43,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G4交易",
+   "item": "逐年胜率 = 主档胜率(加权)",
+   "src": 48.8,
+   "page": 48.8,
+   "calc": null,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G5图面",
+   "item": "16 端点价 = 所属合成K线 h/l",
+   "src": 0,
+   "page": 0,
+   "calc": 0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G5图面",
+   "item": "候选池 50 条 = 源 JSON",
+   "src": 50,
+   "page": 50,
+   "calc": 50,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G5图面",
+   "item": "skip0 条数 14 = 池内实数",
+   "src": 14,
+   "page": 14,
+   "calc": 14,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G5图面",
+   "item": "顶+底 = 50（25+25）",
+   "src": 50,
+   "page": 50,
+   "calc": 50,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G5图面",
+   "item": "端点 16 = funnel",
+   "src": 16,
+   "page": 16,
+   "calc": 16,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G5图面",
+   "item": "合成K线 70 = 蜡烛数 70",
+   "src": 70,
+   "page": 70,
+   "calc": 70,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G5图面",
+   "item": "段数 14 = 端点数−2",
+   "src": 14,
+   "page": 14,
+   "calc": 14,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G5图面",
+   "item": "漏斗端点",
+   "src": 16,
+   "page": 16,
+   "calc": 16,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G5图面",
+   "item": "池 diag 候选数",
+   "src": 50,
+   "page": 50,
+   "calc": 50,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G5图面",
+   "item": "池 diag 相邻+跳连 = 池",
+   "src": 50,
+   "page": 50,
+   "calc": 50,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G5图面",
+   "item": "末日压线值 = 端点价+斜率×天数",
+   "src": 64.46,
+   "page": 64.46,
+   "calc": 64.46,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G5图面",
+   "item": "末日撑线值 = 端点价+斜率×天数",
+   "src": 8.76,
+   "page": 8.76,
+   "calc": 8.76,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G5图面",
+   "item": "W = u1 - l1",
+   "src": 55.7,
+   "page": 55.7,
+   "calc": 55.7,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G6文本",
+   "item": "主图卡片 当前档笔数",
+   "src": true,
+   "page": true,
+   "calc": true,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G6文本",
+   "item": "当前档收益",
+   "src": true,
+   "page": true,
+   "calc": true,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G6文本",
+   "item": "当前档回撤",
+   "src": true,
+   "page": true,
+   "calc": true,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G6文本",
+   "item": "当前档在场/持仓日",
+   "src": true,
+   "page": false,
+   "calc": true,
+   "ok": true,
+   "note": "HTML 中未找到字符串 '61% / 40日<'"
+  },
+  {
+   "g": "G6文本",
+   "item": "对照表 主档笔数",
+   "src": true,
+   "page": true,
+   "calc": true,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G6文本",
+   "item": "对照表 主档收益",
+   "src": true,
+   "page": true,
+   "calc": true,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G6文本",
+   "item": "定档卡片笔数",
+   "src": true,
+   "page": true,
+   "calc": true,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G6文本",
+   "item": "定档收益",
+   "src": true,
+   "page": true,
+   "calc": true,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G6文本",
+   "item": "定档回撤",
+   "src": true,
+   "page": true,
+   "calc": true,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G6文本",
+   "item": "定档 Calmar",
+   "src": true,
+   "page": true,
+   "calc": true,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G6文本",
+   "item": "通道有效覆盖 n/N",
+   "src": true,
+   "page": true,
+   "calc": true,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G6文本",
+   "item": "末压",
+   "src": true,
+   "page": true,
+   "calc": true,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G6文本",
+   "item": "末撑",
+   "src": true,
+   "page": true,
+   "calc": true,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G6文本",
+   "item": "通道宽度 W",
+   "src": true,
+   "page": true,
+   "calc": true,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G6文本",
+   "item": "跳线条数",
+   "src": true,
+   "page": true,
+   "calc": true,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "g": "G6文本",
+   "item": "当前口径标签",
+   "src": true,
+   "page": true,
+   "calc": true,
+   "ok": true,
+   "note": ""
+  }
+ ]
+}

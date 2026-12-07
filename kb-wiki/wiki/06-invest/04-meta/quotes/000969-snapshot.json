@@ -2,17 +2,17 @@
   "code": "000969",
   "name": "安泰科技",
   "secid": "0.000969",
-  "fetch_time": "2026-11-29T15:50:20+08:00",
+  "fetch_time": "2026-11-30T21:30:10+08:00",
   "snapshot": {
     "name": "安泰科技",
-    "last": 13.74,
-    "high": 13.75,
-    "low": 12.66,
-    "open": 12.74,
-    "prev_close": 12.69,
-    "pct": 8.27,
-    "volume_lots": 241588.0,
-    "amount_cny": 320589918.12,
+    "last": 14.31,
+    "high": 14.35,
+    "low": 13.65,
+    "open": 13.93,
+    "prev_close": 13.74,
+    "pct": 4.15,
+    "volume_lots": 234026.0,
+    "amount_cny": 328880000.0,
     "mkt_cap_cny": 14434136514.78,
     "float_cap_cny": 14306205078.54,
     "pe_ttm": 29.11,
@@ -124,6 +124,12 @@
     "note": "东财行业板块口径（≈496 个），与申万 124 行业排名不可直接比较"
   },
   "units": "价格 元CNY / 量 手 / 额 元 / 涨幅 %",
-  "data_point": "2026-11-27",
-  "date_fixes": []
+  "data_point": "2026-11-30",
+  "date_fixes": [],
+  "source": "fallback/tencent+sina（东财 push2 沙盒代理拦截）",
+  "stale_fields": {
+    "fund_flow_recent": "保留 11-27 值，东财对应接口未恢复",
+    "indexes": "保留 11-27 值，东财对应接口未恢复",
+    "sector_rank": "保留 11-27 值，东财对应接口未恢复"
+  }
 }

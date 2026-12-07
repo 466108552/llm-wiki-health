@@ -1,0 +1,97 @@
+{
+ "code": "603728",
+ "name": "鸣志电器",
+ "built_at": "2026-12-02T22:50:05+08:00",
+ "pool_size": 131,
+ "composite": 37.754094249453345,
+ "n_dims": 9,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 24.615384615384617,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.21664700999999986
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 28.990384615384613,
+   "confidence": "high",
+   "raw": {
+    "rev_cagr3": -2.2811766102580067,
+    "np_cagr3": -37.23581599402254,
+    "rev_yoy_latest": 21.3955
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 48.71794871794872,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 37.0872,
+    "nm_avg3": 3.711766666666667,
+    "roe_avg3": 3.276666666666667
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 64.35897435897436,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 2.733333333333333,
+    "deduct_avg3": 87.55333333333333,
+    "ar_gap_inv": 3.1154999999999973
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 14.615384615384617,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -144.37
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 49.230769230769226,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -39.73,
+    "net_debt_ratio_inv": 1.8055555555555558
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 48.846153846153854,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": 11.145700000000001,
+    "growth_premium": -9.652243599852827
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 47.204301075268816,
+   "confidence": "high",
+   "raw": {
+    "pe_cheap": 42.7,
+    "pb_cheap": 70.0
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 13.20754716981132,
+   "confidence": "low",
+   "raw": {
+    "buyback_incentive_n": 6
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": null,
+   "confidence": "none",
+   "raw": {}
+  }
+ }
+}

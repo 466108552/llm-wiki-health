@@ -1,0 +1,33 @@
+{
+ "code": "002050",
+ "name": "三花智控",
+ "secid": "sz002050",
+ "fetch_time": null,
+ "snapshot": {
+  "name": "三花智控",
+  "last": 35.2,
+  "high": 35.68,
+  "low": 34.71,
+  "open": 35.38,
+  "prev_close": 36.28,
+  "pct": -2.98,
+  "volume_lots": 789730,
+  "amount_cny": 2780140000.0,
+  "mkt_cap_cny": 148122000000.0,
+  "float_cap_cny": 129925000000.0,
+  "pe_ttm": 38.1,
+  "pb": 4.52
+ },
+ "fund_flow_recent": null,
+ "indexes": null,
+ "sector_rank": null,
+ "units": "价格元；成交量为手；金额为元；市值为元",
+ "data_point": "2026-12-01",
+ "date_fixes": [],
+ "source": "sina_day+sina_min+tencent_qt（东财push2被沙盒代理挡，降级通道）",
+ "stale_fields": [
+  "fund_flow_recent",
+  "indexes",
+  "sector_rank"
+ ]
+}

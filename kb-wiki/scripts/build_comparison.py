@@ -62,7 +62,21 @@ def load_daily(code: str) -> list[dict]:
                  "high": float(r["high"]), "low": float(r["low"])} for r in csv.DictReader(f)]
 
 
+IDXDIR = INV / "04-meta" / "indexes"
+SECID_TO_CODE = {"1.000300": "000300", "1.000001": "000001", "0.399006": "399006"}
+
+
 def fetch_index_daily(secid: str, days=260) -> list[dict]:
+    """指数日K：优先本地 04-meta/indexes/{code}-ohlcv.csv（daily_refresh 已刷新），
+    本地缺失/过期再走东财。2026-11-30 东财 push2his 被沙盒代理拦截，本地通道是主力。"""
+    code = SECID_TO_CODE.get(secid)
+    local = IDXDIR / f"{code}-ohlcv.csv" if code else None
+    if local and local.exists():
+        with local.open(encoding="utf-8-sig") as f:
+            rows = list(csv.DictReader(f))
+        if rows:
+            # ohlcv 列：date,open,close,high,low,volume_lots,amount_cny,amplitude_pct,pct
+            return [{"date": r["date"], "close": float(r["close"])} for r in rows[-days:]]
     d = _get(HIST, {"secid": secid, "fields1": "f1,f2,f3", "fields2": "f51,f53",
                     "klt": 101, "fqt": 1, "end": "20500101", "lmt": days})
     out = []
@@ -73,22 +87,64 @@ def fetch_index_daily(secid: str, days=260) -> list[dict]:
     return out
 
 
-def fetch_stock_sector(secid: str) -> dict:
-    """个股所属行业板块（f127）与概念标签（f129）。"""
-    x = (_get(f"{PUSH}/stock/get", {"secid": secid, "fields": "f57,f58,f127,f129"}).get("data") or {})
-    return {"name": x.get("f58"), "industry": x.get("f127"), "concepts": x.get("f129")}
+# 模块级缓存：东财 push2 不可用时，从旧 comparison / snapshot 复用行业与板块位次
+_FALLBACK_SECTOR_CACHE: dict[str, dict] = {}
 
 
-def fetch_sector_ranking() -> tuple[list[dict], int]:
-    """东财行业板块按当日涨幅降序（全量）。"""
-    d = _get(f"{PUSH}/clist/get", {
-        "pn": 1, "pz": 500, "po": 1, "np": 1, "fltt": 2, "invt": 2,
-        "fid": "f3", "fs": "m:90+t:2", "fields": "f12,f14,f3",
-    })
-    data = d.get("data") or {}
-    rows = [{"code": x.get("f12"), "name": x.get("f14"), "pct": x.get("f3")}
-            for x in (data.get("diff") or [])]
-    return rows, data.get("total") or len(rows)
+def _load_sector_cache() -> dict[str, dict]:
+    global _FALLBACK_SECTOR_CACHE
+    if _FALLBACK_SECTOR_CACHE:
+        return _FALLBACK_SECTOR_CACHE
+    for p in OUT_DIR.glob("*-comparison.json"):
+        try:
+            o = json.loads(p.read_text(encoding="utf-8"))
+            vs = o.get("vs_sector") or {}
+            if vs.get("industry"):
+                _FALLBACK_SECTOR_CACHE[p.name.split("-")[0]] = vs
+        except (OSError, ValueError):
+            continue
+    return _FALLBACK_SECTOR_CACHE
+
+
+def fetch_stock_sector(secid: str, code: str = "") -> dict:
+    """个股行业（f127）：东财优先，失败降级到快照/旧 comparison 缓存。"""
+    try:
+        x = (_get(f"{PUSH}/stock/get", {"secid": secid, "fields": "f57,f58,f127,f129"},
+                  timeout=8).get("data") or {})
+        if x.get("f127"):
+            return {"name": x.get("f58"), "industry": x.get("f127"), "concepts": x.get("f129")}
+    except Exception:
+        pass
+    cached = _load_sector_cache().get(code, {})
+    snap_p = QUOTES / f"{code}-snapshot.json"
+    name = None
+    if snap_p.exists():
+        try:
+            name = json.loads(snap_p.read_text(encoding="utf-8")).get("name")
+        except (OSError, ValueError):
+            pass
+    return {"name": name, "industry": cached.get("industry"),
+            "concepts": None, "_stale": True}
+
+
+def fetch_sector_ranking() -> tuple[list[dict], int, bool]:
+    """东财行业板块涨幅排名：网络可用时取实时，失败降级到旧 comparison 缓存的位次。
+    返回 (rows, total, is_stale)。降级时 rows 为空、total 取缓存值。"""
+    try:
+        d = _get(f"{PUSH}/clist/get", {
+            "pn": 1, "pz": 500, "po": 1, "np": 1, "fltt": 2, "invt": 2,
+            "fid": "f3", "fs": "m:90+t:2", "fields": "f12,f14,f3",
+        }, timeout=8)
+        data = d.get("data") or {}
+        rows = [{"code": x.get("f12"), "name": x.get("f14"), "pct": x.get("f3")}
+                for x in (data.get("diff") or [])]
+        if rows:
+            return rows, data.get("total") or len(rows), False
+    except Exception:
+        pass
+    # 降级：用旧缓存里的 total 与位次（industry_pct/rank 逐股已缓存）
+    totals = [v.get("total") for v in _load_sector_cache().values() if v.get("total")]
+    return [], (max(totals) if totals else 496), True
 
 
 def pct_change(series: list[dict], n: int) -> float | None:
@@ -126,9 +182,9 @@ def build(code: str) -> dict:
     snap = json.loads(snap_path.read_text(encoding="utf-8")) if snap_path.exists() else {}
     secid = snap.get("secid") or f"0.{code}"
 
-    stock = fetch_stock_sector(secid)
+    stock = fetch_stock_sector(secid, code)
     idx_series = {name: fetch_index_daily(sid) for sid, name in INDEXES.items()}
-    sector_rows, sector_total = fetch_sector_ranking()
+    sector_rows, sector_total, sector_stale = fetch_sector_ranking()
 
     # 1) 和大盘比
     stock_pcts = {"当日": round((daily[-1]["close"] - daily[-2]["close"]) / daily[-2]["close"] * 100, 2),
@@ -153,6 +209,24 @@ def build(code: str) -> dict:
         if row["name"] == ind:
             rank, ind_pct, ind_code = i, row["pct"], row["code"]
             break
+
+    # 降级：板块实时排名不可用 → 复用旧 comparison 的板块位次（标 stale，不伪造当日值）
+    stale_fields = []
+    if sector_stale or not sector_rows:
+        cached = _load_sector_cache().get(code, {})
+        if cached:
+            rank = cached.get("rank")
+            ind_code = cached.get("industry_code")
+            ind = ind or cached.get("industry")
+            # industry_pct 是当日板块涨幅，旧值不能当今日用 → 置 None
+            ind_pct = None
+            stale_fields.append("vs_sector.industry_pct（旧值已弃用，当日板块涨幅无实时源）")
+            stale_fields.append("vs_sector.rank（沿用 11-27 位次，非当日）")
+        else:
+            stale_fields.append("vs_sector 全字段（无实时源且无缓存）")
+    if stock.get("_stale"):
+        stale_fields.append("vs_sector.industry（东财 f127 不可用，沿用缓存行业名）")
+
     vs_sector = {
         "industry": ind, "industry_code": ind_code,
         "industry_pct": ind_pct,
@@ -190,11 +264,14 @@ def build(code: str) -> dict:
         "vs_history": history,
         "stock_pct": stock_pcts,
         "snapshot": snap.get("snapshot", {}),
+        "stale_fields": stale_fields,
+        "data_source": ("fallback/local-index+cache（东财 push2 沙盒代理拦截）"
+                        if (sector_stale or stock.get("_stale")) else "eastmoney push2"),
         "caveats": [
             "板块/行业位次为东财口径（≈496 个），原比价页曾用申万 124 行业 → 不可混用",
             "PE 口径：东财 f162 为动态 PE，与原页 20.83（疑 TTM）不同",
             "四比仅客观位次，不含估值判断与买卖建议（R1/R5）",
-        ],
+        ] + ([f"降级取数：{f}" for f in stale_fields] if stale_fields else []),
     }
 
 

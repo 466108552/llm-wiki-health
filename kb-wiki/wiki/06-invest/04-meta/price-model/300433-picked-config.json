@@ -1,0 +1,72 @@
+{
+ "symbol": "300433",
+ "name": "蓝思科技",
+ "chosen": {
+  "key": "tight|三条OR|near12|008",
+  "near": 12,
+  "exit": "008",
+  "entry": "三条OR",
+  "n": 42,
+  "win": 54.8,
+  "ret": 248.35,
+  "mdd": 54.99,
+  "calmar": 4.52,
+  "expo": 66.2,
+  "hold": 44.5,
+  "conc_ex_top1_year": 159.9,
+  "max_year_share": 0.397,
+  "nyears": 12,
+  "neighbor_spread_pp": 22.8,
+  "J1_platform": true,
+  "J2_concentration": true,
+  "J3_not_boundary": true,
+  "pass": true
+ },
+ "reason": "三条OR Calmar 4.52 显著高于只做① 0.45（>1.2×）且过三判据",
+ "only1_best": {
+  "key": "tight|只做①|near12|009",
+  "n": 26,
+  "win": 50.0,
+  "ret": 25.67,
+  "mdd": 56.65,
+  "calmar": 0.45,
+  "pass": false
+ },
+ "or3_best": {
+  "key": "tight|三条OR|near12|008",
+  "n": 42,
+  "win": 54.8,
+  "ret": 248.35,
+  "mdd": 54.99,
+  "calmar": 4.52,
+  "pass": true
+ },
+ "ret_champion": {
+  "key": "tight|三条OR|near10|006",
+  "n": 18,
+  "win": 61.1,
+  "ret": 509.97,
+  "mdd": 50.92,
+  "calmar": 10.02,
+  "conc_ex_top1_year": 181.6,
+  "neighbor_spread_pp": 369.3,
+  "pass": false
+ },
+ "main_cfg": {
+  "near": 12,
+  "exit": "008",
+  "pair": [
+   1,
+   4
+  ],
+  "entry": "or3",
+  "label": "三条OR · near12 · 008",
+  "expect": [
+   42,
+   248.35
+  ],
+  "expect_mdd": 54.99,
+  "expect_calmar": 4.52
+ },
+ "disclosure": "机器定档（非用户指定）：三条OR Calmar 4.52 显著高于只做① 0.45（>1.2×）且过三判据；收益冠军 tight|三条OR|near10|006 +509.97% 因 邻域极差 369.3pp>50 悬崖 未选。"
+}

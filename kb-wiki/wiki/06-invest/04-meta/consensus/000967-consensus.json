@@ -1,0 +1,347 @@
+{
+  "code": "000967",
+  "name": "盈峰环境",
+  "as_of": "2026-12-06T16:56:55+08:00",
+  "close_used": 6.03,
+  "years": [
+    {
+      "year": 2023,
+      "mark": "A",
+      "eps": 0.1484,
+      "bvps": 5.4004,
+      "roe_pct": 2.88,
+      "net_profit_yi": 4.98,
+      "implied_pe": 40.64,
+      "implied_pb": 1.12,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2024,
+      "mark": "A",
+      "eps": 0.1529,
+      "bvps": 5.4477,
+      "roe_pct": 2.94,
+      "net_profit_yi": 5.14,
+      "implied_pe": 39.45,
+      "implied_pb": 1.11,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2025,
+      "mark": "A",
+      "eps": 0.1637,
+      "bvps": 5.3632,
+      "roe_pct": 3.16,
+      "net_profit_yi": 5.5,
+      "implied_pe": 36.84,
+      "implied_pb": 1.12,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2026,
+      "mark": "E",
+      "eps": 0.2347,
+      "bvps": 5.62,
+      "roe_pct": 4.36,
+      "net_profit_yi": 7.79,
+      "implied_pe": 25.7,
+      "implied_pb": 1.07,
+      "revision": {
+        "tag": "持平",
+        "delta_pct": 0.0,
+        "prev_eps": 0.234666666667
+      }
+    },
+    {
+      "year": 2027,
+      "mark": "E",
+      "eps": 0.2637,
+      "bvps": 5.71,
+      "roe_pct": 4.88,
+      "net_profit_yi": 8.84,
+      "implied_pe": 22.87,
+      "implied_pb": 1.06,
+      "revision": {
+        "tag": "持平",
+        "delta_pct": 0.0,
+        "prev_eps": 0.263666666667
+      }
+    },
+    {
+      "year": 2028,
+      "mark": "E",
+      "eps": 0.298,
+      "bvps": 5.8,
+      "roe_pct": 5.43,
+      "net_profit_yi": 9.95,
+      "implied_pe": 20.23,
+      "implied_pb": 1.04,
+      "revision": {
+        "tag": "持平",
+        "delta_pct": 0.0,
+        "prev_eps": 0.298
+      }
+    }
+  ],
+  "rating": [
+    {
+      "window": "1月内",
+      "org_count": null,
+      "rating": null
+    },
+    {
+      "window": "2月内",
+      "org_count": 4,
+      "rating": "增持"
+    },
+    {
+      "window": "3月内",
+      "org_count": 4.33,
+      "rating": "增持"
+    },
+    {
+      "window": "6月内",
+      "org_count": 4.33,
+      "rating": "增持"
+    },
+    {
+      "window": "1年内",
+      "org_count": 4.5,
+      "rating": "增持"
+    }
+  ],
+  "progress": {
+    "year": 2026,
+    "as_of_report": "2026-09-30",
+    "realized_cum_yi": 6.11,
+    "full_year_forecast_yi": 7.79,
+    "completion_pct": 78.4,
+    "note": "已实现为年初至今累计，与全年预测同口径比较；季度间不均衡时完成度不代表线性进度"
+  },
+  "revision_summary": {
+    "count": 0,
+    "detail": [],
+    "rule": "|修正幅度| ≤ 0.5% 记持平（避免四舍五入被读成上修）"
+  },
+  "forecast_inst_count": 3,
+  "warnings": [
+    {
+      "notice_date": "2020-01-22",
+      "report_date": "2019-12-31",
+      "metric": "每股收益",
+      "amount_lower_yi": 0.0,
+      "amount_upper_yi": 0.0,
+      "yoy_lower_pct": null,
+      "yoy_upper_pct": null,
+      "content": "预计2019年1-12月每股收益盈利:约0.45元至0.47元。"
+    },
+    {
+      "notice_date": "2020-01-22",
+      "report_date": "2019-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 14.1,
+      "amount_upper_yi": 15.0,
+      "yoy_lower_pct": 4.26,
+      "yoy_upper_pct": 10.91,
+      "content": "预计2019年1-12月归属于上市公司股东的净利润盈利:141,000万元至150,000万元,同比上年增长:4.26%至10.91%。"
+    },
+    {
+      "notice_date": "2019-10-15",
+      "report_date": "2019-09-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 9.4,
+      "amount_upper_yi": 9.7,
+      "yoy_lower_pct": 67.58,
+      "yoy_upper_pct": 72.92,
+      "content": "预计2019年1-9月归属于上市公司股东的净利润盈利:94,000万元至97,000万元,同比上年增长:67.58%至72.92%。"
+    },
+    {
+      "notice_date": "2019-10-15",
+      "report_date": "2019-09-30",
+      "metric": "每股收益",
+      "amount_lower_yi": 0.0,
+      "amount_upper_yi": 0.0,
+      "yoy_lower_pct": null,
+      "yoy_upper_pct": null,
+      "content": "预计2019年1-9月每股收益盈利:约0.3元至0.31元。"
+    },
+    {
+      "notice_date": "2019-07-15",
+      "report_date": "2019-06-30",
+      "metric": "每股收益",
+      "amount_lower_yi": 0.0,
+      "amount_upper_yi": 0.0,
+      "yoy_lower_pct": null,
+      "yoy_upper_pct": null,
+      "content": "预计2019年1-6月每股收益盈利:约0.2元至0.21元。"
+    },
+    {
+      "notice_date": "2019-07-15",
+      "report_date": "2019-06-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 6.3,
+      "amount_upper_yi": 6.6,
+      "yoy_lower_pct": 62.74,
+      "yoy_upper_pct": 70.49,
+      "content": "预计2019年1-6月归属于上市公司股东的净利润盈利:63,000万元至66,000万元,同比上年增长:62.74%至70.49%。"
+    },
+    {
+      "notice_date": "2019-04-11",
+      "report_date": "2019-03-31",
+      "metric": "每股收益",
+      "amount_lower_yi": 0.0,
+      "amount_upper_yi": 0.0,
+      "yoy_lower_pct": null,
+      "yoy_upper_pct": null,
+      "content": "预计2019年1-3月每股收益盈利:0.07元–0.08元"
+    },
+    {
+      "notice_date": "2019-04-11",
+      "report_date": "2019-03-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 2.3,
+      "amount_upper_yi": 2.5,
+      "yoy_lower_pct": 18.51,
+      "yoy_upper_pct": 28.82,
+      "content": "预计2019年1-3月归属于上市公司股东的净利润盈利:23,000万元–25,000万元,比上年同期增长:18.51%-28.82%。"
+    },
+    {
+      "notice_date": "2019-01-31",
+      "report_date": "2018-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 11.3,
+      "amount_upper_yi": 13.0,
+      "yoy_lower_pct": 4.77,
+      "yoy_upper_pct": 20.53,
+      "content": "预计2018年1-12月归属于上市公司股东的净利润盈利:113,000万元-130,000万元,比上年同期增长:4.77%-20.53%。"
+    },
+    {
+      "notice_date": "2019-01-31",
+      "report_date": "2018-12-31",
+      "metric": "每股收益",
+      "amount_lower_yi": 0.0,
+      "amount_upper_yi": 0.0,
+      "yoy_lower_pct": null,
+      "yoy_upper_pct": null,
+      "content": "预计2018年1-12月每股收益盈利:约0.36元-0.41元。"
+    },
+    {
+      "notice_date": "2018-01-31",
+      "report_date": "2017-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 3.3,
+      "amount_upper_yi": 3.8,
+      "yoy_lower_pct": 34,
+      "yoy_upper_pct": 55,
+      "content": "预计2017年1-12月归属于上市公司股东的净利润盈利:33,000万元-38,000万元,比上年同期增长:34%-55%"
+    },
+    {
+      "notice_date": "2018-01-31",
+      "report_date": "2017-12-31",
+      "metric": "扣除非经常性损益后的净利润",
+      "amount_lower_yi": 2.0,
+      "amount_upper_yi": 2.5,
+      "yoy_lower_pct": 68.6,
+      "yoy_upper_pct": 110.75,
+      "content": "预计2017年1-12月扣除非经常性损益后的净利润盈利:20,000万元-25,000万元"
+    },
+    {
+      "notice_date": "2018-01-31",
+      "report_date": "2017-12-31",
+      "metric": "每股收益",
+      "amount_lower_yi": 0.0,
+      "amount_upper_yi": 0.0,
+      "yoy_lower_pct": null,
+      "yoy_upper_pct": null,
+      "content": "预计2017年1-12月每股收益盈利:约0.302元-0.348元"
+    },
+    {
+      "notice_date": "2017-10-14",
+      "report_date": "2017-09-30",
+      "metric": "每股收益",
+      "amount_lower_yi": 0.0,
+      "amount_upper_yi": 0.0,
+      "yoy_lower_pct": null,
+      "yoy_upper_pct": null,
+      "content": "预计2017年1-9月每股收益:约0.208元-0.238元"
+    },
+    {
+      "notice_date": "2017-10-14",
+      "report_date": "2017-09-30",
+      "metric": "扣除非经常性损益后的净利润",
+      "amount_lower_yi": 1.44,
+      "amount_upper_yi": 1.79,
+      "yoy_lower_pct": 1.42,
+      "yoy_upper_pct": 26.51,
+      "content": "预计2017年1-9月扣除非经常性损益后的净利润盈利:14350万元-17,900.万元"
+    },
+    {
+      "notice_date": "2017-10-14",
+      "report_date": "2017-09-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 2.27,
+      "amount_upper_yi": 2.6,
+      "yoy_lower_pct": 40,
+      "yoy_upper_pct": 60,
+      "content": "预计2017年1-9月归属于上市公司股东的净利润盈利:22,750万元-26,000万元,比上年同期增长:40%-60%"
+    },
+    {
+      "notice_date": "2017-01-19",
+      "report_date": "2016-12-31",
+      "metric": "每股收益",
+      "amount_lower_yi": 0.0,
+      "amount_upper_yi": 0.0,
+      "yoy_lower_pct": null,
+      "yoy_upper_pct": null,
+      "content": "预计2016年1-12月每股收益:约0.323元-0.371元。"
+    },
+    {
+      "notice_date": "2017-01-19",
+      "report_date": "2016-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 2.35,
+      "amount_upper_yi": 2.7,
+      "yoy_lower_pct": 109.63,
+      "yoy_upper_pct": 140.85,
+      "content": "预计2016年1-12月归属于上市公司股东的净利润盈利:23,500万元-27,000万元,同比上年增长:109.63%-140.85%。"
+    },
+    {
+      "notice_date": "2016-10-15",
+      "report_date": "2016-09-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 1.58,
+      "amount_upper_yi": 1.71,
+      "yoy_lower_pct": 26,
+      "yoy_upper_pct": 36,
+      "content": "预计2016年1-9月归属于上市公司股东的净利润盈利:15,800万元-17,100.万元,比上年同期增长26%-36%"
+    },
+    {
+      "notice_date": "2016-10-15",
+      "report_date": "2016-09-30",
+      "metric": "每股收益",
+      "amount_lower_yi": 0.0,
+      "amount_upper_yi": 0.0,
+      "yoy_lower_pct": null,
+      "yoy_upper_pct": null,
+      "content": "预计2016年1-9月每股收益约0.217元-0.235元"
+    }
+  ],
+  "gates": {
+    "no_target_price": "R1：隐含 PE/PB 为现价÷预期值的客观换算，不是目标估值",
+    "no_direction": "R5：一致预期是市场看法的记录，不是本库判断"
+  },
+  "caveats": [
+    "一致预期为卖方覆盖机构均值，覆盖家数少的年份代表性弱（见 forecast_inst_count）",
+    "隐含 PE 用当前收盘价，价格变动后需重跑",
+    "业绩预告区间为公告原文，正式财报可能落在区间外（预告修正/审计调整）"
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "name": "鱼跃医疗",
+  "as_of": "2026-12-02",
+  "built_at": "2026-12-02T19:18:33+08:00",
+  "current_week": {
+    "week": "2026W49",
+    "close": 27.87,
+    "open": 28.68,
+    "body_pct": -2.82,
+    "note": "进行中（未收盘）"
+  },
+  "anchor": {
+    "week": "2026W46",
+    "date": "2026-11-13",
+    "low": 26.72,
+    "kind": "swing_low",
+    "weeks_back": 3
+  },
+  "window": {
+    "start": "2026W46",
+    "end": "2026W49",
+    "closed_weeks": 3,
+    "red": 2,
+    "green": 1,
+    "doji": 0,
+    "red_share": 0.667,
+    "green_share": 0.333,
+    "share_diff_pct": 33.3
+  },
+  "volume": {
+    "red_avg": 662841.5,
+    "green_avg": 612324.0,
+    "ratio": 1.083,
+    "vol_unit": "手(lots)或接口原单位，同标的内部可比",
+    "zero_volume_red": 0,
+    "zero_volume_green": 0,
+    "ignore_zero_volume": false
+  },
+  "score": {
+    "quantity": 1,
+    "volume": 0,
+    "total": 1,
+    "label": "偏多",
+    "thresholds": {
+      "share_diff": 0.1,
+      "vol_ratio_up": 1.2,
+      "vol_ratio_dn": 0.83
+    }
+  },
+  "compliance": "R1 不荐股：仅为方向参考指标，不进九法/价值闸门，不输出买卖指令",
+  "weekly_rows": [
+    {
+      "week": "2026W46",
+      "date": "2026-11-13",
+      "color": "绿",
+      "body_pct": -5.98,
+      "close": 27.5,
+      "volume": 612324.0
+    },
+    {
+      "week": "2026W47",
+      "date": "2026-11-20",
+      "color": "红",
+      "body_pct": 2.48,
+      "close": 28.06,
+      "volume": 648325.0
+    },
+    {
+      "week": "2026W48",
+      "date": "2026-11-27",
+      "color": "红",
+      "body_pct": 3.2,
+      "close": 28.68,
+      "volume": 677358.0
+    },
+    {
+      "week": "2026W49",
+      "date": "2026-12-02",
+      "color": "绿",
+      "body_pct": -2.82,
+      "close": 27.87,
+      "volume": 288006.0
+    }
+  ],
+  "kind": "stock"
+}

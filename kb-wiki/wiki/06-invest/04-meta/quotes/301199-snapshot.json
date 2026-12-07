@@ -1,0 +1,33 @@
+{
+ "code": "301199",
+ "name": "迈赫股份",
+ "secid": "sz301199",
+ "fetch_time": null,
+ "snapshot": {
+  "name": "迈赫股份",
+  "last": 17.47,
+  "high": 17.96,
+  "low": 17.3,
+  "open": 17.78,
+  "prev_close": 18.03,
+  "pct": -3.11,
+  "volume_lots": 15408,
+  "amount_cny": 27080000.0,
+  "mkt_cap_cny": 3261000000.0,
+  "float_cap_cny": 3139000000.0,
+  "pe_ttm": 44.62,
+  "pb": 1.71
+ },
+ "fund_flow_recent": null,
+ "indexes": null,
+ "sector_rank": null,
+ "units": "价格元；成交量为手；金额为元；市值为元",
+ "data_point": "2026-12-01",
+ "date_fixes": [],
+ "source": "sina_day+sina_min+tencent_qt（东财push2被沙盒代理挡，降级通道）",
+ "stale_fields": [
+  "fund_flow_recent",
+  "indexes",
+  "sector_rank"
+ ]
+}

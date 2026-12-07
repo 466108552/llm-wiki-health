@@ -1,0 +1,72 @@
+{
+ "symbol": "688510",
+ "name": "航亚科技",
+ "chosen": {
+  "key": "tight|只做①|near12|009a",
+  "near": 12,
+  "exit": "009a",
+  "entry": "只做①",
+  "n": 10,
+  "win": 60.0,
+  "ret": 12.19,
+  "mdd": 18.46,
+  "calmar": 0.66,
+  "expo": 57.8,
+  "hold": 83.7,
+  "conc_ex_top1_year": -14.5,
+  "max_year_share": 1.792,
+  "nyears": 4,
+  "neighbor_spread_pp": 0.5,
+  "J1_platform": true,
+  "J2_concentration": false,
+  "J3_not_boundary": true,
+  "pass": false
+ },
+ "reason": "只做① 稳健最优（状态型可用）",
+ "only1_best": {
+  "key": "tight|只做①|near12|009a",
+  "n": 10,
+  "win": 60.0,
+  "ret": 12.19,
+  "mdd": 18.46,
+  "calmar": 0.66,
+  "pass": false
+ },
+ "or3_best": {
+  "key": "tight|三条OR|near12|006",
+  "n": 15,
+  "win": 60.0,
+  "ret": 6.06,
+  "mdd": 39.59,
+  "calmar": 0.15,
+  "pass": false
+ },
+ "ret_champion": {
+  "key": "tight|只做①|near10|006",
+  "n": 13,
+  "win": 69.2,
+  "ret": 106.07,
+  "mdd": 31.44,
+  "calmar": 3.37,
+  "conc_ex_top1_year": 20.3,
+  "neighbor_spread_pp": 105.4,
+  "pass": false
+ },
+ "main_cfg": {
+  "near": 12,
+  "exit": "009a",
+  "pair": [
+   1,
+   4
+  ],
+  "entry": "only1",
+  "label": "只做① · near12 · 009a",
+  "expect": [
+   10,
+   12.19
+  ],
+  "expect_mdd": 18.46,
+  "expect_calmar": 0.66
+ },
+ "disclosure": "机器定档（非用户指定）：只做① 稳健最优（状态型可用）；收益冠军 tight|只做①|near10|006 +106.07% 因 邻域极差 105.4pp>50 悬崖；剔最大年 20.3pp 集中度 未选。"
+}

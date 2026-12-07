@@ -1,0 +1,33 @@
+{
+ "code": "920578",
+ "name": "巨能股份",
+ "secid": "bj920578",
+ "fetch_time": null,
+ "snapshot": {
+  "name": "巨能股份",
+  "last": 15.57,
+  "high": 16.46,
+  "low": 15.41,
+  "open": 16.46,
+  "prev_close": 16.8,
+  "pct": -7.32,
+  "volume_lots": 26660,
+  "amount_cny": 42107900.0,
+  "mkt_cap_cny": 1191000000.0,
+  "float_cap_cny": 553000000.0,
+  "pe_ttm": 376.14,
+  "pb": 4.35
+ },
+ "fund_flow_recent": null,
+ "indexes": null,
+ "sector_rank": null,
+ "units": "价格元；成交量为手；金额为元；市值为元",
+ "data_point": "2026-12-01",
+ "date_fixes": [],
+ "source": "sina_day+sina_min+tencent_qt（东财push2被沙盒代理挡，降级通道）",
+ "stale_fields": [
+  "fund_flow_recent",
+  "indexes",
+  "sector_rank"
+ ]
+}

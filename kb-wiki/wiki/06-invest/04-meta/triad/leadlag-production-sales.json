@@ -1,0 +1,1066 @@
+{
+  "meta": {
+    "generated": "2026-12-03",
+    "subject": "600309 单季产销 → 季末股价 领先滞后检验（公网补全 Q4 与历史后）",
+    "source": "东财经营数据公告 PDF 全量 37 期（2017Q1-2026Q3，含年报Q4）+ 新浪日线2018-08起",
+    "convention": "k>0=产销指标领先股价k个自然季；k<0=股价领先产销；水平值相关非因果",
+    "extreme_q": [
+      "2025Q1",
+      "2025Q2"
+    ],
+    "boundary": "样本31季；单季量由累计差分；产销率=销量/产量；相关为方向性证据，非买卖建议"
+  },
+  "rows": [
+    {
+      "quarter": "2017Q4",
+      "year": 2017,
+      "q": 4,
+      "prod_wt": null,
+      "sell_wt": null,
+      "sell_rate_pct": null,
+      "price_qend": null,
+      "price_date": null,
+      "is_clean": false
+    },
+    {
+      "quarter": "2018Q4",
+      "year": 2018,
+      "q": 4,
+      "prod_wt": null,
+      "sell_wt": null,
+      "sell_rate_pct": null,
+      "price_qend": 27.99,
+      "price_date": "2018-12-28",
+      "is_clean": false
+    },
+    {
+      "quarter": "2019Q1",
+      "year": 2019,
+      "q": 1,
+      "prod_wt": 64.47,
+      "sell_wt": 65.79,
+      "sell_rate_pct": 102.0,
+      "price_qend": 45.53,
+      "price_date": "2019-03-29",
+      "is_clean": true
+    },
+    {
+      "quarter": "2019Q2",
+      "year": 2019,
+      "q": 2,
+      "prod_wt": 70.38,
+      "sell_wt": 66.18,
+      "sell_rate_pct": 94.0,
+      "price_qend": 42.79,
+      "price_date": "2019-06-28",
+      "is_clean": true
+    },
+    {
+      "quarter": "2019Q3",
+      "year": 2019,
+      "q": 3,
+      "prod_wt": 63.6,
+      "sell_wt": 64.51,
+      "sell_rate_pct": 101.4,
+      "price_qend": 44.15,
+      "price_date": "2019-09-30",
+      "is_clean": true
+    },
+    {
+      "quarter": "2019Q4",
+      "year": 2019,
+      "q": 4,
+      "prod_wt": 69.79,
+      "sell_wt": 65.48,
+      "sell_rate_pct": 93.8,
+      "price_qend": 56.17,
+      "price_date": "2019-12-31",
+      "is_clean": true
+    },
+    {
+      "quarter": "2020Q1",
+      "year": 2020,
+      "q": 1,
+      "prod_wt": 61.16,
+      "sell_wt": 60.1,
+      "sell_rate_pct": 98.3,
+      "price_qend": 41.25,
+      "price_date": "2020-03-31",
+      "is_clean": true
+    },
+    {
+      "quarter": "2020Q2",
+      "year": 2020,
+      "q": 2,
+      "prod_wt": 61.58,
+      "sell_wt": 64.13,
+      "sell_rate_pct": 104.1,
+      "price_qend": 49.99,
+      "price_date": "2020-06-30",
+      "is_clean": true
+    },
+    {
+      "quarter": "2020Q4",
+      "year": 2020,
+      "q": 4,
+      "prod_wt": null,
+      "sell_wt": null,
+      "sell_rate_pct": null,
+      "price_qend": 91.04,
+      "price_date": "2020-12-31",
+      "is_clean": false
+    },
+    {
+      "quarter": "2021Q1",
+      "year": 2021,
+      "q": 1,
+      "prod_wt": 95.8,
+      "sell_wt": 92.44,
+      "sell_rate_pct": 96.5,
+      "price_qend": 105.6,
+      "price_date": "2021-03-31",
+      "is_clean": true
+    },
+    {
+      "quarter": "2021Q2",
+      "year": 2021,
+      "q": 2,
+      "prod_wt": 105.68,
+      "sell_wt": 97.05,
+      "sell_rate_pct": 91.8,
+      "price_qend": 108.82,
+      "price_date": "2021-06-30",
+      "is_clean": true
+    },
+    {
+      "quarter": "2021Q3",
+      "year": 2021,
+      "q": 3,
+      "prod_wt": 96.25,
+      "sell_wt": 101.12,
+      "sell_rate_pct": 105.1,
+      "price_qend": 106.75,
+      "price_date": "2021-09-30",
+      "is_clean": true
+    },
+    {
+      "quarter": "2021Q4",
+      "year": 2021,
+      "q": 4,
+      "prod_wt": 103.27,
+      "sell_wt": 98.39,
+      "sell_rate_pct": 95.3,
+      "price_qend": 101.0,
+      "price_date": "2021-12-31",
+      "is_clean": true
+    },
+    {
+      "quarter": "2022Q1",
+      "year": 2022,
+      "q": 1,
+      "prod_wt": 101.0,
+      "sell_wt": 95.0,
+      "sell_rate_pct": 94.1,
+      "price_qend": 80.89,
+      "price_date": "2022-03-31",
+      "is_clean": true
+    },
+    {
+      "quarter": "2022Q2",
+      "year": 2022,
+      "q": 2,
+      "prod_wt": 114.0,
+      "sell_wt": 112.0,
+      "sell_rate_pct": 98.2,
+      "price_qend": 96.99,
+      "price_date": "2022-06-30",
+      "is_clean": true
+    },
+    {
+      "quarter": "2022Q3",
+      "year": 2022,
+      "q": 3,
+      "prod_wt": 101.0,
+      "sell_wt": 107.0,
+      "sell_rate_pct": 105.9,
+      "price_qend": 92.1,
+      "price_date": "2022-09-30",
+      "is_clean": true
+    },
+    {
+      "quarter": "2022Q4",
+      "year": 2022,
+      "q": 4,
+      "prod_wt": 100.0,
+      "sell_wt": 104.0,
+      "sell_rate_pct": 104.0,
+      "price_qend": 92.65,
+      "price_date": "2022-12-30",
+      "is_clean": true
+    },
+    {
+      "quarter": "2023Q1",
+      "year": 2023,
+      "q": 1,
+      "prod_wt": 116.0,
+      "sell_wt": 111.0,
+      "sell_rate_pct": 95.7,
+      "price_qend": 95.88,
+      "price_date": "2023-03-31",
+      "is_clean": true
+    },
+    {
+      "quarter": "2023Q2",
+      "year": 2023,
+      "q": 2,
+      "prod_wt": 130.0,
+      "sell_wt": 124.0,
+      "sell_rate_pct": 95.4,
+      "price_qend": 87.84,
+      "price_date": "2023-06-30",
+      "is_clean": true
+    },
+    {
+      "quarter": "2023Q3",
+      "year": 2023,
+      "q": 3,
+      "prod_wt": 119.0,
+      "sell_wt": 124.0,
+      "sell_rate_pct": 104.2,
+      "price_qend": 88.32,
+      "price_date": "2023-09-28",
+      "is_clean": true
+    },
+    {
+      "quarter": "2023Q4",
+      "year": 2023,
+      "q": 4,
+      "prod_wt": 134.0,
+      "sell_wt": 130.0,
+      "sell_rate_pct": 97.0,
+      "price_qend": 76.82,
+      "price_date": "2023-12-29",
+      "is_clean": true
+    },
+    {
+      "quarter": "2024Q1",
+      "year": 2024,
+      "q": 1,
+      "prod_wt": 136.0,
+      "sell_wt": 131.0,
+      "sell_rate_pct": 96.3,
+      "price_qend": 82.8,
+      "price_date": "2024-03-29",
+      "is_clean": true
+    },
+    {
+      "quarter": "2024Q2",
+      "year": 2024,
+      "q": 2,
+      "prod_wt": 147.0,
+      "sell_wt": 138.0,
+      "sell_rate_pct": 93.9,
+      "price_qend": 80.86,
+      "price_date": "2024-06-28",
+      "is_clean": true
+    },
+    {
+      "quarter": "2024Q3",
+      "year": 2024,
+      "q": 3,
+      "prod_wt": 138.0,
+      "sell_wt": 141.0,
+      "sell_rate_pct": 102.2,
+      "price_qend": 91.32,
+      "price_date": "2024-09-30",
+      "is_clean": true
+    },
+    {
+      "quarter": "2024Q4",
+      "year": 2024,
+      "q": 4,
+      "prod_wt": 159.0,
+      "sell_wt": 154.0,
+      "sell_rate_pct": 96.9,
+      "price_qend": 71.35,
+      "price_date": "2024-12-31",
+      "is_clean": true
+    },
+    {
+      "quarter": "2025Q1",
+      "year": 2025,
+      "q": 1,
+      "prod_wt": 147.0,
+      "sell_wt": 145.0,
+      "sell_rate_pct": 98.6,
+      "price_qend": 67.21,
+      "price_date": "2025-03-31",
+      "is_clean": true
+    },
+    {
+      "quarter": "2025Q2",
+      "year": 2025,
+      "q": 2,
+      "prod_wt": 151.0,
+      "sell_wt": 158.0,
+      "sell_rate_pct": 104.6,
+      "price_qend": 54.26,
+      "price_date": "2025-06-30",
+      "is_clean": true
+    },
+    {
+      "quarter": "2025Q3",
+      "year": 2025,
+      "q": 3,
+      "prod_wt": 156.0,
+      "sell_wt": 155.0,
+      "sell_rate_pct": 99.4,
+      "price_qend": 66.58,
+      "price_date": "2025-09-30",
+      "is_clean": true
+    },
+    {
+      "quarter": "2025Q4",
+      "year": 2025,
+      "q": 4,
+      "prod_wt": 169.0,
+      "sell_wt": 173.0,
+      "sell_rate_pct": 102.4,
+      "price_qend": 76.68,
+      "price_date": "2025-12-31",
+      "is_clean": true
+    },
+    {
+      "quarter": "2026Q1",
+      "year": 2026,
+      "q": 1,
+      "prod_wt": 168.0,
+      "sell_wt": 165.0,
+      "sell_rate_pct": 98.2,
+      "price_qend": 79.45,
+      "price_date": "2026-03-31",
+      "is_clean": true
+    },
+    {
+      "quarter": "2026Q2",
+      "year": 2026,
+      "q": 2,
+      "prod_wt": 172.0,
+      "sell_wt": 161.0,
+      "sell_rate_pct": 93.6,
+      "price_qend": 68.41,
+      "price_date": "2026-06-30",
+      "is_clean": true
+    },
+    {
+      "quarter": "2026Q3",
+      "year": 2026,
+      "q": 3,
+      "prod_wt": 180.0,
+      "sell_wt": 184.0,
+      "sell_rate_pct": 102.2,
+      "price_qend": 68.9,
+      "price_date": "2026-09-30",
+      "is_clean": true
+    }
+  ],
+  "obs": [
+    {
+      "quarter": "2019Q1",
+      "year": 2019,
+      "q": 1,
+      "prod_wt": 64.47,
+      "sell_wt": 65.79,
+      "sell_rate_pct": 102.0,
+      "price_qend": 45.53,
+      "price_date": "2019-03-29",
+      "is_clean": true
+    },
+    {
+      "quarter": "2019Q2",
+      "year": 2019,
+      "q": 2,
+      "prod_wt": 70.38,
+      "sell_wt": 66.18,
+      "sell_rate_pct": 94.0,
+      "price_qend": 42.79,
+      "price_date": "2019-06-28",
+      "is_clean": true
+    },
+    {
+      "quarter": "2019Q3",
+      "year": 2019,
+      "q": 3,
+      "prod_wt": 63.6,
+      "sell_wt": 64.51,
+      "sell_rate_pct": 101.4,
+      "price_qend": 44.15,
+      "price_date": "2019-09-30",
+      "is_clean": true
+    },
+    {
+      "quarter": "2019Q4",
+      "year": 2019,
+      "q": 4,
+      "prod_wt": 69.79,
+      "sell_wt": 65.48,
+      "sell_rate_pct": 93.8,
+      "price_qend": 56.17,
+      "price_date": "2019-12-31",
+      "is_clean": true
+    },
+    {
+      "quarter": "2020Q1",
+      "year": 2020,
+      "q": 1,
+      "prod_wt": 61.16,
+      "sell_wt": 60.1,
+      "sell_rate_pct": 98.3,
+      "price_qend": 41.25,
+      "price_date": "2020-03-31",
+      "is_clean": true
+    },
+    {
+      "quarter": "2020Q2",
+      "year": 2020,
+      "q": 2,
+      "prod_wt": 61.58,
+      "sell_wt": 64.13,
+      "sell_rate_pct": 104.1,
+      "price_qend": 49.99,
+      "price_date": "2020-06-30",
+      "is_clean": true
+    },
+    {
+      "quarter": "2021Q1",
+      "year": 2021,
+      "q": 1,
+      "prod_wt": 95.8,
+      "sell_wt": 92.44,
+      "sell_rate_pct": 96.5,
+      "price_qend": 105.6,
+      "price_date": "2021-03-31",
+      "is_clean": true
+    },
+    {
+      "quarter": "2021Q2",
+      "year": 2021,
+      "q": 2,
+      "prod_wt": 105.68,
+      "sell_wt": 97.05,
+      "sell_rate_pct": 91.8,
+      "price_qend": 108.82,
+      "price_date": "2021-06-30",
+      "is_clean": true
+    },
+    {
+      "quarter": "2021Q3",
+      "year": 2021,
+      "q": 3,
+      "prod_wt": 96.25,
+      "sell_wt": 101.12,
+      "sell_rate_pct": 105.1,
+      "price_qend": 106.75,
+      "price_date": "2021-09-30",
+      "is_clean": true
+    },
+    {
+      "quarter": "2021Q4",
+      "year": 2021,
+      "q": 4,
+      "prod_wt": 103.27,
+      "sell_wt": 98.39,
+      "sell_rate_pct": 95.3,
+      "price_qend": 101.0,
+      "price_date": "2021-12-31",
+      "is_clean": true
+    },
+    {
+      "quarter": "2022Q1",
+      "year": 2022,
+      "q": 1,
+      "prod_wt": 101.0,
+      "sell_wt": 95.0,
+      "sell_rate_pct": 94.1,
+      "price_qend": 80.89,
+      "price_date": "2022-03-31",
+      "is_clean": true
+    },
+    {
+      "quarter": "2022Q2",
+      "year": 2022,
+      "q": 2,
+      "prod_wt": 114.0,
+      "sell_wt": 112.0,
+      "sell_rate_pct": 98.2,
+      "price_qend": 96.99,
+      "price_date": "2022-06-30",
+      "is_clean": true
+    },
+    {
+      "quarter": "2022Q3",
+      "year": 2022,
+      "q": 3,
+      "prod_wt": 101.0,
+      "sell_wt": 107.0,
+      "sell_rate_pct": 105.9,
+      "price_qend": 92.1,
+      "price_date": "2022-09-30",
+      "is_clean": true
+    },
+    {
+      "quarter": "2022Q4",
+      "year": 2022,
+      "q": 4,
+      "prod_wt": 100.0,
+      "sell_wt": 104.0,
+      "sell_rate_pct": 104.0,
+      "price_qend": 92.65,
+      "price_date": "2022-12-30",
+      "is_clean": true
+    },
+    {
+      "quarter": "2023Q1",
+      "year": 2023,
+      "q": 1,
+      "prod_wt": 116.0,
+      "sell_wt": 111.0,
+      "sell_rate_pct": 95.7,
+      "price_qend": 95.88,
+      "price_date": "2023-03-31",
+      "is_clean": true
+    },
+    {
+      "quarter": "2023Q2",
+      "year": 2023,
+      "q": 2,
+      "prod_wt": 130.0,
+      "sell_wt": 124.0,
+      "sell_rate_pct": 95.4,
+      "price_qend": 87.84,
+      "price_date": "2023-06-30",
+      "is_clean": true
+    },
+    {
+      "quarter": "2023Q3",
+      "year": 2023,
+      "q": 3,
+      "prod_wt": 119.0,
+      "sell_wt": 124.0,
+      "sell_rate_pct": 104.2,
+      "price_qend": 88.32,
+      "price_date": "2023-09-28",
+      "is_clean": true
+    },
+    {
+      "quarter": "2023Q4",
+      "year": 2023,
+      "q": 4,
+      "prod_wt": 134.0,
+      "sell_wt": 130.0,
+      "sell_rate_pct": 97.0,
+      "price_qend": 76.82,
+      "price_date": "2023-12-29",
+      "is_clean": true
+    },
+    {
+      "quarter": "2024Q1",
+      "year": 2024,
+      "q": 1,
+      "prod_wt": 136.0,
+      "sell_wt": 131.0,
+      "sell_rate_pct": 96.3,
+      "price_qend": 82.8,
+      "price_date": "2024-03-29",
+      "is_clean": true
+    },
+    {
+      "quarter": "2024Q2",
+      "year": 2024,
+      "q": 2,
+      "prod_wt": 147.0,
+      "sell_wt": 138.0,
+      "sell_rate_pct": 93.9,
+      "price_qend": 80.86,
+      "price_date": "2024-06-28",
+      "is_clean": true
+    },
+    {
+      "quarter": "2024Q3",
+      "year": 2024,
+      "q": 3,
+      "prod_wt": 138.0,
+      "sell_wt": 141.0,
+      "sell_rate_pct": 102.2,
+      "price_qend": 91.32,
+      "price_date": "2024-09-30",
+      "is_clean": true
+    },
+    {
+      "quarter": "2024Q4",
+      "year": 2024,
+      "q": 4,
+      "prod_wt": 159.0,
+      "sell_wt": 154.0,
+      "sell_rate_pct": 96.9,
+      "price_qend": 71.35,
+      "price_date": "2024-12-31",
+      "is_clean": true
+    },
+    {
+      "quarter": "2025Q1",
+      "year": 2025,
+      "q": 1,
+      "prod_wt": 147.0,
+      "sell_wt": 145.0,
+      "sell_rate_pct": 98.6,
+      "price_qend": 67.21,
+      "price_date": "2025-03-31",
+      "is_clean": true
+    },
+    {
+      "quarter": "2025Q2",
+      "year": 2025,
+      "q": 2,
+      "prod_wt": 151.0,
+      "sell_wt": 158.0,
+      "sell_rate_pct": 104.6,
+      "price_qend": 54.26,
+      "price_date": "2025-06-30",
+      "is_clean": true
+    },
+    {
+      "quarter": "2025Q3",
+      "year": 2025,
+      "q": 3,
+      "prod_wt": 156.0,
+      "sell_wt": 155.0,
+      "sell_rate_pct": 99.4,
+      "price_qend": 66.58,
+      "price_date": "2025-09-30",
+      "is_clean": true
+    },
+    {
+      "quarter": "2025Q4",
+      "year": 2025,
+      "q": 4,
+      "prod_wt": 169.0,
+      "sell_wt": 173.0,
+      "sell_rate_pct": 102.4,
+      "price_qend": 76.68,
+      "price_date": "2025-12-31",
+      "is_clean": true
+    },
+    {
+      "quarter": "2026Q1",
+      "year": 2026,
+      "q": 1,
+      "prod_wt": 168.0,
+      "sell_wt": 165.0,
+      "sell_rate_pct": 98.2,
+      "price_qend": 79.45,
+      "price_date": "2026-03-31",
+      "is_clean": true
+    },
+    {
+      "quarter": "2026Q2",
+      "year": 2026,
+      "q": 2,
+      "prod_wt": 172.0,
+      "sell_wt": 161.0,
+      "sell_rate_pct": 93.6,
+      "price_qend": 68.41,
+      "price_date": "2026-06-30",
+      "is_clean": true
+    },
+    {
+      "quarter": "2026Q3",
+      "year": 2026,
+      "q": 3,
+      "prod_wt": 180.0,
+      "sell_wt": 184.0,
+      "sell_rate_pct": 102.2,
+      "price_qend": 68.9,
+      "price_date": "2026-09-30",
+      "is_clean": true
+    }
+  ],
+  "matrix": {
+    "产销率": {
+      "key": "sell_rate_pct",
+      "matrix": {
+        "-4": {
+          "r_all": 0.143,
+          "n_all": 27,
+          "r_ex": 0.138,
+          "n_ex": 25
+        },
+        "-3": {
+          "r_all": 0.046,
+          "n_all": 28,
+          "r_ex": 0.01,
+          "n_ex": 26
+        },
+        "-2": {
+          "r_all": -0.021,
+          "n_all": 29,
+          "r_ex": -0.009,
+          "n_ex": 27
+        },
+        "-1": {
+          "r_all": -0.159,
+          "n_all": 29,
+          "r_ex": -0.143,
+          "n_ex": 27
+        },
+        "0": {
+          "r_all": -0.084,
+          "n_all": 29,
+          "r_ex": -0.029,
+          "n_ex": 27
+        },
+        "1": {
+          "r_all": -0.038,
+          "n_all": 29,
+          "r_ex": -0.013,
+          "n_ex": 27
+        },
+        "2": {
+          "r_all": -0.038,
+          "n_all": 29,
+          "r_ex": -0.04,
+          "n_ex": 27
+        },
+        "3": {
+          "r_all": 0.131,
+          "n_all": 29,
+          "r_ex": 0.128,
+          "n_ex": 27
+        },
+        "4": {
+          "r_all": 0.026,
+          "n_all": 29,
+          "r_ex": 0.06,
+          "n_ex": 27
+        }
+      },
+      "best_k_ex": -1,
+      "best_r_ex": -0.143
+    },
+    "单季产量": {
+      "key": "prod_wt",
+      "matrix": {
+        "-4": {
+          "r_all": 0.338,
+          "n_all": 27,
+          "r_ex": 0.331,
+          "n_ex": 25
+        },
+        "-3": {
+          "r_all": 0.361,
+          "n_all": 28,
+          "r_ex": 0.344,
+          "n_ex": 26
+        },
+        "-2": {
+          "r_all": 0.338,
+          "n_all": 29,
+          "r_ex": 0.338,
+          "n_ex": 27
+        },
+        "-1": {
+          "r_all": 0.304,
+          "n_all": 29,
+          "r_ex": 0.336,
+          "n_ex": 27
+        },
+        "0": {
+          "r_all": 0.24,
+          "n_all": 29,
+          "r_ex": 0.307,
+          "n_ex": 27
+        },
+        "1": {
+          "r_all": 0.179,
+          "n_all": 29,
+          "r_ex": 0.246,
+          "n_ex": 27
+        },
+        "2": {
+          "r_all": 0.027,
+          "n_all": 29,
+          "r_ex": 0.045,
+          "n_ex": 27
+        },
+        "3": {
+          "r_all": -0.168,
+          "n_all": 29,
+          "r_ex": -0.177,
+          "n_ex": 27
+        },
+        "4": {
+          "r_all": -0.328,
+          "n_all": 29,
+          "r_ex": -0.322,
+          "n_ex": 27
+        }
+      },
+      "best_k_ex": -3,
+      "best_r_ex": 0.344
+    },
+    "单季销量": {
+      "key": "sell_wt",
+      "matrix": {
+        "-4": {
+          "r_all": 0.354,
+          "n_all": 27,
+          "r_ex": 0.35,
+          "n_ex": 25
+        },
+        "-3": {
+          "r_all": 0.362,
+          "n_all": 28,
+          "r_ex": 0.342,
+          "n_ex": 26
+        },
+        "-2": {
+          "r_all": 0.327,
+          "n_all": 29,
+          "r_ex": 0.333,
+          "n_ex": 27
+        },
+        "-1": {
+          "r_all": 0.279,
+          "n_all": 29,
+          "r_ex": 0.317,
+          "n_ex": 27
+        },
+        "0": {
+          "r_all": 0.226,
+          "n_all": 29,
+          "r_ex": 0.305,
+          "n_ex": 27
+        },
+        "1": {
+          "r_all": 0.167,
+          "n_all": 29,
+          "r_ex": 0.24,
+          "n_ex": 27
+        },
+        "2": {
+          "r_all": 0.02,
+          "n_all": 29,
+          "r_ex": 0.038,
+          "n_ex": 27
+        },
+        "3": {
+          "r_all": -0.157,
+          "n_all": 29,
+          "r_ex": -0.168,
+          "n_ex": 27
+        },
+        "4": {
+          "r_all": -0.324,
+          "n_all": 29,
+          "r_ex": -0.314,
+          "n_ex": 27
+        }
+      },
+      "best_k_ex": -4,
+      "best_r_ex": 0.35
+    }
+  },
+  "changes": {
+    "产销率": {
+      "r_all": 0.045,
+      "n_all": 27,
+      "r_ex": 0.1,
+      "n_ex": 25
+    },
+    "单季产量": {
+      "r_all": 0.138,
+      "n_all": 27,
+      "r_ex": 0.127,
+      "n_ex": 25
+    },
+    "单季销量": {
+      "r_all": 0.24,
+      "n_all": 27,
+      "r_ex": 0.295,
+      "n_ex": 25
+    }
+  },
+  "diff_check": {
+    "产销率": {
+      "-2": {
+        "r": 0.376,
+        "n": 24
+      },
+      "-1": {
+        "r": -0.203,
+        "n": 26
+      },
+      "0": {
+        "r": 0.045,
+        "n": 27
+      },
+      "1": {
+        "r": 0.153,
+        "n": 25
+      },
+      "2": {
+        "r": -0.326,
+        "n": 23
+      }
+    },
+    "单季产量": {
+      "-2": {
+        "r": -0.372,
+        "n": 24
+      },
+      "-1": {
+        "r": 0.139,
+        "n": 26
+      },
+      "0": {
+        "r": 0.138,
+        "n": 27
+      },
+      "1": {
+        "r": -0.145,
+        "n": 25
+      },
+      "2": {
+        "r": 0.031,
+        "n": 23
+      }
+    },
+    "单季销量": {
+      "-2": {
+        "r": -0.126,
+        "n": 24
+      },
+      "-1": {
+        "r": -0.036,
+        "n": 26
+      },
+      "0": {
+        "r": 0.24,
+        "n": 27
+      },
+      "1": {
+        "r": -0.034,
+        "n": 25
+      },
+      "2": {
+        "r": -0.301,
+        "n": 23
+      }
+    }
+  },
+  "yearly_sign": {
+    "产销率": {
+      "2019": {
+        "n": 2,
+        "r": null
+      },
+      "2020": {
+        "n": 2,
+        "r": null
+      },
+      "2021": {
+        "n": 4,
+        "r": 0.555
+      },
+      "2022": {
+        "n": 4,
+        "r": -0.881
+      },
+      "2023": {
+        "n": 4,
+        "r": 0.64
+      },
+      "2024": {
+        "n": 4,
+        "r": 0.312
+      },
+      "2025": {
+        "n": 4,
+        "r": -0.509
+      },
+      "2026": {
+        "n": 3,
+        "r": 0.165
+      }
+    },
+    "单季产量": {
+      "2019": {
+        "n": 2,
+        "r": null
+      },
+      "2020": {
+        "n": 2,
+        "r": null
+      },
+      "2021": {
+        "n": 4,
+        "r": -0.011
+      },
+      "2022": {
+        "n": 4,
+        "r": 0.266
+      },
+      "2023": {
+        "n": 4,
+        "r": -0.682
+      },
+      "2024": {
+        "n": 4,
+        "r": -0.59
+      },
+      "2025": {
+        "n": 4,
+        "r": -0.912
+      },
+      "2026": {
+        "n": 3,
+        "r": 0.874
+      }
+    },
+    "单季销量": {
+      "2019": {
+        "n": 2,
+        "r": null
+      },
+      "2020": {
+        "n": 2,
+        "r": null
+      },
+      "2021": {
+        "n": 4,
+        "r": 0.834
+      },
+      "2022": {
+        "n": 4,
+        "r": -0.433
+      },
+      "2023": {
+        "n": 4,
+        "r": -0.32
+      },
+      "2024": {
+        "n": 4,
+        "r": -0.453
+      },
+      "2025": {
+        "n": 4,
+        "r": -0.944
+      },
+      "2026": {
+        "n": 3,
+        "r": 0.536
+      }
+    }
+  },
+  "verdict": "不支持「产销领先股价1-2季」：补全后水平值最优k落在股价领先(-1~-2)侧但逐年符号翻转、差分后方向反转——跨年趋势伪相关；产销率与股价各口径|r|≤0.16，无稳定领先关系。股价定价锚点仍是毛利率拐点（领先2季r0.722），产销只用于确认基本面（产量→净利正相关）。"
+}

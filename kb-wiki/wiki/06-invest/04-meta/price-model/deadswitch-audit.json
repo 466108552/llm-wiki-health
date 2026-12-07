@@ -1,0 +1,904 @@
+{
+ "meta": {
+  "rule": "DEADSWITCH 引擎参数覆盖审计",
+  "src": "SRC-20261205-DEADSWITCH-001",
+  "gate": "签名 ↔ 注册表对账；单参数 A/B；逐笔 (e,x,r) 签名比较",
+  "verdicts": {
+   "ALIVE": "有成交改变",
+   "DEAD": "全部等于基线 ⇒ 永不触发",
+   "EQUIV": "已声明等价",
+   "FLAT": "有效但无梯度",
+   "INERT": "只改输出形状",
+   "UNTESTED": "注册表缺候选值"
+  }
+ },
+ "symbols": {
+  "600309": {
+   "symbol": "600309",
+   "page": {
+    "near": 2.0,
+    "entry_near_pair": [
+     1,
+     4
+    ],
+    "or3": true,
+    "entry_gate_pxma": null,
+    "exit1_hold_loss": [
+     30,
+     8.0
+    ]
+   },
+   "baseline": {
+    "n": 32,
+    "win": 43.8,
+    "ret": 792.49,
+    "mdd": 27.95,
+    "expo": 74.6,
+    "avg_hold": 81.3,
+    "calmar": 28.35
+   },
+   "params": [
+    {
+     "param": "near",
+     "verdict": "ALIVE",
+     "candidates": [
+      {
+       "value": 1.0,
+       "n": 29,
+       "ret": 337.99,
+       "mdd": 31.83,
+       "delta_ret": -454.5,
+       "same_trades": 23
+      },
+      {
+       "value": 5.0,
+       "n": 36,
+       "ret": 559.44,
+       "mdd": 37.92,
+       "delta_ret": -233.05,
+       "same_trades": 27
+      },
+      {
+       "value": 12.0,
+       "n": 38,
+       "ret": 345.63,
+       "mdd": 42.87,
+       "delta_ret": -446.86,
+       "same_trades": 20
+      }
+     ],
+     "distinct": 3
+    },
+    {
+     "param": "start",
+     "verdict": "ALIVE",
+     "candidates": [
+      {
+       "value": "2016-01-05",
+       "n": 24,
+       "ret": 593.87,
+       "mdd": 27.95,
+       "delta_ret": -198.62,
+       "same_trades": 24
+      },
+      {
+       "value": "2020-01-02",
+       "n": 16,
+       "ret": 63.26,
+       "mdd": 27.95,
+       "delta_ret": -729.23,
+       "same_trades": 16
+      }
+     ],
+     "distinct": 2
+    },
+    {
+     "param": "with_series",
+     "verdict": "INERT",
+     "candidates": [
+      {
+       "value": true,
+       "n": 32,
+       "ret": 792.49,
+       "mdd": 27.95,
+       "delta_ret": 0.0,
+       "same_trades": 32
+      }
+     ],
+     "distinct": 1
+    },
+    {
+     "param": "exit_break_sup",
+     "verdict": "KNOWN-DEAD",
+     "candidates": [
+      {
+       "value": true,
+       "n": 32,
+       "ret": 792.49,
+       "mdd": 27.95,
+       "delta_ret": 0.0,
+       "same_trades": 32
+      },
+      {
+       "value": false,
+       "n": 32,
+       "ret": 792.49,
+       "mdd": 27.95,
+       "delta_ret": 0.0,
+       "same_trades": 32
+      }
+     ],
+     "distinct": 1,
+     "note": "【仅 600309 / 600406】d_sup = c/sup−1 ≥ 0 恒成立（两标的回测线池实测 0 天 <0）⇒ 条件在其上永不真，与 006≡007 同源，见 source-registry「跌破支撑＝死代码」条目；页面档 009a 亦未启用。🚨 **002273 不适用**（d_sup<0 占 6.3%，该开关活）"
+    },
+    {
+     "param": "exit_dead72",
+     "verdict": "ALIVE",
+     "candidates": [
+      {
+       "value": true,
+       "n": 48,
+       "ret": 329.61,
+       "mdd": 33.61,
+       "delta_ret": -462.88,
+       "same_trades": 17
+      },
+      {
+       "value": false,
+       "n": 32,
+       "ret": 792.49,
+       "mdd": 27.95,
+       "delta_ret": 0.0,
+       "same_trades": 32
+      }
+     ],
+     "distinct": 2
+    },
+    {
+     "param": "exit_dead12_filter",
+     "verdict": "ALIVE",
+     "candidates": [
+      {
+       "value": true,
+       "n": 32,
+       "ret": 792.49,
+       "mdd": 27.95,
+       "delta_ret": 0.0,
+       "same_trades": 32
+      },
+      {
+       "value": false,
+       "n": 24,
+       "ret": 262.06,
+       "mdd": 41.31,
+       "delta_ret": -530.43,
+       "same_trades": 3
+      }
+     ],
+     "distinct": 2
+    },
+    {
+     "param": "exit_vol_th",
+     "verdict": "ALIVE",
+     "candidates": [
+      {
+       "value": 1.2,
+       "n": 42,
+       "ret": 765.13,
+       "mdd": 21.44,
+       "delta_ret": -27.36,
+       "same_trades": 22
+      },
+      {
+       "value": 2.0,
+       "n": 28,
+       "ret": 1218.1,
+       "mdd": 27.95,
+       "delta_ret": 425.61,
+       "same_trades": 23
+      },
+      {
+       "value": 3.0,
+       "n": 27,
+       "ret": 1179.15,
+       "mdd": 27.95,
+       "delta_ret": 386.66,
+       "same_trades": 21
+      }
+     ],
+     "distinct": 3
+    },
+    {
+     "param": "exit_m12_window",
+     "verdict": "ALIVE",
+     "candidates": [
+      {
+       "value": 5,
+       "n": 35,
+       "ret": 604.96,
+       "mdd": 28.96,
+       "delta_ret": -187.53,
+       "same_trades": 19
+      },
+      {
+       "value": 20,
+       "n": 42,
+       "ret": 555.31,
+       "mdd": 26.75,
+       "delta_ret": -237.18,
+       "same_trades": 18
+      }
+     ],
+     "distinct": 2
+    },
+    {
+     "param": "entry_gold12_vol",
+     "verdict": "ALIVE",
+     "candidates": [
+      {
+       "value": true,
+       "n": 32,
+       "ret": 792.49,
+       "mdd": 27.95,
+       "delta_ret": 0.0,
+       "same_trades": 32
+      },
+      {
+       "value": false,
+       "n": 28,
+       "ret": 613.18,
+       "mdd": 18.45,
+       "delta_ret": -179.31,
+       "same_trades": 20
+      }
+     ],
+     "distinct": 2
+    },
+    {
+     "param": "entry_gold72_vol",
+     "verdict": "ALIVE",
+     "candidates": [
+      {
+       "value": true,
+       "n": 32,
+       "ret": 792.49,
+       "mdd": 27.95,
+       "delta_ret": 0.0,
+       "same_trades": 32
+      },
+      {
+       "value": false,
+       "n": 31,
+       "ret": 902.98,
+       "mdd": 24.89,
+       "delta_ret": 110.49,
+       "same_trades": 29
+      }
+     ],
+     "distinct": 2
+    },
+    {
+     "param": "entry_vol_th",
+     "verdict": "ALIVE",
+     "candidates": [
+      {
+       "value": 1.2,
+       "n": 34,
+       "ret": 967.76,
+       "mdd": 24.89,
+       "delta_ret": 175.27,
+       "same_trades": 28
+      },
+      {
+       "value": 2.0,
+       "n": 27,
+       "ret": 959.22,
+       "mdd": 18.45,
+       "delta_ret": 166.73,
+       "same_trades": 22
+      },
+      {
+       "value": 3.0,
+       "n": 23,
+       "ret": 213.23,
+       "mdd": 18.45,
+       "delta_ret": -579.26,
+       "same_trades": 17
+      }
+     ],
+     "distinct": 3
+    },
+    {
+     "param": "entry_near_gold14",
+     "verdict": "ALIVE",
+     "candidates": [
+      {
+       "value": true,
+       "n": 32,
+       "ret": 792.49,
+       "mdd": 27.95,
+       "delta_ret": 0.0,
+       "same_trades": 32
+      },
+      {
+       "value": false,
+       "n": 32,
+       "ret": 324.49,
+       "mdd": 37.88,
+       "delta_ret": -468.0,
+       "same_trades": 17
+      }
+     ],
+     "distinct": 2,
+     "note": "gold14 ≡ entry_near_pair=(1,4)（MA1=收盘价、M4 同源）"
+    },
+    {
+     "param": "entry_near_pair",
+     "verdict": "ALIVE",
+     "candidates": [
+      {
+       "value": [
+        2,
+        3
+       ],
+       "n": 33,
+       "ret": 759.89,
+       "mdd": 26.46,
+       "delta_ret": -32.6,
+       "same_trades": 25
+      },
+      {
+       "value": [
+        3,
+        5
+       ],
+       "n": 30,
+       "ret": 579.45,
+       "mdd": 31.29,
+       "delta_ret": -213.04,
+       "same_trades": 16
+      },
+      {
+       "value": null,
+       "n": 32,
+       "ret": 324.49,
+       "mdd": 37.88,
+       "delta_ret": -468.0,
+       "same_trades": 17
+      }
+     ],
+     "distinct": 3
+    },
+    {
+     "param": "entry_gate_pxma",
+     "verdict": "ALIVE",
+     "candidates": [
+      {
+       "value": 30,
+       "n": 30,
+       "ret": 885.9,
+       "mdd": 15.88,
+       "delta_ret": 93.41,
+       "same_trades": 28
+      },
+      {
+       "value": 50,
+       "n": 28,
+       "ret": 956.59,
+       "mdd": 15.88,
+       "delta_ret": 164.1,
+       "same_trades": 24
+      },
+      {
+       "value": 100,
+       "n": 28,
+       "ret": 679.08,
+       "mdd": 15.88,
+       "delta_ret": -113.41,
+       "same_trades": 22
+      },
+      {
+       "value": null,
+       "n": 32,
+       "ret": 792.49,
+       "mdd": 27.95,
+       "delta_ret": 0.0,
+       "same_trades": 32
+      }
+     ],
+     "distinct": 4
+    },
+    {
+     "param": "exit1_hold_loss",
+     "verdict": "ALIVE",
+     "candidates": [
+      {
+       "value": null,
+       "n": 31,
+       "ret": 679.55,
+       "mdd": 31.83,
+       "delta_ret": -112.94,
+       "same_trades": 29
+      },
+      {
+       "value": [
+        20,
+        5.0
+       ],
+       "n": 33,
+       "ret": 741.69,
+       "mdd": 27.95,
+       "delta_ret": -50.8,
+       "same_trades": 31
+      },
+      {
+       "value": [
+        40,
+        10.0
+       ],
+       "n": 32,
+       "ret": 755.03,
+       "mdd": 27.95,
+       "delta_ret": -37.46,
+       "same_trades": 31
+      }
+     ],
+     "distinct": 3
+    }
+   ],
+   "summary": {
+    "ALIVE": 13,
+    "DEAD": 0,
+    "EQUIV": 0,
+    "SCOPE": 0,
+    "KNOWN-DEAD": 1,
+    "FLAT": 0,
+    "INERT": 1,
+    "UNTESTED": 0
+   }
+  },
+  "600406": {
+   "symbol": "600406",
+   "page": {
+    "near": 5.0,
+    "entry_near_pair": [
+     1,
+     4
+    ],
+    "or3": false,
+    "entry_gate_pxma": null,
+    "exit1_hold_loss": null
+   },
+   "baseline": {
+    "n": 30,
+    "win": 66.7,
+    "ret": 404.65,
+    "mdd": 12.83,
+    "expo": 66.3,
+    "avg_hold": 76.9,
+    "calmar": 31.54
+   },
+   "params": [
+    {
+     "param": "near",
+     "verdict": "ALIVE",
+     "candidates": [
+      {
+       "value": 1.0,
+       "n": 24,
+       "ret": 35.73,
+       "mdd": 20.93,
+       "delta_ret": -368.92,
+       "same_trades": 13
+      },
+      {
+       "value": 5.0,
+       "n": 30,
+       "ret": 404.65,
+       "mdd": 12.83,
+       "delta_ret": 0.0,
+       "same_trades": 30
+      },
+      {
+       "value": 12.0,
+       "n": 35,
+       "ret": 312.1,
+       "mdd": 22.99,
+       "delta_ret": -92.55,
+       "same_trades": 25
+      }
+     ],
+     "distinct": 3
+    },
+    {
+     "param": "start",
+     "verdict": "ALIVE",
+     "candidates": [
+      {
+       "value": "2016-01-05",
+       "n": 28,
+       "ret": 376.67,
+       "mdd": 12.83,
+       "delta_ret": -27.98,
+       "same_trades": 27
+      },
+      {
+       "value": "2020-01-02",
+       "n": 19,
+       "ret": 205.06,
+       "mdd": 12.83,
+       "delta_ret": -199.59,
+       "same_trades": 18
+      }
+     ],
+     "distinct": 2
+    },
+    {
+     "param": "with_series",
+     "verdict": "INERT",
+     "candidates": [
+      {
+       "value": true,
+       "n": 30,
+       "ret": 404.65,
+       "mdd": 12.83,
+       "delta_ret": 0.0,
+       "same_trades": 30
+      }
+     ],
+     "distinct": 1
+    },
+    {
+     "param": "exit_break_sup",
+     "verdict": "KNOWN-DEAD",
+     "candidates": [
+      {
+       "value": true,
+       "n": 30,
+       "ret": 404.65,
+       "mdd": 12.83,
+       "delta_ret": 0.0,
+       "same_trades": 30
+      },
+      {
+       "value": false,
+       "n": 30,
+       "ret": 404.65,
+       "mdd": 12.83,
+       "delta_ret": 0.0,
+       "same_trades": 30
+      }
+     ],
+     "distinct": 1,
+     "note": "【仅 600309 / 600406】d_sup = c/sup−1 ≥ 0 恒成立（两标的回测线池实测 0 天 <0）⇒ 条件在其上永不真，与 006≡007 同源，见 source-registry「跌破支撑＝死代码」条目；页面档 009a 亦未启用。🚨 **002273 不适用**（d_sup<0 占 6.3%，该开关活）"
+    },
+    {
+     "param": "exit_dead72",
+     "verdict": "ALIVE",
+     "candidates": [
+      {
+       "value": true,
+       "n": 57,
+       "ret": 320.39,
+       "mdd": 16.73,
+       "delta_ret": -84.26,
+       "same_trades": 12
+      },
+      {
+       "value": false,
+       "n": 30,
+       "ret": 404.65,
+       "mdd": 12.83,
+       "delta_ret": 0.0,
+       "same_trades": 30
+      }
+     ],
+     "distinct": 2
+    },
+    {
+     "param": "exit_dead12_filter",
+     "verdict": "ALIVE",
+     "candidates": [
+      {
+       "value": true,
+       "n": 30,
+       "ret": 404.65,
+       "mdd": 12.83,
+       "delta_ret": 0.0,
+       "same_trades": 30
+      },
+      {
+       "value": false,
+       "n": 51,
+       "ret": 193.63,
+       "mdd": 19.04,
+       "delta_ret": -211.02,
+       "same_trades": 1
+      }
+     ],
+     "distinct": 2
+    },
+    {
+     "param": "exit_vol_th",
+     "verdict": "ALIVE",
+     "candidates": [
+      {
+       "value": 1.2,
+       "n": 37,
+       "ret": 385.47,
+       "mdd": 14.19,
+       "delta_ret": -19.18,
+       "same_trades": 25
+      },
+      {
+       "value": 2.0,
+       "n": 28,
+       "ret": 349.98,
+       "mdd": 17.01,
+       "delta_ret": -54.67,
+       "same_trades": 26
+      },
+      {
+       "value": 3.0,
+       "n": 27,
+       "ret": 293.85,
+       "mdd": 17.01,
+       "delta_ret": -110.8,
+       "same_trades": 24
+      }
+     ],
+     "distinct": 3
+    },
+    {
+     "param": "exit_m12_window",
+     "verdict": "ALIVE",
+     "candidates": [
+      {
+       "value": 5,
+       "n": 32,
+       "ret": 339.35,
+       "mdd": 17.39,
+       "delta_ret": -65.3,
+       "same_trades": 20
+      },
+      {
+       "value": 20,
+       "n": 41,
+       "ret": 319.45,
+       "mdd": 18.39,
+       "delta_ret": -85.2,
+       "same_trades": 15
+      }
+     ],
+     "distinct": 2
+    },
+    {
+     "param": "entry_gold12_vol",
+     "verdict": "ALIVE",
+     "candidates": [
+      {
+       "value": true,
+       "n": 37,
+       "ret": 144.23,
+       "mdd": 44.14,
+       "delta_ret": -260.42,
+       "same_trades": 26
+      },
+      {
+       "value": false,
+       "n": 30,
+       "ret": 404.65,
+       "mdd": 12.83,
+       "delta_ret": 0.0,
+       "same_trades": 30
+      }
+     ],
+     "distinct": 2
+    },
+    {
+     "param": "entry_gold72_vol",
+     "verdict": "ALIVE",
+     "candidates": [
+      {
+       "value": true,
+       "n": 34,
+       "ret": 255.45,
+       "mdd": 22.16,
+       "delta_ret": -149.2,
+       "same_trades": 30
+      },
+      {
+       "value": false,
+       "n": 30,
+       "ret": 404.65,
+       "mdd": 12.83,
+       "delta_ret": 0.0,
+       "same_trades": 30
+      }
+     ],
+     "distinct": 2
+    },
+    {
+     "param": "entry_vol_th",
+     "verdict": "SCOPE",
+     "candidates": [
+      {
+       "value": 1.2,
+       "n": 30,
+       "ret": 404.65,
+       "mdd": 12.83,
+       "delta_ret": 0.0,
+       "same_trades": 30
+      },
+      {
+       "value": 2.0,
+       "n": 30,
+       "ret": 404.65,
+       "mdd": 12.83,
+       "delta_ret": 0.0,
+       "same_trades": 30
+      },
+      {
+       "value": 3.0,
+       "n": 30,
+       "ret": 404.65,
+       "mdd": 12.83,
+       "delta_ret": 0.0,
+       "same_trades": 30
+      }
+     ],
+     "distinct": 1,
+     "note": "600406 只做①（or3=False）⇒ ②③ 放量入场不存在，阈值无对象"
+    },
+    {
+     "param": "entry_near_gold14",
+     "verdict": "ALIVE",
+     "candidates": [
+      {
+       "value": true,
+       "n": 30,
+       "ret": 404.65,
+       "mdd": 12.83,
+       "delta_ret": 0.0,
+       "same_trades": 30
+      },
+      {
+       "value": false,
+       "n": 27,
+       "ret": 24.58,
+       "mdd": 22.76,
+       "delta_ret": -380.07,
+       "same_trades": 1
+      }
+     ],
+     "distinct": 2,
+     "note": "gold14 ≡ entry_near_pair=(1,4)（MA1=收盘价、M4 同源）"
+    },
+    {
+     "param": "entry_near_pair",
+     "verdict": "ALIVE",
+     "candidates": [
+      {
+       "value": [
+        2,
+        3
+       ],
+       "n": 33,
+       "ret": 301.01,
+       "mdd": 12.36,
+       "delta_ret": -103.64,
+       "same_trades": 13
+      },
+      {
+       "value": [
+        3,
+        5
+       ],
+       "n": 29,
+       "ret": 371.36,
+       "mdd": 21.76,
+       "delta_ret": -33.29,
+       "same_trades": 5
+      },
+      {
+       "value": null,
+       "n": 27,
+       "ret": 24.58,
+       "mdd": 22.76,
+       "delta_ret": -380.07,
+       "same_trades": 1
+      }
+     ],
+     "distinct": 3
+    },
+    {
+     "param": "entry_gate_pxma",
+     "verdict": "SCOPE",
+     "candidates": [
+      {
+       "value": 30,
+       "n": 30,
+       "ret": 404.65,
+       "mdd": 12.83,
+       "delta_ret": 0.0,
+       "same_trades": 30
+      },
+      {
+       "value": 50,
+       "n": 30,
+       "ret": 404.65,
+       "mdd": 12.83,
+       "delta_ret": 0.0,
+       "same_trades": 30
+      },
+      {
+       "value": 100,
+       "n": 30,
+       "ret": 404.65,
+       "mdd": 12.83,
+       "delta_ret": 0.0,
+       "same_trades": 30
+      },
+      {
+       "value": null,
+       "n": 30,
+       "ret": 404.65,
+       "mdd": 12.83,
+       "delta_ret": 0.0,
+       "same_trades": 30
+      }
+     ],
+     "distinct": 1,
+     "note": "600406 只做①（or3=False）⇒ 局部趋势过滤只作用于 ②③，无对象"
+    },
+    {
+     "param": "exit1_hold_loss",
+     "verdict": "ALIVE",
+     "candidates": [
+      {
+       "value": null,
+       "n": 30,
+       "ret": 404.65,
+       "mdd": 12.83,
+       "delta_ret": 0.0,
+       "same_trades": 30
+      },
+      {
+       "value": [
+        20,
+        5.0
+       ],
+       "n": 39,
+       "ret": 235.61,
+       "mdd": 30.99,
+       "delta_ret": -169.04,
+       "same_trades": 23
+      },
+      {
+       "value": [
+        40,
+        10.0
+       ],
+       "n": 32,
+       "ret": 358.73,
+       "mdd": 17.63,
+       "delta_ret": -45.92,
+       "same_trades": 28
+      }
+     ],
+     "distinct": 3
+    }
+   ],
+   "summary": {
+    "ALIVE": 11,
+    "DEAD": 0,
+    "EQUIV": 0,
+    "SCOPE": 2,
+    "KNOWN-DEAD": 1,
+    "FLAT": 0,
+    "INERT": 1,
+    "UNTESTED": 0
+   }
+  }
+ }
+}

@@ -52,3 +52,5 @@ confidence: high
 ## 关联
 - [[wiki/06-invest/10-chan/AGENTS|缠论域契约]] · [[wiki/06-invest/10-chan/_index|域入口]]
 - [[wiki/06-invest/AGENTS|投资域主契约]] · [[wiki/06-invest/00-dashboard|总览仪表盘]]
+
+- 🚨 **规则权威入口**：[[wiki/06-invest/10-chan/01-concepts/chan-rulebook|缠论规则手册（PL-RULEBOOK-002）]]——本页口径已固化为对应 QK-CH 规则卡，冲突以手册为准。

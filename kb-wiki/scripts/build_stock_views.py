@@ -19,6 +19,7 @@
 from __future__ import annotations
 
 import argparse
+import csv
 import json
 import re
 from dataclasses import dataclass, field
@@ -36,6 +37,7 @@ STAGE_DIR = INV / "04-meta" / "market-stage"
 QTR_DIR = INV / "04-meta" / "quarters"
 VAL_DIR = INV / "04-meta" / "valuation"
 EVENTS = INV / "07-events"
+REG_EVENTS = INV / "04-meta" / "events"   # 监管立案公告（v3 治理闸同源）
 REVIEWS = INV / "08-reviews"
 VIEWS = INV / "12-stock-views"
 
@@ -208,6 +210,31 @@ def anchors_block(stock: Stock) -> tuple[str, int]:
     lines.append(f"\n> 锚点定义与来源见 {wikilink_for(stock.asset_path, '标的页')}；"
                  f"变更须经 A/B 级事件 + 人工确认。\n")
     return "\n".join(lines) + "\n", filled
+
+
+def regulatory_block(code: str) -> tuple[int, str, str]:
+    """监管立案公告（已发生事实，非调查结论）——v3 治理闸同源，只读 events CSV。"""
+    p = REG_EVENTS / f"{code}-events.csv"
+    items: list[tuple[str, str]] = []
+    if p.exists():
+        with p.open(encoding="utf-8-sig", newline="") as f:
+            for e in csv.DictReader(f):
+                t = e.get("title") or ""
+                if "立案告知书" in t:
+                    items.append(((e.get("date") or "")[:10], t))
+    items.sort()
+    if not items:
+        return 0, "无立案公告登记", ""
+    person_tokens = ("实际控制人", "董事长", "董事", "高级管理人员", "高管")
+    brief = []
+    for d, t in items:
+        who = "个人(实控人/董事)" if any(k in t for k in person_tokens) else "公司主体"
+        brief.append(f"{d} {who}")
+    md = ("> [!DANGER] 治理与合规风险（**已发生公告事实**，非调查结论）\n"
+          + "".join(f"> - {b}\n" for b in brief)
+          + f"> - 原始公告：`04-meta/events/{code}-events.csv`；"
+          + f"排序影响见 {link('13-market-views/stock-worth-now', '当下值得投资排序')} V4 治理闸。\n\n")
+    return len(items), "；".join(brief), md
 
 
 def mention_block(hits: list[tuple[str, str]], authority_rel: str, authority_label: str,
@@ -468,6 +495,7 @@ def render(stock: Stock, stats: dict[str, int]) -> str:
     entry_md, entry_n = mention_block(hits_entry, "11-qiankun/03-entry/_index", "九法入场索引",
                                       "价值闸门未过或待投喂，未建入场判定")
     ma_md, ma_n = ma_block(code)
+    gov_n, gov_brief, gov_md = regulatory_block(code)
 
     # 缠论追踪页：按文件名精确匹配
     chan_page = next(iter(sorted(CHAN_TRACKING.glob(f"{code}-*.md"))), None)
@@ -527,8 +555,11 @@ generated_by: scripts/build_stock_views.py
 | 比价关系 | ❌ 不参与（R5） | {'已登记' if comp_n else '待投喂'} | {link('10-chan/05-comparison/_index', '比价关系')} |
 | 乾坤九法时机 | ⏱ 只定时机（R6） | {entry_n} 条入场判定 | {link('11-qiankun/03-entry/_index', '九法入场')} |
 | 事件 / 判断 / 复盘 | ✅ 参与（A/B 级） | {evt_n} 事件 · {rev_n} 判断 | {link('07-events/_index', '事件索引')} · {link('08-reviews/judgment-log', '判断日志')} |
+| 治理 / 合规（立案公告） | ✅ 参与（V4 硬否决） | {gov_brief} | {wikilink_for(stock.asset_path, '标的页 §治理与合规风险')} |
 
 > 状态灯只反映「各域填了多少」，**不构成综合买卖结论**；乘法原则为认知框架，本库不执行。
+
+{gov_md}
 
 ## 1. 标的画像 · 业务锚点（02-assets）
 

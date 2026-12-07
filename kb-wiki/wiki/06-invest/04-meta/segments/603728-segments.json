@@ -1,0 +1,125 @@
+{
+  "code": "603728",
+  "name": "鸣志电器",
+  "date": "2026-06-30",
+  "confidence": "medium",
+  "confidence_note": "东财 F10 转述年报/半年报「分部报告」，非一手 PDF；分部划分口径可能逐年调整，跨年比较须核年报原文",
+  "by_product": [
+    {
+      "code": "603728",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "控制电机及其驱动系统",
+      "revenue_yi": 13.81,
+      "revenue_ratio_pct": 88.15,
+      "cost_yi": 8.49,
+      "gross_margin_pct": 38.52,
+      "note": ""
+    },
+    {
+      "code": "603728",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "贸易类",
+      "revenue_yi": 0.98,
+      "revenue_ratio_pct": 6.28,
+      "cost_yi": 0.78,
+      "gross_margin_pct": 20.88,
+      "note": ""
+    },
+    {
+      "code": "603728",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "电源与照明系统控制类",
+      "revenue_yi": 0.75,
+      "revenue_ratio_pct": 4.81,
+      "cost_yi": 0.47,
+      "gross_margin_pct": 37.76,
+      "note": ""
+    },
+    {
+      "code": "603728",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "设备状态管理系统类",
+      "revenue_yi": 0.12,
+      "revenue_ratio_pct": 0.73,
+      "cost_yi": 0.02,
+      "gross_margin_pct": 83.4,
+      "note": ""
+    }
+  ],
+  "by_region": [
+    {
+      "code": "603728",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "中国境内",
+      "revenue_yi": 8.85,
+      "revenue_ratio_pct": 56.47,
+      "cost_yi": 6.25,
+      "gross_margin_pct": 29.32,
+      "note": ""
+    },
+    {
+      "code": "603728",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "中国境外",
+      "revenue_yi": 6.82,
+      "revenue_ratio_pct": 43.53,
+      "cost_yi": 3.51,
+      "gross_margin_pct": 48.56,
+      "note": ""
+    }
+  ],
+  "by_industry": [],
+  "overseas_revenue_ratio_pct": 43.53,
+  "domestic_revenue_ratio_pct": 56.47,
+  "blended_gross_margin_pct": 37.7,
+  "industry_gross_margin_pct": null,
+  "margin_gap_pct": null,
+  "margin_gap_ok": null,
+  "checks": [
+    {
+      "dim": "按产品",
+      "ratio_sum_pct": 99.97,
+      "ok": true
+    },
+    {
+      "dim": "按地区",
+      "ratio_sum_pct": 100.0,
+      "ok": true
+    }
+  ],
+  "history_dates": [
+    "2026-06-30",
+    "2025-12-31",
+    "2025-06-30",
+    "2024-12-31",
+    "2024-06-30",
+    "2023-12-31",
+    "2023-06-30",
+    "2022-12-31",
+    "2022-06-30",
+    "2021-12-31",
+    "2021-06-30",
+    "2020-12-31",
+    "2020-06-30",
+    "2019-12-31",
+    "2019-06-30",
+    "2018-12-31",
+    "2018-06-30",
+    "2017-12-31",
+    "2017-06-30",
+    "2016-12-31",
+    "2015-12-31",
+    "2014-12-31"
+  ],
+  "caveats": [
+    "分部毛利率为公司披露口径，含分摊假设；不可与同业分部直接横比",
+    "「智能硬件」等合并口径可能跨年调整（如 AI 眼镜并入口径变化），趋势判断须回年报原文",
+    "占比合计与加权毛利率两项校验见 checks / margin_gap_pct，不通过则本摘要不可用于结论"
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "code": "300115",
+  "name": "长盈精密",
+  "date": "2026-06-30",
+  "confidence": "medium",
+  "confidence_note": "东财 F10 转述年报/半年报「分部报告」，非一手 PDF；分部划分口径可能逐年调整，跨年比较须核年报原文",
+  "by_product": [
+    {
+      "code": "300115",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "智能终端及电子产品精密零组件",
+      "revenue_yi": 57.58,
+      "revenue_ratio_pct": 53.66,
+      "cost_yi": 46.38,
+      "gross_margin_pct": 19.46,
+      "note": ""
+    },
+    {
+      "code": "300115",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "新能源关键结构件及连接组件",
+      "revenue_yi": 43.26,
+      "revenue_ratio_pct": 40.32,
+      "cost_yi": 38.13,
+      "gross_margin_pct": 11.85,
+      "note": ""
+    },
+    {
+      "code": "300115",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "其他",
+      "revenue_yi": 3.88,
+      "revenue_ratio_pct": 3.62,
+      "cost_yi": 2.78,
+      "gross_margin_pct": 28.33,
+      "note": ""
+    },
+    {
+      "code": "300115",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "具身智能与新兴科技硬件",
+      "revenue_yi": 2.43,
+      "revenue_ratio_pct": 2.26,
+      "cost_yi": 1.84,
+      "gross_margin_pct": 24.4,
+      "note": ""
+    }
+  ],
+  "by_region": [
+    {
+      "code": "300115",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "境内",
+      "revenue_yi": 64.79,
+      "revenue_ratio_pct": 60.39,
+      "cost_yi": 55.2,
+      "gross_margin_pct": 14.81,
+      "note": ""
+    },
+    {
+      "code": "300115",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "境外",
+      "revenue_yi": 42.36,
+      "revenue_ratio_pct": 39.48,
+      "cost_yi": 33.93,
+      "gross_margin_pct": 19.9,
+      "note": ""
+    }
+  ],
+  "by_industry": [],
+  "overseas_revenue_ratio_pct": 39.48,
+  "domestic_revenue_ratio_pct": 60.39,
+  "blended_gross_margin_pct": 16.82,
+  "industry_gross_margin_pct": null,
+  "margin_gap_pct": null,
+  "margin_gap_ok": null,
+  "checks": [
+    {
+      "dim": "按产品",
+      "ratio_sum_pct": 99.86,
+      "ok": true
+    },
+    {
+      "dim": "按地区",
+      "ratio_sum_pct": 99.87,
+      "ok": true
+    }
+  ],
+  "history_dates": [
+    "2026-06-30",
+    "2025-12-31",
+    "2025-06-30",
+    "2024-12-31",
+    "2024-06-30",
+    "2023-12-31",
+    "2023-06-30",
+    "2022-12-31",
+    "2022-06-30",
+    "2021-12-31",
+    "2021-06-30",
+    "2020-12-31",
+    "2020-06-30",
+    "2019-12-31",
+    "2019-06-30",
+    "2018-12-31",
+    "2018-06-30",
+    "2017-12-31",
+    "2017-06-30",
+    "2016-12-31",
+    "2016-06-30",
+    "2015-12-31",
+    "2015-06-30",
+    "2014-12-31"
+  ],
+  "caveats": [
+    "分部毛利率为公司披露口径，含分摊假设；不可与同业分部直接横比",
+    "「智能硬件」等合并口径可能跨年调整（如 AI 眼镜并入口径变化），趋势判断须回年报原文",
+    "占比合计与加权毛利率两项校验见 checks / margin_gap_pct，不通过则本摘要不可用于结论"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+ "symbol": "002648",
+ "name": "卫星化学",
+ "chosen": {
+  "key": "tight|只做①|near12|006",
+  "near": 12,
+  "exit": "006",
+  "entry": "只做①",
+  "n": 70,
+  "win": 52.9,
+  "ret": 611.86,
+  "mdd": 30.62,
+  "calmar": 19.98,
+  "expo": 64.0,
+  "hold": 32.9,
+  "conc_ex_top1_year": 176.6,
+  "max_year_share": 0.33,
+  "nyears": 12,
+  "neighbor_spread_pp": 21.4,
+  "J1_platform": true,
+  "J2_concentration": true,
+  "J3_not_boundary": true,
+  "pass": true
+ },
+ "reason": "只做① 稳健最优（状态型可用）",
+ "only1_best": {
+  "key": "tight|只做①|near12|006",
+  "n": 70,
+  "win": 52.9,
+  "ret": 611.86,
+  "mdd": 30.62,
+  "calmar": 19.98,
+  "pass": true
+ },
+ "or3_best": {
+  "key": "tight|三条OR|near12|009",
+  "n": 86,
+  "win": 41.9,
+  "ret": 760.56,
+  "mdd": 46.97,
+  "calmar": 16.19,
+  "pass": true
+ },
+ "ret_champion": {
+  "key": "tight|三条OR|near15|009",
+  "n": 90,
+  "win": 41.1,
+  "ret": 960.8,
+  "mdd": 47.93,
+  "calmar": 20.05,
+  "conc_ex_top1_year": 216.7,
+  "neighbor_spread_pp": null,
+  "pass": false
+ },
+ "main_cfg": {
+  "near": 12,
+  "exit": "006",
+  "pair": [
+   1,
+   4
+  ],
+  "entry": "only1",
+  "label": "只做① · near12 · 006",
+  "expect": [
+   70,
+   611.86
+  ],
+  "expect_mdd": 30.62,
+  "expect_calmar": 19.98
+ },
+ "disclosure": "机器定档（非用户指定）：只做① 稳健最优（状态型可用）；收益冠军 tight|三条OR|near15|009 +960.80% 因 邻域极差 Nonepp>50 悬崖 未选。"
+}

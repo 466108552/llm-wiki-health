@@ -1,0 +1,98 @@
+{
+ "code": "301199",
+ "name": "迈赫股份",
+ "built_at": "2026-12-02T22:50:05+08:00",
+ "pool_size": 131,
+ "composite": 48.87653272604866,
+ "n_dims": 9,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 8.461538461538462,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.044087989999999855
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 63.81410256410256,
+   "confidence": "high",
+   "raw": {
+    "rev_cagr3": 18.246389125092,
+    "np_cagr3": 71.4892888159005,
+    "rev_yoy_latest": -7.194
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 38.97435897435898,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 19.7854,
+    "nm_avg3": 6.7103,
+    "roe_avg3": 4.05
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 53.58974358974359,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 1.4800000000000002,
+    "deduct_avg3": 56.806666666666665,
+    "ar_gap_inv": 20.256
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 71.53846153846153,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -22.33
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 63.846153846153854,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -38.74,
+    "net_debt_ratio_inv": 12.96472831267874
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 52.30769230769231,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": -6.156100000000002,
+    "growth_premium": 10.87532213549718
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 67.64681555004135,
+   "confidence": "high",
+   "raw": {
+    "pe_cheap": 69.8,
+    "pb_cheap": 86.0
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 19.709927702345265,
+   "confidence": "high",
+   "raw": {
+    "dividend_n": 2,
+    "buyback_incentive_n": 8
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": null,
+   "confidence": "none",
+   "raw": {}
+  }
+ }
+}

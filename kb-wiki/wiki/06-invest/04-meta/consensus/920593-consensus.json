@@ -1,0 +1,176 @@
+{
+  "code": "920593",
+  "name": "鼎智科技",
+  "as_of": "2026-12-06T16:56:47+08:00",
+  "close_used": 17,
+  "years": [
+    {
+      "year": 2023,
+      "mark": "A",
+      "eps": 0.4253,
+      "bvps": 6.94,
+      "roe_pct": 15.09,
+      "net_profit_yi": 0.81,
+      "implied_pe": 39.97,
+      "implied_pb": 2.45,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2024,
+      "mark": "A",
+      "eps": 0.2034,
+      "bvps": 4.96,
+      "roe_pct": 5.83,
+      "net_profit_yi": 0.39,
+      "implied_pe": 83.57,
+      "implied_pb": 3.43,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2025,
+      "mark": "A",
+      "eps": 0.1573,
+      "bvps": 3.7908,
+      "roe_pct": 4.33,
+      "net_profit_yi": 0.3,
+      "implied_pe": 108.08,
+      "implied_pb": 4.48,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2026,
+      "mark": "E",
+      "eps": 0.22,
+      "bvps": 3.8833,
+      "roe_pct": 5.5,
+      "net_profit_yi": 0.42,
+      "implied_pe": 77.27,
+      "implied_pb": 4.38,
+      "revision": {
+        "tag": "上修",
+        "delta_pct": 4.762,
+        "prev_eps": 0.21
+      }
+    },
+    {
+      "year": 2027,
+      "mark": "E",
+      "eps": 0.305,
+      "bvps": 3.9733,
+      "roe_pct": 7.49,
+      "net_profit_yi": 0.58,
+      "implied_pe": 55.74,
+      "implied_pb": 4.28,
+      "revision": {
+        "tag": "上修",
+        "delta_pct": 9.91,
+        "prev_eps": 0.2775
+      }
+    },
+    {
+      "year": 2028,
+      "mark": "E",
+      "eps": 0.4025,
+      "bvps": 4.1467,
+      "roe_pct": 9.46,
+      "net_profit_yi": 0.76,
+      "implied_pe": 42.24,
+      "implied_pb": 4.1,
+      "revision": {
+        "tag": "上修",
+        "delta_pct": 6.623,
+        "prev_eps": 0.3775
+      }
+    }
+  ],
+  "rating": [
+    {
+      "window": "1月内",
+      "org_count": 4,
+      "rating": "增持"
+    },
+    {
+      "window": "2月内",
+      "org_count": 4.25,
+      "rating": "增持"
+    },
+    {
+      "window": "3月内",
+      "org_count": 4.25,
+      "rating": "增持"
+    },
+    {
+      "window": "6月内",
+      "org_count": 4.25,
+      "rating": "增持"
+    },
+    {
+      "window": "1年内",
+      "org_count": 4.25,
+      "rating": "增持"
+    }
+  ],
+  "progress": {
+    "year": 2026,
+    "as_of_report": "2026-09-30",
+    "realized_cum_yi": 0.33,
+    "full_year_forecast_yi": 0.42,
+    "completion_pct": 78.6,
+    "note": "已实现为年初至今累计，与全年预测同口径比较；季度间不均衡时完成度不代表线性进度"
+  },
+  "revision_summary": {
+    "count": 3,
+    "detail": [
+      {
+        "year": 2026,
+        "tag": "上修",
+        "delta_pct": 4.762,
+        "prev_eps": 0.21
+      },
+      {
+        "year": 2027,
+        "tag": "上修",
+        "delta_pct": 9.91,
+        "prev_eps": 0.2775
+      },
+      {
+        "year": 2028,
+        "tag": "上修",
+        "delta_pct": 6.623,
+        "prev_eps": 0.3775
+      }
+    ],
+    "rule": "|修正幅度| ≤ 0.5% 记持平（避免四舍五入被读成上修）"
+  },
+  "forecast_inst_count": 4,
+  "warnings": [
+    {
+      "notice_date": "2025-01-22",
+      "report_date": "2024-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 0.36,
+      "amount_upper_yi": 0.4,
+      "yoy_lower_pct": -55.31,
+      "yoy_upper_pct": -50.34,
+      "content": "预计2024年1-12月归属于上市公司股东的净利润盈利:3,600万元至4,000万元,同比上年下降:50.34%至55.31%。"
+    }
+  ],
+  "gates": {
+    "no_target_price": "R1：隐含 PE/PB 为现价÷预期值的客观换算，不是目标估值",
+    "no_direction": "R5：一致预期是市场看法的记录，不是本库判断"
+  },
+  "caveats": [
+    "一致预期为卖方覆盖机构均值，覆盖家数少的年份代表性弱（见 forecast_inst_count）",
+    "隐含 PE 用当前收盘价，价格变动后需重跑",
+    "业绩预告区间为公告原文，正式财报可能落在区间外（预告修正/审计调整）"
+  ]
+}

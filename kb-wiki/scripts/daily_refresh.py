@@ -436,6 +436,20 @@ MANUAL_ONLY = {
     # 一次性补数工具：字段映射修好/接口扩容后全池重抓一遍，跑完即弃，不该进定时任务
     "refetch_daily.py": "一次性补数：字段映射修复后全池重抓 daily.csv",
     "refetch_m5.py": "一次性补数：只补 m5（扩到 1488 根）不动其他周期",
+    "backfill_quotes_gap.py": "应急补数：东财 push2his 不可达时用新浪+腾讯 qt 补最新日K，人工仅在故障时跑",
+    "build_weekly_direction.py": "单码周线工具：批量入口是 build_weekly_direction_batch.py（已入调度）",
+    "collect_global_index_quotes.py": "全球指数 MCP 收割器：由周线 automation 调 MCP 后用 collect_global_index_1000 收割",
+    "harvest_sector_week_600.py": "板块周K收割器：由周线 automation 落 /tmp/sw_harvest 后经 update_sector_weekly collect 调用",
+    "build_sector_weekly_direction_batch.py": "板块周线批量：由 update_sector_weekly build 调用，不单独调度",
+    "update_sector_weekly.py": "板块周线日更：由【投资库·周线日更】automation 调 MCP 后执行（脚本不自主调 MCP）",
+    "update_global_index_weekly.py": "全球指数周线日更：由【投资库·周线日更】automation 调 MCP 后执行",
+    "collect_global_index_1000.py": "全球指数周K收割器：由周线 automation 经 update_global_index_weekly collect 调用",
+    "build_global_index_direction.py": "全球指数周线批量：由 update_global_index_weekly build 调用，不单独调度",
+    "collect_global_index_500.py": "全球指数周K一次性补历史，已被 collect_global_index_1000 取代",
+    "analyze_stock_style.py": "风格判定只读分析：产出 stock-style-map 清单，随季度人工复查重跑",
+    "tag_stock_style.py": "风格标签幂等写入：人工在判定口径调整后跑，不进日常调度",
+    "analyze_financial_health.py": "财务四维诊断只读分析：产出 financial-health-map 清单，随季报人工复查重跑",
+    "tag_financial_health.py": "财务标签幂等写入：人工在判定口径调整后跑，不进日常调度",
 }
 
 

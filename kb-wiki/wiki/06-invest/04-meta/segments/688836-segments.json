@@ -1,0 +1,130 @@
+{
+  "code": "688836",
+  "name": "688836",
+  "date": "2025-12-31",
+  "confidence": "medium",
+  "confidence_note": "东财 F10 转述年报/半年报「分部报告」，非一手 PDF；分部划分口径可能逐年调整，跨年比较须核年报原文",
+  "by_product": [
+    {
+      "code": "688836",
+      "date": "2025-12-31",
+      "dim": "按产品",
+      "item": "人形机器人",
+      "revenue_yi": 8.68,
+      "revenue_ratio_pct": 51.07,
+      "cost_yi": 3.2,
+      "gross_margin_pct": 63.18,
+      "note": ""
+    },
+    {
+      "code": "688836",
+      "date": "2025-12-31",
+      "dim": "按产品",
+      "item": "四足机器人",
+      "revenue_yi": 6.98,
+      "revenue_ratio_pct": 41.05,
+      "cost_yi": 3.02,
+      "gross_margin_pct": 56.72,
+      "note": ""
+    },
+    {
+      "code": "688836",
+      "date": "2025-12-31",
+      "dim": "按产品",
+      "item": "机器人组件",
+      "revenue_yi": 1.04,
+      "revenue_ratio_pct": 6.1,
+      "cost_yi": 0.42,
+      "gross_margin_pct": 59.36,
+      "note": ""
+    },
+    {
+      "code": "688836",
+      "date": "2025-12-31",
+      "dim": "按产品",
+      "item": "其他(补充)",
+      "revenue_yi": 0.23,
+      "revenue_ratio_pct": 1.36,
+      "cost_yi": 0.04,
+      "gross_margin_pct": 82.72,
+      "note": ""
+    },
+    {
+      "code": "688836",
+      "date": "2025-12-31",
+      "dim": "按产品",
+      "item": "其他",
+      "revenue_yi": 0.07,
+      "revenue_ratio_pct": 0.41,
+      "cost_yi": 0.05,
+      "gross_margin_pct": 33.53,
+      "note": ""
+    }
+  ],
+  "by_region": [
+    {
+      "code": "688836",
+      "date": "2025-12-31",
+      "dim": "按地区",
+      "item": "境内",
+      "revenue_yi": 9.44,
+      "revenue_ratio_pct": 55.58,
+      "cost_yi": 4.38,
+      "gross_margin_pct": 53.61,
+      "note": ""
+    },
+    {
+      "code": "688836",
+      "date": "2025-12-31",
+      "dim": "按地区",
+      "item": "境外",
+      "revenue_yi": 7.32,
+      "revenue_ratio_pct": 43.06,
+      "cost_yi": 2.3,
+      "gross_margin_pct": 68.54,
+      "note": ""
+    },
+    {
+      "code": "688836",
+      "date": "2025-12-31",
+      "dim": "按地区",
+      "item": "其他(补充)",
+      "revenue_yi": 0.23,
+      "revenue_ratio_pct": 1.36,
+      "cost_yi": 0.04,
+      "gross_margin_pct": 82.72,
+      "note": ""
+    }
+  ],
+  "by_industry": [],
+  "overseas_revenue_ratio_pct": 43.06,
+  "domestic_revenue_ratio_pct": 55.58,
+  "blended_gross_margin_pct": 60.44,
+  "industry_gross_margin_pct": null,
+  "margin_gap_pct": null,
+  "margin_gap_ok": null,
+  "checks": [
+    {
+      "dim": "按产品",
+      "ratio_sum_pct": 99.99,
+      "ok": true
+    },
+    {
+      "dim": "按地区",
+      "ratio_sum_pct": 100.0,
+      "ok": true
+    }
+  ],
+  "history_dates": [
+    "2025-12-31",
+    "2025-09-30",
+    "2024-12-31",
+    "2023-12-31",
+    "2022-12-31"
+  ],
+  "caveats": [
+    "分部毛利率为公司披露口径，含分摊假设；不可与同业分部直接横比",
+    "「智能硬件」等合并口径可能跨年调整（如 AI 眼镜并入口径变化），趋势判断须回年报原文",
+    "占比合计与加权毛利率两项校验见 checks / margin_gap_pct，不通过则本摘要不可用于结论"
+  ]
+}

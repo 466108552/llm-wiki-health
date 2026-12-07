@@ -2,17 +2,17 @@
   "code": "300762",
   "name": "上海瀚讯",
   "secid": "0.300762",
-  "fetch_time": "2026-11-29T16:00:25+08:00",
+  "fetch_time": "2026-11-30T21:32:35+08:00",
   "snapshot": {
     "name": "上海瀚讯",
-    "last": 18.83,
-    "high": 18.94,
-    "low": 16.68,
-    "open": 16.85,
-    "prev_close": 16.74,
-    "pct": 12.49,
-    "volume_lots": 307079.0,
-    "amount_cny": 550904813.46,
+    "last": 21.2,
+    "high": 21.5,
+    "low": 18.95,
+    "open": 18.98,
+    "prev_close": 18.83,
+    "pct": 12.59,
+    "volume_lots": 399270.0,
+    "amount_cny": 813300000.0,
     "mkt_cap_cny": 12246179509.41,
     "float_cap_cny": 11824595486.76,
     "pe_ttm": -51.96,
@@ -124,6 +124,12 @@
     "note": "东财行业板块口径（≈496 个），与申万 124 行业排名不可直接比较"
   },
   "units": "价格 元CNY / 量 手 / 额 元 / 涨幅 %",
-  "data_point": "2026-11-27",
-  "date_fixes": []
+  "data_point": "2026-11-30",
+  "date_fixes": [],
+  "source": "fallback/tencent+sina（东财 push2 沙盒代理拦截）",
+  "stale_fields": {
+    "fund_flow_recent": "保留 11-27 值，东财对应接口未恢复",
+    "indexes": "保留 11-27 值，东财对应接口未恢复",
+    "sector_rank": "保留 11-27 值，东财对应接口未恢复"
+  }
 }

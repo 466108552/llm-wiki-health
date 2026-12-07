@@ -1,0 +1,163 @@
+{
+  "code": "603986",
+  "name": "兆易创新",
+  "date": "2026-06-30",
+  "confidence": "medium",
+  "confidence_note": "东财 F10 转述年报/半年报「分部报告」，非一手 PDF；分部划分口径可能逐年调整，跨年比较须核年报原文",
+  "by_product": [
+    {
+      "code": "603986",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "存储芯片",
+      "revenue_yi": 98.27,
+      "revenue_ratio_pct": 84.97,
+      "cost_yi": 31.87,
+      "gross_margin_pct": 67.57,
+      "note": ""
+    },
+    {
+      "code": "603986",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "微控制器",
+      "revenue_yi": 14.3,
+      "revenue_ratio_pct": 12.36,
+      "cost_yi": 8.8,
+      "gross_margin_pct": 38.49,
+      "note": ""
+    },
+    {
+      "code": "603986",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "模拟产品",
+      "revenue_yi": 1.91,
+      "revenue_ratio_pct": 1.65,
+      "cost_yi": 1.13,
+      "gross_margin_pct": 40.5,
+      "note": ""
+    },
+    {
+      "code": "603986",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "传感器",
+      "revenue_yi": 1.0,
+      "revenue_ratio_pct": 0.87,
+      "cost_yi": 0.81,
+      "gross_margin_pct": 19.6,
+      "note": ""
+    },
+    {
+      "code": "603986",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "技术服务收入及其他收入",
+      "revenue_yi": 0.18,
+      "revenue_ratio_pct": 0.15,
+      "cost_yi": 0.04,
+      "gross_margin_pct": 78.84,
+      "note": ""
+    }
+  ],
+  "by_region": [
+    {
+      "code": "603986",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "中国香港",
+      "revenue_yi": 69.31,
+      "revenue_ratio_pct": 59.93,
+      "cost_yi": 23.14,
+      "gross_margin_pct": 66.62,
+      "note": ""
+    },
+    {
+      "code": "603986",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "中国大陆",
+      "revenue_yi": 29.03,
+      "revenue_ratio_pct": 25.1,
+      "cost_yi": 13.28,
+      "gross_margin_pct": 54.26,
+      "note": ""
+    },
+    {
+      "code": "603986",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "其他国家及地区",
+      "revenue_yi": 17.31,
+      "revenue_ratio_pct": 14.97,
+      "cost_yi": 6.22,
+      "gross_margin_pct": 64.05,
+      "note": ""
+    }
+  ],
+  "by_industry": [
+    {
+      "code": "603986",
+      "date": "2026-06-30",
+      "dim": "按行业",
+      "item": "集成电路业务",
+      "revenue_yi": 115.66,
+      "revenue_ratio_pct": 100,
+      "cost_yi": 42.64,
+      "gross_margin_pct": 63.13,
+      "note": ""
+    }
+  ],
+  "overseas_revenue_ratio_pct": null,
+  "domestic_revenue_ratio_pct": null,
+  "blended_gross_margin_pct": 63.13,
+  "industry_gross_margin_pct": 63.13,
+  "margin_gap_pct": 0.0,
+  "margin_gap_ok": true,
+  "checks": [
+    {
+      "dim": "按产品",
+      "ratio_sum_pct": 100.0,
+      "ok": true
+    },
+    {
+      "dim": "按地区",
+      "ratio_sum_pct": 100.0,
+      "ok": true
+    },
+    {
+      "dim": "按行业",
+      "ratio_sum_pct": 100,
+      "ok": true
+    }
+  ],
+  "history_dates": [
+    "2026-06-30",
+    "2025-12-31",
+    "2025-06-30",
+    "2024-12-31",
+    "2024-06-30",
+    "2023-12-31",
+    "2023-06-30",
+    "2022-12-31",
+    "2022-06-30",
+    "2021-12-31",
+    "2021-06-30",
+    "2020-12-31",
+    "2020-06-30",
+    "2019-12-31",
+    "2018-12-31",
+    "2017-12-31",
+    "2016-12-31",
+    "2016-06-30",
+    "2015-12-31",
+    "2014-12-31",
+    "2013-12-31"
+  ],
+  "caveats": [
+    "分部毛利率为公司披露口径，含分摊假设；不可与同业分部直接横比",
+    "「智能硬件」等合并口径可能跨年调整（如 AI 眼镜并入口径变化），趋势判断须回年报原文",
+    "占比合计与加权毛利率两项校验见 checks / margin_gap_pct，不通过则本摘要不可用于结论"
+  ]
+}

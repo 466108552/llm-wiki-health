@@ -1,0 +1,72 @@
+{
+ "symbol": "688256",
+ "name": "寒武纪",
+ "chosen": {
+  "key": "tight|只做①|near12|009",
+  "near": 12,
+  "exit": "009",
+  "entry": "只做①",
+  "n": 3,
+  "win": 66.7,
+  "ret": 339.5,
+  "mdd": 7.36,
+  "calmar": 46.13,
+  "expo": 8.5,
+  "hold": 44.0,
+  "conc_ex_top1_year": 11.8,
+  "max_year_share": 0.962,
+  "nyears": 2,
+  "neighbor_spread_pp": 46.9,
+  "J1_platform": true,
+  "J2_concentration": false,
+  "J3_not_boundary": true,
+  "pass": false
+ },
+ "reason": "只做① 稳健最优（状态型可用）",
+ "only1_best": {
+  "key": "tight|只做①|near12|009",
+  "n": 3,
+  "win": 66.7,
+  "ret": 339.5,
+  "mdd": 7.36,
+  "calmar": 46.13,
+  "pass": false
+ },
+ "or3_best": {
+  "key": "tight|三条OR|near2|008",
+  "n": 15,
+  "win": 40.0,
+  "ret": 653.1,
+  "mdd": 66.81,
+  "calmar": 9.78,
+  "pass": true
+ },
+ "ret_champion": {
+  "key": "tight|只做①|near5|006",
+  "n": 2,
+  "win": 100.0,
+  "ret": 1999.02,
+  "mdd": 0.0,
+  "calmar": 0,
+  "conc_ex_top1_year": 8.8,
+  "neighbor_spread_pp": 1990.3,
+  "pass": false
+ },
+ "main_cfg": {
+  "near": 12,
+  "exit": "009",
+  "pair": [
+   1,
+   4
+  ],
+  "entry": "only1",
+  "label": "只做① · near12 · 009",
+  "expect": [
+   3,
+   339.5
+  ],
+  "expect_mdd": 7.36,
+  "expect_calmar": 46.13
+ },
+ "disclosure": "机器定档（非用户指定）：只做① 稳健最优（状态型可用）；收益冠军 tight|只做①|near5|006 +1999.02% 因 邻域极差 1990.3pp>50 悬崖；剔最大年 8.8pp 集中度 未选。"
+}

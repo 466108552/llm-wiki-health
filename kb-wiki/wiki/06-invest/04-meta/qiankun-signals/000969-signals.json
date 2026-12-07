@@ -1,118 +1,121 @@
 {
   "code": "000969",
-  "date": "2026-11-27",
-  "built_at": "2026-11-29T19:12:18+08:00",
+  "date": "2026-12-02",
+  "built_at": "2026-12-02T19:30:09+08:00",
   "units": "价格 元CNY / 量 手 / 幅度 %",
   "facts": {
     "prev_close": {
-      "value": 12.69,
-      "date": "2026-11-26"
+      "value": 14.23,
+      "date": "2026-12-01"
     },
     "open": {
-      "value": 12.74,
-      "gap_vs_prev_close_pct": 0.39,
-      "position": "开高"
+      "value": 14.23,
+      "gap_vs_prev_close_pct": 0.0,
+      "position": "开平"
     },
     "first_bar_5min": {
-      "dt": "2026-11-27 09:35",
-      "open": 12.74,
-      "close": 12.72,
-      "direction": "黑",
-      "volume_lots": 9646.0,
-      "volume_vs_5d_avg_ratio": 0.81,
+      "dt": "2026-12-02 09:35",
+      "open": 14.23,
+      "close": 14.24,
+      "direction": "十字",
+      "volume_lots": 13353.0,
+      "volume_vs_5d_avg_ratio": 1.06,
       "volume_tag": "量微缩",
-      "avg_5d_first_bar_volume": 11866.0,
+      "avg_5d_first_bar_volume": 12646.0,
       "compare_days": [
-        "2026-11-20",
-        "2026-11-23",
         "2026-11-24",
         "2026-11-25",
-        "2026-11-26"
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-30"
       ]
     },
     "close": {
-      "value": 13.74,
-      "vs_prev_close_pct": 8.27,
+      "value": 14.48,
+      "vs_prev_close_pct": 1.76,
       "tag": "收红"
     },
-    "high": 13.75,
-    "low": 12.66,
-    "volume_lots": 241588.0
+    "high": 14.6,
+    "low": 14.18,
+    "volume_lots": 217756.0
   },
   "pattern": {
-    "grid": "开高黑",
+    "grid": "开平十字",
     "volume": "量微缩",
     "close": "收红",
-    "composite": "开高黑 · 量微缩 · 收红"
+    "composite": "开平十字 · 量微缩 · 收红"
   },
   "ma_structure": {
-    "date": "2026-11-27",
+    "date": "2026-12-02",
     "as_of_match": true,
     "lines": {
       "ma5": {
-        "value": 13.384,
-        "slope_5d_pct": -4.3,
-        "price_vs_pct": 2.66
+        "value": 13.89,
+        "slope_5d_pct": 2.01,
+        "price_vs_pct": 4.25
       },
       "ma12": {
-        "value": 13.8942,
-        "slope_5d_pct": -4.51,
-        "price_vs_pct": -1.11
+        "value": 13.815,
+        "slope_5d_pct": -3.0,
+        "price_vs_pct": 4.81
       },
       "ma72": {
-        "value": 15.7753,
-        "slope_5d_pct": -1.67,
-        "price_vs_pct": -12.9
+        "value": 15.6638,
+        "slope_5d_pct": -1.4,
+        "price_vs_pct": -7.56
       },
       "ma20": {
-        "value": 14.2335,
-        "slope_5d_pct": -2.02,
-        "price_vs_pct": -3.47
+        "value": 14.2275,
+        "slope_5d_pct": -0.82,
+        "price_vs_pct": 1.77
       },
       "ma60": {
-        "value": 15.5442,
-        "slope_5d_pct": -1.78,
-        "price_vs_pct": -11.61
+        "value": 15.3775,
+        "slope_5d_pct": -1.87,
+        "price_vs_pct": -5.84
       }
     },
     "alignment": {
-      "tag": "空头排列",
-      "detail": "MA5 < MA12 < MA72，三线依次向下",
-      "since": "2026-11-18",
+      "tag": "交织转强",
+      "detail": "MA5 已上穿 MA12，但 MA12 仍在 MA72 下方 —— 尚未成多头排列",
+      "since": null,
       "evidence_src": "SELF-DEFINED（阈值口径为脚本约定，非原书原文）"
     },
     "cross": {
       "ma5_ma12": {
-        "type": "死叉",
-        "date": "2026-11-18",
-        "bars_ago": 7
+        "type": "金叉",
+        "date": "2026-12-02",
+        "bars_ago": 0
       },
       "ma12_ma72": {
         "type": "死叉",
         "date": "2026-07-14",
-        "bars_ago": 92
+        "bars_ago": 95
       }
     },
-    "stage_hint": "下跌候选（5<12<72 三线空头）",
+    "stage_hint": "震荡反弹候选（MA5 已上穿 MA12，但 MA12 仍在 MA72 下方）",
     "evidence_src": "5/12/72 = 一手原文 SRC-20261129-QK-002；量化阈值 = SELF-DEFINED",
     "note": "均线只给「阶段前提」的客观读数，阶段结论仍由人判定（R6.2）"
   },
   "matched_rules": [
     {
       "opens": [
-        "开高黑"
+        "开低红",
+        "开平红",
+        "开平十字",
+        "开低十字",
+        "开低黑",
+        "开平黑"
       ],
       "vols": [
-        "量萎缩",
         "量微缩"
       ],
       "closes": [
-        "收红",
-        "收黑"
+        "收红"
       ],
-      "result": "6 准备进攻",
-      "need": "上涨格局",
-      "gate": "against"
+      "result": "8 起攻阶段",
+      "need": null,
+      "gate": "free"
     }
   ],
   "thresholds": {

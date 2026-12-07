@@ -1,0 +1,703 @@
+{
+  "meta": {
+    "rulebook": "PL-RULEBOOK-001（QK-TR-21 / 22 / 23）",
+    "src": "SRC-20261205-TOPBOTTOM-001",
+    "generated_by": "scripts/probe_top_bottom_patterns.py",
+    "note": "判读层；岛型与端点比价在 hfq 空间；三卡只标注已发生结构，不产买卖指令（R1/R5/R6.3）。"
+  },
+  "symbols": {
+    "600406": {
+      "code": "600406",
+      "data": {
+        "hfq_bars": 3960,
+        "hfq_range": [
+          "2010-01-04",
+          "2026-12-04"
+        ],
+        "endpoints": 31,
+        "tops": 15,
+        "bottoms": 16,
+        "gaps": 103,
+        "up_gaps": 66,
+        "down_gaps": 37
+      },
+      "QK-TR-21": {
+        "price_space": "hfq（继承 QK-TR-19）；孤岛全程站上上缺口下沿",
+        "island_count": 3,
+        "by_decade": {
+          "2011": 1,
+          "2019": 1,
+          "2026": 1
+        },
+        "islands": [
+          {
+            "left_date": "2011-11-03",
+            "right_date": "2011-11-07",
+            "island_bars": 1,
+            "left_gap_pct": 0.394,
+            "right_gap_pct": 0.223,
+            "island_low": 392.46,
+            "left_gap_lower": 390.92
+          },
+          {
+            "left_date": "2019-03-11",
+            "right_date": "2019-04-03",
+            "island_bars": 16,
+            "left_gap_pct": 7.408,
+            "right_gap_pct": 0.653,
+            "island_low": 507.92,
+            "left_gap_lower": 482.18
+          },
+          {
+            "left_date": "2026-04-15",
+            "right_date": "2026-04-27",
+            "island_bars": 7,
+            "left_gap_pct": 0.271,
+            "right_gap_pct": 0.033,
+            "island_low": 1189.75,
+            "left_gap_lower": 1186.54
+          }
+        ]
+      },
+      "QK-TR-22": {
+        "price_space": "端点取合成K线真实 high/low（raw），比价乘 fac 换到 hfq",
+        "order": "端点是真实高低点日，可能时间倒退；链序按 syn_idx",
+        "tol": 0.03,
+        "pattern_count": 7,
+        "by_type": {
+          "W底/双底": 4,
+          "M头/双顶": 2,
+          "头肩底": 1
+        },
+        "patterns": [
+          {
+            "pattern": "W底/双底",
+            "endpoints": [
+              "2014-06-06",
+              "2016-03-11"
+            ],
+            "levels": [
+              305.385,
+              303.119
+            ],
+            "neckline": 716.514,
+            "neckline_date": "2015-06-10"
+          },
+          {
+            "pattern": "W底/双底",
+            "endpoints": [
+              "2022-10-31",
+              "2023-01-05"
+            ],
+            "levels": [
+              864.742,
+              875.219
+            ],
+            "neckline": 994.457,
+            "neckline_date": "2023-01-17"
+          },
+          {
+            "pattern": "W底/双底",
+            "endpoints": [
+              "2023-01-05",
+              "2024-02-02"
+            ],
+            "levels": [
+              875.219,
+              892.222
+            ],
+            "neckline": 1020.148,
+            "neckline_date": "2023-06-20"
+          },
+          {
+            "pattern": "W底/双底",
+            "endpoints": [
+              "2024-05-24",
+              "2025-09-04"
+            ],
+            "levels": [
+              971.672,
+              972.154
+            ],
+            "neckline": 1335.498,
+            "neckline_date": "2024-10-08"
+          },
+          {
+            "pattern": "M头/双顶",
+            "endpoints": [
+              "2011-03-01",
+              "2013-05-21"
+            ],
+            "levels": [
+              415.573,
+              408.869
+            ],
+            "neckline": 302.663,
+            "neckline_date": "2013-06-25"
+          },
+          {
+            "pattern": "M头/双顶",
+            "endpoints": [
+              "2023-01-17",
+              "2023-06-20"
+            ],
+            "levels": [
+              994.457,
+              1020.148
+            ],
+            "neckline": 875.219,
+            "neckline_date": "2023-01-05"
+          },
+          {
+            "pattern": "头肩底",
+            "endpoints": [
+              "2013-06-25",
+              "2013-10-30",
+              "2014-06-06"
+            ],
+            "levels": [
+              302.663,
+              289.301,
+              305.385
+            ]
+          }
+        ]
+      },
+      "QK-TR-23": {
+        "price_space": "跌幅用 hfq，量比用 volume_lots 原始手数",
+        "thresholds": {
+          "drop_pct": 14.0,
+          "vol_ratio": 1.3,
+          "drop_window": 20,
+          "rebound_window": 3,
+          "vol_window": 5
+        },
+        "count": 1,
+        "recent": [
+          {
+            "low_date": "2026-04-07",
+            "rebound_date": "2026-04-08",
+            "drop_pct": 18.66,
+            "vol_ratio": 1.46,
+            "bars_to_rebound": 1
+          }
+        ],
+        "plateau": {
+          "grid": [
+            {
+              "drop": 13,
+              "vol": 1.1,
+              "count": 4
+            },
+            {
+              "drop": 13,
+              "vol": 1.2,
+              "count": 3
+            },
+            {
+              "drop": 13,
+              "vol": 1.3,
+              "count": 3
+            },
+            {
+              "drop": 13,
+              "vol": 1.4,
+              "count": 3
+            },
+            {
+              "drop": 13,
+              "vol": 1.5,
+              "count": 2
+            },
+            {
+              "drop": 14,
+              "vol": 1.1,
+              "count": 2
+            },
+            {
+              "drop": 14,
+              "vol": 1.2,
+              "count": 1
+            },
+            {
+              "drop": 14,
+              "vol": 1.3,
+              "count": 1
+            },
+            {
+              "drop": 14,
+              "vol": 1.4,
+              "count": 1
+            },
+            {
+              "drop": 14,
+              "vol": 1.5,
+              "count": 0
+            },
+            {
+              "drop": 15,
+              "vol": 1.1,
+              "count": 2
+            },
+            {
+              "drop": 15,
+              "vol": 1.2,
+              "count": 1
+            },
+            {
+              "drop": 15,
+              "vol": 1.3,
+              "count": 1
+            },
+            {
+              "drop": 15,
+              "vol": 1.4,
+              "count": 1
+            },
+            {
+              "drop": 15,
+              "vol": 1.5,
+              "count": 0
+            },
+            {
+              "drop": 16,
+              "vol": 1.1,
+              "count": 2
+            },
+            {
+              "drop": 16,
+              "vol": 1.2,
+              "count": 1
+            },
+            {
+              "drop": 16,
+              "vol": 1.3,
+              "count": 1
+            },
+            {
+              "drop": 16,
+              "vol": 1.4,
+              "count": 1
+            },
+            {
+              "drop": 16,
+              "vol": 1.5,
+              "count": 0
+            }
+          ],
+          "main_count": 1,
+          "neighbor_counts": [
+            3,
+            1,
+            1,
+            1
+          ],
+          "main_at_least_1": true,
+          "has_same_order_neighbor": true
+        }
+      },
+      "assertions": [
+        {
+          "id": "P1-hfq",
+          "ok": true,
+          "detail": "hfq 3960 根升序且无重=True"
+        },
+        {
+          "id": "P1-chain",
+          "ok": true,
+          "detail": "端点按 syn_idx 升序=True，端点 31 个"
+        },
+        {
+          "id": "P1-sameday",
+          "ok": true,
+          "detail": "同日两端点（顶+底）合法条目 0"
+        },
+        {
+          "id": "P2",
+          "ok": true,
+          "detail": "岛型非法（左右序/空岛/回补上缺口）0/3"
+        },
+        {
+          "id": "P3",
+          "ok": true,
+          "detail": "端点形态引用了不存在的端点或非正价格 0/7"
+        },
+        {
+          "id": "P4",
+          "ok": true,
+          "detail": "V型底前视/越界/阈值违例 0/1；末日 2026-12-04"
+        },
+        {
+          "id": "P5",
+          "ok": true,
+          "detail": "主档 1 例，邻域 [3, 1, 1, 1]（非孤立尖峰）"
+        },
+        {
+          "id": "P6",
+          "ok": true,
+          "detail": "岛型缺口全部来自 QK-TR-19 同空间缺口表=True"
+        },
+        {
+          "id": "P7",
+          "ok": true,
+          "detail": "岛型右缺口重复 0、V型底反弹日重复 0、同日端点形态 0"
+        }
+      ],
+      "all_ok": true
+    },
+    "600309": {
+      "code": "600309",
+      "data": {
+        "hfq_bars": 3970,
+        "hfq_range": [
+          "2010-01-04",
+          "2026-12-04"
+        ],
+        "endpoints": 26,
+        "tops": 13,
+        "bottoms": 13,
+        "gaps": 147,
+        "up_gaps": 81,
+        "down_gaps": 66
+      },
+      "QK-TR-21": {
+        "price_space": "hfq（继承 QK-TR-19）；孤岛全程站上上缺口下沿",
+        "island_count": 11,
+        "by_decade": {
+          "2012": 1,
+          "2018": 1,
+          "2019": 1,
+          "2020": 3,
+          "2021": 1,
+          "2022": 1,
+          "2025": 2,
+          "2026": 1
+        },
+        "islands": [
+          {
+            "left_date": "2020-03-25",
+            "right_date": "2020-04-27",
+            "island_bars": 21,
+            "left_gap_pct": 1.709,
+            "right_gap_pct": 0.1,
+            "island_low": 1180.03,
+            "left_gap_lower": 1173.51
+          },
+          {
+            "left_date": "2021-07-08",
+            "right_date": "2021-07-20",
+            "island_bars": 7,
+            "left_gap_pct": 0.008,
+            "right_gap_pct": 0.304,
+            "island_low": 3235.59,
+            "left_gap_lower": 3235.34
+          },
+          {
+            "left_date": "2022-11-11",
+            "right_date": "2022-11-21",
+            "island_bars": 5,
+            "left_gap_pct": 0.763,
+            "right_gap_pct": 0.179,
+            "island_low": 2386.53,
+            "left_gap_lower": 2368.47
+          },
+          {
+            "left_date": "2025-05-12",
+            "right_date": "2025-05-16",
+            "island_bars": 3,
+            "left_gap_pct": 0.014,
+            "right_gap_pct": 0.123,
+            "island_low": 1792.93,
+            "left_gap_lower": 1792.68
+          },
+          {
+            "left_date": "2025-08-21",
+            "right_date": "2025-09-22",
+            "island_bars": 21,
+            "left_gap_pct": 0.088,
+            "right_gap_pct": 0.11,
+            "island_low": 2005.89,
+            "left_gap_lower": 2004.13
+          },
+          {
+            "left_date": "2026-02-25",
+            "right_date": "2026-03-04",
+            "island_bars": 4,
+            "left_gap_pct": 0.394,
+            "right_gap_pct": 0.505,
+            "island_low": 2623.94,
+            "left_gap_lower": 2613.65
+          }
+        ]
+      },
+      "QK-TR-22": {
+        "price_space": "端点取合成K线真实 high/low（raw），比价乘 fac 换到 hfq",
+        "order": "端点是真实高低点日，可能时间倒退；链序按 syn_idx",
+        "tol": 0.03,
+        "pattern_count": 4,
+        "by_type": {
+          "W底/双底": 2,
+          "M头/双顶": 1,
+          "头肩底": 1
+        },
+        "patterns": [
+          {
+            "pattern": "W底/双底",
+            "endpoints": [
+              "2010-08-13",
+              "2011-12-15"
+            ],
+            "levels": [
+              273.728,
+              268.185
+            ],
+            "neckline": 473.093,
+            "neckline_date": "2011-03-29"
+          },
+          {
+            "pattern": "W底/双底",
+            "endpoints": [
+              "2019-07-10",
+              "2020-04-27"
+            ],
+            "levels": [
+              1212.366,
+              1214.161
+            ],
+            "neckline": 1559.762,
+            "neckline_date": "2020-01-20"
+          },
+          {
+            "pattern": "M头/双顶",
+            "endpoints": [
+              "2023-02-21",
+              "2024-10-08"
+            ],
+            "levels": [
+              3021.846,
+              2950.282
+            ],
+            "neckline": 2020.679,
+            "neckline_date": "2024-02-02"
+          },
+          {
+            "pattern": "头肩底",
+            "endpoints": [
+              "2024-02-02",
+              "2025-06-23",
+              "2025-11-24"
+            ],
+            "levels": [
+              2020.679,
+              1725.023,
+              1979.757
+            ]
+          }
+        ]
+      },
+      "QK-TR-23": {
+        "price_space": "跌幅用 hfq，量比用 volume_lots 原始手数",
+        "thresholds": {
+          "drop_pct": 14.0,
+          "vol_ratio": 1.3,
+          "drop_window": 20,
+          "rebound_window": 3,
+          "vol_window": 5
+        },
+        "count": 4,
+        "recent": [
+          {
+            "low_date": "2026-04-01",
+            "rebound_date": "2026-04-07",
+            "drop_pct": 14.15,
+            "vol_ratio": 1.65,
+            "bars_to_rebound": 3
+          },
+          {
+            "low_date": "2026-05-28",
+            "rebound_date": "2026-06-01",
+            "drop_pct": 15.63,
+            "vol_ratio": 1.63,
+            "bars_to_rebound": 2
+          },
+          {
+            "low_date": "2026-06-11",
+            "rebound_date": "2026-06-12",
+            "drop_pct": 18.06,
+            "vol_ratio": 1.82,
+            "bars_to_rebound": 1
+          },
+          {
+            "low_date": "2026-06-12",
+            "rebound_date": "2026-06-15",
+            "drop_pct": 15.7,
+            "vol_ratio": 1.67,
+            "bars_to_rebound": 1
+          }
+        ],
+        "plateau": {
+          "grid": [
+            {
+              "drop": 13,
+              "vol": 1.1,
+              "count": 5
+            },
+            {
+              "drop": 13,
+              "vol": 1.2,
+              "count": 5
+            },
+            {
+              "drop": 13,
+              "vol": 1.3,
+              "count": 4
+            },
+            {
+              "drop": 13,
+              "vol": 1.4,
+              "count": 4
+            },
+            {
+              "drop": 13,
+              "vol": 1.5,
+              "count": 4
+            },
+            {
+              "drop": 14,
+              "vol": 1.1,
+              "count": 5
+            },
+            {
+              "drop": 14,
+              "vol": 1.2,
+              "count": 5
+            },
+            {
+              "drop": 14,
+              "vol": 1.3,
+              "count": 4
+            },
+            {
+              "drop": 14,
+              "vol": 1.4,
+              "count": 4
+            },
+            {
+              "drop": 14,
+              "vol": 1.5,
+              "count": 4
+            },
+            {
+              "drop": 15,
+              "vol": 1.1,
+              "count": 4
+            },
+            {
+              "drop": 15,
+              "vol": 1.2,
+              "count": 4
+            },
+            {
+              "drop": 15,
+              "vol": 1.3,
+              "count": 3
+            },
+            {
+              "drop": 15,
+              "vol": 1.4,
+              "count": 3
+            },
+            {
+              "drop": 15,
+              "vol": 1.5,
+              "count": 3
+            },
+            {
+              "drop": 16,
+              "vol": 1.1,
+              "count": 2
+            },
+            {
+              "drop": 16,
+              "vol": 1.2,
+              "count": 2
+            },
+            {
+              "drop": 16,
+              "vol": 1.3,
+              "count": 1
+            },
+            {
+              "drop": 16,
+              "vol": 1.4,
+              "count": 1
+            },
+            {
+              "drop": 16,
+              "vol": 1.5,
+              "count": 1
+            }
+          ],
+          "main_count": 4,
+          "neighbor_counts": [
+            4,
+            4,
+            4,
+            3
+          ],
+          "main_at_least_1": true,
+          "has_same_order_neighbor": true
+        }
+      },
+      "assertions": [
+        {
+          "id": "P1-hfq",
+          "ok": true,
+          "detail": "hfq 3970 根升序且无重=True"
+        },
+        {
+          "id": "P1-chain",
+          "ok": true,
+          "detail": "端点按 syn_idx 升序=True，端点 26 个"
+        },
+        {
+          "id": "P1-sameday",
+          "ok": true,
+          "detail": "同日两端点（顶+底）合法条目 0"
+        },
+        {
+          "id": "P2",
+          "ok": true,
+          "detail": "岛型非法（左右序/空岛/回补上缺口）0/11"
+        },
+        {
+          "id": "P3",
+          "ok": true,
+          "detail": "端点形态引用了不存在的端点或非正价格 0/4"
+        },
+        {
+          "id": "P4",
+          "ok": true,
+          "detail": "V型底前视/越界/阈值违例 0/4；末日 2026-12-04"
+        },
+        {
+          "id": "P5",
+          "ok": true,
+          "detail": "主档 4 例，邻域 [4, 4, 4, 3]（非孤立尖峰）"
+        },
+        {
+          "id": "P6",
+          "ok": true,
+          "detail": "岛型缺口全部来自 QK-TR-19 同空间缺口表=True"
+        },
+        {
+          "id": "P7",
+          "ok": true,
+          "detail": "岛型右缺口重复 0、V型底反弹日重复 0、同日端点形态 0"
+        }
+      ],
+      "all_ok": true
+    }
+  },
+  "all_ok": true
+}

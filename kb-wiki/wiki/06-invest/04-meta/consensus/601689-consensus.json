@@ -1,8 +1,8 @@
 {
   "code": "601689",
   "name": "拓普集团",
-  "as_of": "2026-11-29T17:38:49+08:00",
-  "close_used": 50.1,
+  "as_of": "2026-12-06T16:56:14+08:00",
+  "close_used": 52.18,
   "years": [
     {
       "year": 2023,
@@ -11,8 +11,8 @@
       "bvps": 12.378,
       "roe_pct": 16.61,
       "net_profit_yi": 21.51,
-      "implied_pe": 40.48,
-      "implied_pb": 4.05,
+      "implied_pe": 42.16,
+      "implied_pb": 4.22,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -25,8 +25,8 @@
       "bvps": 11.5105,
       "roe_pct": 16.56,
       "net_profit_yi": 30.01,
-      "implied_pe": 29.02,
-      "implied_pb": 4.35,
+      "implied_pe": 30.22,
+      "implied_pb": 4.53,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -39,8 +39,8 @@
       "bvps": 13.8667,
       "roe_pct": 12.37,
       "net_profit_yi": 27.79,
-      "implied_pe": 31.33,
-      "implied_pb": 3.61,
+      "implied_pe": 32.63,
+      "implied_pb": 3.76,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -53,12 +53,12 @@
       "bvps": 14.9895,
       "roe_pct": 10.07,
       "net_profit_yi": 25.88,
-      "implied_pe": 33.64,
-      "implied_pb": 3.34,
+      "implied_pe": 35.03,
+      "implied_pb": 3.48,
       "revision": {
         "tag": "下修",
-        "delta_pct": -9.398,
-        "prev_eps": 1.644
+        "delta_pct": -2.651,
+        "prev_eps": 1.530055555556
       }
     },
     {
@@ -68,12 +68,12 @@
       "bvps": 16.4775,
       "roe_pct": 11.51,
       "net_profit_yi": 32.61,
-      "implied_pe": 26.69,
-      "implied_pb": 3.04,
+      "implied_pe": 27.8,
+      "implied_pb": 3.17,
       "revision": {
         "tag": "下修",
-        "delta_pct": -7.915,
-        "prev_eps": 2.038277777778
+        "delta_pct": -2.172,
+        "prev_eps": 1.918611111111
       }
     },
     {
@@ -83,19 +83,19 @@
       "bvps": 18.3226,
       "roe_pct": 12.62,
       "net_profit_yi": 39.77,
-      "implied_pe": 21.89,
-      "implied_pb": 2.73,
+      "implied_pe": 22.8,
+      "implied_pb": 2.85,
       "revision": {
         "tag": "下修",
-        "delta_pct": -6.278,
-        "prev_eps": 2.441647058824
+        "delta_pct": -2.212,
+        "prev_eps": 2.340117647059
       }
     }
   ],
   "rating": [
     {
       "window": "1月内",
-      "org_count": 4.75,
+      "org_count": 5,
       "rating": "买入"
     },
     {
@@ -105,7 +105,7 @@
     },
     {
       "window": "3月内",
-      "org_count": 4.73,
+      "org_count": 4.69,
       "rating": "买入"
     },
     {
@@ -119,27 +119,34 @@
       "rating": "买入"
     }
   ],
-  "progress": null,
+  "progress": {
+    "year": 2026,
+    "as_of_report": "2026-09-30",
+    "realized_cum_yi": 16.62,
+    "full_year_forecast_yi": 25.88,
+    "completion_pct": 64.2,
+    "note": "已实现为年初至今累计，与全年预测同口径比较；季度间不均衡时完成度不代表线性进度"
+  },
   "revision_summary": {
     "count": 3,
     "detail": [
       {
         "year": 2026,
         "tag": "下修",
-        "delta_pct": -9.398,
-        "prev_eps": 1.644
+        "delta_pct": -2.651,
+        "prev_eps": 1.530055555556
       },
       {
         "year": 2027,
         "tag": "下修",
-        "delta_pct": -7.915,
-        "prev_eps": 2.038277777778
+        "delta_pct": -2.172,
+        "prev_eps": 1.918611111111
       },
       {
         "year": 2028,
         "tag": "下修",
-        "delta_pct": -6.278,
-        "prev_eps": 2.441647058824
+        "delta_pct": -2.212,
+        "prev_eps": 2.340117647059
       }
     ],
     "rule": "|修正幅度| ≤ 0.5% 记持平（避免四舍五入被读成上修）"

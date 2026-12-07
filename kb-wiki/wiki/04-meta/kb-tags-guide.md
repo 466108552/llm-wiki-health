@@ -100,3 +100,21 @@ confidence: high
 1. 先在本表追加一行（维度 + 用途 + 模板）
 2. 再在页面中使用
 3. `kb_lint.py` 会校验：页面标签 ∈ 本表标签集合
+
+- `kind:design` — 自愈补登记（Agent 诊断发现，需人工确认语义）
+
+- `meta:rule` — 自愈补登记（Agent 诊断发现，需人工确认语义）
+
+- `ai:automation` — 自愈补登记（Agent 诊断发现，需人工确认语义）
+
+- `kind:analysis` — 自愈补登记（Agent 诊断发现，需人工确认语义）
+
+- `legal:compliance` — 自愈补登记（Agent 诊断发现，需人工确认语义）
+
+- `meta:pipeline` — 自愈补登记（Agent 诊断发现，需人工确认语义）
+
+- `qk:channel` — 自愈补登记（Agent 诊断发现，需人工确认语义）
+
+- `invest:trendline` — 自愈补登记（Agent 诊断发现，需人工确认语义）
+
+- `freq:intraday` — 自愈补登记（Agent 诊断发现，需人工确认语义）

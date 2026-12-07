@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "code": "600309",
+    "name": "万华化学",
+    "as_of": "2026-12-04",
+    "fetched_at": "2026-12-04T08:34:36+08:00",
+    "window_days": 3,
+    "sources": [
+      "https://search-api-web.eastmoney.com/search/jsonp",
+      "https://np-anotice-stock.eastmoney.com/api/security/ann"
+    ],
+    "item_count": 1,
+    "disclaimer": "线索≠事件成立；标题事实需核验原文，方向票不构成买卖建议（R1/R5/R6）"
+  },
+  "rule_hits": {
+    "E12": 1
+  },
+  "items": [
+    {
+      "date": "2026-12-03",
+      "title": "科思创战略投资天津奥塞尔 加码循环经济布局",
+      "rule_id": "E12",
+      "source": "东财新闻搜索",
+      "url": "http://finance.eastmoney.com/a/202612033946878244.html",
+      "channel": "news",
+      "channels": [
+        "news"
+      ],
+      "recall_hits": [
+        "E12"
+      ],
+      "rule_ids": [
+        "E12"
+      ],
+      "price_signal": false,
+      "needs_verify": false
+    }
+  ]
+}

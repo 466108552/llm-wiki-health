@@ -1,0 +1,99 @@
+{
+ "code": "301112",
+ "name": "信邦智能",
+ "built_at": "2026-12-02T22:50:05+08:00",
+ "pool_size": 131,
+ "composite": 35.520645724196235,
+ "n_dims": 10,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 52.307692307692314,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.5118951199999999
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 5.384615384615385,
+   "confidence": "low",
+   "raw": {
+    "rev_cagr3": -9.962298937119218,
+    "rev_yoy_latest": -31.5353
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 18.71794871794872,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 19.336666666666666,
+    "nm_avg3": -4.420733333333334,
+    "roe_avg3": -0.8733333333333331
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 43.333333333333336,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 0.09999999999999998,
+    "deduct_avg3": 82.88666666666667,
+    "ar_gap_inv": 17.124699999999997
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 30.0,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -89.64
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 84.23076923076923,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -27.49,
+    "net_debt_ratio_inv": 23.125393824826716
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 16.153846153846153,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": -6.604833333333335,
+    "growth_premium": -17.333365926714038
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 42.30769230769231,
+   "confidence": "low",
+   "raw": {
+    "pb_cheap": 53.9
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 34.12978310703579,
+   "confidence": "high",
+   "raw": {
+    "dividend_n": 3,
+    "buyback_incentive_n": 2
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": 28.640776699029125,
+   "confidence": "high",
+   "raw": {
+    "anchor_n": 1,
+    "anchor_confirmed_ratio": 0.0
+   }
+  }
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "code": "600580",
+ "name": "卧龙电驱",
+ "built_at": "2026-12-02T22:50:05+08:00",
+ "pool_size": 131,
+ "composite": 52.18428645454919,
+ "n_dims": 9,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 91.53846153846153,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.73362624
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 35.50747863247863,
+   "confidence": "high",
+   "raw": {
+    "rev_cagr3": 2.7012334511848923,
+    "np_cagr3": 12.095101335452707,
+    "rev_yoy_latest": -10.4324
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 50.0,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 24.742433333333334,
+    "nm_avg3": 5.346433333333334,
+    "roe_avg3": 8.206666666666667
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 47.43589743589744,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 2.1999999999999997,
+    "deduct_avg3": 81.10666666666667,
+    "ar_gap_inv": -7.952399999999999
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 57.692307692307686,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -47.6
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 25.384615384615387,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -54.99,
+    "net_debt_ratio_inv": -8.860809166895576
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 40.38461538461539,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": -1.199066666666667,
+    "growth_premium": -4.669833538409929
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 40.583126550868485,
+   "confidence": "high",
+   "raw": {
+    "pe_cheap": 50.7,
+    "pb_cheap": 49.9
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 81.13207547169812,
+   "confidence": "low",
+   "raw": {
+    "buyback_incentive_n": 39
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": null,
+   "confidence": "none",
+   "raw": {}
+  }
+ }
+}

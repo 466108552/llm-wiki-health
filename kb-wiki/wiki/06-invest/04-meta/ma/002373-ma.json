@@ -1,7 +1,7 @@
 {
   "code": "002373",
-  "date": "2026-11-27",
-  "built_at": "2026-11-29T17:30:14+08:00",
+  "date": "2026-12-02",
+  "built_at": "2026-12-02T19:24:01+08:00",
   "units": "价格 元CNY / 量 手 / 幅度 %",
   "source": {
     "file": "04-meta/quotes/002373-daily.csv",
@@ -25,63 +25,63 @@
     "slope_back": 5
   },
   "coverage": {
-    "bars": 500,
+    "bars": 503,
     "first_date": "2024-11-07",
-    "last_date": "2026-11-27",
+    "last_date": "2026-12-02",
     "ma72_first_valid_date": "2025-02-25",
-    "ma72_valid_points": 429
+    "ma72_valid_points": 432
   },
   "snapshot": {
-    "close": 7.34,
+    "close": 7.4,
     "ma5": {
-      "value": 7.122,
-      "slope_5d_pct": -3.7,
-      "price_vs_pct": 3.06
+      "value": 7.26,
+      "slope_5d_pct": 1.6,
+      "price_vs_pct": 1.93
     },
     "ma12": {
-      "value": 7.3492,
-      "slope_5d_pct": -4.94,
-      "price_vs_pct": -0.13
+      "value": 7.2492,
+      "slope_5d_pct": -3.46,
+      "price_vs_pct": 2.08
     },
     "ma72": {
-      "value": 7.5711,
-      "slope_5d_pct": -0.76,
-      "price_vs_pct": -3.05
+      "value": 7.5512,
+      "slope_5d_pct": -0.55,
+      "price_vs_pct": -2.0
     },
     "ma20": {
-      "value": 7.608,
-      "slope_5d_pct": -2.51,
-      "price_vs_pct": -3.52
+      "value": 7.524,
+      "slope_5d_pct": -1.94,
+      "price_vs_pct": -1.65
     },
     "ma60": {
-      "value": 7.5535,
-      "slope_5d_pct": -0.48,
-      "price_vs_pct": -2.83
+      "value": 7.5267,
+      "slope_5d_pct": -0.59,
+      "price_vs_pct": -1.68
     }
   },
   "alignment": {
-    "tag": "空头排列",
-    "detail": "MA5 < MA12 < MA72，三线依次向下",
-    "since": "2026-11-24",
+    "tag": "交织转强",
+    "detail": "MA5 已上穿 MA12，但 MA12 仍在 MA72 下方 —— 尚未成多头排列",
+    "since": null,
     "evidence_src": "SELF-DEFINED（阈值口径为脚本约定，非原书原文）"
   },
   "cross": {
     "ma5_ma12": {
-      "type": "死叉",
-      "date": "2026-11-16",
-      "bars_ago": 9
+      "type": "金叉",
+      "date": "2026-12-02",
+      "bars_ago": 0
     },
     "ma12_ma72": {
       "type": "死叉",
       "date": "2026-11-24",
-      "bars_ago": 3
+      "bars_ago": 6
     }
   },
   "stage_aux": {
-    "vol_ma5_over_ma20": 1.04,
+    "vol_ma5_over_ma20": 1.16,
     "window_20d": [
-      "2026-11-02",
-      "2026-11-27"
+      "2026-11-05",
+      "2026-12-02"
     ],
     "high_20d": 8.15,
     "low_20d": 6.76,
@@ -93,7 +93,7 @@
     "5/12/72 为九法所需均线，一手原文见 SRC-20261129-QK-002（乾坤九法看短线 4.09.pdf p1）",
     "原文只写「72多、12多、5多」这一句定性，未给量化阈值；斜率/排列/交叉的阈值均为脚本约定（SELF-DEFINED）",
     "排列/斜率/金叉死叉的定性阈值是脚本约定，原表未给出可量化定义",
-    "日K共 500 根，MA72 自 2025-02-25 起才有值，之前区间不可用",
+    "日K共 503 根，MA72 自 2025-02-25 起才有值，之前区间不可用",
     "均线只描述已发生的位置关系，不含方向预测；阶段判定权在人（R6.2）"
   ]
 }

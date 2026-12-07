@@ -1,8 +1,8 @@
 {
   "code": "002920",
   "name": "德赛西威",
-  "as_of": "2026-11-29T16:04:27+08:00",
-  "close_used": 76.58,
+  "as_of": "2026-12-06T16:56:06+08:00",
+  "close_used": 76.8,
   "years": [
     {
       "year": 2023,
@@ -11,8 +11,8 @@
       "bvps": 14.3278,
       "roe_pct": 21.94,
       "net_profit_yi": 15.47,
-      "implied_pe": 29.55,
-      "implied_pb": 5.34,
+      "implied_pe": 29.63,
+      "implied_pb": 5.36,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -25,8 +25,8 @@
       "bvps": 17.3765,
       "roe_pct": 23.07,
       "net_profit_yi": 20.05,
-      "implied_pe": 22.8,
-      "implied_pb": 4.41,
+      "implied_pe": 22.86,
+      "implied_pb": 4.42,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -39,8 +39,8 @@
       "bvps": 25.8328,
       "roe_pct": 21.67,
       "net_profit_yi": 24.54,
-      "implied_pe": 18.63,
-      "implied_pb": 2.96,
+      "implied_pe": 18.68,
+      "implied_pb": 2.97,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -49,53 +49,53 @@
     {
       "year": 2026,
       "mark": "E",
-      "eps": 4.5889,
+      "eps": 4.5684,
       "bvps": 29.2557,
-      "roe_pct": 15.78,
-      "net_profit_yi": 27.37,
-      "implied_pe": 16.69,
-      "implied_pb": 2.62,
+      "roe_pct": 15.71,
+      "net_profit_yi": 27.25,
+      "implied_pe": 16.81,
+      "implied_pb": 2.63,
       "revision": {
         "tag": "下修",
-        "delta_pct": -0.978,
-        "prev_eps": 4.634210526316
+        "delta_pct": -0.848,
+        "prev_eps": 4.6075
       }
     },
     {
       "year": 2027,
       "mark": "E",
-      "eps": 5.4747,
+      "eps": 5.4417,
       "bvps": 33.3036,
-      "roe_pct": 16.63,
-      "net_profit_yi": 32.76,
-      "implied_pe": 13.99,
-      "implied_pb": 2.3,
+      "roe_pct": 16.55,
+      "net_profit_yi": 32.57,
+      "implied_pe": 14.11,
+      "implied_pb": 2.31,
       "revision": {
-        "tag": "持平",
-        "delta_pct": 0.178,
-        "prev_eps": 5.465
+        "tag": "下修",
+        "delta_pct": -0.956,
+        "prev_eps": 5.494210526316
       }
     },
     {
       "year": 2028,
       "mark": "E",
-      "eps": 6.52,
+      "eps": 6.4776,
       "bvps": 38.1869,
-      "roe_pct": 17.25,
-      "net_profit_yi": 39.06,
-      "implied_pe": 11.75,
+      "roe_pct": 17.18,
+      "net_profit_yi": 38.81,
+      "implied_pe": 11.86,
       "implied_pb": 2.01,
       "revision": {
-        "tag": "上修",
-        "delta_pct": 1.058,
-        "prev_eps": 6.451764705882
+        "tag": "下修",
+        "delta_pct": -0.894,
+        "prev_eps": 6.536111111111
       }
     }
   ],
   "rating": [
     {
       "window": "1月内",
-      "org_count": 4.57,
+      "org_count": 5,
       "rating": "买入"
     },
     {
@@ -110,12 +110,12 @@
     },
     {
       "window": "6月内",
-      "org_count": 4.58,
+      "org_count": 4.6,
       "rating": "买入"
     },
     {
       "window": "1年内",
-      "org_count": 4.64,
+      "org_count": 4.66,
       "rating": "买入"
     }
   ],
@@ -123,24 +123,30 @@
     "year": 2026,
     "as_of_report": "2026-09-30",
     "realized_cum_yi": 18.35,
-    "full_year_forecast_yi": 27.37,
-    "completion_pct": 67.0,
+    "full_year_forecast_yi": 27.25,
+    "completion_pct": 67.3,
     "note": "已实现为年初至今累计，与全年预测同口径比较；季度间不均衡时完成度不代表线性进度"
   },
   "revision_summary": {
-    "count": 2,
+    "count": 3,
     "detail": [
       {
         "year": 2026,
         "tag": "下修",
-        "delta_pct": -0.978,
-        "prev_eps": 4.634210526316
+        "delta_pct": -0.848,
+        "prev_eps": 4.6075
+      },
+      {
+        "year": 2027,
+        "tag": "下修",
+        "delta_pct": -0.956,
+        "prev_eps": 5.494210526316
       },
       {
         "year": 2028,
-        "tag": "上修",
-        "delta_pct": 1.058,
-        "prev_eps": 6.451764705882
+        "tag": "下修",
+        "delta_pct": -0.894,
+        "prev_eps": 6.536111111111
       }
     ],
     "rule": "|修正幅度| ≤ 0.5% 记持平（避免四舍五入被读成上修）"

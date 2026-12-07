@@ -1,0 +1,102 @@
+{
+  "name": "光环新网",
+  "as_of": "2026-12-02",
+  "built_at": "2026-12-02T19:18:33+08:00",
+  "current_week": {
+    "week": "2026W49",
+    "close": 9.79,
+    "open": 9.29,
+    "body_pct": 5.38,
+    "note": "进行中（未收盘）"
+  },
+  "anchor": {
+    "week": "2026W44",
+    "date": "2026-10-30",
+    "low": 9.1,
+    "kind": "swing_low",
+    "weeks_back": 5
+  },
+  "window": {
+    "start": "2026W44",
+    "end": "2026W49",
+    "closed_weeks": 5,
+    "red": 2,
+    "green": 3,
+    "doji": 0,
+    "red_share": 0.4,
+    "green_share": 0.6,
+    "share_diff_pct": -20.0
+  },
+  "volume": {
+    "red_avg": 2199589.5,
+    "green_avg": 1662985.0,
+    "ratio": 1.323,
+    "vol_unit": "手(lots)或接口原单位，同标的内部可比",
+    "zero_volume_red": 0,
+    "zero_volume_green": 0,
+    "ignore_zero_volume": false
+  },
+  "score": {
+    "quantity": -1,
+    "volume": 1,
+    "total": 0,
+    "label": "中性",
+    "thresholds": {
+      "share_diff": 0.1,
+      "vol_ratio_up": 1.2,
+      "vol_ratio_dn": 0.83
+    }
+  },
+  "compliance": "R1 不荐股：仅为方向参考指标，不进九法/价值闸门，不输出买卖指令",
+  "weekly_rows": [
+    {
+      "week": "2026W44",
+      "date": "2026-10-30",
+      "color": "绿",
+      "body_pct": -13.16,
+      "close": 9.11,
+      "volume": 1672007.0
+    },
+    {
+      "week": "2026W45",
+      "date": "2026-11-06",
+      "color": "红",
+      "body_pct": 8.9,
+      "close": 10.03,
+      "volume": 2108068.0
+    },
+    {
+      "week": "2026W46",
+      "date": "2026-11-13",
+      "color": "绿",
+      "body_pct": -5.48,
+      "close": 9.65,
+      "volume": 1419608.0
+    },
+    {
+      "week": "2026W47",
+      "date": "2026-11-20",
+      "color": "绿",
+      "body_pct": -8.19,
+      "close": 8.86,
+      "volume": 1897340.0
+    },
+    {
+      "week": "2026W48",
+      "date": "2026-11-27",
+      "color": "红",
+      "body_pct": 5.11,
+      "close": 9.25,
+      "volume": 2291111.0
+    },
+    {
+      "week": "2026W49",
+      "date": "2026-12-02",
+      "color": "红",
+      "body_pct": 5.38,
+      "close": 9.79,
+      "volume": 2024279.0
+    }
+  ],
+  "kind": "stock"
+}

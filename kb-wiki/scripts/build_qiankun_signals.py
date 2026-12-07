@@ -106,16 +106,113 @@ def need_gate(need: str | None, align_tag: str | None) -> str:
     return "support" if align_tag == want else "against"
 
 
+def infer_full_day(pattern: str, vol_tag: str, align_tag: str | None) -> dict:
+    """九法开盘推算（盘中专用）：用首根 5min 三要素推全天最可能落哪一支。
+
+    🚨 2026-12-07 立（用户口径纠正）：**九法本义＝用开盘 5 分钟推算全天**，不是等收盘。
+    但速查表的表结构确实以「全天收盘」作条件（同格局同量能，收红/收黑结论相反），
+    所以盘中不能直接查表，只能**先推定最可能的收盘分支，再落表**：
+      · 主分支 = 首根方向「延续」（首根黑 → 倾向收黑，首根红 → 倾向收红）
+        —— 依据 01-concepts/opening-behavior-signal 的首根同向率（近30日 7/9=78%）
+      · 次分支 = 反向（必须一并算，用来判断「方向相反的两支是否都被否决」）
+    首根十字 → 不指定主次，两支并列。
+    只输出**表内分支 + 势门控**，不输出买卖指令、不给入场窗口（守 R6）。
+    """
+    tone = (pattern or "")[-1:]
+    main_close = {"红": "收红", "黑": "收黑"}.get(tone)
+    alt_close = {"红": "收黑", "黑": "收红"}.get(tone)
+    out = {
+        "basis": "九法开盘推算：首根 5min 三要素 → 全天最可能分支（推演，非收盘确认）",
+        "rule_ref": "速查表 §三 工作表2 + 精确表（开高黑均以收黑为条件）",
+        "tone": tone or "—",
+        "verdict": "—", "bias": "—",
+        "branches": [],
+    }
+    for role, cl in (("主（延续）", main_close), ("次（反向）", alt_close)):
+        if not cl:
+            continue
+        hs = [r for r in RULES
+              if pattern in r["opens"] and vol_tag in r["vols"] and cl in r["closes"]]
+        out["branches"].append({
+            "role": role, "assumed_close": cl,
+            "rules": [{"result": r.get("result"), "need": r.get("need"),
+                       "gate": need_gate(r.get("need"), align_tag),
+                       "conflict": bool(r.get("conflict"))} for r in hs],
+        })
+
+    prof = [x for b in out["branches"] for x in b["rules"]]
+    gates = [x["gate"] for x in prof]
+    # 主分支方向（用于定「偏空/偏多」：结果里带卖出=偏空，带买=偏多）
+    main = out["branches"][0]["rules"] if out["branches"] else []
+    b = "偏空" if any("卖出" in (x.get("result") or "") for x in main) else (
+        "偏多" if any("买" in (x.get("result") or "") for x in main) else "不定")
+    out["bias"] = b
+
+    if not prof:
+        out["verdict"] = "格局不在表内（该 开盘×量能 组合无对应条目）⇒ 不产判断"
+    elif all(g == "against" for g in gates):
+        out["verdict"] = (f"格局{b}，但主分支与反向分支均被势门控否决"
+                          f"（当前三线={align_tag}）⇒ 本日九法不产方向结论")
+    elif "support" in gates:
+        s = next(x for x in prof if x["gate"] == "support")
+        out["verdict"] = (f"倾向{b}：主表条目「{s.get('result')}」前提成立（三线={align_tag}），"
+                          f"仍须双闸门人工确认")
+    elif all(g == "free" for g in gates):
+        out["verdict"] = f"倾向{b}：表内条目不要求势，按格局本身读（三线={align_tag}）"
+    else:
+        out["verdict"] = f"倾向{b}，但势向未定（无三线数据）⇒ 待人工确认"
+    return out
+
+
+def prev_trade_date(code: str, target: str) -> str | None:
+    """target 的前一个交易日（按日K序列，不按自然日）。"""
+    dp = QUOTES / f"{code}-daily.csv"
+    if not dp.exists():
+        return None
+    with dp.open(encoding="utf-8-sig") as fh:
+        dates = [r["date"] for r in csv.DictReader(fh)]
+    if target in dates:
+        i = dates.index(target)
+        return dates[i - 1] if i > 0 else None
+    earlier = [d for d in dates if d <= target]
+    return earlier[-1] if earlier else None
+
+
 def load_ma(code: str, target: str) -> dict | None:
-    """读 5/12/72（含 20/60）均线快照。九法要 5/12/72，缺了只降级不中断。"""
-    p = INV / "04-meta" / "ma" / f"{code}-ma.json"
-    if not p.exists():
-        return None
-    try:
-        d = json.loads(p.read_text(encoding="utf-8"))
-    except json.JSONDecodeError:
-        return None
-    return d if d.get("date") == target else {**d, "_date_mismatch": True}
+    """读 5/12/72（含 20/60）均线快照。九法要 5/12/72，缺了只降级不中断。
+
+    🚨 2026-12-07 修正（盘中时点）：九法的「势」一手口径是 **T-1 日线 MA**
+    （见 build_daily_analysis ①A「势：T-1 日线 MA5/12/72」）。旧实现要求快照
+    `date == target` —— 但均线只有收盘后才算得出，**盘中「当日收盘均线」物理上
+    不存在**，每逢盘中/开盘生成必然 mismatch，页面被误标「均线日期不一致，请重跑」，
+    而重跑只会把盘中实时价当收盘价算出假均线。改为按 T-1 交易日取值，返回值标 `_basis`：
+      T     = 快照日期 == 目标日（盘后生成，等同于收盘后口径）
+      T-1   = 上一交易日收盘（盘中/开盘分析的正常口径，九法原文口径）
+      stale = 都取不到 → 仍返回主快照但标 `_date_mismatch`（页面照旧提示重算）
+    """
+    ma_dir = INV / "04-meta" / "ma"
+    main = ma_dir / f"{code}-ma.json"
+    prev = prev_trade_date(code, target)
+    for path, basis, want in (
+        (main, "T", target),
+        (ma_dir / f"{code}-ma-asof-{prev}.json" if prev else None, "T-1", prev),
+        (main, "T-1", prev),
+    ):
+        if path is None or not path.exists():
+            continue
+        try:
+            obj = json.loads(path.read_text(encoding="utf-8"))
+        except json.JSONDecodeError:
+            continue
+        if obj.get("date") == want:
+            return {**obj, "_basis": basis}
+    if main.exists():
+        try:
+            obj = json.loads(main.read_text(encoding="utf-8"))
+        except json.JSONDecodeError:
+            return None
+        return {**obj, "_basis": "stale", "_date_mismatch": True}
+    return None
 
 
 def load_rows(code: str):
@@ -197,16 +294,47 @@ def main():
     open_px, prev_close, close_px = float(day["open"]), float(prev["close"]), float(day["close"])
     fb_open, fb_close, fb_vol = float(fb["open"]), float(fb["close"]), float(fb["volume_lots"])
 
+    now = datetime.now(CST)
+    # 🚨 2026-12-07 修正（两次）：盘中跑时 day.close / high / low / volume 是**实时值**，
+    # 却被当成「全天收盘」直接查速查表 ⇒ 会把盘中价当收盘结论。速查表三要素之一
+    # 明确是「全天收盘」，未收盘就不能查表（这是「前提不成立」，不是「无信号」）。
+    # 🚨 2026-12-07 收盘事故：原判定写作 `not (末根==15:00 or now>=15:00)`，
+    # 于是「已过 15:00 但 m5 末根停在 09:55（数据没刷）」被当成已收盘，
+    # 打印出「全天收 66.90 收十字」——真实收盘是 67.75（收红）。时钟到了 ≠ 数据到了。
+    # 现在把两件事分开：盘中（now<15:00）走推算；now>=15:00 但末根≠15:00 记 stale，不出收盘结论。
+    last_dt = m5[-1]["dt"]
+    day_closed = last_dt.endswith("15:00")
+    intraday = None
+    stale = None
+    if target == now.strftime("%Y-%m-%d") and not day_closed:
+        if now.hour < 15:
+            intraday = {
+                "on": True,
+                "as_of": now.strftime("%H:%M"),
+                "price": close_px,
+                "note": "当日未收盘：close/high/low/volume 为盘中实时值，非收盘口径；"
+                        "速查表需「全天收盘」→ 本日不套用（不同于「无信号」）",
+            }
+        else:
+            stale = {
+                "on": True, "last_bar": last_dt,
+                "note": f"已过 15:00 但 m5 末根停在 {last_dt}（非 15:00）⇒ 数据未更新到收盘，"
+                        f"本日不出收盘结论；先刷新 m5 再重跑（时钟到了 ≠ 数据到了）",
+            }
+            print(f"  ⚠️ [stale] m5 末根 {last_dt} ≠ 15:00，数据未更新到收盘 → 不出收盘结论",
+                  file=sys.stderr)
+
     open_pos, gap_pct = classify_open(open_px, prev_close)
     fb_dir = classify_dir(fb_open, fb_close)
     vol_tag, vol_ratio = classify_volume(fb_vol, avg_vol)
     day_dir = classify_dir(prev_close, close_px)  # 全天：收 vs 昨收
 
     pattern = f"{open_pos}{fb_dir}"          # 如「开高黑」
-    close_tag = f"收{day_dir}"               # 如「收红」/「收十字」
+    close_tag = "盘中未收盘" if intraday else ("数据未更新" if stale else f"收{day_dir}")
 
-    hits = [r for r in RULES
-            if pattern in r["opens"] and vol_tag in r["vols"] and close_tag in r["closes"]]
+    hits = [] if (intraday or stale) else [
+        r for r in RULES
+        if pattern in r["opens"] and vol_tag in r["vols"] and close_tag in r["closes"]]
 
     # ── 均线结构（九法要 5/12/72，缺数据只降级不中断）──────────────────────
     ma = load_ma(args.code, target)
@@ -216,6 +344,10 @@ def main():
         al = ma.get("alignment", {})
         ma_struct = {
             "date": ma.get("date"),
+            "basis": ma.get("_basis", "?"),
+            "basis_note": {"T": "目标日收盘均线（盘后口径）",
+                           "T-1": "上一交易日收盘均线（开盘/盘中分析的正常口径）",
+                           "stale": "快照滞后，非目标日也非其前一交易日"}.get(ma.get("_basis", ""), "—"),
             "as_of_match": not ma.get("_date_mismatch", False),
             "lines": {k: s.get(k) for k in ("ma5", "ma12", "ma72", "ma20", "ma60")},
             "alignment": al,
@@ -232,6 +364,10 @@ def main():
     for h in hits:
         h["gate"] = need_gate(h.get("need"), _tag)
 
+    # ── 盘中：按「首根 5min 推算全天」给九法分支判断（用户口径 2026-12-07）──────
+    # 不是等收盘才判：先推全天最可能落哪一支，再把该支落表并过势门控。
+    inferred = infer_full_day(pattern, vol_tag, _tag) if intraday else None
+
     payload = {
         "code": args.code, "date": target,
         "built_at": datetime.now(CST).isoformat(timespec="seconds"),
@@ -247,12 +383,15 @@ def main():
                 "compare_days": prev_days,
             },
             "close": {"value": close_px, "vs_prev_close_pct": round((close_px / prev_close - 1) * 100, 2),
-                      "tag": close_tag},
+                      "tag": close_tag, "intraday": bool(intraday), "stale": bool(stale)},
             "high": float(day["high"]), "low": float(day["low"]),
             "volume_lots": float(day["volume_lots"]),
         },
         "pattern": {"grid": pattern, "volume": vol_tag, "close": close_tag,
                     "composite": f"{pattern} · {vol_tag} · {close_tag}"},
+        "intraday": intraday,
+        "stale": stale,
+        "inferred": inferred,
         "ma_structure": ma_struct,
         "matched_rules": hits,
         "thresholds": {
@@ -280,8 +419,22 @@ def main():
     print(f"  价：昨收 {prev_close:.2f} → 今开 {open_px:.2f}（{gap_pct:+.2f}%）→ {open_pos}")
     print(f"  向：首根 {fb['dt']} 开 {fb_open:.2f} 收 {fb_close:.2f} → {fb_dir}")
     print(f"  量：首根 {fb_vol:.0f} 手 / 近5日均 {avg_vol:.0f} 手 = {vol_ratio:.2f}x → {vol_tag}")
-    print(f"  全天：收 {close_px:.2f}（vs 昨收 {(close_px/prev_close-1)*100:+.2f}%）→ {close_tag}")
+    if intraday:
+        print(f"  盘中：现价 {close_px:.2f}（vs 昨收 {(close_px/prev_close-1)*100:+.2f}%，"
+              f"{intraday['as_of']} 快照）→ 未收盘，**不查全天收盘表**")
+    else:
+        print(f"  全天：收 {close_px:.2f}（vs 昨收 {(close_px/prev_close-1)*100:+.2f}%）→ {close_tag}")
     print(f"  组合：{payload['pattern']['composite']}")
+    if inferred:
+        print(f"  ── 九法推算（首根 → 全天分支，非收盘确认）──")
+        print(f"     基调：首根{inferred['tone']} → 主分支倾向{inferred['branches'][0]['assumed_close'] if inferred['branches'] else '—'}")
+        for b in inferred["branches"]:
+            if not b["rules"]:
+                print(f"     {b['role']} 若{b['assumed_close']}：表内无对应条目")
+            for r in b["rules"]:
+                print(f"     {b['role']} 若{b['assumed_close']}：{r['result']}"
+                      f"｜need={r['need'] or '无'}｜gate={r['gate']}")
+        print(f"     ⇒ {inferred['verdict']}")
     if ma_struct:
         ln = ma_struct["lines"]
         def _v(k):
@@ -290,6 +443,7 @@ def main():
         al = ma_struct["alignment"]
         print(f"  均线：MA5 {_v('ma5')} / MA12 {_v('ma12')} / MA72 {_v('ma72')} 元 → {al.get('tag')}")
         print(f"        {al.get('detail')}")
+        print(f"        基准：{ma_struct['date']} 收盘（{ma_struct['basis_note']}）")
         cx = ma_struct["cross"] or {}
         for key, label in (("ma5_ma12", "MA5×MA12"), ("ma12_ma72", "MA12×MA72")):
             x = cx.get(key)
@@ -312,7 +466,8 @@ def main():
         if n_ok == 0:
             print("    → 全部被势否决：今日不适用这张表（不是「无信号」，是「前提不成立」）")
     else:
-        print("  命中：0 条（该组合不在速查表内 → 不套用任何规则）")
+        print("  命中：" + ("未检 —— 当日未收盘，速查表要求「全天收盘」，本日不套用"
+                          if intraday else "0 条（该组合不在速查表内 → 不套用任何规则）"))
     print(f"  ⚠️ 双闸门未过（价值/阶段均待人工），不生成入场窗口")
     print(f"  → {OUT_DIR / f'{args.code}-signals.json'}")
 

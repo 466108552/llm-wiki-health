@@ -1,0 +1,102 @@
+{
+  "name": "许继电气",
+  "as_of": "2026-12-02",
+  "built_at": "2026-12-02T19:18:33+08:00",
+  "current_week": {
+    "week": "2026W49",
+    "close": 26.05,
+    "open": 26.8,
+    "body_pct": -2.8,
+    "note": "进行中（未收盘）"
+  },
+  "anchor": {
+    "week": "2026W44",
+    "date": "2026-10-30",
+    "low": 20.65,
+    "kind": "swing_low",
+    "weeks_back": 5
+  },
+  "window": {
+    "start": "2026W44",
+    "end": "2026W49",
+    "closed_weeks": 5,
+    "red": 3,
+    "green": 2,
+    "doji": 0,
+    "red_share": 0.6,
+    "green_share": 0.4,
+    "share_diff_pct": 20.0
+  },
+  "volume": {
+    "red_avg": 1600309.67,
+    "green_avg": 866502.0,
+    "ratio": 1.847,
+    "vol_unit": "手(lots)或接口原单位，同标的内部可比",
+    "zero_volume_red": 0,
+    "zero_volume_green": 0,
+    "ignore_zero_volume": false
+  },
+  "score": {
+    "quantity": 1,
+    "volume": 1,
+    "total": 2,
+    "label": "多方强势",
+    "thresholds": {
+      "share_diff": 0.1,
+      "vol_ratio_up": 1.2,
+      "vol_ratio_dn": 0.83
+    }
+  },
+  "compliance": "R1 不荐股：仅为方向参考指标，不进九法/价值闸门，不输出买卖指令",
+  "weekly_rows": [
+    {
+      "week": "2026W44",
+      "date": "2026-10-30",
+      "color": "绿",
+      "body_pct": -3.55,
+      "close": 21.99,
+      "volume": 882558.0
+    },
+    {
+      "week": "2026W45",
+      "date": "2026-11-06",
+      "color": "红",
+      "body_pct": 14.98,
+      "close": 25.25,
+      "volume": 1917191.0
+    },
+    {
+      "week": "2026W46",
+      "date": "2026-11-13",
+      "color": "绿",
+      "body_pct": -3.09,
+      "close": 24.49,
+      "volume": 850446.0
+    },
+    {
+      "week": "2026W47",
+      "date": "2026-11-20",
+      "color": "红",
+      "body_pct": 5.49,
+      "close": 25.74,
+      "volume": 1740244.0
+    },
+    {
+      "week": "2026W48",
+      "date": "2026-11-27",
+      "color": "红",
+      "body_pct": 2.83,
+      "close": 26.12,
+      "volume": 1143494.0
+    },
+    {
+      "week": "2026W49",
+      "date": "2026-12-02",
+      "color": "绿",
+      "body_pct": -2.8,
+      "close": 26.05,
+      "volume": 861923.0
+    }
+  ],
+  "kind": "stock"
+}

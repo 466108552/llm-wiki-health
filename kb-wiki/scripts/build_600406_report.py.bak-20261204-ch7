@@ -1,0 +1,1415 @@
+#!/usr/bin/env python3
+"""把 600406-rolling-trendline-backtest.json 渲染成浅色研报风 HTML。
+数据由 Python 预计算成 payload 注入，ECharts option 只填 data，避免手敲嵌套出错。
+"""
+from __future__ import annotations
+
+import json
+import datetime as _dt
+from bisect import bisect_right as _bisect_right
+from collections import Counter
+from pathlib import Path
+
+BASE = Path(__file__).resolve().parents[1]
+META = BASE / "wiki/06-invest/04-meta/price-model"
+# 🚨 报告专用数据源：与标准 pipeline 产出的 600406-rolling-trendline-backtest.json（P1 新结构）隔离
+# 标准 pipeline 会覆盖 backtest.json 为 P1 档（66笔/只做①、无 syn_candles），报告脚本需要旧结构
+# （syn_candles/pool_diag.jump_lines/grid 等，77笔主档），故由 build_600406_rolling_trendline.py 另存到此文件。
+SRC = META / "600406-rolling-trendline-report-src.json"
+OUT = BASE / "wiki/06-invest/13-market-views/600406-rolling-trendline.html"
+
+
+def num(v, d=2):
+    return f"{v:.{d}f}" if isinstance(v, (int, float)) else "—"
+
+
+def cls(v):
+    return "up" if isinstance(v, (int, float)) and v > 0 else ("dn" if isinstance(v, (int, float)) and v < 0 else "")
+
+
+def tr(cells, cls_name=""):
+    attr = f' class="{cls_name}"' if cls_name else ""
+    return "<tr>" + "".join(f"<td{attr}>{c}</td>" for c in cells) + "</tr>"
+
+
+def pool_hits(lines, endpoints, tol=0.02):
+    """每条候选线数自己穿过几个同类型端点（端点价与线价相差 <=tol 记过，自身 A/C 也算）。
+    用户 2026-12-03 规则：端点一旦确定不再变化（birth），hits 只增不减、可逐日回放、无前视。"""
+    D = _dt.date.fromisoformat
+    by_kind = {k: [e for e in endpoints if e["kind"] == k] for k in ("top", "bottom")}
+    out = []
+    for l in lines:
+        a, c = D(l["a"]), D(l["c"])
+        ap, cp, span = l["ap"], l["cp"], (c - a).days
+        n = 0
+        for e in by_kind[l["kind"]]:
+            ed = D(e["date"])
+            if not (a <= ed <= c):
+                continue
+            v = ap + (cp - ap) * ((ed - a).days / span) if span else ap
+            if v and abs(e["price"] - v) / abs(v) <= tol:
+                n += 1
+        r = dict(l)
+        r["hits"] = n
+        r["slope"] = round((cp - ap) / span, 4) if span else 0.0
+        out.append(r)
+    return out
+
+
+def build_payload(d):
+    daily = d["main"]["daily"]
+    # 视觉裁剪：线价落在收盘 0.35~1.8× 之外的段设 None（不影响计算）
+    def clip(s, k):
+        v = s.get(k)
+        if v is None:
+            return None
+        c = s["close"]
+        return round(v, 2) if 0.35 * c <= v <= 1.8 * c else None
+    dates = [s["date"] for s in daily]
+    close = [s["close"] for s in daily]
+    res = [clip(s, "res") for s in daily]
+    sup = [clip(s, "sup") for s in daily]
+    nav = [s["nav"] for s in daily]
+    # 基准：hfq 归一化到首日
+    hfq = json.loads((META / "600406-daily-2010-hfq.json").read_text(encoding="utf-8"))["rows"]
+    hq = {b["date"]: b["close"] for b in hfq}
+    base = hq[dates[0]]
+    bench = [round((hq.get(dt, base) / base - 1) * 100 + 100, 2) for dt in dates]
+    navpct = [round((x - 1) * 100 + 100, 2) for x in nav]
+    buy = [[t["e"], t["ep"]] for t in d["main"]["trades"]]
+    sell = [[t["x"], t["xp"]] for t in d["main"]["trades"]]
+    near_rows = []
+    for k in range(5, 41):
+        r = d["grid"][str(k)]
+        near_rows.append([k, r["n"], r["win"], r["ret"], r["mdd"], r["calmar"],
+                          r["cov"], r["A"]["win"], r["B"]["win"], r["B"]["ret"]])
+    pairs = []
+    order = d["near_pair_meta"]["rank_win"]
+    for k in order:
+        v = d["near_pair_sens"][k]
+        pairs.append([k, v["n"], v["win"], v["ret"], v["mdd"], v["expo"],
+                      list(v["win_ci"])])
+    trades = d["main"]["trades"]
+    # 全周期 raw（2010起）：合成K线/端点/候选线池/压制支撑/买卖点统一映射到这条真实交易日轴
+    raw = json.loads((META / "600406-daily-2010-raw.json").read_text(encoding="utf-8"))["rows"]
+    all_dates = [b["date"] for b in raw]
+    all_close = [b["close"] for b in raw]
+    di = {dt: i for i, dt in enumerate(all_dates)}
+
+    def to_all(vals):
+        """daily(2012起) 序列按日期对齐到全周期轴，早期补 None。"""
+        out = [None] * len(all_dates)
+        for s, v in zip(daily, vals):
+            out[di[s["date"]]] = v
+        return out
+
+    res_all = to_all([clip(s, "res") for s in daily])
+    sup_all = to_all([clip(s, "sup") for s in daily])
+    buy_all = [[di[t["e"]], t["ep"]] for t in trades if t["e"] in di]
+    sell_all = [[di[t["x"]], t["xp"]] for t in trades if t["x"] in di]
+
+    # 合成K线蜡烛：锚在后点确认日 e（该合成K线的 C 端点成立日），横轴=全周期真实交易日
+    syn = d.get("syn_candles", [])
+    ohlc_all = [None] * len(all_dates)
+    for c in syn:
+        ohlc_all[di[c["e"]]] = [c["o"], c["c"], c["l"], c["h"]]
+    # 端点：顶=红、底=绿，锚在真实高低点日
+    eps = d.get("syn_endpoints", [])
+    eps_all = [{"i": di[e["date"]], "kind": e["kind"], "price": e["price"],
+                "syn_idx": e["syn_idx"], "date": e["date"]} for e in eps]
+    # 跳连候选线池：skip<=4 同类型两两配对，hits=过同类型端点数（用户 2026-12-03 规则）
+    pool = pool_hits(d.get("pool_lines", []), eps)
+    pool_all = [{"kind": l["kind"], "tag": l["tag"], "skip": l["skip"],
+                 "hits": l["hits"], "slope": l["slope"],
+                 "ai": di[l["a"]], "ap": l["ap"], "ci": di[l["c"]], "cp": l["cp"]}
+                for l in pool]
+    # 🚨 用户 2026-12-04 定档：主图「标准日K线前复权(qfq)」——纯视觉层换算，回测信号与 hfq 收益不动。
+    # qfq 价格 = raw 价格 × factor[t]，factor[t] = qfq_close[t]/raw_close[t]（收盘比，同源同日）。
+    # 🚨 不逐日乘因子到线价（跨源噪声会让线毛躁）；线/端点/买卖点按「各自日期的收盘比」整体缩放：
+    #   线价(t) = raw线价(t) × factor[t_of_line_day]；端点价 = raw端点价 × factor[端点日]；
+    #   买卖价 = raw买卖价 × factor[成交日]；跳连线端点 = raw价 × factor[该段端点日]。
+    # qfq 在 2012 起全为正（负价仅 2010-01~03 共 46 根，回测区间外）。
+    qfq = json.loads((META / "600406-daily-2010-qfq.json").read_text(encoding="utf-8"))["rows"]
+    qfqpx = {b["date"]: b for b in qfq}
+    rawpx = {b["date"]: b for b in raw}
+    def fac(dt):
+        """当日收盘复权因子 qfq/raw；异常日回退 1.0。"""
+        r = rawpx.get(dt, {}).get("close")
+        q = qfqpx.get(dt, {}).get("close")
+        return (q / r) if (r and q is not None and r != 0) else 1.0
+    def fq(dt, v):
+        return None if v is None else round(v * fac(dt), 2)
+
+    # 🚨 用户 2026-12-04「图不对」纠错：c0 三要素图蜡烛必须和端点同口径（全图 qfq）。
+    # 合成K线 o 在 s 日、c 在 e 日，各自按当日因子换算；h/l=max/min(O,C) 随之换算。
+    # 实测 31/31 端点 qfq 价精确落在换算后蜡烛 O/C 上（因子 0.03~1.0，早期错位根因）。
+    candles_q = []
+    for c in syn:
+        oq = fq(c["s"], c["o"])
+        cq = fq(c["e"], c["c"])
+        candles_q.append({**c,
+                          "o": oq, "c": cq,
+                          "h": max(oq, cq), "l": min(oq, cq),
+                          "o_raw": c["o"], "c_raw": c["c"], "h_raw": c["h"], "l_raw": c["l"]})
+
+    # 🚨 照抄 600309 原版主图：A=M.daily（全字段，含 res_A/res_C/sup_A/sup_C 供换段断开），
+    # TK/BK=端点按类型分组，jump_lines=跳连线全池逐段（clip_line_window 已算好）
+    A = []
+    for s in daily:
+        dt = s["date"]
+        row = {k: s.get(k) for k in ("date", "close", "res", "sup", "d_sup", "d_res", "pos",
+                                    "nav", "res_A", "res_C", "sup_A", "sup_C")}
+        # qfq 版价格字段（主图专用）；raw 原值保留在 *_raw 供 tooltip 对照
+        row["close_raw"] = s["close"]
+        row["close"] = round(s["close"] * fac(dt), 2)           # 前复权收盘
+        # qfq OHLC 蜡烛（真实前复权日K线，取自 qfq 数据源）
+        qd = qfqpx.get(dt)
+        row["ohlc"] = [qd["open"], qd["close"], qd["low"], qd["high"]] if qd else None
+        # 压制/支撑线价：raw 线价 × 当日收盘因子；clip 视觉裁剪也随之换算
+        for k in ("res", "sup"):
+            rv = s.get(k)
+            row[k + "_raw"] = rv
+            if rv is not None and 0.35 * s["close"] <= rv <= 1.8 * s["close"]:
+                row[k] = fq(dt, rv)
+            else:
+                row[k] = None
+        A.append(row)
+
+    # 端点价格 → qfq（按端点日因子）；日期不变
+    eps_q = [{"i": di[e["date"]], "kind": e["kind"], "price": fq(e["date"], e["price"]),
+              "syn_idx": e["syn_idx"], "date": e["date"], "price_raw": e["price"]} for e in eps]
+    # 买卖点价格 → qfq（按成交日因子）
+    trades_q = [{**t, "ep_q": fq(t["e"], t["ep"]), "xp_q": fq(t["x"], t["xp"])} for t in trades]
+    # 跳连线端点价格 → qfq（按各自段端点日因子），raw 值保留
+    jl_q = []
+    for l in d["pool_diag"].get("jump_lines", []):
+        jl_q.append({**l,
+                     "spx_q": fq(l["sdate"], l["spx"]), "epx_q": fq(l["edate"], l["epx"])})
+    # 用户 2026-12-04 圈定定档：只做① M1×M3 near=4，完整 trades+nav 供详情页
+    pick4 = d.get("pick_m13_n4")
+    n4_payload = None
+    if pick4:
+        n4_bench = [round((hq.get(dt, hq[dates[0]]) / hq[dates[0]] - 1) * 100 + 100, 2)
+                    for dt in pick4["dates"]]
+        n4_payload = {
+            "n": pick4["n"], "win": pick4["win"], "ret": pick4["ret"],
+            "mdd": pick4["mdd"], "excess": pick4["excess"], "bench": pick4["bench"],
+            "expo": pick4["expo"], "avg_hold": pick4["avg_hold"],
+            "dates": pick4["dates"], "nav": pick4["nav"], "benchSeries": n4_bench,
+            "trades": pick4["trades"],
+        }
+    # 用户 2026-12-04 指定：定档 near=4 入场不变，离场改 006（仅近压制+死叉M12）
+    p6 = d.get("pick_m13_n4_exit006")
+    n4e6_payload = None
+    if p6:
+        n4e6_bench = [round((hq.get(dt, hq[dates[0]]) / hq[dates[0]] - 1) * 100 + 100, 2)
+                      for dt in p6["dates"]]
+        n4e6_payload = {
+            "n": p6["n"], "win": p6["win"], "ret": p6["ret"],
+            "mdd": p6["mdd"], "excess": p6["excess"], "bench": p6["bench"],
+            "expo": p6["expo"], "avg_hold": p6["avg_hold"],
+            "dates": p6["dates"], "nav": p6["nav"], "benchSeries": n4e6_bench,
+            "trades": p6["trades"], "exit_rule": p6.get("exit_rule", ""),
+        }
+    # PL-CHWIDTH-001 选线替换对照：宽度改善换线(tau=15%+扩张强制)，入场离场同定档
+    pw = d.get("pick_m13_n4_widthgap")
+    n4w_payload = None
+    if pw:
+        n4w_bench = [round((hq.get(dt, hq[dates[0]]) / hq[dates[0]] - 1) * 100 + 100, 2)
+                     for dt in pw["dates"]]
+        n4w_payload = {
+            "n": pw["n"], "win": pw["win"], "ret": pw["ret"],
+            "mdd": pw["mdd"], "excess": pw["excess"], "bench": pw["bench"],
+            "expo": pw["expo"], "avg_hold": pw["avg_hold"], "calmar": pw.get("calmar"),
+            "dates": pw["dates"], "nav": pw["nav"], "benchSeries": n4w_bench,
+            "trades": pw["trades"], "switch": pw.get("switch", {}),
+            "rule": pw.get("rule", ""),
+        }
+        # 🚨 2026-12-04 用户要求：主推档图改画成「主图同款」（K线+动态压制/支撑线+买卖点，qfq）。
+        # 仿照主图 A 构造 widthgap 专属逐日序列 n4wA（换段断开字段 res_A/res_C/sup_A/sup_C 齐全）
+        # + 买卖点 n4wTradesQ（qfq）。口径与主图完全一致：qfq 日K蜡烛、线/买卖点按各自日期收盘因子换算。
+        wdaily = pw.get("daily", [])
+        if wdaily:
+            n4wA = []
+            for s in wdaily:
+                dt = s["date"]
+                row = {k: s.get(k) for k in ("date", "close", "res", "sup", "d_sup", "d_res",
+                                             "pos", "nav", "res_A", "res_C", "sup_A", "sup_C")}
+                row["close_raw"] = s["close"]
+                row["close"] = round(s["close"] * fac(dt), 2)
+                qd = qfqpx.get(dt)
+                row["ohlc"] = [qd["open"], qd["close"], qd["low"], qd["high"]] if qd else None
+                for k in ("res", "sup"):
+                    rv = s.get(k)
+                    row[k + "_raw"] = rv
+                    if rv is not None and 0.35 * s["close"] <= rv <= 1.8 * s["close"]:
+                        row[k] = fq(dt, rv)
+                    else:
+                        row[k] = None
+                n4wA.append(row)
+            n4w_payload["A"] = n4wA
+            n4w_payload["tradesQ"] = [
+                {**t, "ep_q": fq(t["e"], t["ep"]), "xp_q": fq(t["x"], t["xp"])}
+                for t in pw["trades"]
+            ]
+            n4w_payload["priceMode"] = "qfq (前复权，视觉换算；回测信号与 hfq 收益不变)"
+            # 🚨🚨 2026-12-04 用户第四轮定档（PL-CHWIDTH-001 通道可视化契约 · 终态）：
+            # 用户原话「需要加入跳线，需要遵守同一对通道线为同一合成K线起点和结束点」。
+            # ⇒ 通道线对 = **同一对合成K线**：压线 = 起点K线 h → 终点K线 h；
+            #    撑线 = 起点K线 l → 终点K线 l。两条线共用完全相同的起止K线（不是各选各的顶/底端点），
+            #    天然共起共止，dW/dt 三形态才成立。
+            # ⇒ 相邻锚点 gap=1 即 skip=0（相邻通道）；允许跳线 gap≤5（skip≤4），与全池 skip 口径一致。
+            # ⇒ 端点所属合成K线的 h/l 即 OHLC 端点（已逐条核对：端点价 == 该 K 线的 h 或 l）。
+            # 🚨 坐标口径：qfq 空间用两端点日的 qfq 价定直线（端点日线价精确 == 端点 qfq 价，
+            # 不除权跳变、不偏离端点）。判读层专用：不改 gate / 回测信号 / hfq 收益。
+            syn_by_idx = {c["idx"]: c for c in syn}
+            anchors = []
+            for e in eps:
+                c = syn_by_idx.get(e["syn_idx"])
+                if not c:
+                    continue
+                anchors.append({
+                    "kind": e["kind"], "date": e["date"], "ti": di[e["date"]],
+                    "H": fq(e["date"], c["h"]), "L": fq(e["date"], c["l"]),
+                    "syn": c["idx"],
+                })
+            # 🚨 2026-12-04 用户「跳连范围 skip 先两种 收益高的表现在图上」：
+            # 主推档 skip 敏感性实测两档高收益 = skip≤4（+369.64%/14.56%，定档）与 skip≤6=ALL（+374.37%/13.70%，完全饱和）。
+            # ⇒ 候选池枚举放宽到 skip≤6（j-i≤7），画图层按 band 分三组：
+            #   skip=0 相邻（+149.44% 基线）/ skip=1~4 定档跳线 / skip=5~6 饱和边际（ALL 新增）。
+            # ⚠️ 逐日选线（chan）仍只用 skip≤4 的 cands_main，保证「当前通道」与定档口径一致，不被 horizon 外的线污染。
+            cands = []
+            for i, a0 in enumerate(anchors):
+                for j in range(i + 1, min(i + 8, len(anchors))):
+                    a1 = anchors[j]
+                    if a1["ti"] <= a0["ti"]:
+                        continue
+                    if not (a0["H"] > a0["L"] and a1["H"] > a1["L"]):
+                        continue
+                    span = a1["ti"] - a0["ti"]
+                    cands.append({
+                        "tag": f"S{i+1}-S{j+1}", "skip": j - i - 1,
+                        "syn0": a0["syn"], "syn1": a1["syn"],
+                        "ai": a0["ti"], "aj": a1["ti"],
+                        "aq": a0["H"], "bq": a0["L"],
+                        "ah": a1["H"], "bl": a1["L"],
+                        "bu": (a1["H"] - a0["H"]) / span,
+                        "bsl": (a1["L"] - a0["L"]) / span,
+                        "birth": a1["ti"], "t0": a0["ti"],
+                        "ad": a0["date"], "cd": a1["date"],
+                    })
+            cands.sort(key=lambda x: x["birth"])
+            # 逐日选线只用定档 horizon（skip≤4）；skip5~6 仅作画图边际层，不参与「当前通道」选取
+            cands_main = [c for c in cands if c["skip"] <= 4]
+            births = [c["birth"] for c in cands_main]
+            chan = []
+            for s in wdaily:
+                t, px = di[s["date"]], fq(s["date"], s["close"])
+                hi = _bisect_right(births, t)
+                best = None
+                for c in cands_main[:hi]:
+                    u = c["aq"] + c["bu"] * (t - c["ai"])
+                    lo = c["bq"] + c["bsl"] * (t - c["ai"])
+                    if not (u >= px >= lo and u > 0 and lo > 0):
+                        continue  # 通道必须包住收盘，否则观察区间已失效
+                    score = (t - c["birth"], u - lo)  # 出生最近优先，宽度最窄次之
+                    if best is None or score < best[0]:
+                        best = (score, c, u, lo)
+                if best is None:
+                    chan.append(None)
+                    continue
+                _, c, u, lo = best
+                dw = c["bu"] - c["bsl"]
+                shape = "收敛三角" if dw < -1e-4 else ("扩张三角" if dw > 1e-4 else "平行通道")
+                tstar = round((u - lo) / -dw, 1) if dw < -1e-4 else None
+                chan.append({
+                    "date": s["date"], "t0": all_dates[c["t0"]], "tag": c["tag"],
+                    "skip": c["skip"], "syn0": c["syn0"], "syn1": c["syn1"],
+                    "t0i": c["t0"], "ai": c["ai"], "aj": c["aj"],
+                    "aq": round(c["aq"], 4), "ah": round(c["ah"], 4),
+                    "bq": round(c["bq"], 4), "bl": round(c["bl"], 4),
+                    "bu": round(c["bu"], 6), "bsl": round(c["bsl"], 6),
+                    "u1": round(u, 2), "l1": round(lo, 2),
+                    "w": round(u - lo, 4), "dw": round(dw, 5),
+                    "shape": shape, "tstar": tstar,
+                    "birth": all_dates[c["birth"]],
+                    "ends": f"K线#{c['syn0']} {c['ad']} → K线#{c['syn1']} {c['cd']}",
+                    "dStart": c["ad"], "dEnd": c["cd"],
+                })
+            # 当前生效通道 = 最后一条有效记录；两线共用同一对合成K线起止，逐日取值供 JS 直接画
+            last_chan = next((c for c in reversed(chan) if c), None)
+            if last_chan:
+                uS = [None] * len(wdaily)
+                lS = [None] * len(wdaily)
+                for idx, s in enumerate(wdaily):
+                    tt = di[s["date"]]
+                    if last_chan["t0i"] <= tt <= di[last_chan["date"]]:
+                        uS[idx] = round(last_chan["aq"] + last_chan["bu"] * (tt - last_chan["ai"]), 2)
+                        lS[idx] = round(last_chan["bq"] + last_chan["bsl"] * (tt - last_chan["ai"]), 2)
+                last_chan["uSeries"] = uS
+                last_chan["lSeries"] = lS
+                # 端点之外 = 延长段（虚线）：由两个端点确定的直线继续向右延伸
+                uE = [None] * len(wdaily)
+                lE = [None] * len(wdaily)
+                for idx, s in enumerate(wdaily):
+                    tt = di[s["date"]]
+                    if last_chan["aj"] < tt <= di[last_chan["date"]]:
+                        uE[idx] = round(last_chan["aq"] + last_chan["bu"] * (tt - last_chan["ai"]), 2)
+                        lE[idx] = round(last_chan["bq"] + last_chan["bsl"] * (tt - last_chan["ai"]), 2)
+                last_chan["uExt"] = uE
+                last_chan["lExt"] = lE
+            # 🚨 通道池（含跳线，铺满全周期）：把每个候选「同K线起止」通道的生效区间整条画出来，
+            # 左端=首次生效日、右端=最后生效日；skip=0 为相邻通道，skip≥1 为跳线。
+            pool = []
+            for c in cands:
+                tf, tl, nd = None, None, 0
+                for s in wdaily:
+                    t = di[s["date"]]
+                    if t < c["birth"]:
+                        continue
+                    px = fq(s["date"], s["close"])
+                    u = c["aq"] + c["bu"] * (t - c["ai"])
+                    lo = c["bq"] + c["bsl"] * (t - c["ai"])
+                    if u >= px >= lo and u > 0 and lo > 0:
+                        nd += 1
+                        if tf is None:
+                            tf = t
+                        tl = t
+                if not nd:
+                    continue
+                dwp = c["bu"] - c["bsl"]
+                # 🚨 线段严格取「起点K线日 → 终点K线日」，不按有效天数延长
+                # （延长会让所有线向左下/右上散成扇形，且违背「同一结束点」）
+                # band 分档 = 图上层：0 相邻基线(+149.44%) / 1-4 定档跳线(+369.64%) / 5-6 饱和边际(ALL +374.37%)
+                pool.append({
+                    "tag": c["tag"], "skip": c["skip"], "band": str(c["skip"]),
+                    "syn0": c["syn0"], "syn1": c["syn1"],
+                    "d0": c["ad"], "d1": c["cd"], "days": nd,
+                    "u1": round(c["aq"], 2), "u2": round(c["ah"], 2),
+                    "l1": round(c["bq"], 2), "l2": round(c["bl"], 2),
+                    "w0": round(c["aq"] - c["bq"], 2), "w1": round(c["ah"] - c["bl"], 2),
+                    "shape": "收敛三角" if dwp < -1e-4 else ("扩张三角" if dwp > 1e-4 else "平行通道"),
+                })
+            pool.sort(key=lambda h: (h["skip"], h["d0"]))
+            n4w_payload["channelPool"] = pool
+            # 兼容旧字段（图上「历史通道段」图例）：取通道池中累计生效 ≥30 日的线对
+            n4w_payload["channelHistory"] = [h for h in pool if h["days"] >= 30]
+            # 顶链/底链（对齐「合成K线顶顶相连/底底相连」）：29 段折线，端点即合成K线 h/l
+            n4w_payload["channelChain"] = {
+                "tops": [{"date": a["date"], "v": round(a["H"], 2)} for a in anchors if a["kind"] == "top"],
+                "bots": [{"date": a["date"], "v": round(a["L"], 2)} for a in anchors if a["kind"] == "bottom"],
+            }
+            n4w_payload["channel"] = chan
+            n4w_payload["channelRule"] = (
+                "PL-CHWIDTH-001 同合成K线起止通道：压线=起点K线h→终点K线h，撑线=起点K线l→终点K线l，"
+                "两条线共用完全相同的起止合成K线（端点来自合成K线 OHLC，非随意取价，可延长）；"
+                "skip=0 相邻通道、skip≤4 为跳线；qfq 空间用两端点 qfq 价定直线（端点日线价==端点qfq价）；"
+                "dW/dt=b_u−b_l 判三形态，选近端出生+包住收盘+最窄；纯判读层，不改 gate/收益。"
+            )
+    # 交叉组合第四格：widthgap 选线 + 006 离场
+    pw6 = d.get("pick_m13_n4_widthgap_exit006")
+    n4w6_payload = None
+    if pw6:
+        n4w6_bench = [round((hq.get(dt, hq[dates[0]]) / hq[dates[0]] - 1) * 100 + 100, 2)
+                      for dt in pw6["dates"]]
+        n4w6_payload = {
+            "n": pw6["n"], "win": pw6["win"], "ret": pw6["ret"],
+            "mdd": pw6["mdd"], "excess": pw6["excess"], "bench": pw6["bench"],
+            "expo": pw6["expo"], "avg_hold": pw6["avg_hold"], "calmar": pw6.get("calmar"),
+            "dates": pw6["dates"], "nav": pw6["nav"], "benchSeries": n4w6_bench,
+            "trades": pw6["trades"], "switch": pw6.get("switch", {}),
+            "rule": pw6.get("rule", ""),
+        }
+    # 离场口径对照补图：各离场口径 trades 按日期轴重建「逐笔结算净值」（卖出日复利，起点100）。
+    # 🚨 这是逐笔结算曲线（非回测的逐日 mark-to-market），仅用于 5 口径横向对比形态；入场同源=主档三条OR near12。
+    def nav_from_trades(trs):
+        ev = sorted(trs, key=lambda t: t["x"])
+        out, nv, j = [], 1.0, 0
+        for dt in dates:
+            while j < len(ev) and ev[j]["x"] <= dt:
+                nv *= (1 + ev[j]["r"] / 100)
+                j += 1
+            out.append(round(nv * 100, 2))
+        return out
+    exit_nav = {k: nav_from_trades(v["trades"]) for k, v in d["exit_sens"].items()}
+
+    return {
+        "dates": dates, "close": close, "res": res, "sup": sup,
+        "buy": buy, "sell": sell, "nav": navpct, "bench": bench,
+        "exitNav": exit_nav,
+        "n4": n4_payload, "n4e6": n4e6_payload, "n4w": n4w_payload, "n4w6": n4w6_payload,
+        "near": near_rows, "pairs": pairs, "trades": trades,
+        "allDates": all_dates, "allClose": all_close,
+        "candles": candles_q, "endpoints": eps_q, "pool": d.get("pool_lines", []),
+        "A": A, "jumpLines": jl_q, "tradesQ": trades_q,
+        "priceMode": "qfq (前复权)",
+    }
+
+
+def main():
+    d = json.loads(SRC.read_text(encoding="utf-8"))
+    m = d["meta"]
+    mn = d["main"]
+    payload = build_payload(d)
+
+    # ---- 结论文案（数字全部来自 JSON）----
+    only = d["near_only"]["summary"]
+    champ = d["near_pair_meta"]["rank_win"][0]
+    champ_v = d["near_pair_sens"][champ]
+    r10, r20, r30 = d["grid"]["10"], d["grid"]["20"], d["grid"]["30"]
+    nq = m["qfq"]["negative_close"]
+
+    kpis = [
+        ("主档笔数", f"{mn['n']} 笔"),
+        ("胜率", f"{mn['win']}%"),
+        ("收益(hfq)", f"{mn['ret']:+.2f}%", cls(mn["ret"])),
+        ("买入持有", f"{mn['bench']:+.2f}%", cls(mn["bench"])),
+        ("最大回撤", f"{mn['mdd']:.2f}%"),
+    ]
+    kpi_html = "".join(
+        f'<div class="kpi"><div class="v {k[2] if len(k)>2 else ""}">{k[1]}</div><div class="l">{k[0]}</div></div>'
+        for k in kpis)
+
+    pdg = d["pool_diag"]
+    rule = (f"标的 <b>600406 国电南瑞</b>｜算法复用 600309-rolling-trendline"
+            f"｜🚨🚨🚨 <b>端点日期=交叉前后高低点真实日</b>（三次纠错，非 cross_date；金叉 high=后高日/low=前低日，死叉相反）"
+            f" + <b>端点价=原始K线真实 high(顶)/low(底)</b>（二次纠错，非 close）：M5×M72 交叉前后高低点 → 合成K线 {d['funnel']['candles']} 根（不做包含处理）"
+            f"→ {d['funnel']['endpoints']} 端点 → 同类两两配对 skip≤4 → 候选 {pdg['n_cand']} 条（相邻 {pdg['n_adjacent']} + 跳连 {pdg['n_jump']}）"
+            f"｜🚨 <b>选线=用户规则(tight)</b>：逐日取「线价≥收盘的<b>最低</b>一条顶-顶线」为压制、「线价≤收盘的<b>最高</b>一条底-底线」为支撑，"
+            f"沿真实交易日延长、不因新端点被顶掉；只保留 res≥sup，不做线价/收盘比例过滤"
+            f"｜主档入场：近支撑(0~12%)+金叉M1×M4 / 金叉M12放量 / 金叉M72放量（三条 OR）"
+            f"｜离场：死叉M12(放量或M12向下) + 死叉M72无条件，不看线距｜收益 hfq、信号 raw、成本单边 0.1%｜数据 2010-01-04~2026-12-03，交易 2012 起"
+            f"<br>🚨 <b>顶部 5 个 KPI = 主档基准 TRENDROLL-005</b>（三条OR/near12，仅作纠错对照）；"
+            f"<b>主推档 = 下方 🎯 卡</b>（widthgap 选线 + 009/008 离场，M1×M3 near=4）——两者不同源，勿混读。"
+            f"🎯 主推档内已收录<b>完整四格交叉对照</b>（tight/widthgap × 009/008/006，入场恒 near4 只做① M1×M3）；"
+            f"hits 表已按用户 2026-12-04 精简要求移除，其余对照折叠于页面下方。")
+
+    hp = d["hits_pick"]["summary"]
+    close_pick = next(v for k, v in d["line_sens"].items() if "端点价close" in k)
+    cross_pick = next(v for k, v in d["line_sens"].items() if "端点日期cross_date" in k)
+    conclusion = (
+        f"<b>🚨🚨🚨🚨 四次纠错（本次核心）：三要素图的「合成K线」= 真正 OHLC 蜡烛，不是斜线</b>。"
+        f"旧三要素图把合成K线画成价格轴上「前低→后高」的一条斜线（还混着日期基准），"
+        f"按权威画法改为横轴=合成K线序号（1~{d['funnel']['candles']}）、每根一根红/绿蜡烛（金叉前低开后高收=红、死叉前高开后低收=绿），"
+        f"端点按所在合成K线序号定位，「顶顶/底底相连」= 相邻端点折线（{sum(1 for e in d['syn_endpoints'] if e['kind']=='top')-1}+{sum(1 for e in d['syn_endpoints'] if e['kind']=='bottom')-1}={len(d['syn_endpoints'])-2} 段、参与 {(len(d['syn_endpoints'])-4)*2+4} 次，非 {len(d['syn_endpoints'])}×2）。<br>"
+        f"<b>三次纠错（保留）：合成K线日期 = 交叉前后高低点真实日，不是 cross_date</b>。"
+        f"旧实现把每根合成K线的日期标成 MA 交叉日，导致端点价 81.96（真实前高）却落在死叉日 2011-01-12，"
+        f"<b>31/31 端点价 ≠ 端点当日 high/low</b>、候选线 birth/斜率全错。按用户规则"
+        f"「A/C 端点取自 M5×M72 交叉前后高低点的合成K线」修正为：金叉 high=后高日/low=前低日、死叉相反，"
+        f"<b>31/31 端点价 = 端点当日真实 high/low（0 错配）</b>。旧口径（cross_date）{cross_pick['n']} 笔 / "
+        f"{cross_pick['ret']:+.2f}%，修正后主档 <b>{mn['n']} 笔 / 胜率 {mn['win']}% / 收益 {mn['ret']:+.2f}% / "
+        f"回撤 {mn['mdd']:.2f}%</b>（收益 {mn['ret']-cross_pick['ret']:+.2f}pp）。<br>"
+        f"<b>前两次纠错同样保留</b>：端点价真实 high/low 非 close（close 口径 {close_pick['ret']:+.2f}%）；"
+        f"选线 tight 最近线非 hits（hits 口径 {hp['ret']:+.2f}%）。<b>图上压制/支撑线、买卖点、新增「三要素图」已全部按最终规则重画</b>。<br>"
+        f"<b>主档（三条 OR，near=12）</b>同期 hfq 买入持有 {mn['bench']:+.2f}%，"
+        f"<b>超额 {mn['excess']:+.2f}pp</b>、在场 {mn['expo']}% —— 仍大幅跑输买入持有，不具稳定性。"
+        f"<br>🚨 <b>只做①（近支撑+M1×M4）{only['n']} 笔 / 胜率 {only['win']}% / 收益 {only['ret']:+.2f}% / "
+        f"回撤 {only['mdd']:.2f}%</b>，收益比三条 OR 高 {only['ret']-mn['ret']:+.2f}pp、"
+        f"回撤低 {only['mdd']-mn['mdd']:+.2f}pp —— 关掉 ②③ 放量分支后全面改善，与 600309 结论同源。<br>"
+        f"🎯 <b>只做①下 M1~M5 两两组合：胜率冠军 {champ} {champ_v['win']}%</b>"
+        f"（{champ_v['n']} 笔 / 收益 {champ_v['ret']:+.2f}% / 回撤 {champ_v['mdd']:.2f}%），"
+        f"但 10 组胜率极差 {max(v['win'] for v in d['near_pair_sens'].values())-min(v['win'] for v in d['near_pair_sens'].values()):.1f}pp、"
+        f"n≈{champ_v['n']} 时胜率 95%CI 宽 ±15pp，<b>组间差异不显著</b>，只作方向性证据。<br>"
+        f"📊 <b>near 三档（只做① M1×M5）：10% {r10['n']}笔/{r10['win']}%/{r10['ret']:+.2f}%；"
+        f"20% {r20['n']}笔/{r20['win']}%/{r20['ret']:+.2f}%（前段 {r20['A']['ret']:+.2f}% / 后段 {r20['B']['ret']:+.2f}%）；"
+        f"30% {r30['n']}笔/{r30['win']}%/{r30['ret']:+.2f}%</b>。"
+        f"{('<b>🚨 20% 档后段 %+.2f%% 高于前段 %+.2f%%，与 600309「前段强后段弱」不同——分档语义不可照搬</b>' % (r20['B']['ret'], r20['A']['ret'])) if r20['B']['ret'] > r20['A']['ret'] else ('20%% 档前段 %+.2f%% / 后段 %+.2f%%（前后段接近，勿照搬 600309 分档结论）' % (r20['A']['ret'], r20['B']['ret']))}。<br>"
+        f"⚠️ <b>收益口径</b>：qfq 有 <b>{nq} 根负价（2010~2013）</b>，与 600309 同样的陷阱，"
+        f"qfq 收益 {d['basis_sens']['qfq']['ret']:+.2f}% 失真禁用；raw {d['basis_sens']['raw']['ret']:+.2f}%（不含分红）；"
+        f"一律以 hfq 为准。")
+    current = (f"最后一根 bar {d['meta']['raw']['last']}：策略净值 {mn['trades'][-1]['r']:+.2f}%（末笔）｜"
+               f"最长空仓 {d['gap_diag']['longest']['bars'] if d['gap_diag']['longest'] else 0} 交易日"
+               f"（{d['gap_diag']['longest']['from'] if d['gap_diag']['longest'] else '—'} → "
+               f"{d['gap_diag']['longest']['to'] if d['gap_diag']['longest'] else '—'}）｜"
+               f"诊断 {d['gap_diag']['n_cross']} 次金叉：合格 {d['gap_diag']['counts'].get('ok',0)} / "
+               f"离支撑太远 {d['gap_diag']['counts'].get('block_far',0)} / 未放量 {d['gap_diag']['counts'].get('block_novol',0)} / "
+               f"无线 {d['gap_diag']['counts'].get('no_line',0)}")
+
+    funnel = (
+        f"交叉 {d['funnel']['crosses']} → 合成K线 {d['funnel']['candles']} → 分型 {d['funnel']['fractals']} → "
+        f"笔 {d['funnel']['strokes']} → <b>端点 {d['funnel']['endpoints']}</b> → <b>ABC {d['funnel']['abcs']} 组</b>"
+        f"（对照：含包含处理合并成 {d['funnel']['alt_merged']} 根 → {d['funnel']['alt_abcs']} 组）。"
+        f"首条可用双线 {d['init']['date']}。")
+
+    # 跳连候选线池：hits 统计（用户 2026-12-03「过端点越多越重要、端点确定不再变化」）
+    pl = pool_hits(d.get("pool_lines", []), d.get("syn_endpoints", []))
+    hit_cnt = Counter(x["hits"] for x in pl)
+    hit_dist = " / ".join(f"hits={k}:{hit_cnt[k]}" for k in sorted(hit_cnt))
+    top_hit = sorted(pl, key=lambda l: (-l["hits"], l["kind"], l["tag"]))[:12]
+    tophit_rows = "".join(
+        tr([l["kind"], l["tag"], l["skip"], l["hits"],
+            f"{l['a']} @{l['ap']}", f"{l['c']} @{l['cp']}", f"{l['slope']:+.4f}"])
+        for l in top_hit)
+    pool_note = (
+        f"{d['funnel']['endpoints']} 端点按类型分组（顶 {sum(1 for e in d['syn_endpoints'] if e['kind']=='top')}"
+        f" + 底 {sum(1 for e in d['syn_endpoints'] if e['kind']=='bottom')}），组间任意两点连线、允许跳过中间端点"
+        f"（skip=中间端点数，skip≤4 全入池）→ 候选 <b>{pdg['n_cand']} 条</b>（顶-顶 {pdg['n_top']} + 底-底 {pdg['n_bottom']}；"
+        f"相邻 {pdg['n_adjacent']} + 跳连 {pdg['n_jump']}）。"
+        f"🚨 <b>hits=该线穿过的同类型端点数</b>（端点价与线价相差 ≤2% 记过、自身 A/C 也算），越重要；"
+        f"端点 C 确认即 birth 写死、不回改，hits 只增不减、可逐日回放无前视。"
+        f"分布：{hit_dist}。")
+
+    # ---- 对照表 ----
+    def sens_rows(src, keys=None):
+        out = []
+        for k, v in src.items():
+            out.append(tr([k, v["n"], f"{v['win']}%",
+                           f'<span class="{cls(v["ret"])}">{v["ret"]:+.2f}%</span>',
+                           f"{v.get('excess',0):+.2f}pp" if "excess" in v else "—",
+                           f"{v['mdd']:.2f}%",
+                           f"{v.get('avg_hold','—')}" if "avg_hold" in v else "—"]))
+        return "".join(out)
+
+    exit_rows = sens_rows(d["exit_sens"])
+    basis_rows = ""
+    for k, v in d["basis_sens"].items():
+        note = ""
+        if not v.get("valid", True):
+            note = f' <span class="badge dn">禁用·{v.get("negative_close",0)}根负价</span>'
+        basis_rows += tr([k + note, v["n"], f"{v['win']}%",
+                          f'<span class="{cls(v["ret"])}">{v["ret"]:+.2f}%</span>',
+                          f"{v['bench']:+.2f}%", f"{v['excess']:+.2f}pp", f"{v['mdd']:.2f}%"])
+    line_rows = sens_rows(d["line_sens"])
+    skip_rows = ""
+    for k, v in d["skip_sens"].items():
+        skip_rows += tr([k, v["n_cand"], v["n"], f"{v['win']}%",
+                         f'<span class="{cls(v["ret"])}">{v["ret"]:+.2f}%</span>',
+                         f"{v['excess']:+.2f}pp", f"{v['mdd']:.2f}%", f"{v['expo']}%"])
+    # 🚨 主推档（widthgap 选线 + M1×M3 near=4 + 009/008 离场）的 skip 敏感性
+    # 与上方主档(tight+三条OR)不同源，不能混读；skip=4 必复现定档 52笔/55.8%/+369.64%/14.56%
+    wg_skip_rows = ""
+    for k, v in (d.get("pick_m13_n4_widthgap", {}).get("skip_sens") or {}).items():
+        cells = [k, v["n_cand"], v["n"], f"{v['win']}%",
+                 f'<span class="{cls(v["ret"])}">{v["ret"]:+.2f}%</span>',
+                 f"{v['excess']:+.2f}pp", f"{v['mdd']:.2f}%", f"{v['expo']}%"]
+        if k == "0":
+            cells.append("基线档（图上灰，默认开）")
+            wg_skip_rows += "<tr>" + "".join(f"<td>{c}</td>" for c in cells) + "</tr>"
+        elif k in ("1", "2", "3"):
+            cells.append("杂线档（图上默认关）")
+            wg_skip_rows += "<tr>" + "".join(f"<td>{c}</td>" for c in cells) + "</tr>"
+        elif k == "4":
+            cells.append('<b>档A · 定档</b>（图上深紫，默认开）')
+            wg_skip_rows += "<tr>" + "".join(f'<td class="hl">{c}</td>' for c in cells) + "</tr>"
+        elif k == "5":
+            cells.append('<b>档B · 饱和起点</b>（图上橙，默认开；6/8/ALL 与本行逐笔全等）')
+            wg_skip_rows += "<tr>" + "".join(f'<td class="hl2">{c}</td>' for c in cells) + "</tr>"
+        elif k in ("6", "8", "ALL"):
+            cells.append('= skip5（饱和，图上默认关）')
+            wg_skip_rows += "<tr>" + "".join(f'<td class="hl2">{c}</td>' for c in cells) + "</tr>"
+        else:
+            cells.append("—")
+            wg_skip_rows += "<tr>" + "".join(f"<td>{c}</td>" for c in cells) + "</tr>"
+    tol_rows = ""
+    for k, v in d["tol_sens"].items():
+        hl = ' class="hl"' if k == "2%" else ""
+        cells = [k, v["n"], f"{v['win']}%",
+                 f'<span class="{cls(v["ret"])}">{v["ret"]:+.2f}%</span>',
+                 f"{v['excess']:+.2f}pp", f"{v['mdd']:.2f}%", f"{v['expo']}%"]
+        if k == "2%":
+            tol_rows += "<tr>" + "".join(f'<td class="hl">{c}</td>' for c in cells) + "</tr>"
+        else:
+            tol_rows += tr(cells)
+
+    trade_rows = "".join(
+        tr([t["e"], t["ep"], t["x"], t["xp"], t["d"],
+            f'<span class="{cls(t["r"])}">{t["r"]:+.2f}%</span>',
+            t.get("esrc", "—"), t["reason"],
+            t.get("entry_ds") if t.get("entry_ds") is not None else "—"])
+        for t in d["main"]["trades"])
+
+    yearly_rows = "".join(
+        tr([y["year"], y["n"], f"{y['win']}%",
+            f'<span class="{cls(y["sum_r"])}">{y["sum_r"]:+.2f}%</span>'])
+        for y in d["yearly"])
+
+    near_smooth = d["grid_smooth"]
+    near_table_rows = "".join(
+        tr([str(k), v["n"], f"{v['win']}%",
+            f'<span class="{cls(v["ret"])}">{v["ret"]:+.2f}%</span>',
+            f"{v['mdd']:.2f}%", num(v["calmar"]), f"{v['cov']}%",
+            f"{near_smooth[str(k)]['win']}%", f"{v['A']['win']}%", f"{v['B']['win']}%",
+            f'<span class="{cls(v["B"]["ret"])}">{v["B"]["ret"]:+.2f}%</span>'],
+           cls_name="hl" if int(k) in (10, 20, 30) else "")
+        for k, v in sorted(d["grid"].items(), key=lambda kv: int(kv[0])))
+
+    # 只做① M1×M3 near 1~40 逐1% 全档（用户 2026-12-04 指定）
+    g13 = d.get("grid_m13", {})
+    best13 = max(g13.items(), key=lambda kv: kv[1]["ret"]) if g13 else None
+    best13_win = max(g13.items(), key=lambda kv: (kv[1]["win"], kv[1]["ret"])) if g13 else None
+    m13_rows = "".join(
+        tr([str(k), v["n"], f"{v['win']}%",
+            f'<span class="{cls(v["ret"])}">{v["ret"]:+.2f}%</span>',
+            f"{v['mdd']:.2f}%", num(v["calmar"]), f"{v['expo']}%", f"{v['avg_hold']}",
+            f"{v['cov']}%", f"[{v['win_ci'][0]}, {v['win_ci'][1]}]",
+            f"{v['A']['win']}% / {v['A']['ret']:+.2f}%",
+            f"{v['B']['win']}% / {v['B']['ret']:+.2f}%"],
+           cls_name="hl" if int(k) in (3, 4, 12, 20) or (best13 and int(k) == int(best13[0])) else "")
+        for k, v in sorted(g13.items(), key=lambda kv: int(kv[0])))
+    m13_note = (f"逐 1% 扫 1~40% 共 {len(g13)} 档。收益最高：<b>near={best13[0]}%</b>"
+                f"（{best13[1]['n']} 笔 / {best13[1]['win']}% / <b>{best13[1]['ret']:+.2f}%</b> / 回撤 {best13[1]['mdd']:.2f}%）；"
+                f"胜率最高：<b>near={best13_win[0]}%</b>（{best13_win[1]['win']}%）。"
+                f"高亮 {best13[0]}/3/4/12/20 档（峰值+关键对照）。"
+                "前段=2012-2019、后段=2020-2026（各档独立回测）。"
+                "🚨 与现有 M1×M5 全档为<b>并列对照</b>，主档 TRENDROLL-005（三条OR near12）不变。") if best13 else "无数据。"
+
+    # 只做① M1×M5 near 5~40 逐1% 全档（用户 2026-12-04「重复」指定，与 M1×M3 同构呈现）
+    g15 = d.get("grid", {})
+    best15 = max(g15.items(), key=lambda kv: kv[1]["ret"]) if g15 else None
+    best15_win = max(g15.items(), key=lambda kv: (kv[1]["win"], kv[1]["ret"])) if g15 else None
+    best15_cal = max(g15.items(), key=lambda kv: (kv[1].get("calmar") or 0)) if g15 else None
+    m15_rows = "".join(
+        tr([str(k), v["n"], f"{v['win']}%",
+            f'<span class="{cls(v["ret"])}">{v["ret"]:+.2f}%</span>',
+            f"{v['mdd']:.2f}%", num(v["calmar"]), f"{v['expo']}%", f"{v['avg_hold']}",
+            f"{v['cov']}%", f"[{v['win_ci'][0]}, {v['win_ci'][1]}]",
+            f"{v['A']['win']}% / {v['A']['ret']:+.2f}%",
+            f"{v['B']['win']}% / {v['B']['ret']:+.2f}%"],
+           cls_name="hl" if int(k) in (5, 10, 20, 30) or (best15 and int(k) == int(best15[0])) else "")
+        for k, v in sorted(g15.items(), key=lambda kv: int(kv[0])))
+    if best15:
+        b5, b40 = g15.get("5"), g15.get("40")
+        mono = (f"单调性：<b>near 5→40%</b> 覆盖日 {b5['cov']}%→{b40['cov']}%、笔数 {b5['n']}→{b40['n']}、"
+                f"收益 {b5['ret']:+.2f}%→{b40['ret']:+.2f}%、回撤 {b5['mdd']:.2f}%→{b40['mdd']:.2f}%"
+                f"——闸门越宽笔数越多但质量越差。") if b5 and b40 else ""
+        m15_note = (f"逐 1% 扫 5~40% 共 {len(g15)} 档。收益最高：<b>near={best15[0]}%</b>"
+                    f"（{best15[1]['n']} 笔 / {best15[1]['win']}% / <b>{best15[1]['ret']:+.2f}%</b> / 回撤 {best15[1]['mdd']:.2f}% / Calmar {num(best15[1].get('calmar'))}）；"
+                    f"胜率最高：<b>near={best15_win[0]}%</b>（{best15_win[1]['win']}%）；"
+                    f"收益/回撤最高：<b>near={best15_cal[0]}%</b>（{num(best15_cal[1].get('calmar'))}）。"
+                    f"高亮 5/10/20/30 档（峰值+关键对照）。{mono}"
+                    f"🚨 <b>near=5% 恰是扫描下界</b>且四项指标（收益/胜率/Calmar/回撤）全优、收益随 near 单调下降——"
+                    f"真正峰值可能在 <b>&lt;5%</b> 未扫描区，不可把 5% 当内部最优点或稳定档。"
+                    f"前段=2012-2019、后段=2020-2026（各档独立回测）。"
+                    f"🚨 与 M1×M3 全档为<b>并列对照</b>，主档 TRENDROLL-005（三条OR near12）不变。非买卖建议。")
+    else:
+        m15_note = "无数据。"
+
+    # 用户定档：只做① M1×M3 near=4 完整详情
+    n4 = payload.get("n4")
+    if n4:
+        g4 = g13.get("4", {})
+        n4_kpis = [
+            ("笔数", f"{n4['n']} 笔"),
+            ("胜率", f"{n4['win']}%"),
+            ("收益(hfq)", f"{n4['ret']:+.2f}%", cls(n4["ret"])),
+            ("最大回撤", f"{n4['mdd']:.2f}%"),
+            ("收益/回撤", num(g4.get("calmar"))),
+            ("在场%", f"{n4['expo']}%"),
+            ("平均持仓", f"{n4['avg_hold']} 日"),
+            ("买入持有", f"{n4['bench']:+.2f}%", cls(n4["bench"])),
+        ]
+        n4_kpi_html = "".join(
+            f'<div class="kpi"><div class="v {k[2] if len(k)>2 else ""}">{k[1]}</div><div class="l">{k[0]}</div></div>'
+            for k in n4_kpis)
+        n4_trade_rows = "".join(
+            tr([t["e"], t["ep"], t["x"], t["xp"], t["d"],
+                f'<span class="{cls(t["r"])}">{t["r"]:+.2f}%</span>',
+                t.get("esrc", "—"), t["reason"],
+                t.get("entry_ds") if t.get("entry_ds") is not None else "—"])
+            for t in n4["trades"])
+        ga, gb = g4.get("A", {}), g4.get("B", {})
+        seg_a = f"{ga.get('n','—')} 笔 / {ga.get('ret','—'):+.2f}%" if isinstance(ga.get("ret"), (int, float)) else f"{ga.get('n','—')} 笔 / —"
+        seg_b = f"{gb.get('n','—')} 笔 / {gb.get('ret','—'):+.2f}%" if isinstance(gb.get("ret"), (int, float)) else f"{gb.get('n','—')} 笔 / —"
+        n4_note = (
+            f"用户 2026-12-04 从 M1×M3 全档中圈定 <b>near=4</b> 为定档：{n4['n']} 笔 / 胜率 {n4['win']}% / "
+            f"收益 <b>{n4['ret']:+.2f}%</b> / 回撤 {n4['mdd']:.2f}% / Calmar {num(g4.get('calmar'))}。"
+            f"前段(2012-2019) {seg_a} → 后段(2020-2026) {seg_b}。"
+            f"⚠️ 同期 hfq 买入持有 <b>{n4['bench']:+.2f}%</b>，超额 <b class=\"{cls(n4['excess'])}\">{n4['excess']:+.2f}pp</b>"
+            f"——收益仍跑输买入持有，与全档结论同源，勿视为稳定策略。"
+            f"入场仅条件①（距支撑 0~4% + 金叉 M1×M3），②③ 放量分支关闭；离场与主档同（死叉 M12 放量/向下 + 死叉 M72 无条件）；"
+            f"信号 raw、收益 hfq、成本单边 0.1%。🚨 这是<b>并列定档详情</b>，主档 TRENDROLL-005（三条 OR near=12）不变。")
+    else:
+        n4_kpi_html = n4_trade_rows = ""
+        n4_note = "无定档数据。"
+
+    # 用户 2026-12-04 指定：定档 M1×M3 near=4，离场改 006（仅近压制+死叉M12）
+    n6 = payload.get("n4e6")
+    if n6:
+        n6_g4 = g13.get("4", {}) if g13 else {}
+        n6_kpis = [
+            ("笔数", f"{n6['n']} 笔"),
+            ("胜率", f"{n6['win']}%"),
+            ("收益(hfq)", f"{n6['ret']:+.2f}%", cls(n6["ret"])),
+            ("最大回撤", f"{n6['mdd']:.2f}%"),
+            ("收益/回撤", num(round(n6["ret"] / n6["mdd"], 2) if n6["mdd"] else None)),
+            ("在场%", f"{n6['expo']}%"),
+            ("平均持仓", f"{n6['avg_hold']} 日"),
+            ("买入持有", f"{n6['bench']:+.2f}%", cls(n6["bench"])),
+        ]
+        n6_kpi_html = "".join(
+            f'<div class="kpi"><div class="v {k[2] if len(k)>2 else ""}">{k[1]}</div><div class="l">{k[0]}</div></div>'
+            for k in n6_kpis)
+        n6_trade_rows = "".join(
+            tr([t["e"], t["ep"], t["x"], t["xp"], t["d"],
+                f'<span class="{cls(t["r"])}">{t["r"]:+.2f}%</span>',
+                t.get("esrc", "—"), t["reason"],
+                t.get("entry_ds") if t.get("entry_ds") is not None else "—"])
+            for t in n6["trades"])
+        n6_note = (
+            f"用户 2026-12-04 指定：<b>入场与 near=4 定档完全相同</b>（只做① 距支撑 0~4% + 金叉 M1×M3，"
+            f"②③ 放量分支关闭），<b>仅把离场换成 006</b>——{n6['exit_rule']}。"
+            f"结果 {n6['n']} 笔 / 胜率 {n6['win']}% / 收益 <b>{n6['ret']:+.2f}%</b> / 回撤 {n6['mdd']:.2f}% / "
+            f"均持仓 {n6['avg_hold']} 日。"
+            f"同期 hfq 买入持有 <b>{n6['bench']:+.2f}%</b>，超额 <b class=\"{cls(n6['excess'])}\">{n6['excess']:+.2f}pp</b>。"
+            f"与 009+008 主档定档（{n4['n'] if n4 else '—'} 笔 / {n4['ret'] if n4 else '—':+.2f}% / 超额 "
+            f"{n4['excess'] if n4 else '—':+.2f}pp）对照：006 少 "
+            f"{(n4['n'] - n6['n']) if n4 else '—'} 笔、收益低 "
+            f"{(n4['ret'] - n6['ret']) if n4 else '—':.2f}pp——死叉 M12 必须摸到近压制才卖，离场偏慢、"
+            f"且失去死叉 M72 无条件保护，主升段被回吐。离场原因 46/47 为「近压制+死叉M12」、1 笔期末强平。"
+            f"信号 raw、收益 hfq、成本单边 0.1%。🚨 并列离场对照，主档 TRENDROLL-005 不变。")
+    else:
+        n6_kpi_html = n6_trade_rows = ""
+        n6_note = "无 006 离场定档数据。"
+
+    # PL-CHWIDTH-001 选线替换对照卡
+    nw = payload.get("n4w")
+    if nw:
+        sw = nw["switch"]
+        nw_kpis = [
+            ("笔数", f"{nw['n']} 笔"),
+            ("胜率", f"{nw['win']}%"),
+            ("收益(hfq)", f"{nw['ret']:+.2f}%", cls(nw["ret"])),
+            ("最大回撤", f"{nw['mdd']:.2f}%"),
+            ("收益/回撤", num(nw.get("calmar"))),
+            ("换线(全周期)", f"{sw.get('widthgap_all','—')} 次"),
+            ("换线(近30日)", f"{sw.get('widthgap_last30','—')} 次"),
+            ("买入持有", f"{nw['bench']:+.2f}%", cls(nw["bench"])),
+        ]
+        nw_kpi_html = "".join(
+            f'<div class="kpi"><div class="v {k[2] if len(k)>2 else ""}">{k[1]}</div><div class="l">{k[0]}</div></div>'
+            for k in nw_kpis)
+        nw_trade_rows = "".join(
+            tr([t["e"], t["ep"], t["x"], t["xp"], t["d"],
+                f'<span class="{cls(t["r"])}">{t["r"]:+.2f}%</span>',
+                t.get("esrc", "—"), t["reason"],
+                t.get("entry_ds") if t.get("entry_ds") is not None else "—"])
+            for t in nw["trades"])
+        nw_note = (
+            f"<b>PL-CHWIDTH-001 选线替换对照</b>：入场/离场与 near=4 定档完全相同，"
+            f"唯一变化=动态压制/支撑选线从 tight（逐日取最贴价格）改为"
+            f"<b>宽度改善触发换线</b>（tau=15% + 扩张三角 dW/dt&gt;0 强制换线）——"
+            f"旧线对仍包住收盘时，新线对须窄 15% 以上才换，避免选线锯齿。"
+            f"结果 <b>{nw['n']} 笔 / {nw['win']}% / {nw['ret']:+.2f}% / 回撤 {nw['mdd']:.2f}% / "
+            f"收益回撤比 {nw.get('calmar')}</b>；对照 tight 定档 "
+            f"({n4['n'] if n4 else '—'} 笔 / {n4['ret'] if n4 else '—':+.2f}% / 回撤 "
+            f"{n4['mdd'] if n4 else '—':.2f}%) → 收益 "
+            f"{(nw['ret'] - n4['ret']) if n4 else 0:+.2f}pp、回撤 "
+            f"{(nw['mdd'] - n4['mdd']) if n4 else 0:+.2f}pp。"
+            f"换线次数 {sw.get('tight_all','—')}→{sw.get('widthgap_all','—')}（全周期）、"
+            f"{sw.get('tight_last30','—')}→{sw.get('widthgap_last30','—')}（近30日）。"
+            f"🚨 并列对照，<b>主档 TRENDROLL-005 不变</b>；判读层规则落地为选线机制，"
+            f"非买卖信号，不构成投资建议。")
+    else:
+        nw_kpi_html = nw_trade_rows = ""
+        nw_note = "无 PL-CHWIDTH-001 选线对照数据。"
+
+    # 交叉组合第四格：widthgap 选线 + 006 离场
+    nw6 = payload.get("n4w6")
+    if nw6:
+        t6_sig = [(t["e"], t["x"], t["ep"], t["xp"], t["r"]) for t in n6["trades"]] if n6 else []
+        tw6_sig = [(t["e"], t["x"], t["ep"], t["xp"], t["r"]) for t in nw6["trades"]]
+        same006 = bool(t6_sig) and t6_sig == tw6_sig
+        nw6_kpis = [
+            ("笔数", f"{nw6['n']} 笔"),
+            ("胜率", f"{nw6['win']}%"),
+            ("收益(hfq)", f"{nw6['ret']:+.2f}%", cls(nw6["ret"])),
+            ("最大回撤", f"{nw6['mdd']:.2f}%"),
+            ("收益/回撤", num(nw6.get("calmar"))),
+            ("在场", f"{nw6['expo']}%"),
+            ("均持仓", f"{nw6['avg_hold']} 日"),
+            ("买入持有", f"{nw6['bench']:+.2f}%", cls(nw6["bench"])),
+        ]
+        nw6_kpi_html = "".join(
+            f'<div class="kpi"><div class="v {k[2] if len(k)>2 else ""}">{k[1]}</div><div class="l">{k[0]}</div></div>'
+            for k in nw6_kpis)
+        nw6_trade_rows = "".join(
+            tr([t["e"], t["ep"], t["x"], t["xp"], t["d"],
+                f'<span class="{cls(t["r"])}">{t["r"]:+.2f}%</span>',
+                t.get("esrc", "—"), t["reason"],
+                t.get("entry_ds") if t.get("entry_ds") is not None else "—"])
+            for t in nw6["trades"])
+        nw6_note = (
+            f"<b>交叉组合第四格：宽度改善换线 + 006 离场</b>——入场恒为 near=4 只做① M1×M3，"
+            f"本卡同时替换两个维度：<b>选线</b>=PL-CHWIDTH-001 宽度改善换线(tau=15%+扩张强制)、"
+            f"<b>离场</b>=006 仅近压制(d_res∈[−4%,0])+死叉M12（无 M72 硬保护、无跌破支撑）。"
+            f"结果 <b>{nw6['n']} 笔 / {nw6['win']}% / {nw6['ret']:+.2f}% / 回撤 {nw6['mdd']:.2f}% / "
+            f"收益回撤比 {nw6.get('calmar')} / 超额 {nw6['excess']:+.2f}pp</b>。"
+            f"四格对照：tight+009/008 "
+            f"({n4['n'] if n4 else '—'}笔/{n4['ret'] if n4 else '—':+.2f}%) · "
+            f"tight+006 ({n6['n'] if n6 else '—'}笔/{n6['ret'] if n6 else '—':+.2f}%) · "
+            f"widthgap+009/008 ({nw['n'] if nw else '—'}笔/{nw['ret'] if nw else '—':+.2f}%) · "
+            f"widthgap+006 ({nw6['n']}笔/{nw6['ret']:+.2f}%)。"
+            + (f"🚨 <b>逐笔完全相同</b>：与 tight+006 在买入日/卖出日/买卖价/收益/离场原因上逐笔一致、"
+               f"净值曲线零差异（仅少数 d_sup/d_res 因线价不同微变）——说明 006 的宽松触发门槛"
+               f"（near=4 + 摸压制即卖）对选线机制不敏感。"
+               if same006 else "🚨 与 tight+006 逐笔不同，选线机制在 006 口径下改变了信号链。")
+            + f"并列对照，<b>主档 TRENDROLL-005 不变</b>；非买卖建议。")
+    else:
+        nw6_kpi_html = nw6_trade_rows = ""
+        nw6_note = "无交叉组合（widthgap + 006）数据。"
+
+    # 🚨 完整四格交叉对照（用户 2026-12-04：🎯主推档卡应收录四格，入场恒为 near=4 只做① M1×M3）
+    # 2×2：选线[tight / widthgap] × 离场[009/008 / 006]；四格逐一列出，主推格高亮。
+    grid4 = [
+        ("tight（最近线）", "009/008（死叉M12放量/向下+M72硬离场）", n4, "基准格"),
+        ("tight（最近线）", "006（仅近压制+死叉M12）", n6, ""),
+        ("widthgap（PL-CHWIDTH-001）", "009/008（死叉M12放量/向下+M72硬离场）", nw, "🎯 主推档"),
+        ("widthgap（PL-CHWIDTH-001）", "006（仅近压制+死叉M12）", nw6, ""),
+    ]
+    grid4_rows = ""
+    for sel, ex, g, tag in grid4:
+        if not g:
+            grid4_rows += tr([sel, ex, "—", "—", "—", "—", "—", "—", tag])
+            continue
+        grid4_rows += tr([sel, ex, f"{g['n']} 笔", f"{g['win']}%",
+                          f'<span class="{cls(g["ret"])}">{g["ret"]:+.2f}%</span>',
+                          f"{g['mdd']:.2f}%", num(g.get("calmar")), f"{g['expo']}%", tag],
+                         cls_name="hl" if tag else "")
+    grid4_note = (
+        "🚨 <b>四格入场完全相同</b>：均为 near=4 只做① M1×M3（0&lt;d_sup≤4% + 金叉M1×M3，②③放量分支关闭），"
+        "收益 hfq / 信号 raw / 成本单边 0.1%。唯一变量=<b>选线机制</b>(tight vs PL-CHWIDTH-001 宽度改善换线) × <b>离场口径</b>(009/008 vs 006)。"
+        "<br>🎯 <b>主推=widthgap+009/008</b>：收益比 tight 基准少 13pp，但回撤降 3.89pp、收益/回撤 20.74→25.39，风险效率更优。"
+        "<br>🚨 <b>006 两格收益相同</b>（47 笔 / +174.96%）：006 只认「近压制+死叉M12」，对选线机制不敏感，"
+        "换线后触发链逐笔一致；006 收益腰斩来自早卖截断右尾，非选线问题。"
+        "<br>非买卖建议；主档 TRENDROLL-005（三条OR near12）为独立基准，勿混读。")
+
+    # 离场口径对照（用户 2026-12-04：补图）——图走 P.exitNav（逐笔结算净值）；表走原 exit_sens。
+    exit_note = (
+        "五档离场均跑在<b>主档入场</b>（三条OR / near12，非四格的 near4 只做①）。"
+        "006/007 等价（「跌破支撑」死代码：支撑≤收盘 ⇒ d_sup≥0 恒成立）；"
+        "009 主档=死叉M12放量或M12向下＋M72无条件；009 去M72档回撤升到 45.24%；"
+        "008 近压制+死叉M72 最弱（+9.46%）。<b>图=逐笔结算净值（卖出日复利、起点100）</b>，"
+        "只做口径间形态对比，非逐日 mark-to-market；与四格对照为<b>两套不同入场基准</b>，不可横向混读。")
+
+    pair_rows = "".join(
+        tr([p[0], p[1], f"{p[2]}%",
+            f'<span class="{cls(p[3])}">{p[3]:+.2f}%</span>',
+            f"{p[4]:.2f}%", f"{p[5]}%", f"[{p[6][0]}, {p[6][1]}]"])
+        for p in payload["pairs"])
+
+    html = HTML_TMPL
+    repl = {
+        "__PAYLOAD__": json.dumps(payload, ensure_ascii=False, separators=(",", ":")),
+        "__NC__": str(mn["n"]),
+        "__NCANDLE__": str(d["funnel"]["candles"]),
+        "__NEP__": str(d["funnel"]["endpoints"]),
+        "__NCAND__": str(pdg["n_cand"]),
+        "__NTOP__": str(pdg["n_top"]),
+        "__NBOT__": str(pdg["n_bottom"]),
+        "__EPTOP__": str(sum(1 for e in d["syn_endpoints"] if e["kind"] == "top")),
+        "__EPBOT__": str(sum(1 for e in d["syn_endpoints"] if e["kind"] == "bottom")),
+        "__NSEGT__": str(max(0, sum(1 for e in d["syn_endpoints"] if e["kind"] == "top") - 1)),
+        "__NSEGB__": str(max(0, sum(1 for e in d["syn_endpoints"] if e["kind"] == "bottom") - 1)),
+        "__NSEG__": str(max(0, len(d["syn_endpoints"]) - 2)),
+        "__NPOOL__": str(len(payload.get("n4w", {}).get("channelPool", []))),
+        "__NP0__": str(sum(1 for h in payload.get("n4w", {}).get("channelPool", []) if h.get("skip") == 0)),
+        "__NPJ__": str(sum(1 for h in payload.get("n4w", {}).get("channelPool", []) if h.get("skip", 0) > 0)),
+        "__NPJ4__": str(sum(1 for h in payload.get("n4w", {}).get("channelPool", []) if 1 <= h.get("skip", 0) <= 4)),
+        "__NPJ6__": str(sum(1 for h in payload.get("n4w", {}).get("channelPool", []) if 5 <= h.get("skip", 0) <= 6)),
+        "__NSK4__": str(sum(1 for h in payload.get("n4w", {}).get("channelPool", []) if h.get("skip") == 4)),
+        "__NSK5__": str(sum(1 for h in payload.get("n4w", {}).get("channelPool", []) if h.get("skip") == 5)),
+        # 默认视图实际画的条数 = 每档「≥20日 + 存活降序取前12」之和（与 JS 端 MIN_DAYS/TOPN 一致）
+        "__NDEF__": str(sum(min(12, sum(1 for h in payload.get("n4w", {}).get("channelPool", [])
+                                       if h.get("skip") == _k and (h.get("days") or 0) >= 20)) for _k in (0, 4, 5))),
+        "__NTOPN__": "12",
+        "__NPART__": str(max(0, (len(d["syn_endpoints"]) - 4) * 2 + 4)),
+        "__NADJ__": str(pdg["n_adjacent"]),
+        "__NJUMP__": str(pdg["n_jump"]),
+        "__FB__": str(d["diag"]["selection_assert"]["fallback_res"]),
+        "__BARS__": str(d["diag"]["selection_assert"]["bars"]),
+        "__FBPCT__": str(d["diag"]["selection_assert"]["fallback_pct"]),
+        "__KPI__": kpi_html,
+        "__RULE__": rule,
+        "__CONCLUSION__": conclusion,
+        "__CURRENT__": current,
+        "__FUNNEL__": funnel,
+        "__EXITROWS__": exit_rows,
+        "__BASISROWS__": basis_rows,
+        "__LINEROWS__": line_rows,
+        "__SKIPROWS__": skip_rows,
+        "__WGSKIPROWS__": wg_skip_rows,
+        "__TOLROWS__": tol_rows,
+        "__TRADEROWS__": trade_rows,
+        "__POOLNOTE__": pool_note,
+        "__NJLINE__": str(len(d["pool_diag"].get("jump_lines", []))),
+        "__TOPHITROWS__": tophit_rows,
+        "__YEARLYROWS__": yearly_rows,
+        "__NEARTABLE__": near_table_rows,
+        "__M15ROWS__": m15_rows,
+        "__M15NOTE__": m15_note,
+        "__M13ROWS__": m13_rows,
+        "__M13NOTE__": m13_note,
+        "__GRID4ROWS__": grid4_rows,
+        "__GRID4NOTE__": grid4_note,
+        "__EXITNOTE__": exit_note,
+        "__N4KPI__": n4_kpi_html,
+        "__N4NOTE__": n4_note,
+        "__N4TRADEROWS__": n4_trade_rows,
+        "__N4N__": str(n4["n"]) if n4 else "0",
+        "__N4E6KPI__": n6_kpi_html,
+        "__N4E6NOTE__": n6_note,
+        "__N4E6TRADEROWS__": n6_trade_rows,
+        "__N4E6N__": str(n6["n"]) if n6 else "0",
+        "__N4WKPI__": nw_kpi_html,
+        "__N4WNOTE__": nw_note,
+        "__N4WTRADEROWS__": nw_trade_rows,
+        "__N4WN__": str(nw["n"]) if nw else "0",
+        "__N4W6KPI__": nw6_kpi_html,
+        "__N4W6NOTE__": nw6_note,
+        "__N4W6TRADEROWS__": nw6_trade_rows,
+        "__N4W6N__": str(nw6["n"]) if nw6 else "0",
+        "__PAIRROWS__": pair_rows,
+        "__META__": (f"数据：新浪 getKLineData（raw，{m['raw']['n']} 根）+ 腾讯 fqkline（hfq/qfq，{m['hfq']['n']} 根），"
+                     f"2010-01-04~2026-12-03；信号/线用不复权，收益用 hfq 后复权；成本单边 0.1%；"
+                     f"生成 {m['generated']}。非买卖建议。"),
+    }
+    for k, v in repl.items():
+        html = html.replace(k, v)
+    OUT.write_text(html, encoding="utf-8")
+    print("written", OUT, "bytes", len(html))
+
+
+HTML_TMPL = r"""<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>600406 国电南瑞 · rolling-trendline 长周期回测（600309 方法复用）</title>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+<style>
+:root{--bg:#f7f9fc;--card:#fff;--ink:#1f2733;--muted:#6b7688;--line:#e5e9f0;--blue:#2b5cff;--red:#d64545;--green:#2fa96b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;font-size:14px;line-height:1.55}
+.wrap{max-width:1400px;margin:0 auto;padding:24px 28px 60px}h1{font-size:23px;margin:0 0 6px}.sub{color:var(--muted);font-size:13px;margin-bottom:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-bottom:16px;box-shadow:0 2px 10px rgba(30,50,90,.04)}
+.boundary{background:#fff8ec;border:1px solid #f3dfb8;border-radius:8px;padding:11px 14px;font-size:13px;color:#7a5a20}
+.kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:14px 0}
+.kpi{background:#f9fbff;border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.kpi .v{font-size:21px;font-weight:700;color:var(--blue)}.kpi .l{font-size:12px;color:var(--muted);margin-top:3px}
+.chart{height:440px;margin-top:8px}.tblwrap{overflow:auto;max-height:520px;border:1px solid var(--line);border-radius:8px}
+table{border-collapse:collapse;width:100%;font-size:13px}th{position:sticky;top:0;background:#eef3fb;z-index:1;padding:8px 10px;text-align:left;white-space:nowrap;border-bottom:1px solid var(--line)}
+td{padding:7px 10px;border-bottom:1px solid #eef1f6;white-space:nowrap}tbody tr:nth-child(even){background:#fafbfd}
+.hl{background:#fff6e8 !important;font-weight:600}.hl2{background:#fdeedb !important;font-weight:600;box-shadow:inset 3px 0 0 #e08b2a}.badge{display:inline-block;padding:2px 7px;border-radius:5px;font-size:11px;font-weight:600}
+.up{color:var(--red)}.dn{color:var(--green)}
+.note{font-size:12px;color:var(--muted);margin-top:8px}.disc{font-size:12px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px;margin-top:24px}
+h2{font-size:16px;margin:0 0 12px}h3{font-size:14px;margin:18px 0 8px}
+.tabs{display:flex;gap:8px;margin-bottom:10px}.tabs button{border:1px solid var(--line);background:#f9fbff;border-radius:7px;padding:5px 12px;cursor:pointer;font-size:12px;color:var(--muted)}
+.tabs button.on{background:var(--blue);color:#fff;border-color:var(--blue)}
+.hide{display:none}
+.fold{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 20px;margin-bottom:16px;box-shadow:0 2px 10px rgba(30,50,90,.04)}
+.fold summary{cursor:pointer;font-weight:600;color:var(--blue);font-size:14px;list-style:none}
+.fold summary::-webkit-details-marker{display:none}
+.fold summary::before{content:'▸ '}
+.fold[open] summary::before{content:'▾ '}
+.fold summary:hover{text-decoration:underline}
+.foldinner{border:none!important;box-shadow:none!important;margin:10px 0 0!important;padding:0!important;background:transparent!important}
+</style></head><body><div class="wrap">
+<h1>600406 国电南瑞 · rolling-trendline 长周期回测</h1>
+<div class="sub">复用 600309-rolling-trendline 算法到 600406，🚨🚨🚨🚨 四次纠错：合成K线=真正 OHLC 蜡烛（非斜线）、端点日期=交叉前后高低点真实日（非 cross_date）、端点价=原始K线真实 high/low（非 close）、逐日最近线选压制/支撑（非 hits）+ 三条 OR 入场 + 死叉过滤离场。2010~2026，非买卖建议。</div>
+<div class="boundary" id="rule">__RULE__</div>
+<div class="kpis" id="kpis">__KPI__</div>
+<div class="card"><h2>结论（推导至 2026-12-03）</h2><div class="boundary">__CONCLUSION__</div>
+<div class="note" id="current">__CURRENT__</div></div>
+
+<div class="card"><h2>🎯 主推档：PL-CHWIDTH-001 宽度改善换线 + 009/008 离场（定档 M1×M3 near=4）</h2>
+<div class="kpis">__N4WKPI__</div>
+<div class="note">__N4WNOTE__</div>
+<div class="note">🚨 <b>2026-12-04 用户第四轮定档：同一对通道线 = 同一合成K线起点和结束点</b>。<b>压线 = 起点K线 high → 终点K线 high，撑线 = 起点K线 low → 终点K线 low</b>——两条线<b>共用完全相同的起止合成K线</b>（不是各选各的顶/底端点），所以天然共起共止、才成通道。端点价取自合成K线 OHLC 蜡烛的 high/low（<b>不是随意取价</b>），线由两端点在 <b>qfq 空间定直线、可向两端延长</b>，端点日的线价<b>精确等于该端点的 qfq 价</b>。<b>skip=0 = 相邻通道；skip≥1 = 跳线</b>（跳过中间 N 个端点；skip 计端点数不是K线根数）。<b>2026-12-04 第五轮：跳连 skip 先画两种收益最高的范围</b>——<b>skip≤4 = 定档档（52笔 / +369.64% / 回撤14.56%）</b>与 <b>skip≥5 = ALL 饱和档（52笔 / +374.37% / 回撤13.70%）</b>——<b>skip=6 完全可以，但它与 skip=5、skip=8、ALL 逐笔完全相同</b>（饱和点在 <b>skip=5</b>：候选线 143→224 一笔都不再改变），所以图上把 5-6 合并为「饱和层」画，不再拆更细。🚨 <b>2026-12-04 第六轮：跳线按 skip 精确分档，每档一个可关闭开关，默认只留有收益的档</b>——<b>skip0 相邻 __NP0__ 个</b>（灰，基线 +149.44%，默认开）、<b>skip1/2/3（杂线，+239.03% / +300.26% / +326.87%，默认关）</b>、<b>skip4 定档 __NSK4__ 个</b>（深紫，+369.64%，默认开）、<b>skip5 饱和 __NSK5__ 个</b>（<b>橙</b>，+374.37%，默认开）、<b>skip6（= skip5，重复叠色，默认关）</b>，全池共 <b>__NPOOL__ 个通道</b>。档内再按「已包住收盘 ≥20 日 + 存活天数降序」择优，每档最多 <b>__NTOPN__ 条</b>（短命线只活几天，是杂线，不画）；默认视图实际只画 <b>__NDEF__ 条通道</b>（全池 __NPOOL__ 条全画太密）。点图例第二行任一档位即可单独开关/查看该 skip 档。由 <b>dW/dt=b_u−b_l</b> 形成收敛三角 / 平行通道 / 扩张三角三形态。旧图两线各用各的端点区间（压 2021-12-24→2026-04-21、撑 2017-09-20→2020-05-25），不成通道，已降为可勾选虚线对照（默认关闭）。<br>
+🖱️ <b>图面</b>：标准日K线前复权(qfq) + <b>顶链</b>（__EPTOP__ 个顶端点相邻相连 = __NSEGT__ 段）+ <b>底链</b>（__EPBOT__ 个底端点相邻相连 = __NSEGB__ 段）共 <b>__NSEG__ 段</b>（与「合成K线顶顶/底底相连」图同源同数）+ <b>通道池</b>（相邻 + 跳线，每对同K线起止）+ <b>当前生效通道</b>（深紫/深青粗线）+ 买卖点（红三角入 / 绿三角离）。<b>选线</b>：通道须包住当日收盘，取「出生最近 + 宽度最窄」的一对；<b>纯判读层，不改 gate / 回测信号 / hfq 收益</b>。顶点 t*=W₀/−(b_u−b_l) 为<b>条件外推</b>（通道不变才成立），非时间预测。滚轮缩放 / 底部滑块看局部，图例可单独开关相邻 / 跳线。</div>
+<div class="chart" id="chart7" style="height:570px"></div>
+<details class="fold"><summary>主推档净值曲线对照（widthgap+009/008 vs tight 定档 vs 买入持有）</summary><div class="chart" id="chart7nav" style="height:320px"></div></details>
+<h3>完整四格交叉对照（入场恒为 near=4 只做① M1×M3）</h3>
+<div class="tblwrap"><table><thead><tr><th>选线</th><th>离场</th><th>笔数</th><th>胜率</th><th>收益</th><th>回撤</th><th>收益/回撤</th><th>在场%</th><th>标注</th></tr></thead><tbody>__GRID4ROWS__</tbody></table></div>
+<div class="note">__GRID4NOTE__</div>
+<details class="fold"><summary>主推档逐笔交易（__N4WN__ 笔）</summary><div class="tblwrap"><table><thead><tr><th>买入日</th><th>买入价</th><th>卖出日</th><th>卖出价</th><th>持仓日</th><th>收益</th><th>入场条件</th><th>离场原因</th><th>入场ds</th></tr></thead><tbody>__N4WTRADEROWS__</tbody></table></div></details></div>
+
+<div class="card"><h2>🚨 三要素：合成K线(OHLC蜡烛) + 端点 + 顶顶相连/底底相连</h2>
+<div class="note"><b>横轴 = 合成K线序号（1~__NCANDLE__）</b>，每根合成K线是<b>真正的 OHLC 蜡烛</b>：<b>红</b>=金叉（前低开→后高收）、<b>绿</b>=死叉（前高开→后低收），high=max(O,C)、low=min(O,C)。<b>① 合成K线</b>：共 __NCANDLE__ 根（不做包含处理）。<b>② 端点</b>：红点=顶、绿点=底（共 __NEP__ 个 = __EPTOP__ 顶 + __EPBOT__ 底），价=端点所在合成K线的 high/low（已还原真实高低点日）。🚨 <b>价格口径（用户 2026-12-04「图不对」纠错）：蜡烛与端点统一为前复权 qfq</b>——合成K线 O 按前点日、C 按后点日的 qfq/raw 收盘因子换算（实测 31/31 端点精确落在蜡烛 O/C 上，早期因子 0.03 是旧图蜡烛80 vs 端点5错位的根因），与下方主图口径一致；tooltip 同时给不复权 OHLC 对照。<b>③ 顶顶/底底相连</b>：橙线=顶端点相邻相连（__EPTOP__ 个顶连成 __NSEGT__ 段）、绿线=底端点相邻相连（__EPBOT__ 个底连成 __NSEGB__ 段），合计 __NSEG__ 段；端点参与 __NPART__ 次 = 中间(__NEP__−4)×2 + 首尾4×1（<b>非 __NEP__×2</b>，首尾各仅 1 邻居）。滚轮缩放。</div>
+<div class="chart" id="chart0" style="height:560px"></div></div>
+
+<div class="card"><h2>价格 + 动态压制线/支撑线 + 买卖点（标准日K线前复权 qfq）</h2>
+<div class="zoomhint">🖱️ <b>滚轮缩放</b> / <b>底部滑块拖动</b>查看局部。图例可单独开关各系列。 <label style="margin-left:14px;cursor:pointer"><input type="checkbox" id="onlyJump"> 只看跳连线（两两相连池）</label></div>
+<div class="note">🚨 <b>价格口径（用户 2026-12-04 定档）</b>：主图为<b>标准日K线前复权（qfq）</b>——红/绿蜡烛=真实每日 OHLC，压制/支撑线、端点、买卖点、跳连线均按<b>各自日期的 qfq/raw 收盘比</b>换算到同一前复权坐标（tooltip 同时给出不复权收盘对照）。<b>这是纯视觉换算，回测信号与 hfq 收益口径不变</b>。qfq 负价仅在 2010-01~03（回测区间 2012 起之外），已避开。<br>
+<b>淡紫虚线 = 顶链 T1→T15</b>、<b>淡青虚线 = 底链 B1→B16</b>（相邻端点折线，端点已还原到真实交易日）。<b>细虚线（半透明）= 跳连线全池</b>：skip≤4 同类型两两配对，共 __NJUMP__ 条跳连线按 0.35×~1.8×收盘<b>纯视觉裁剪</b>成 __NJLINE__ 段；<b>线在 C 端点确认后才进入候选池（回测无前视）</b>，图上为便于观察从 A 端点画起，长年延长到 200~300 元的部分不画（计算仍按全长延长）。勾选上方「只看跳连线」可单独检视 __NJUMP__ 条两两配对连线。<b>粗实线</b>=当前生效的压制线/支撑线：在所有已入池的线里，<b>先比「过几个同类型端点」（hits，越多越重要），hits 相同再取最贴近价格的一条</b>；压制须在收盘上方、支撑须在下方（只保留 压制≥支撑 顺序约束，不做比例过滤）。<b>收盘价越出两线不算画错</b>——突破压制/跌破支撑本身就是信号。红三角=入场（①近支撑 0~near%+<b>金叉M1×M4</b> ②金叉M12放量 ③金叉M72放量，三条 OR）；绿三角=离场，<b>不看线距</b>：MA5 死叉 MA12 当日<b>放量（量/前5日均量≥1.5）或 M12 向下</b>即离场（缩量+M12向上视为洗盘持有），另叠加 <b>MA5 死叉 MA72 无条件离场</b>。<br>
+🚨 <b>本标的口径差异</b>：600406 主档选线为 <b>tight（逐日最贴近价格）</b>而非 hits 优先——这是用户规则，与 600309 的 hits 选线不同；图上顶链/底链/跳连线/端点及「当前段粗实线」的选线逻辑沿用本标的规则，唯一与 600309 的重大差异是<b>价格轴改为前复权 qfq 蜡烛</b>（600309 原图用 raw 收盘折线）——因 600309 的 qfq 有 1398 根负价拖到 2016-08 无法用于主图，而 600406 的 qfq 负价仅在 2010-01~03（回测区间外）。__POOLNOTE__</div>
+<div class="chart" id="chart1" style="height:560px"></div>
+</div>
+
+<div class="card"><h2>净值曲线：策略 vs 买入持有（hfq，起点=100）</h2>
+<div class="chart" id="chart2" style="height:340px"></div></div>
+
+<details class="fold"><summary>合成K线 → ABC 漏斗</summary><div class="card foldinner"><h2>合成K线 → ABC 漏斗</h2><div class="note">__FUNNEL__</div></div></details>
+
+<details class="fold"><summary>near 全档（只做① M1×M5，逐 1% 扫 5~40%）</summary><div class="card foldinner"><h2>near 全档（只做① M1×M5，逐 1% 扫 5~40%）</h2>
+<div class="note">__M15NOTE__</div>
+<div class="tblwrap"><table><thead><tr><th>near</th><th>笔数</th><th>胜率</th><th>收益</th><th>回撤</th><th>收益/回撤</th><th>在场%</th><th>均持仓</th><th>覆盖日</th><th>胜率95%CI</th><th>前段 胜/收</th><th>后段 胜/收</th></tr></thead><tbody>__M15ROWS__</tbody></table></div></div></details>
+
+<details class="fold"><summary>near 全档（只做① M1×M3，逐 1% 扫 1~40%）</summary><div class="card foldinner"><h2>near 全档（只做① M1×M3，逐 1% 扫 1~40%）</h2>
+<div class="note">__M13NOTE__</div>
+<div class="tblwrap"><table><thead><tr><th>near</th><th>笔数</th><th>胜率</th><th>收益</th><th>回撤</th><th>收益/回撤</th><th>在场%</th><th>均持仓</th><th>覆盖日</th><th>胜率95%CI</th><th>前段 胜/收</th><th>后段 胜/收</th></tr></thead><tbody>__M13ROWS__</tbody></table></div></div></details>
+
+<details class="fold"><summary>🎯 定档详情：只做① M1×M3，near=4（用户 2026-12-04 圈定）</summary><div class="card foldinner"><h2>🎯 定档详情：只做① M1×M3，near=4（用户 2026-12-04 圈定）</h2>
+<div class="kpis">__N4KPI__</div>
+<div class="note">__N4NOTE__</div>
+<div class="chart" id="chart5" style="height:340px"></div>
+<h3>逐笔交易（定档，__N4N__ 笔）</h3>
+<div class="tblwrap"><table><thead><tr><th>买入日</th><th>买入价</th><th>卖出日</th><th>卖出价</th><th>持仓日</th><th>收益</th><th>入场条件</th><th>离场原因</th><th>入场ds</th></tr></thead><tbody>__N4TRADEROWS__</tbody></table></div></div></details>
+
+<details class="fold"><summary>只做①：M1~M5 两两组合（按胜率降序）</summary><div class="card foldinner"><h2>只做①：M1~M5 两两组合（按胜率降序）</h2>
+<div class="tabs"><button class="on" onclick="tabPair('chart')">图</button><button onclick="tabPair('table')">表</button></div>
+<div id="pairChart"><div class="chart" id="chart4" style="height:400px"></div></div>
+<div id="pairTable" class="tblwrap hide"><table><thead><tr><th>均线对</th><th>笔数</th><th>胜率</th><th>收益</th><th>回撤</th><th>在场</th><th>胜率95%CI</th></tr></thead><tbody>__PAIRROWS__</tbody></table></div>
+<div class="note">10 组共享同一支撑线与离场规则、笔数高度重叠；胜率 95%CI 全部重叠 → 组间差异不显著，仅作方向性证据。</div></div></details>
+
+<details class="fold"><summary>离场口径对照（含净值图）</summary><div class="card foldinner"><h2>离场口径对照（含净值图）</h2>
+<div class="chart" id="chart9" style="height:380px"></div>
+<div class="tblwrap"><table><thead><tr><th>口径</th><th>笔数</th><th>胜率</th><th>收益</th><th>超额</th><th>回撤</th><th>平均持仓</th></tr></thead><tbody>__EXITROWS__</tbody></table></div>
+<div class="note">__EXITNOTE__</div></div></details>
+
+<details class="fold"><summary>收益口径对照（🚨 qfq 负价禁用）</summary><div class="card foldinner"><h2>收益口径对照（🚨 qfq 负价禁用）</h2><div class="tblwrap"><table><thead><tr><th>口径</th><th>笔数</th><th>胜率</th><th>收益</th><th>基准</th><th>超额</th><th>回撤</th></tr></thead><tbody>__BASISROWS__</tbody></table></div></div></details>
+
+<details class="fold" open id="skim-sens"><summary>画法 / skip / 容差 敏感性</summary><div class="card foldinner"><h2>画法 / skip / 容差 敏感性</h2>
+<div class="note">🚨 第一行是<b>用户规则主档</b>（端点价真实 high/low + tight 最近线）；第 2/3/4 行分别是端点价 close、hits 选线、011 相邻线，均为<b>旧口径对照，非用户规则</b>，仅用于说明本次纠错的影响幅度。</div>
+<h3>画线口径</h3><div class="tblwrap"><table><thead><tr><th>口径</th><th>笔数</th><th>胜率</th><th>收益</th><th>超额</th><th>回撤</th><th>平均持仓</th></tr></thead><tbody>__LINEROWS__</tbody></table></div>
+<h3>跳连范围 skip</h3><div class="tblwrap"><table><thead><tr><th>skip</th><th>候选线</th><th>笔数</th><th>胜率</th><th>收益</th><th>超额</th><th>回撤</th><th>在场</th></tr></thead><tbody>__SKIPROWS__</tbody></table></div>
+<h3>🎯 主推档 skip 敏感性（widthgap 选线 + M1×M3 near=4 + 009/008 离场）· 图上两种高收益档</h3><div class="tblwrap"><table><thead><tr><th>skip</th><th>候选线</th><th>笔数</th><th>胜率</th><th>收益</th><th>超额</th><th>回撤</th><th>在场</th><th>图上档位</th></tr></thead><tbody>__WGSKIPROWS__</tbody></table></div>
+<div class="note">🚨 <b>与上一张表不同源</b>：上表=主档（tight 选线 + 三条OR + near12），本表=<b>主推档</b>（widthgap 选线 + 仅做① M1×M3 near=4 + 009/008 离场），<b>两组数字不可横向比</b>；skip=4 必须精确复现定档 <b>52 笔 / 55.8% / +369.64% / 回撤 14.56%</b>（自检通过）。<b>结论</b>：skip=0（只连相邻端点）仅 <b>+149.44% / 回撤 29.94%</b> → <b>跳连线是主推档收益的主要来源</b>（skip=4 比 skip=0 多 220.20pp、回撤少 15.38pp）；skip 2→4 是边际最陡的一段（+69.38pp、回撤 −9.90pp）；<b>饱和点在 skip=5 就已出现</b>——skip=5（143 候选）/ skip=6（160）/ skip=8（188）/ ALL（224）四档<b>逐笔完全相同</b>（均 52 笔 / 55.8% / +374.37% / 回撤 13.70%），相对 skip=4 仅多 <b>+4.73pp、回撤 −0.86pp</b>；候选线从 124 一路涨到 224 都<b>不再改变任何一笔交易</b>。⇒ <b>skip=6 可以用，收益与 ALL 一模一样</b>（不存在「skip 越大越好」的继续改善），而定档 skip=4 是「吃完跳连红利又不过度放宽」的拐点。<br>🎨 <b>图上只画这两档</b>（用户 2026-12-04「跳连范围 skip 先两种收益高的表现在图上」）：<b>档A = skip≤4 定档</b>（紫/青层，__NPJ4__ 个跳线通道），<b>档B = skip≥5 饱和</b>（<b>橙色层</b>，__NPJ6__ 个 = skip5-6 相对定档新增的边际通道；skip5/6/8/ALL 结果全等）；skip0 相邻 __NP0__ 个保留为极淡基线层。三档可在图例单独开关。</div>
+<h3>画法附加参数敏感性（容差；tight 最近线选法不依赖容差，仅作对照）</h3><div class="tblwrap"><table><thead><tr><th>容差</th><th>笔数</th><th>胜率</th><th>收益</th><th>超额</th><th>回撤</th><th>在场</th></tr></thead><tbody>__TOLROWS__</tbody></table></div></div></details>
+
+<details class="fold"><summary>分年统计（主档）</summary><div class="card foldinner"><h2>分年统计（主档）</h2><div class="tblwrap"><table><thead><tr><th>年份</th><th>笔数</th><th>胜率</th><th>收益合计</th></tr></thead><tbody>__YEARLYROWS__</tbody></table></div></div></details>
+
+<details class="fold"><summary>逐笔交易（主档，__NC__ 笔）</summary><div class="card foldinner"><h2>逐笔交易（主档，__NC__ 笔）</h2><div class="tblwrap"><table><thead><tr><th>买入日</th><th>买入价</th><th>卖出日</th><th>卖出价</th><th>持仓日</th><th>收益</th><th>入场条件</th><th>离场原因</th><th>入场ds</th></tr></thead><tbody>__TRADEROWS__</tbody></table></div></div></details>
+
+<div class="disc">__META__
+<div style="margin-top:10px"><b>免责声明</b>：以上内容基于公开数据和量化分析，仅供参考，不构成投资建议。市场有风险，投资需谨慎。任何投资决策应结合个人风险承受能力、资金状况和投资目标独立判断，必要时咨询持牌专业机构。过往表现不预示未来收益。</div></div>
+</div>
+<script>
+const P = __PAYLOAD__;
+function c0(){
+  // 🚨 用户四次纠错：横轴=合成K线序号(1~129)，合成K线必须是真正的 OHLC 蜡烛（不是斜线！）
+  // 金叉=前低开后高收(红)、死叉=前高开后低收(绿)；端点按 syn_idx 定位；顶顶/底底相连=相邻端点折线
+  const CD=P.candles, EP=P.endpoints, n=CD.length;
+  const cats=CD.map((c,i)=>String(i+1));
+  const ohlc=CD.map(c=>[c.o,c.c,c.l,c.h]);   // ECharts candlestick: [open,close,lowest,highest]
+  const tops=EP.filter(e=>e.kind==='top').map(e=>({x:e.syn_idx-1,v:e.price,d:e.date})).sort((a,b)=>a.x-b.x);
+  const bots=EP.filter(e=>e.kind==='bottom').map(e=>({x:e.syn_idx-1,v:e.price,d:e.date})).sort((a,b)=>a.x-b.x);
+  // 相邻端点折线（万华口径）：顶端点连成 n_top-1 段、底端点连成 n_bot-1 段
+  const topLine=Array(n).fill(null), botLine=Array(n).fill(null);
+  tops.forEach(e=>topLine[e.x]=e.v); bots.forEach(e=>botLine[e.x]=e.v);
+  const S=[
+    {name:'合成K线',type:'candlestick',data:ohlc,
+     itemStyle:{color:'#d64545',color0:'#2fa96b',borderColor:'#d64545',borderColor0:'#2fa96b'},z:3},
+    {name:'顶顶相连',type:'line',data:topLine,connectNulls:true,showSymbol:false,
+     lineStyle:{width:1.6,color:'#e08b2a'},silent:true,z:2},
+    {name:'底底相连',type:'line',data:botLine,connectNulls:true,showSymbol:false,
+     lineStyle:{width:1.6,color:'#2fa96b'},silent:true,z:2},
+    {name:'顶端点',type:'scatter',data:tops.map(e=>[e.x,e.v]),symbolSize:9,itemStyle:{color:'#d64545'},z:6},
+    {name:'底端点',type:'scatter',data:bots.map(e=>[e.x,e.v]),symbolSize:9,itemStyle:{color:'#2fa96b'},z:6}
+  ];
+  echarts.init(document.getElementById('chart0')).setOption({
+    animation:false,
+    tooltip:{trigger:'axis',axisPointer:{type:'cross'},formatter:ps=>{
+      const i=ps[0].dataIndex,c=CD[i]; if(!c) return '';
+      return '#'+c.idx+' '+c.date+' '+c.type+'<br>前复权 O '+c.o+' / H '+c.h+' / L '+c.l+' / C '+c.c+
+             '<br>不复权 O '+c.o_raw+' / H '+c.h_raw+' / L '+c.l_raw+' / C '+c.c_raw+
+             '<br>前 '+c.s+' → 后 '+c.e;}},
+    legend:{data:S.map(s=>s.name),top:4,textStyle:{fontSize:11}},
+    grid:{left:56,right:24,top:44,bottom:56},
+    xAxis:{type:'category',data:cats,name:'合成K线序号',axisLabel:{interval:4,fontSize:10}},
+    yAxis:{type:'value',scale:true,name:'价格(前复权qfq)',splitLine:{lineStyle:{type:'dashed'}}},
+    dataZoom:[{type:'inside'},{type:'slider',height:18,bottom:6}],
+    series:S},true);
+}
+function c1(){
+  // 用户 2026-12-04 定档：标准日K线前复权(qfq)。蜡烛=qfq真实OHLC；线/端点/买卖点/跳连线按各自日期收盘因子换算
+  const A=P.A, EP=P.endpoints, TQ=P.tradesQ;
+  const TK=EP.filter(e=>e.kind==='top'), BK=EP.filter(e=>e.kind==='bottom');
+  const ent=TQ.map(t=>({name:'入场',value:[t.e,t.ep_q],itemStyle:{color:'#d64545'}}));
+  const ext=TQ.map(t=>({name:'离场',value:[t.x,t.xp_q],itemStyle:{color:'#2fa96b'}}));
+  const didx={};A.forEach((s,i)=>didx[s.date]=i);
+  const tlineD=new Array(A.length).fill(null), blineD=new Array(A.length).fill(null);
+  const tptsD=[], bptsD=[];
+  TK.forEach((e,i)=>{const k=didx[e.date]; if(k!==undefined){tlineD[k]=e.price; tptsD.push({value:[k,e.price],label:{show:true,formatter:'T'+(i+1),position:'top',fontSize:9,color:'#b23a8e',fontWeight:'bold'}});}});
+  BK.forEach((e,i)=>{const k=didx[e.date]; if(k!==undefined){blineD[k]=e.price; bptsD.push({value:[k,e.price],label:{show:true,formatter:'B'+(i+1),position:'bottom',fontSize:9,color:'#00838f',fontWeight:'bold'}});}});
+  // 当前压制/支撑线：换段当天断开，避免新端点确认时出现垂直跳变竖线
+  const resArr=A.map((s,i)=>{
+    if(s.res==null) return null;
+    const p=i>0?A[i-1]:null;
+    if(p&&p.res!=null&&(p.res_A!==s.res_A||p.res_C!==s.res_C)) return null;
+    return s.res;
+  });
+  const supArr=A.map((s,i)=>{
+    if(s.sup==null) return null;
+    const p=i>0?A[i-1]:null;
+    if(p&&p.sup!=null&&(p.sup_A!==s.sup_A||p.sup_C!==s.sup_C)) return null;
+    return s.sup;
+  });
+  const ymax=Math.ceil(A.reduce((m,x)=>Math.max(m,x.ohlc?x.ohlc[3]:x.close),0)*1.22);
+  const chart=echarts.init(document.getElementById('chart1'));
+  chart.setOption({animation:false,
+    tooltip:{trigger:'axis',axisPointer:{type:'cross'},formatter:ps=>{const i=ps[0].dataIndex,s=A[i];
+      const k=s.ohlc?'<br>前复权 OHLC '+s.ohlc[1].toFixed(2)+' / '+s.ohlc[2].toFixed(2)+'~'+s.ohlc[3].toFixed(2)+'<br>不复权收 '+s.close_raw.toFixed(2):'';
+      if(s.res===null||s.res===undefined) return s.date+'<br>前复权收 '+s.close.toFixed(2)+k+'<br><b style="color:#b23a8e">线未成形（顶链/底链至少各需两个已确认端点）</b>';
+      return s.date+'<br>前复权收 '+s.close.toFixed(2)+k+'<br>压制线(qfq) '+s.res.toFixed(2)+' ('+s.res_A+'→'+s.res_C+')<br>支撑线(qfq) '+s.sup.toFixed(2)+' ('+s.sup_A+'→'+s.sup_C+')<br>d_sup '+s.d_sup+'% / d_res '+s.d_res+'%<br>状态 '+(s.pos?'持仓':'空仓')+' · 净值 '+s.nav.toFixed(4);}},
+    legend:{data:['日K线(qfq前复权)','顶链','底链','顶端点','底端点','压制线(当前段)','支撑线(当前段)','入场','离场','跳连线'],top:4,type:'scroll',textStyle:{fontSize:11}},
+    grid:{left:56,right:28,top:44,bottom:130},
+    xAxis:{type:'category',data:A.map(s=>s.date),axisLabel:{fontSize:10,hideOverlap:true}},
+    yAxis:{scale:true,max:ymax,splitLine:{lineStyle:{type:'dashed'}},name:'价(前复权)',nameTextStyle:{fontSize:10}},
+    dataZoom:[
+      {type:'inside',xAxisIndex:0,start:0,end:100,zoomOnMouseWheel:true,moveOnMouseMove:true,moveOnMouseWheel:false},
+      {type:'slider',xAxisIndex:0,start:0,end:100,height:26,bottom:52,brushSelect:true,
+       dataBackground:{lineStyle:{color:'#9fb3d9'},areaStyle:{color:'#e3ebf9'}},
+       selectedDataBackground:{lineStyle:{color:'#2b5cff'},areaStyle:{color:'#d5e2ff'}},
+       handleStyle:{color:'#2b5cff'},fillerColor:'rgba(43,92,255,.12)'},
+      {type:'slider',xAxisIndex:0,start:0,end:100,height:16,bottom:14,showDetail:false,brushSelect:false,
+       dataBackground:{lineStyle:{color:'#c7d2e5'},areaStyle:{color:'#eef2f8'}},handleSize:'80%',handleStyle:{color:'#7f8ea8'},fillerColor:'rgba(120,140,175,.10)'}
+    ],
+    toolbox:{right:16,top:2,feature:{restore:{title:'重置'},dataZoom:{title:'框选缩放',yAxisIndex:'none'}}},
+    series:[{name:'日K线(qfq前复权)',type:'candlestick',data:A.map(s=>s.ohlc||'-'),barWidth:4,
+      itemStyle:{color:'#d64545',color0:'#2fa96b',borderColor:'#d64545',borderColor0:'#2fa96b'},z:1},
+      {name:'顶链',type:'line',data:tlineD,connectNulls:true,showSymbol:false,lineStyle:{width:1.6,type:'dashed',opacity:.85,color:'#b23a8e'},z:3},
+      {name:'底链',type:'line',data:blineD,connectNulls:true,showSymbol:false,lineStyle:{width:1.6,type:'dashed',opacity:.85,color:'#00838f'},z:3},
+      {name:'顶端点',type:'scatter',data:tptsD,symbolSize:9,itemStyle:{color:'#b23a8e',borderColor:'#fff',borderWidth:1},z:7},
+      {name:'底端点',type:'scatter',data:bptsD,symbolSize:9,itemStyle:{color:'#00838f',borderColor:'#fff',borderWidth:1},z:7},
+      {name:'压制线(当前段)',type:'line',data:resArr,showSymbol:false,connectNulls:false,lineStyle:{width:2.2,color:'#b23a8e'},z:5},
+      {name:'支撑线(当前段)',type:'line',data:supArr,showSymbol:false,connectNulls:false,lineStyle:{width:2.2,color:'#00838f'},z:5},
+      {name:'入场',type:'scatter',data:ent,symbol:'triangle',symbolSize:13,z:8},
+      {name:'离场',type:'scatter',data:ext,symbol:'triangle',symbolRotate:180,symbolSize:13,z:8},
+      ...P.jumpLines.map(l=>({name:'跳连线',type:'line',showSymbol:false,silent:true,
+        data:[[l.sdate,l.spx_q],[l.edate,l.epx_q]],connectNulls:false,z:2,
+        lineStyle:{color:l.kind==='top'?'#b23a8e':'#00838f',width:1.3,type:'dashed',opacity:.6}}))
+    ]},true);
+  // 「只看跳连线」开关：优雅地用 legend select/unselect，不动缩放状态
+  const hideNames=['日K线(qfq前复权)','顶链','底链','顶端点','底端点','压制线(当前段)','支撑线(当前段)','入场','离场'];
+  const tog=document.getElementById('onlyJump');
+  if(tog) tog.addEventListener('change',e=>{
+    hideNames.forEach(n=>chart.dispatchAction({type:e.target.checked?'legendUnSelect':'legendSelect',name:n}));
+  });
+}
+function c2(){
+  echarts.init(document.getElementById('chart2')).setOption({
+    tooltip:{trigger:'axis'}, legend:{data:['策略净值','买入持有']},
+    xAxis:{type:'category',data:P.dates}, yAxis:{type:'value',name:'净值(起点100)'},
+    series:[
+      {name:'策略净值',type:'line',data:P.nav,showSymbol:false,lineStyle:{width:1.6,color:'#2b5cff'},itemStyle:{color:'#2b5cff'}},
+      {name:'买入持有',type:'line',data:P.bench,showSymbol:false,lineStyle:{width:1.2,color:'#9aa3b2'},itemStyle:{color:'#9aa3b2'}}
+    ]
+  });
+}
+function c3(){
+  // near 全档已改为详细表格（与 M1×M3 同构）；原 chart3 容器移除，此处保留函数占位避免引用报错。
+}
+function c4(){
+  echarts.init(document.getElementById('chart4')).setOption({
+    tooltip:{trigger:'axis'}, legend:{data:['胜率%','收益%']},
+    grid:{left:70}, xAxis:{type:'value'}, yAxis:{type:'category',data:P.pairs.map(r=>r[0])},
+    series:[
+      {name:'胜率%',type:'bar',data:P.pairs.map(r=>r[2]),itemStyle:{color:'#2b5cff'}},
+      {name:'收益%',type:'bar',data:P.pairs.map(r=>r[3]),itemStyle:{color:'#d64545'}}
+    ]
+  });
+}
+function c5(){
+  if(!P.n4) return;
+  echarts.init(document.getElementById('chart5')).setOption({
+    tooltip:{trigger:'axis'}, legend:{data:['定档净值(near4)','买入持有']},
+    grid:{left:56,right:24,top:40,bottom:48},
+    xAxis:{type:'category',data:P.n4.dates,axisLabel:{fontSize:10,hideOverlap:true}},
+    yAxis:{type:'value',name:'净值(起点100)',scale:true},
+    dataZoom:[{type:'inside'},{type:'slider',height:16,bottom:6}],
+    series:[
+      {name:'定档净值(near4)',type:'line',data:P.n4.nav,showSymbol:false,lineStyle:{width:1.7,color:'#d64545'},itemStyle:{color:'#d64545'}},
+      {name:'买入持有',type:'line',data:P.n4.benchSeries,showSymbol:false,lineStyle:{width:1.2,color:'#9aa3b2'},itemStyle:{color:'#9aa3b2'}}
+    ]
+  });
+}
+function c6(){
+  if(!P.n4e6) return;
+  echarts.init(document.getElementById('chart6')).setOption({
+    tooltip:{trigger:'axis'}, legend:{data:['006离场净值(near4)','009+008主档定档','买入持有']},
+    grid:{left:56,right:24,top:40,bottom:48},
+    xAxis:{type:'category',data:P.n4e6.dates,axisLabel:{fontSize:10,hideOverlap:true}},
+    yAxis:{type:'value',name:'净值(起点100)',scale:true},
+    dataZoom:[{type:'inside'},{type:'slider',height:16,bottom:6}],
+    series:[
+      {name:'006离场净值(near4)',type:'line',data:P.n4e6.nav,showSymbol:false,lineStyle:{width:1.7,color:'#2f8f6b'},itemStyle:{color:'#2f8f6b'}},
+      ...(P.n4?[{name:'009+008主档定档',type:'line',data:P.n4.nav,showSymbol:false,lineStyle:{width:1.3,color:'#d64545',type:'dashed'},itemStyle:{color:'#d64545'}}]:[]),
+      {name:'买入持有',type:'line',data:P.n4e6.benchSeries,showSymbol:false,lineStyle:{width:1.2,color:'#9aa3b2'},itemStyle:{color:'#9aa3b2'}}
+    ]
+  });
+}
+function c7(){
+  // 🚨 2026-12-04 用户第四轮定档（PL-CHWIDTH-001 终态）：
+  // 「同一对通道线 = 同一合成K线起点和结束点」—— 压线 = 起点K线h→终点K线h，
+  // 撑线 = 起点K线l→终点K线l，两条线共用完全相同的起止K线，天然共起共止；
+  // 相邻（skip=0）与跳线（skip≥1）都画，跳线单独一层，可单独开关。
+  const W=P.n4w; if(!W||!W.A) return;
+  const A=W.A, TQ=W.tradesQ||[], CH=W.channel||[];
+  const ent=TQ.map(t=>({name:'入场',value:[t.e,t.ep_q],itemStyle:{color:'#d64545'}}));
+  const ext=TQ.map(t=>({name:'离场',value:[t.x,t.xp_q],itemStyle:{color:'#2fa96b'}}));
+  const didx={}; A.forEach((s,i)=>didx[s.date]=i);
+  let LAST=null; for(let i=CH.length-1;i>=0;i--){ if(CH[i]){LAST=CH[i];break;} }
+  const chU=(LAST&&LAST.uSeries)?LAST.uSeries:A.map(()=>null);
+  const chL=(LAST&&LAST.lSeries)?LAST.lSeries:A.map(()=>null);
+  // 实线只在「两端点之间」；端点之外由虚线延长（避免暗示通道从起点一直有效到今天）
+  const iEnd=LAST?didx[LAST.dEnd]:null;
+  if(iEnd!=null){ for(let i=iEnd+1;i<chU.length;i++){ chU[i]=null; chL[i]=null; } }
+  const chUE=(LAST&&LAST.uExt)?LAST.uExt:A.map(()=>null);
+  const chLE=(LAST&&LAST.lExt)?LAST.lExt:A.map(()=>null);
+  const CC=W.channelChain||{tops:[],bots:[]};
+  const topLine=CC.tops.map(e=>[e.date,e.v]);
+  const botLine=CC.bots.map(e=>[e.date,e.v]);
+  // 通道池：每个通道 = 一对同起止合成K线（压=hh / 撑=ll）。
+  // 🚨 用户 2026-12-04：跳连 skip 先画两种收益最高的范围 —— skip≤4（定档 +369.64%）与 skip≤6=ALL（饱和 +374.37%），
+  //    故分三档：skip0 相邻（基线 +149.44%）/ skip1-4 定档跳线 / skip5-6 饱和边际（ALL 相对定档新增的层）。
+  // 🚨 2026-12-04 第六轮（用户：跳线太多需要精减，经过端点多+收益高的候选线才有效，每种 skip 加一个可关闭开关）：
+  // ⇒ 按 skip 精确分档（0~6 各一个 series，压+撑合并同色 = 一对通道），每档在图例里**单独可开关**；
+  // ⇒ 默认只开「有效档」= skip0 基线 + skip4 定档(+369.64%) + skip5 饱和(+374.37%)，
+  //    skip1/2/3（低档杂线，收益仅 +239~327%）与 skip6（=skip5，重复叠色）默认关，勾一下即可查看。
+  const POOL=W.channelPool||[];
+  const SKIPMETA={
+    0:{c:'rgba(122,134,162,0.40)',w:1.1,tag:'skip0 相邻',ret:'+149.44%'},
+    1:{c:'rgba(178,58,142,0.15)',w:1.0,tag:'skip1',ret:'+239.03%'},
+    2:{c:'rgba(178,58,142,0.19)',w:1.0,tag:'skip2',ret:'+300.26%'},
+    3:{c:'rgba(178,58,142,0.23)',w:1.0,tag:'skip3',ret:'+326.87%'},
+    4:{c:'rgba(142,31,111,0.52)',w:1.4,tag:'skip4 定档',ret:'+369.64%'},
+    5:{c:'rgba(224,139,42,0.60)',w:1.5,tag:'skip5 饱和',ret:'+374.37%'},
+    6:{c:'rgba(196,109,20,0.32)',w:1.2,tag:'skip6(=skip5)',ret:'+374.37%'}
+  };
+  const bySkip={}; POOL.forEach(h=>{(bySkip[h.skip]=bySkip[h.skip]||[]).push(h);});
+  // 🚨 档内再精减：只留「有效候选线」= 已包住收盘 ≥20 日（短命线只活几天，是杂线），
+  //    并按存活天数降序取前 TOPN 条（默认 12）；数据仍全量留在 channelPool，不删任何回测依据。
+  const MIN_DAYS=20, TOPN=12;
+  const pickOf={};
+  Object.keys(bySkip).forEach(k=>{
+    const arr=bySkip[k].filter(h=>(h.days||0)>=MIN_DAYS).sort((a,b)=>(b.days||0)-(a.days||0));
+    pickOf[k]=arr.slice(0,TOPN);
+  });
+  function skipName(k){const n=pickOf[k].length;
+    return SKIPMETA[k].tag+'·'+n+'条 '+SKIPMETA[k].ret.replace(/\.\d+%/,'%');}
+  function skipData(k){const a=[];pickOf[k].forEach(h=>{a.push([h.d0,h.u1],[h.d1,h.u2],null,[h.d0,h.l1],[h.d1,h.l2],null);});return a;}
+  const SKIPS=[0,1,2,3,4,5,6].filter(k=>pickOf[k]&&pickOf[k].length);
+  const skipSeries=SKIPS.map(k=>({name:skipName(k),type:'line',data:skipData(k),showSymbol:false,
+    connectNulls:false,silent:true,lineStyle:{width:SKIPMETA[k].w,color:SKIPMETA[k].c},z:3}));
+  const skipSel={}; SKIPS.forEach(k=>{skipSel[skipName(k)]=(k===0||k===4||k===5);});
+  const resArr=A.map((s,i)=>{ if(s.res==null) return null;
+    const p=i>0?A[i-1]:null; if(p&&p.res!=null&&(p.res_A!==s.res_A||p.res_C!==s.res_C)) return null; return s.res;});
+  const supArr=A.map((s,i)=>{ if(s.sup==null) return null;
+    const p=i>0?A[i-1]:null; if(p&&p.sup!=null&&(p.sup_A!==s.sup_A||p.sup_C!==s.sup_C)) return null; return s.sup;});
+  const ymax=Math.ceil(A.reduce((m,x)=>Math.max(m,x.ohlc?x.ohlc[3]:x.close),0)*1.22);
+  const ZSTART=0;
+  const chart=echarts.init(document.getElementById('chart7'));
+  // 🚨 两层图例（2026-12-04 第五轮）：一层价格结构，一层「通道池三档」，避免 19 项挤成 1/3 滚动条
+  const N1=['日K线(qfq)','顶端点','底端点','顶链','底链',
+            '当前通道压线','当前通道撑线','压线延长(虚线)','撑线延长(虚线)','入场','离场',
+            '旧逐日压制(关)','旧逐日支撑(关)'];
+  // 通道池第二行图例 = 每个 skip 档一项（可单独勾选/关闭）
+  const N2=SKIPS.map(k=>skipName(k));
+  const SEL={'顶端点':true,'底端点':true,'顶链':true,'底链':true,
+    '当前通道压线':true,'当前通道撑线':true,'压线延长(虚线)':true,'撑线延长(虚线)':true,
+    '旧逐日压制(关)':false,'旧逐日支撑(关)':false};
+  Object.keys(skipSel).forEach(k=>{SEL[k]=skipSel[k];});
+  chart.setOption({animation:false,
+    tooltip:{trigger:'axis',axisPointer:{type:'cross'},formatter:ps=>{const i=ps[0].dataIndex,s=A[i],ci=CH[i];
+      const k=s.ohlc?'<br>前复权 OHLC '+s.ohlc[1].toFixed(2)+' / '+s.ohlc[2].toFixed(2)+'~'+s.ohlc[3].toFixed(2)+'<br>不复权收 '+s.close_raw.toFixed(2):'';
+      const ch=ci?('<br><b style="color:#6b3fa0">通道 '+ci.tag+'（skip='+ci.skip+'）· '+ci.shape+'</b><br>压 '+ci.u1+' / 撑 '+ci.l1+' · W '+ci.w+'元 · dW/dt '+ci.dw+(ci.tstar?' · 条件顶点 '+ci.tstar+'日':'')+'<br>'+ci.ends):'<br><b style="color:#b23a8e">通道未成形（合成K线端点不足）</b>';
+      const old=(s.res!=null)?('<br><span style="color:#9aa3b2">旧逐日线：压 '+s.res.toFixed(2)+' / 撑 '+s.sup.toFixed(2)+'</span>'):'';
+      return s.date+'<br>前复权收 '+s.close.toFixed(2)+k+ch+old+'<br>状态 '+(s.pos?'持仓':'空仓');}},
+    legend:[
+      {data:N1,top:2,left:52,type:'scroll',itemWidth:13,itemHeight:8,itemGap:9,textStyle:{fontSize:10},selected:SEL},
+      {data:N2,top:20,left:52,type:'scroll',itemWidth:13,itemHeight:8,itemGap:9,textStyle:{fontSize:10},selected:SEL}
+    ],
+    grid:{left:56,right:28,top:62,bottom:88},
+    xAxis:{type:'category',data:A.map(s=>s.date),axisLabel:{fontSize:10,hideOverlap:true}},
+    yAxis:{scale:true,max:ymax,splitLine:{lineStyle:{type:'dashed'}},name:'价(前复权)',nameTextStyle:{fontSize:10}},
+    dataZoom:[
+      {type:'inside',xAxisIndex:0,start:ZSTART,end:100,zoomOnMouseWheel:true,moveOnMouseMove:false,moveOnMouseWheel:false},
+      {type:'slider',xAxisIndex:0,start:ZSTART,end:100,height:28,bottom:22,brushSelect:true,
+       dataBackground:{lineStyle:{color:'#9fb3d9'},areaStyle:{color:'#e3ebf9'}},
+       selectedDataBackground:{lineStyle:{color:'#2b5cff'},areaStyle:{color:'#d5e2ff'}},
+       handleStyle:{color:'#2b5cff'},fillerColor:'rgba(43,92,255,.12)',showDetail:true}
+    ],
+    toolbox:{right:8,top:2,feature:{restore:{title:'重置'},dataZoom:{title:'框选缩放',yAxisIndex:'none'}}},
+    series:[{name:'日K线(qfq)',type:'candlestick',data:A.map(s=>s.ohlc||'-'),barWidth:4,
+      itemStyle:{color:'#d64545',color0:'#2fa96b',borderColor:'#d64545',borderColor0:'#2fa96b'},z:1},
+      {name:'顶端点',type:'scatter',data:CC.tops.map(e=>[e.date,e.v]),symbolSize:8,itemStyle:{color:'#b23a8e',borderColor:'#fff',borderWidth:1},z:7},
+      {name:'底端点',type:'scatter',data:CC.bots.map(e=>[e.date,e.v]),symbolSize:8,itemStyle:{color:'#00838f',borderColor:'#fff',borderWidth:1},z:7},
+      {name:'顶链',type:'line',data:topLine,showSymbol:false,connectNulls:false,lineStyle:{width:1.3,color:'rgba(178,58,142,0.72)'},z:5},
+      {name:'底链',type:'line',data:botLine,showSymbol:false,connectNulls:false,lineStyle:{width:1.3,color:'rgba(0,131,143,0.72)'},z:5},
+      ...skipSeries,
+      {name:'当前通道压线',type:'line',data:chU,showSymbol:false,connectNulls:false,lineStyle:{width:2.8,color:'#8e1f6f'},z:6},
+      {name:'当前通道撑线',type:'line',data:chL,showSymbol:false,connectNulls:false,lineStyle:{width:2.8,color:'#00646e'},z:6},
+      {name:'压线延长(虚线)',type:'line',data:chUE,showSymbol:false,connectNulls:false,lineStyle:{width:1.6,color:'#8e1f6f',type:'dashed'},z:6},
+      {name:'撑线延长(虚线)',type:'line',data:chLE,showSymbol:false,connectNulls:false,lineStyle:{width:1.6,color:'#00646e',type:'dashed'},z:6},
+      {name:'旧逐日压制(关)',type:'line',data:resArr,showSymbol:false,connectNulls:false,lineStyle:{width:1.4,color:'#d7a9c8',type:'dashed'},z:4},
+      {name:'旧逐日支撑(关)',type:'line',data:supArr,showSymbol:false,connectNulls:false,lineStyle:{width:1.4,color:'#9ed0d4',type:'dashed'},z:4},
+      {name:'入场',type:'scatter',data:ent,symbol:'triangle',symbolSize:13,z:8},
+      {name:'离场',type:'scatter',data:ext,symbol:'triangle',symbolRotate:180,symbolSize:13,z:8}
+    ]},true);
+}
+function c7nav(){
+  // 净值曲线对照保留：折叠区，避免改图后丢失原主推档 vs tight vs 买入持有对比
+  const W=P.n4w; if(!W) return;
+  const el=document.getElementById('chart7nav'); if(!el) return;
+  echarts.init(el).setOption({
+    tooltip:{trigger:'axis'}, legend:{data:['宽度改善换线(tau15)','tight主档定档','买入持有']},
+    grid:{left:56,right:24,top:40,bottom:48},
+    xAxis:{type:'category',data:W.dates,axisLabel:{fontSize:10,hideOverlap:true}},
+    yAxis:{type:'value',name:'净值(起点100)',scale:true},
+    dataZoom:[{type:'inside'},{type:'slider',height:16,bottom:6}],
+    series:[
+      {name:'宽度改善换线(tau15)',type:'line',data:W.nav,showSymbol:false,lineStyle:{width:1.7,color:'#3a7d99'},itemStyle:{color:'#3a7d99'}},
+      ...(P.n4?[{name:'tight主档定档',type:'line',data:P.n4.nav,showSymbol:false,lineStyle:{width:1.3,color:'#d64545',type:'dashed'},itemStyle:{color:'#d64545'}}]:[]),
+      {name:'买入持有',type:'line',data:W.benchSeries,showSymbol:false,lineStyle:{width:1.2,color:'#9aa3b2'},itemStyle:{color:'#9aa3b2'}}
+    ]
+  });
+}
+function c8(){
+  if(!P.n4w6) return;
+  echarts.init(document.getElementById('chart8')).setOption({
+    tooltip:{trigger:'axis'}, legend:{data:['widthgap+006','widthgap+009/008','tight+006','买入持有']},
+    grid:{left:56,right:24,top:40,bottom:48},
+    xAxis:{type:'category',data:P.n4w6.dates,axisLabel:{fontSize:10,hideOverlap:true}},
+    yAxis:{type:'value',name:'净值(起点100)',scale:true},
+    dataZoom:[{type:'inside'},{type:'slider',height:16,bottom:6}],
+    series:[
+      {name:'widthgap+006',type:'line',data:P.n4w6.nav,showSymbol:false,lineStyle:{width:1.7,color:'#8a6bb0'},itemStyle:{color:'#8a6bb0'}},
+      ...(P.n4w?[{name:'widthgap+009/008',type:'line',data:P.n4w.nav,showSymbol:false,lineStyle:{width:1.3,color:'#3a7d99',type:'dashed'},itemStyle:{color:'#3a7d99'}}]:[]),
+      ...(P.n4e6?[{name:'tight+006',type:'line',data:P.n4e6.nav,showSymbol:false,lineStyle:{width:1.1,color:'#2f8f6b',type:'dashed'},itemStyle:{color:'#2f8f6b'}}]:[]),
+      {name:'买入持有',type:'line',data:P.n4w6.benchSeries,showSymbol:false,lineStyle:{width:1.2,color:'#9aa3b2'},itemStyle:{color:'#9aa3b2'}}
+    ]
+  });
+}
+function c9(){
+  var el=document.getElementById('chart9'); if(!el||!P.exitNav) return;
+  var names=Object.keys(P.exitNav);
+  var palette=['#8a6bb0','#2f8f6b','#d64545','#e08b2a','#2b5cff'];
+  var series=names.map(function(n,i){return {name:n,type:'line',data:P.exitNav[n],showSymbol:false,
+    lineStyle:{width:1.7,color:palette[i%palette.length]},itemStyle:{color:palette[i%palette.length]}};});
+  echarts.init(el).setOption({
+    tooltip:{trigger:'axis'},legend:{type:'scroll',data:names,top:0},
+    grid:{left:56,right:24,top:52,bottom:48},
+    xAxis:{type:'category',data:P.dates,axisLabel:{fontSize:10,hideOverlap:true}},
+    yAxis:{type:'value',name:'净值(起点100)',scale:true},
+    dataZoom:[{type:'inside'},{type:'slider',height:16,bottom:6}],
+    series:series
+  });
+}
+function tabNear(t){
+  document.getElementById('nearChart').className=(t==='chart'?'':'hide');
+  document.getElementById('nearTable').className=(t==='table'?'':'hide');
+  if(t==='table'){}else{}
+}
+function tabPair(t){
+  document.getElementById('pairChart').className=(t==='chart'?'':'hide');
+  document.getElementById('pairTable').className=(t==='table'?'':'hide');
+}
+c0();c1();c2();c4();c5();c7();c7nav();c9();
+document.querySelectorAll('.fold').forEach(function(d){d.addEventListener('toggle',function(){if(!d.open)return;d.querySelectorAll('.chart').forEach(function(el){var ins=echarts.getInstanceByDom(el);if(ins)ins.resize();});});});
+// 2026-12-04 修复「蜡烛挤左侧/右侧空白」：面板宽度延迟稳定后 init 画布宽度不对 → 全局 resize
+function resizeAll(){document.querySelectorAll('.chart').forEach(function(el){var ins=echarts.getInstanceByDom(el);if(ins)ins.resize();});}
+window.addEventListener('resize',resizeAll);
+setTimeout(resizeAll,60); setTimeout(resizeAll,400); setTimeout(resizeAll,1200);
+if(window.ResizeObserver){var ro=new ResizeObserver(function(){resizeAll();});document.querySelectorAll('.chart').forEach(function(el){ro.observe(el);});}
+</script>
+</body></html>"""
+
+
+if __name__ == "__main__":
+    main()

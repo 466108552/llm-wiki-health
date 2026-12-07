@@ -1,99 +1,99 @@
 {
   "code": "688041",
-  "date": "2026-11-27",
-  "built_at": "2026-11-29T19:12:24+08:00",
+  "date": "2026-12-02",
+  "built_at": "2026-12-02T19:30:08+08:00",
   "units": "价格 元CNY / 量 手 / 幅度 %",
   "facts": {
     "prev_close": {
-      "value": 157.88,
-      "date": "2026-11-26"
+      "value": 195.0,
+      "date": "2026-12-01"
     },
     "open": {
-      "value": 159.0,
-      "gap_vs_prev_close_pct": 0.71,
+      "value": 198.5,
+      "gap_vs_prev_close_pct": 1.79,
       "position": "开高"
     },
     "first_bar_5min": {
-      "dt": "2026-11-27 09:35",
-      "open": 159.0,
-      "close": 160.0,
+      "dt": "2026-12-02 09:35",
+      "open": 198.5,
+      "close": 202.06,
       "direction": "红",
-      "volume_lots": 18141.0,
-      "volume_vs_5d_avg_ratio": 0.57,
-      "volume_tag": "量萎缩",
-      "avg_5d_first_bar_volume": 31798.0,
+      "volume_lots": 3019403.0,
+      "volume_vs_5d_avg_ratio": 93.45,
+      "volume_tag": "量放大",
+      "avg_5d_first_bar_volume": 32312.0,
       "compare_days": [
-        "2026-11-20",
-        "2026-11-23",
         "2026-11-24",
         "2026-11-25",
-        "2026-11-26"
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-30"
       ]
     },
     "close": {
-      "value": 186.37,
-      "vs_prev_close_pct": 18.05,
+      "value": 205.13,
+      "vs_prev_close_pct": 5.19,
       "tag": "收红"
     },
-    "high": 186.98,
-    "low": 156.81,
-    "volume_lots": 430623.0
+    "high": 210.98,
+    "low": 197.2,
+    "volume_lots": 30737945.0
   },
   "pattern": {
     "grid": "开高红",
-    "volume": "量萎缩",
+    "volume": "量放大",
     "close": "收红",
-    "composite": "开高红 · 量萎缩 · 收红"
+    "composite": "开高红 · 量放大 · 收红"
   },
   "ma_structure": {
-    "date": "2026-11-27",
+    "date": "2026-12-02",
     "as_of_match": true,
     "lines": {
       "ma5": {
-        "value": 165.842,
-        "slope_5d_pct": -8.46,
-        "price_vs_pct": 12.38
+        "value": 188.816,
+        "slope_5d_pct": 13.85,
+        "price_vs_pct": 8.64
       },
       "ma12": {
-        "value": 178.3975,
-        "slope_5d_pct": -5.78,
-        "price_vs_pct": 4.47
+        "value": 178.7442,
+        "slope_5d_pct": -1.74,
+        "price_vs_pct": 14.76
       },
       "ma72": {
-        "value": 217.1283,
-        "slope_5d_pct": -3.84,
-        "price_vs_pct": -14.17
+        "value": 213.5892,
+        "slope_5d_pct": -3.08,
+        "price_vs_pct": -3.96
       },
       "ma20": {
-        "value": 181.79,
-        "slope_5d_pct": -2.8,
-        "price_vs_pct": 2.52
+        "value": 185.0565,
+        "slope_5d_pct": 1.47,
+        "price_vs_pct": 10.85
       },
       "ma60": {
-        "value": 208.6272,
-        "slope_5d_pct": -2.77,
-        "price_vs_pct": -10.67
+        "value": 206.1273,
+        "slope_5d_pct": -2.23,
+        "price_vs_pct": -0.48
       }
     },
     "alignment": {
-      "tag": "空头排列",
-      "detail": "MA5 < MA12 < MA72，三线依次向下",
-      "since": "2026-11-19",
+      "tag": "交织转强",
+      "detail": "MA5 已上穿 MA12，但 MA12 仍在 MA72 下方 —— 尚未成多头排列",
+      "since": null,
       "evidence_src": "SELF-DEFINED（阈值口径为脚本约定，非原书原文）"
     },
     "cross": {
       "ma5_ma12": {
-        "type": "死叉",
-        "date": "2026-11-19",
-        "bars_ago": 6
+        "type": "金叉",
+        "date": "2026-12-01",
+        "bars_ago": 1
       },
       "ma12_ma72": {
         "type": "死叉",
         "date": "2026-07-31",
-        "bars_ago": 79
+        "bars_ago": 82
       }
     },
-    "stage_hint": "下跌候选（5<12<72 三线空头）",
+    "stage_hint": "震荡反弹候选（MA5 已上穿 MA12，但 MA12 仍在 MA72 下方）",
     "evidence_src": "5/12/72 = 一手原文 SRC-20261129-QK-002；量化阈值 = SELF-DEFINED",
     "note": "均线只给「阶段前提」的客观读数，阶段结论仍由人判定（R6.2）"
   },
@@ -104,16 +104,15 @@
         "开高十字"
       ],
       "vols": [
-        "量萎缩",
-        "量微缩"
+        "量微增",
+        "量放大"
       ],
       "closes": [
-        "收红",
-        "收黑"
+        "收红"
       ],
-      "result": "2 依然建仓",
-      "need": null,
-      "gate": "free"
+      "result": "91 持续攻击",
+      "need": "上涨格局",
+      "gate": "against"
     }
   ],
   "thresholds": {

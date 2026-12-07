@@ -154,7 +154,7 @@ M0 = 无远处转移证据；M1 = 有。分期表里的 M 只有这两种，M0 �
 | cTNM 与 pTNM 分列，不合并 | 两者依据不同，合并会丢失「影像 vs 病理」的差异信息 |
 | 「治愈」「好转」等结案字段不用于判断肿瘤状态 | 这类字段是住院结案用语，与肿瘤学结论不是一回事 |
 | 「无箭头」不等于「正常」 | 没有参考区间就无法判定范围 |
-| 分级/分期数值必须带来源页 | 见 [[wiki/03-foundation/rules/general/medical-record-provenance|资料溯源规则]] |
+| 分级/分期数值必须带来源页 | 见 [[wiki/03-foundation/rules/general/medical-record-provenance\|资料溯源规则]] |
 
 ## 八、本地实例
 

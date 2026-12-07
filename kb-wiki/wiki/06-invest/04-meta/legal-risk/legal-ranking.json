@@ -1,0 +1,1357 @@
+{
+ "meta": {
+  "built_at": "2026-12-06",
+  "as_of": "2026-12-03",
+  "source": "04-meta/events/{code}-events.csv (fetch_events.py) + universe.csv + stock-worth-now/ranking.json",
+  "files_scanned": 132,
+  "codes_with_legal_events": 42,
+  "active": {
+   "null": 19,
+   "L3": 12,
+   "L2": 8,
+   "L1": 3
+  },
+  "rules": {
+   "exclude": "尽职调查 / 内核 / 承诺函 / 保荐 / 财务顾问 / 非本公司事项 / 非本公司 / 最近五年 / 最近三年 / 近五年 / 近三年 / 管理办法 / 管理制度 / 议事规则 / 解除司法冻结 / 解除冻结 / 反倾销 / 反补贴 / 问询函 / 问询",
+   "resolved_to_L3": "撤诉 / 和解 / 结案 / 调解终结 / 诉讼终结",
+   "person_tokens": "实际控制人 / 董事长 / 董事 / 监事 / 独立董事 / 高级管理人员 / 高管",
+   "L1": "公司立案 / 公司行政处罚决定书 / 重大诉讼、重大仲裁 / 失信被执行人；公司立案无时效，其余24月",
+   "L2": "个人立案处罚 / 警示函 / 监管函 / 监管措施 / 纪律处分 / 累计诉讼仲裁 / 司法冻结 / 违规事项；12月窗",
+   "L3": "公司提起诉讼 / 一般仲裁 / 整改；只标注不改档"
+  },
+  "boundary": "只按公告标题机械归类；不判定责任、不预判调查结论、不构成买卖建议（R1/R3/R6）"
+ },
+ "codes": {
+  "000063": {
+   "name": "中兴通讯",
+   "level": null,
+   "n": 0,
+   "all": 1,
+   "events": [
+    {
+     "date": "2022-11-19",
+     "title": "中兴通讯:关于监事收到深圳证监局警示函的公告",
+     "url": "https://data.eastmoney.com/notices/detail/000063/AN202211181580373644.html",
+     "level": "L2",
+     "kind": "监管措施",
+     "active": false
+    }
+   ],
+   "flags": []
+  },
+  "000400": {
+   "name": "许继电气",
+   "level": "L3",
+   "n": 1,
+   "all": 3,
+   "events": [
+    {
+     "date": "2024-04-30",
+     "title": "许继电气:关于收到河南证监局对公司采取责令改正监管措施及对相关人员出具警示函监管措施的公告",
+     "url": "https://data.eastmoney.com/notices/detail/000400/AN202404301632069406.html",
+     "level": "L2",
+     "kind": "监管措施",
+     "active": false
+    },
+    {
+     "date": "2024-04-30",
+     "title": "深交所:许继电气_监管函",
+     "url": "https://data.eastmoney.com/notices/detail/000400/AN202404301632054834.html",
+     "level": "L2",
+     "kind": "监管措施",
+     "active": false
+    },
+    {
+     "date": "2024-05-30",
+     "title": "许继电气:关于河南证监局对公司采取责令改正措施的整改报告的公告",
+     "url": "https://data.eastmoney.com/notices/detail/000400/AN202405291634822874.html",
+     "level": "L3",
+     "kind": "一般涉诉/整改",
+     "active": true
+    }
+   ],
+   "flags": [
+    "L3-一般涉诉/整改@2024-05-30"
+   ]
+  },
+  "000738": {
+   "name": "航发控制",
+   "level": "L2",
+   "n": 2,
+   "all": 2,
+   "events": [
+    {
+     "date": "2025-12-13",
+     "title": "航发控制:关于公司及相关人员收到江苏证监局警示函的公告",
+     "url": "https://data.eastmoney.com/notices/detail/000738/AN202512121798979204.html",
+     "level": "L2",
+     "kind": "监管措施",
+     "active": true
+    },
+    {
+     "date": "2025-12-12",
+     "title": "深交所:航发控制(000738)_监管函",
+     "url": "https://data.eastmoney.com/notices/detail/000738/AN202512121798992132.html",
+     "level": "L2",
+     "kind": "监管措施",
+     "active": true
+    }
+   ],
+   "flags": [
+    "L2-监管措施@2025-12-13",
+    "L2-监管措施@2025-12-12"
+   ]
+  },
+  "000967": {
+   "name": "盈峰环境",
+   "level": null,
+   "n": 0,
+   "all": 1,
+   "events": [
+    {
+     "date": "2025-03-01",
+     "title": "盈峰环境:关于收到浙江证监局警示函的公告",
+     "url": "https://data.eastmoney.com/notices/detail/000967/AN202502281643610828.html",
+     "level": "L2",
+     "kind": "监管措施",
+     "active": false
+    }
+   ],
+   "flags": []
+  },
+  "000969": {
+   "name": "安泰科技",
+   "level": "L3",
+   "n": 1,
+   "all": 1,
+   "events": [
+    {
+     "date": "2023-05-09",
+     "title": "安泰科技:安泰科技股份有限公司关于下属子公司涉及诉讼事项的公告",
+     "url": "https://data.eastmoney.com/notices/detail/000969/AN202305081586363322.html",
+     "level": "L3",
+     "kind": "一般涉诉/整改",
+     "active": true
+    }
+   ],
+   "flags": [
+    "L3-一般涉诉/整改@2023-05-09"
+   ]
+  },
+  "002036": {
+   "name": "联创电子",
+   "level": "L2",
+   "n": 6,
+   "all": 6,
+   "events": [
+    {
+     "date": "2026-12-03",
+     "title": "联创电子:关于累计新增诉讼、仲裁情况的公告",
+     "url": "https://data.eastmoney.com/notices/detail/002036/AN202612021832304761.html",
+     "level": "L2",
+     "kind": "累计诉讼仲裁",
+     "active": true
+    },
+    {
+     "date": "2026-11-07",
+     "title": "联创电子:关于累计新增诉讼、仲裁情况的公告",
+     "url": "https://data.eastmoney.com/notices/detail/002036/AN202611061831497196.html",
+     "level": "L2",
+     "kind": "累计诉讼仲裁",
+     "active": true
+    },
+    {
+     "date": "2026-08-25",
+     "title": "联创电子:关于累计新增诉讼、仲裁情况的公告",
+     "url": "https://data.eastmoney.com/notices/detail/002036/AN202608241828364148.html",
+     "level": "L2",
+     "kind": "累计诉讼仲裁",
+     "active": true
+    },
+    {
+     "date": "2026-04-28",
+     "title": "联创电子:关于累计诉讼、仲裁情况的公告",
+     "url": "https://data.eastmoney.com/notices/detail/002036/AN202604271821641107.html",
+     "level": "L2",
+     "kind": "累计诉讼仲裁",
+     "active": true
+    },
+    {
+     "date": "2026-03-21",
+     "title": "联创电子:关于收到中国证券监督管理委员会江西监管局警示函的公告",
+     "url": "https://data.eastmoney.com/notices/detail/002036/AN202603201820667400.html",
+     "level": "L2",
+     "kind": "监管措施",
+     "active": true
+    },
+    {
+     "date": "2026-03-20",
+     "title": "深交所:联创电子_监管函",
+     "url": "https://data.eastmoney.com/notices/detail/002036/AN202603201820669392.html",
+     "level": "L2",
+     "kind": "监管措施",
+     "active": true
+    }
+   ],
+   "flags": [
+    "L2-累计诉讼仲裁@2026-12-03",
+    "L2-累计诉讼仲裁@2026-11-07",
+    "L2-累计诉讼仲裁@2026-08-25",
+    "L2-累计诉讼仲裁@2026-04-28",
+    "L2-监管措施@2026-03-21",
+    "L2-监管措施@2026-03-20"
+   ]
+  },
+  "002223": {
+   "name": "鱼跃医疗",
+   "level": null,
+   "n": 0,
+   "all": 1,
+   "events": [
+    {
+     "date": "2023-02-02",
+     "title": "鱼跃医疗:关于收到镇江市市场监督管理局行政处罚决定书的公告",
+     "url": "https://data.eastmoney.com/notices/detail/002223/AN202302011582611308.html",
+     "level": "L1",
+     "kind": "公司行政处罚",
+     "active": false
+    }
+   ],
+   "flags": []
+  },
+  "002273": {
+   "name": "水晶光电",
+   "level": null,
+   "n": 0,
+   "all": 2,
+   "events": [
+    {
+     "date": "2024-04-30",
+     "title": "深交所:水晶光电_监管函",
+     "url": "https://data.eastmoney.com/notices/detail/002273/AN202404301632067508.html",
+     "level": "L2",
+     "kind": "监管措施",
+     "active": false
+    },
+    {
+     "date": "2024-04-20",
+     "title": "水晶光电:关于公司董事收到浙江证监局警示函的公告",
+     "url": "https://data.eastmoney.com/notices/detail/002273/AN202404191630701106.html",
+     "level": "L2",
+     "kind": "监管措施",
+     "active": false
+    }
+   ],
+   "flags": []
+  },
+  "002373": {
+   "name": "千方科技",
+   "level": "L2",
+   "n": 1,
+   "all": 1,
+   "events": [
+    {
+     "date": "2026-04-04",
+     "title": "千方科技:关于公司收到中国证券监督管理委员会浙江监管局《行政监管措施决定书》的公告",
+     "url": "https://data.eastmoney.com/notices/detail/002373/AN202604031821013591.html",
+     "level": "L2",
+     "kind": "监管措施",
+     "active": true
+    }
+   ],
+   "flags": [
+    "L2-监管措施@2026-04-04"
+   ]
+  },
+  "002432": {
+   "name": "九安医疗",
+   "level": null,
+   "n": 0,
+   "all": 2,
+   "events": [
+    {
+     "date": "2025-01-25",
+     "title": "九安医疗:关于收到天津证监局警示函的公告",
+     "url": "https://data.eastmoney.com/notices/detail/002432/AN202501241642519472.html",
+     "level": "L2",
+     "kind": "监管措施",
+     "active": false
+    },
+    {
+     "date": "2025-01-24",
+     "title": "深交所:九安医疗_监管函",
+     "url": "https://data.eastmoney.com/notices/detail/002432/AN202501241642524243.html",
+     "level": "L2",
+     "kind": "监管措施",
+     "active": false
+    }
+   ],
+   "flags": []
+  },
+  "002698": {
+   "name": "博实股份",
+   "level": null,
+   "n": 0,
+   "all": 1,
+   "events": [
+    {
+     "date": "2023-07-18",
+     "title": "博实股份:关于董事兼高管因误操作导致违规减持公司股份情况说明及致歉的公告",
+     "url": "https://data.eastmoney.com/notices/detail/002698/AN202307171592346388.html",
+     "level": "L2",
+     "kind": "违规事项",
+     "active": false
+    }
+   ],
+   "flags": []
+  },
+  "300115": {
+   "name": "长盈精密",
+   "level": null,
+   "n": 0,
+   "all": 1,
+   "events": [
+    {
+     "date": "2025-08-01",
+     "title": "深交所:长盈精密_监管函",
+     "url": "https://data.eastmoney.com/notices/detail/300115/AN202508011719747611.html",
+     "level": "L2",
+     "kind": "监管措施",
+     "active": false
+    }
+   ],
+   "flags": []
+  },
+  "300168": {
+   "name": "万达信息",
+   "level": "L2",
+   "n": 3,
+   "all": 6,
+   "events": [
+    {
+     "date": "2024-11-15",
+     "title": "万达信息:关于重大诉讼事项的进展公告",
+     "url": "https://data.eastmoney.com/notices/detail/300168/AN202411151640921330.html",
+     "level": "L1",
+     "kind": "重大诉讼/失信",
+     "active": false
+    },
+    {
+     "date": "2024-09-30",
+     "title": "万达信息:关于重大诉讼事项的进展公告",
+     "url": "https://data.eastmoney.com/notices/detail/300168/AN202409301640105607.html",
+     "level": "L1",
+     "kind": "重大诉讼/失信",
+     "active": false
+    },
+    {
+     "date": "2026-05-06",
+     "title": "万达信息:关于累计诉讼、仲裁事项的公告",
+     "url": "https://data.eastmoney.com/notices/detail/300168/AN202605061821986207.html",
+     "level": "L2",
+     "kind": "累计诉讼仲裁",
+     "active": true
+    },
+    {
+     "date": "2025-11-21",
+     "title": "万达信息:关于累计诉讼、仲裁事项的公告",
+     "url": "https://data.eastmoney.com/notices/detail/300168/AN202511211785576365.html",
+     "level": "L2",
+     "kind": "累计诉讼仲裁",
+     "active": false
+    },
+    {
+     "date": "2024-05-20",
+     "title": "万达信息:关于公司及全资子公司作为第三人参加诉讼事项的进展公告",
+     "url": "https://data.eastmoney.com/notices/detail/300168/AN202405201633875303.html",
+     "level": "L3",
+     "kind": "一般涉诉/整改",
+     "active": true
+    },
+    {
+     "date": "2024-04-03",
+     "title": "万达信息:关于公司及全资子公司作为第三人参加诉讼事项的进展公告",
+     "url": "https://data.eastmoney.com/notices/detail/300168/AN202404031629707131.html",
+     "level": "L3",
+     "kind": "一般涉诉/整改",
+     "active": true
+    }
+   ],
+   "flags": [
+    "L2-累计诉讼仲裁@2026-05-06",
+    "L3-一般涉诉/整改@2024-05-20",
+    "L3-一般涉诉/整改@2024-04-03"
+   ]
+  },
+  "300207": {
+   "name": "欣旺达",
+   "level": "L3",
+   "n": 3,
+   "all": 3,
+   "events": [
+    {
+     "date": "2025-12-26",
+     "title": "欣旺达:关于子公司重大诉讼事项的公告",
+     "url": "https://data.eastmoney.com/notices/detail/300207/AN202512261808664345.html",
+     "level": "L3",
+     "kind": "诉讼化解(同主体后续撤诉/和解)",
+     "active": true
+    },
+    {
+     "date": "2026-02-12",
+     "title": "欣旺达:关于子公司重大诉讼进展暨撤诉的公告",
+     "url": "https://data.eastmoney.com/notices/detail/300207/AN202602121819902165.html",
+     "level": "L3",
+     "kind": "诉讼化解(撤诉/和解/结案)",
+     "active": true
+    },
+    {
+     "date": "2026-02-06",
+     "title": "欣旺达:关于子公司重大诉讼进展暨签订《和解协议》的公告",
+     "url": "https://data.eastmoney.com/notices/detail/300207/AN202602061819808059.html",
+     "level": "L3",
+     "kind": "诉讼化解(撤诉/和解/结案)",
+     "active": true
+    }
+   ],
+   "flags": [
+    "L3-诉讼化解(同主体后续撤诉/和解)@2025-12-26",
+    "L3-诉讼化解(撤诉/和解/结案)@2026-02-12",
+    "L3-诉讼化解(撤诉/和解/结案)@2026-02-06"
+   ]
+  },
+  "300276": {
+   "name": "三丰智能",
+   "level": "L2",
+   "n": 1,
+   "all": 3,
+   "events": [
+    {
+     "date": "2026-03-24",
+     "title": "三丰智能:关于持股5%以上股东部分股份延长司法冻结期限的公告",
+     "url": "https://data.eastmoney.com/notices/detail/300276/AN202603241820719574.html",
+     "level": "L2",
+     "kind": "司法冻结",
+     "active": true
+    },
+    {
+     "date": "2025-09-26",
+     "title": "三丰智能:关于持股5%以上股东部分股份被司法冻结的公告",
+     "url": "https://data.eastmoney.com/notices/detail/300276/AN202509261750996741.html",
+     "level": "L2",
+     "kind": "司法冻结",
+     "active": false
+    },
+    {
+     "date": "2025-07-25",
+     "title": "三丰智能:关于公司董事被立案调查的公告",
+     "url": "https://data.eastmoney.com/notices/detail/300276/AN202507251715446916.html",
+     "level": "L2",
+     "kind": "个人立案",
+     "active": false
+    }
+   ],
+   "flags": [
+    "L2-司法冻结@2026-03-24"
+   ]
+  },
+  "300451": {
+   "name": "创业慧康",
+   "level": null,
+   "n": 0,
+   "all": 1,
+   "events": [
+    {
+     "date": "2024-05-22",
+     "title": "创业慧康:关于5%以上股东部分股份被冻结的公告",
+     "url": "https://data.eastmoney.com/notices/detail/300451/AN202405211634062849.html",
+     "level": "L2",
+     "kind": "司法冻结",
+     "active": false
+    }
+   ],
+   "flags": []
+  },
+  "300502": {
+   "name": "新易盛",
+   "level": null,
+   "n": 0,
+   "all": 3,
+   "events": [
+    {
+     "date": "2025-02-18",
+     "title": "新易盛:关于公司控股股东、实际控制人收到中国证券监督管理委员会《行政处罚决定书》的公告",
+     "url": "https://data.eastmoney.com/notices/detail/300502/AN202502171643171062.html",
+     "level": "L2",
+     "kind": "个人行政处罚",
+     "active": false
+    },
+    {
+     "date": "2025-01-23",
+     "title": "新易盛:关于公司控股股东、实际控制人收到中国证券监督管理委员会《行政处罚事先告知书》的公告",
+     "url": "https://data.eastmoney.com/notices/detail/300502/AN202501221642459220.html",
+     "level": "L2",
+     "kind": "行政处罚(告知书等)",
+     "active": false
+    },
+    {
+     "date": "2024-12-22",
+     "title": "新易盛:关于公司控股股东、实际控制人被立案调查的公告",
+     "url": "https://data.eastmoney.com/notices/detail/300502/AN202412221641389646.html",
+     "level": "L2",
+     "kind": "个人立案",
+     "active": false
+    }
+   ],
+   "flags": []
+  },
+  "300516": {
+   "name": "久之洋",
+   "level": null,
+   "n": 0,
+   "all": 2,
+   "events": [
+    {
+     "date": "2025-04-17",
+     "title": "深交所:久之洋_监管函",
+     "url": "https://data.eastmoney.com/notices/detail/300516/AN202504171657948395.html",
+     "level": "L2",
+     "kind": "监管措施",
+     "active": false
+    },
+    {
+     "date": "2025-04-17",
+     "title": "久之洋:关于公司及相关责任人收到湖北证监局警示函的公告",
+     "url": "https://data.eastmoney.com/notices/detail/300516/AN202504171657937720.html",
+     "level": "L2",
+     "kind": "监管措施",
+     "active": false
+    }
+   ],
+   "flags": []
+  },
+  "300607": {
+   "name": "拓斯达",
+   "level": "L2",
+   "n": 3,
+   "all": 4,
+   "events": [
+    {
+     "date": "2025-12-30",
+     "title": "深交所:拓斯达_监管函",
+     "url": "https://data.eastmoney.com/notices/detail/300607/AN202512301811334291.html",
+     "level": "L2",
+     "kind": "监管措施",
+     "active": true
+    },
+    {
+     "date": "2025-12-30",
+     "title": "拓斯达:关于收到广东证监局警示函的公告",
+     "url": "https://data.eastmoney.com/notices/detail/300607/AN202512301811324121.html",
+     "level": "L2",
+     "kind": "监管措施",
+     "active": true
+    },
+    {
+     "date": "2024-11-25",
+     "title": "拓斯达:关于累计诉讼、仲裁情况的公告",
+     "url": "https://data.eastmoney.com/notices/detail/300607/AN202411251641056769.html",
+     "level": "L2",
+     "kind": "累计诉讼仲裁",
+     "active": false
+    },
+    {
+     "date": "2026-01-14",
+     "title": "拓斯达:关于广东证监局警示事项的整改报告",
+     "url": "https://data.eastmoney.com/notices/detail/300607/AN202601141817020920.html",
+     "level": "L3",
+     "kind": "一般涉诉/整改",
+     "active": true
+    }
+   ],
+   "flags": [
+    "L2-监管措施@2025-12-30",
+    "L2-监管措施@2025-12-30",
+    "L3-一般涉诉/整改@2026-01-14"
+   ]
+  },
+  "300760": {
+   "name": "迈瑞医疗",
+   "level": "L3",
+   "n": 4,
+   "all": 4,
+   "events": [
+    {
+     "date": "2025-10-21",
+     "title": "迈瑞医疗:关于控股股东部分股份质押和解除质押的公告",
+     "url": "https://data.eastmoney.com/notices/detail/300760/AN202510211766316776.html",
+     "level": "L3",
+     "kind": "诉讼化解(撤诉/和解/结案)",
+     "active": true
+    },
+    {
+     "date": "2025-09-12",
+     "title": "迈瑞医疗:关于控股股东部分股份质押和解除质押的公告",
+     "url": "https://data.eastmoney.com/notices/detail/300760/AN202509121742374029.html",
+     "level": "L3",
+     "kind": "诉讼化解(撤诉/和解/结案)",
+     "active": true
+    },
+    {
+     "date": "2024-11-26",
+     "title": "迈瑞医疗:关于控股股东部分股份质押和解除质押的公告",
+     "url": "https://data.eastmoney.com/notices/detail/300760/AN202411261641075425.html",
+     "level": "L3",
+     "kind": "诉讼化解(撤诉/和解/结案)",
+     "active": true
+    },
+    {
+     "date": "2024-11-06",
+     "title": "迈瑞医疗:关于控股股东部分股份质押和解除质押的公告",
+     "url": "https://data.eastmoney.com/notices/detail/300760/AN202411061640747449.html",
+     "level": "L3",
+     "kind": "诉讼化解(撤诉/和解/结案)",
+     "active": true
+    }
+   ],
+   "flags": [
+    "L3-诉讼化解(撤诉/和解/结案)@2025-10-21",
+    "L3-诉讼化解(撤诉/和解/结案)@2025-09-12",
+    "L3-诉讼化解(撤诉/和解/结案)@2024-11-26",
+    "L3-诉讼化解(撤诉/和解/结案)@2024-11-06"
+   ]
+  },
+  "600105": {
+   "name": "永鼎股份",
+   "level": null,
+   "n": 0,
+   "all": 2,
+   "events": [
+    {
+     "date": "2024-12-18",
+     "title": "永鼎股份:永鼎股份关于收到江苏证监局警示函的公告",
+     "url": "https://data.eastmoney.com/notices/detail/600105/AN202412171641330910.html",
+     "level": "L2",
+     "kind": "监管措施",
+     "active": false
+    },
+    {
+     "date": "2024-03-13",
+     "title": "永鼎股份:永鼎股份关于收到江苏证监局警示函的公告",
+     "url": "https://data.eastmoney.com/notices/detail/600105/AN202403121626458005.html",
+     "level": "L2",
+     "kind": "监管措施",
+     "active": false
+    }
+   ],
+   "flags": []
+  },
+  "600353": {
+   "name": "旭光电子",
+   "level": null,
+   "n": 0,
+   "all": 1,
+   "events": [
+    {
+     "date": "2024-05-24",
+     "title": "旭光电子:关于对成都旭光电子股份有限公司及相关责任人员采取出具警示函措施的决定",
+     "url": "https://data.eastmoney.com/notices/detail/600353/AN202405231634395536.html",
+     "level": "L2",
+     "kind": "监管措施",
+     "active": false
+    }
+   ],
+   "flags": []
+  },
+  "600363": {
+   "name": "联创光电",
+   "level": "L1",
+   "n": 15,
+   "all": 16,
+   "events": [
+    {
+     "date": "2026-08-05",
+     "title": "联创光电:关于收到中国证券监督管理委员会立案告知书的公告",
+     "url": "https://data.eastmoney.com/notices/detail/600363/AN202608041827628895.html",
+     "level": "L1",
+     "kind": "公司立案",
+     "active": true
+    },
+    {
+     "date": "2026-11-26",
+     "title": "ST联光:关于参股公司部分股权被冻结的公告",
+     "url": "https://data.eastmoney.com/notices/detail/600363/AN202611251832033055.html",
+     "level": "L2",
+     "kind": "司法冻结",
+     "active": true
+    },
+    {
+     "date": "2026-11-05",
+     "title": "ST联光:关于子公司、参股公司部分股权被冻结的公告",
+     "url": "https://data.eastmoney.com/notices/detail/600363/AN202611041831413746.html",
+     "level": "L2",
+     "kind": "司法冻结",
+     "active": true
+    },
+    {
+     "date": "2026-10-30",
+     "title": "ST联光:关于参股公司股权被冻结的公告",
+     "url": "https://data.eastmoney.com/notices/detail/600363/AN202610291831178150.html",
+     "level": "L2",
+     "kind": "司法冻结",
+     "active": true
+    },
+    {
+     "date": "2026-10-28",
+     "title": "ST联光:关于参股公司股权被冻结的公告",
+     "url": "https://data.eastmoney.com/notices/detail/600363/AN202610271831038076.html",
+     "level": "L2",
+     "kind": "司法冻结",
+     "active": true
+    },
+    {
+     "date": "2026-10-20",
+     "title": "ST联光:关于参股公司股权被冻结的公告",
+     "url": "https://data.eastmoney.com/notices/detail/600363/AN202610191830686158.html",
+     "level": "L2",
+     "kind": "司法冻结",
+     "active": true
+    },
+    {
+     "date": "2026-10-16",
+     "title": "ST联光:关于控股子公司、参股公司股权被冻结的公告",
+     "url": "https://data.eastmoney.com/notices/detail/600363/AN202610151830520999.html",
+     "level": "L2",
+     "kind": "司法冻结",
+     "active": true
+    },
+    {
+     "date": "2026-10-12",
+     "title": "ST联光:关于参股公司股权被冻结的公告",
+     "url": "https://data.eastmoney.com/notices/detail/600363/AN202610111830333366.html",
+     "level": "L2",
+     "kind": "司法冻结",
+     "active": true
+    },
+    {
+     "date": "2026-10-10",
+     "title": "ST联光:关于公司新增累计诉讼、仲裁情况的公告",
+     "url": "https://data.eastmoney.com/notices/detail/600363/AN202610091830269832.html",
+     "level": "L2",
+     "kind": "累计诉讼仲裁",
+     "active": true
+    },
+    {
+     "date": "2026-09-23",
+     "title": "联创光电:关于参股公司股权被冻结的公告",
+     "url": "https://data.eastmoney.com/notices/detail/600363/AN202609221829762268.html",
+     "level": "L2",
+     "kind": "司法冻结",
+     "active": true
+    },
+    {
+     "date": "2026-08-22",
+     "title": "联创光电:关于参股公司部分股权被冻结的公告",
+     "url": "https://data.eastmoney.com/notices/detail/600363/AN202608211828278334.html",
+     "level": "L2",
+     "kind": "司法冻结",
+     "active": true
+    },
+    {
+     "date": "2026-08-18",
+     "title": "联创光电:关于控股股东股份被司法冻结、轮候冻结的公告",
+     "url": "https://data.eastmoney.com/notices/detail/600363/AN202608171828057174.html",
+     "level": "L2",
+     "kind": "司法冻结",
+     "active": true
+    },
+    {
+     "date": "2026-08-18",
+     "title": "联创光电:关于子公司、参股公司部分股权被冻结的公告",
+     "url": "https://data.eastmoney.com/notices/detail/600363/AN202608171828057173.html",
+     "level": "L2",
+     "kind": "司法冻结",
+     "active": true
+    },
+    {
+     "date": "2026-08-05",
+     "title": "联创光电:关于公司累计诉讼、仲裁情况的公告",
+     "url": "https://data.eastmoney.com/notices/detail/600363/AN202608041827628896.html",
+     "level": "L2",
+     "kind": "累计诉讼仲裁",
+     "active": true
+    },
+    {
+     "date": "2026-08-05",
+     "title": "联创光电:关于控股股东部分股份被司法冻结及将被司法拍卖的提示性公告",
+     "url": "https://data.eastmoney.com/notices/detail/600363/AN202608041827628898.html",
+     "level": "L2",
+     "kind": "司法冻结",
+     "active": true
+    },
+    {
+     "date": "2025-10-25",
+     "title": "联创光电:关于公司及相关人员收到江西证监局警示函的公告",
+     "url": "https://data.eastmoney.com/notices/detail/600363/AN202510241768162163.html",
+     "level": "L2",
+     "kind": "监管措施",
+     "active": false
+    }
+   ],
+   "flags": [
+    "L1-公司立案@2026-08-05",
+    "L2-司法冻结@2026-11-26",
+    "L2-司法冻结@2026-11-05",
+    "L2-司法冻结@2026-10-30",
+    "L2-司法冻结@2026-10-28",
+    "L2-司法冻结@2026-10-20"
+   ]
+  },
+  "600487": {
+   "name": "亨通光电",
+   "level": "L1",
+   "n": 1,
+   "all": 1,
+   "events": [
+    {
+     "date": "2025-01-18",
+     "title": "亨通光电:亨通光电关于重大诉讼的提示性公告",
+     "url": "https://data.eastmoney.com/notices/detail/600487/AN202501171642301970.html",
+     "level": "L1",
+     "kind": "重大诉讼/失信",
+     "active": true
+    }
+   ],
+   "flags": [
+    "L1-重大诉讼/失信@2025-01-18"
+   ]
+  },
+  "600580": {
+   "name": "卧龙电驱",
+   "level": null,
+   "n": 0,
+   "all": 1,
+   "events": [
+    {
+     "date": "2024-09-07",
+     "title": "卧龙电驱:卧龙电驱关于收到中国证券监督管理委员会浙江监管局行政监管措施决定书的公告",
+     "url": "https://data.eastmoney.com/notices/detail/600580/AN202409061639776291.html",
+     "level": "L2",
+     "kind": "监管措施",
+     "active": false
+    }
+   ],
+   "flags": []
+  },
+  "600699": {
+   "name": "均胜电子",
+   "level": null,
+   "n": 0,
+   "all": 1,
+   "events": [
+    {
+     "date": "2024-06-22",
+     "title": "均胜电子:均胜电子关于收到行政监管措施决定书及整改的公告",
+     "url": "https://data.eastmoney.com/notices/detail/600699/AN202406211636768608.html",
+     "level": "L2",
+     "kind": "监管措施",
+     "active": false
+    }
+   ],
+   "flags": []
+  },
+  "603009": {
+   "name": "北特科技",
+   "level": "L3",
+   "n": 2,
+   "all": 3,
+   "events": [
+    {
+     "date": "2023-07-07",
+     "title": "北特科技:北特科技关于控股股东收到中国证券监督管理委员会上海监管局行政监管措施决定书的公告",
+     "url": "https://data.eastmoney.com/notices/detail/603009/AN202307061592067019.html",
+     "level": "L2",
+     "kind": "监管措施",
+     "active": false
+    },
+    {
+     "date": "2024-07-16",
+     "title": "北特科技:北特科技关于业绩承诺股份执行过户完成暨诉讼事项的进展公告",
+     "url": "https://data.eastmoney.com/notices/detail/603009/AN202407151637920317.html",
+     "level": "L3",
+     "kind": "一般涉诉/整改",
+     "active": true
+    },
+    {
+     "date": "2024-04-30",
+     "title": "北特科技:北特科技关于业绩承诺补偿所涉诉讼事项的进展公告",
+     "url": "https://data.eastmoney.com/notices/detail/603009/AN202404291631585255.html",
+     "level": "L3",
+     "kind": "一般涉诉/整改",
+     "active": true
+    }
+   ],
+   "flags": [
+    "L3-一般涉诉/整改@2024-07-16",
+    "L3-一般涉诉/整改@2024-04-30"
+   ]
+  },
+  "603011": {
+   "name": "合锻智能",
+   "level": null,
+   "n": 0,
+   "all": 1,
+   "events": [
+    {
+     "date": "2023-12-28",
+     "title": "合锻智能:合肥合锻智能制造股份有限公司关于收到安徽证监局行政监管措施决定书的公告",
+     "url": "https://data.eastmoney.com/notices/detail/603011/AN202312271615026181.html",
+     "level": "L2",
+     "kind": "监管措施",
+     "active": false
+    }
+   ],
+   "flags": []
+  },
+  "603019": {
+   "name": "中科曙光",
+   "level": null,
+   "n": 0,
+   "all": 3,
+   "events": [
+    {
+     "date": "2024-05-11",
+     "title": "中科曙光:中科曙光关于董事收到《行政处罚决定书》的公告",
+     "url": "https://data.eastmoney.com/notices/detail/603019/AN202405101632833742.html",
+     "level": "L2",
+     "kind": "个人行政处罚",
+     "active": false
+    },
+    {
+     "date": "2024-05-10",
+     "title": "中科曙光:中科曙光关于董事收到《行政处罚事先告知书》的公告",
+     "url": "https://data.eastmoney.com/notices/detail/603019/AN202405091632773453.html",
+     "level": "L2",
+     "kind": "行政处罚(告知书等)",
+     "active": false
+    },
+    {
+     "date": "2024-04-20",
+     "title": "中科曙光:中科曙光关于公司董事收到立案告知书的公告",
+     "url": "https://data.eastmoney.com/notices/detail/603019/AN202404191630700672.html",
+     "level": "L2",
+     "kind": "个人立案",
+     "active": false
+    }
+   ],
+   "flags": []
+  },
+  "603596": {
+   "name": "伯特利",
+   "level": "L3",
+   "n": 1,
+   "all": 1,
+   "events": [
+    {
+     "date": "2025-11-21",
+     "title": "伯特利:伯特利关于公司提起诉讼事项的公告",
+     "url": "https://data.eastmoney.com/notices/detail/603596/AN202511201785006752.html",
+     "level": "L3",
+     "kind": "一般涉诉/整改",
+     "active": true
+    }
+   ],
+   "flags": [
+    "L3-一般涉诉/整改@2025-11-21"
+   ]
+  },
+  "603610": {
+   "name": "麒盛科技",
+   "level": "L2",
+   "n": 1,
+   "all": 1,
+   "events": [
+    {
+     "date": "2026-01-15",
+     "title": "麒盛科技:麒盛科技关于公司及相关人员收到浙江证监局警示函的公告",
+     "url": "https://data.eastmoney.com/notices/detail/603610/AN202601141817014256.html",
+     "level": "L2",
+     "kind": "监管措施",
+     "active": true
+    }
+   ],
+   "flags": [
+    "L2-监管措施@2026-01-15"
+   ]
+  },
+  "603666": {
+   "name": "亿嘉和",
+   "level": null,
+   "n": 0,
+   "all": 1,
+   "events": [
+    {
+     "date": "2024-06-21",
+     "title": "亿嘉和:亿嘉和科技股份有限公司关于收到江苏证监局警示函的公告",
+     "url": "https://data.eastmoney.com/notices/detail/603666/AN202406201636716178.html",
+     "level": "L2",
+     "kind": "监管措施",
+     "active": false
+    }
+   ],
+   "flags": []
+  },
+  "603667": {
+   "name": "五洲新春",
+   "level": null,
+   "n": 0,
+   "all": 1,
+   "events": [
+    {
+     "date": "2025-02-08",
+     "title": "五洲新春:五洲新春关于收到浙江证监局行政监管措施决定书的公告",
+     "url": "https://data.eastmoney.com/notices/detail/603667/AN202502071642868736.html",
+     "level": "L2",
+     "kind": "监管措施",
+     "active": false
+    }
+   ],
+   "flags": []
+  },
+  "688048": {
+   "name": "长光华芯",
+   "level": "L3",
+   "n": 3,
+   "all": 5,
+   "events": [
+    {
+     "date": "2024-01-25",
+     "title": "长光华芯:关于收到江苏证监局警示函的公告",
+     "url": "https://data.eastmoney.com/notices/detail/688048/AN202401241617997145.html",
+     "level": "L2",
+     "kind": "监管措施",
+     "active": false
+    },
+    {
+     "date": "2023-08-23",
+     "title": "长光华芯:关于收到江苏证监局警示函的公告",
+     "url": "https://data.eastmoney.com/notices/detail/688048/AN202308221595492519.html",
+     "level": "L2",
+     "kind": "监管措施",
+     "active": false
+    },
+    {
+     "date": "2026-01-17",
+     "title": "长光华芯:关于提起诉讼的公告",
+     "url": "https://data.eastmoney.com/notices/detail/688048/AN202601161817763131.html",
+     "level": "L3",
+     "kind": "一般涉诉/整改",
+     "active": true
+    },
+    {
+     "date": "2023-09-28",
+     "title": "长光华芯:关于诉讼达成和解及撤诉的公告",
+     "url": "https://data.eastmoney.com/notices/detail/688048/AN202309271600014551.html",
+     "level": "L3",
+     "kind": "诉讼化解(撤诉/和解/结案)",
+     "active": true
+    },
+    {
+     "date": "2023-07-28",
+     "title": "长光华芯:关于提起诉讼的公告",
+     "url": "https://data.eastmoney.com/notices/detail/688048/AN202307271592729218.html",
+     "level": "L3",
+     "kind": "一般涉诉/整改",
+     "active": true
+    }
+   ],
+   "flags": [
+    "L3-一般涉诉/整改@2026-01-17",
+    "L3-诉讼化解(撤诉/和解/结案)@2023-09-28",
+    "L3-一般涉诉/整改@2023-07-28"
+   ]
+  },
+  "688090": {
+   "name": "瑞松科技",
+   "level": "L3",
+   "n": 7,
+   "all": 7,
+   "events": [
+    {
+     "date": "2025-06-28",
+     "title": "瑞松科技:关于子公司涉及诉讼事项的进展公告",
+     "url": "https://data.eastmoney.com/notices/detail/688090/AN202506271698648537.html",
+     "level": "L3",
+     "kind": "一般涉诉/整改",
+     "active": true
+    },
+    {
+     "date": "2025-04-29",
+     "title": "瑞松科技:关于子公司涉及诉讼事项的进展公告",
+     "url": "https://data.eastmoney.com/notices/detail/688090/AN202504281664058612.html",
+     "level": "L3",
+     "kind": "一般涉诉/整改",
+     "active": true
+    },
+    {
+     "date": "2025-03-08",
+     "title": "瑞松科技:关于子公司涉及诉讼事项的进展公告",
+     "url": "https://data.eastmoney.com/notices/detail/688090/AN202503071644147999.html",
+     "level": "L3",
+     "kind": "一般涉诉/整改",
+     "active": true
+    },
+    {
+     "date": "2025-01-18",
+     "title": "瑞松科技:关于子公司提起诉讼的公告",
+     "url": "https://data.eastmoney.com/notices/detail/688090/AN202501171642302612.html",
+     "level": "L3",
+     "kind": "一般涉诉/整改",
+     "active": true
+    },
+    {
+     "date": "2024-09-26",
+     "title": "瑞松科技:关于子公司涉及诉讼事项的进展公告",
+     "url": "https://data.eastmoney.com/notices/detail/688090/AN202409251640032634.html",
+     "level": "L3",
+     "kind": "一般涉诉/整改",
+     "active": true
+    },
+    {
+     "date": "2024-01-04",
+     "title": "瑞松科技:关于子公司提起诉讼的公告",
+     "url": "https://data.eastmoney.com/notices/detail/688090/AN202401031616226754.html",
+     "level": "L3",
+     "kind": "一般涉诉/整改",
+     "active": true
+    },
+    {
+     "date": "2023-07-29",
+     "title": "瑞松科技:关于子公司涉及诉讼事项的进展公告",
+     "url": "https://data.eastmoney.com/notices/detail/688090/AN202307281592801593.html",
+     "level": "L3",
+     "kind": "一般涉诉/整改",
+     "active": true
+    }
+   ],
+   "flags": [
+    "L3-一般涉诉/整改@2025-06-28",
+    "L3-一般涉诉/整改@2025-04-29",
+    "L3-一般涉诉/整改@2025-03-08",
+    "L3-一般涉诉/整改@2025-01-18",
+    "L3-一般涉诉/整改@2024-09-26",
+    "L3-一般涉诉/整改@2024-01-04"
+   ]
+  },
+  "688122": {
+   "name": "西部超导",
+   "level": null,
+   "n": 0,
+   "all": 2,
+   "events": [
+    {
+     "date": "2025-09-25",
+     "title": "西部超导:关于对陕西证监局行政监管措施决定书的整改报告",
+     "url": "https://data.eastmoney.com/notices/detail/688122/AN202509241749733092.html",
+     "level": "L2",
+     "kind": "监管措施",
+     "active": false
+    },
+    {
+     "date": "2025-08-27",
+     "title": "西部超导:关于公司及相关人员收到陕西证监局行政监管措施决定书的公告",
+     "url": "https://data.eastmoney.com/notices/detail/688122/AN202508261734782954.html",
+     "level": "L2",
+     "kind": "监管措施",
+     "active": false
+    }
+   ],
+   "flags": []
+  },
+  "688165": {
+   "name": "埃夫特-U",
+   "level": "L3",
+   "n": 2,
+   "all": 2,
+   "events": [
+    {
+     "date": "2025-05-08",
+     "title": "埃夫特:埃夫特关于公司提起诉讼的进展公告",
+     "url": "https://data.eastmoney.com/notices/detail/688165/AN202505071668992143.html",
+     "level": "L3",
+     "kind": "一般涉诉/整改",
+     "active": true
+    },
+    {
+     "date": "2024-11-08",
+     "title": "埃夫特:埃夫特关于公司提起诉讼的公告",
+     "url": "https://data.eastmoney.com/notices/detail/688165/AN202411071640769097.html",
+     "level": "L3",
+     "kind": "一般涉诉/整改",
+     "active": true
+    }
+   ],
+   "flags": [
+    "L3-一般涉诉/整改@2025-05-08",
+    "L3-一般涉诉/整改@2024-11-08"
+   ]
+  },
+  "688322": {
+   "name": "奥比中光",
+   "level": "L3",
+   "n": 3,
+   "all": 3,
+   "events": [
+    {
+     "date": "2026-11-26",
+     "title": "奥比中光:关于公司诉讼事项的进展公告",
+     "url": "https://data.eastmoney.com/notices/detail/688322/AN202611251832033049.html",
+     "level": "L3",
+     "kind": "一般涉诉/整改",
+     "active": true
+    },
+    {
+     "date": "2026-09-29",
+     "title": "奥比中光:关于公司诉讼事项的进展公告",
+     "url": "https://data.eastmoney.com/notices/detail/688322/AN202609281829959275.html",
+     "level": "L3",
+     "kind": "一般涉诉/整改",
+     "active": true
+    },
+    {
+     "date": "2025-07-08",
+     "title": "奥比中光:关于公司提起诉讼事项的公告",
+     "url": "https://data.eastmoney.com/notices/detail/688322/AN202507071704627524.html",
+     "level": "L3",
+     "kind": "一般涉诉/整改",
+     "active": true
+    }
+   ],
+   "flags": [
+    "L3-一般涉诉/整改@2026-11-26",
+    "L3-一般涉诉/整改@2026-09-29",
+    "L3-一般涉诉/整改@2025-07-08"
+   ]
+  },
+  "688387": {
+   "name": "信科移动",
+   "level": "L3",
+   "n": 3,
+   "all": 4,
+   "events": [
+    {
+     "date": "2026-11-18",
+     "title": "信科移动:关于子公司重大诉讼的进展公告",
+     "url": "https://data.eastmoney.com/notices/detail/688387/AN202611171831791364.html",
+     "level": "L3",
+     "kind": "诉讼化解(同主体后续撤诉/和解)",
+     "active": true
+    },
+    {
+     "date": "2024-11-04",
+     "title": "信科移动:关于子公司提起重大诉讼及申请财产保全的公告",
+     "url": "https://data.eastmoney.com/notices/detail/688387/AN202411031640687422.html",
+     "level": "L3",
+     "kind": "诉讼化解(同主体后续撤诉/和解)",
+     "active": false
+    },
+    {
+     "date": "2024-08-30",
+     "title": "信科移动:关于子公司诉讼进展暨收到撤诉裁定的公告",
+     "url": "https://data.eastmoney.com/notices/detail/688387/AN202408291639555442.html",
+     "level": "L3",
+     "kind": "诉讼化解(撤诉/和解/结案)",
+     "active": true
+    },
+    {
+     "date": "2023-02-06",
+     "title": "信科移动:关于子公司提起诉讼的公告",
+     "url": "https://data.eastmoney.com/notices/detail/688387/AN202302051582782884.html",
+     "level": "L3",
+     "kind": "一般涉诉/整改",
+     "active": true
+    }
+   ],
+   "flags": [
+    "L3-诉讼化解(同主体后续撤诉/和解)@2026-11-18",
+    "L3-诉讼化解(撤诉/和解/结案)@2024-08-30",
+    "L3-一般涉诉/整改@2023-02-06"
+   ]
+  },
+  "688418": {
+   "name": "震有科技",
+   "level": "L3",
+   "n": 1,
+   "all": 1,
+   "events": [
+    {
+     "date": "2025-12-11",
+     "title": "震有科技:关于仲裁事项的进展公告",
+     "url": "https://data.eastmoney.com/notices/detail/688418/AN202512101797721723.html",
+     "level": "L3",
+     "kind": "一般涉诉/整改",
+     "active": true
+    }
+   ],
+   "flags": [
+    "L3-一般涉诉/整改@2025-12-11"
+   ]
+  },
+  "688719": {
+   "name": "爱科赛博",
+   "level": "L2",
+   "n": 2,
+   "all": 2,
+   "events": [
+    {
+     "date": "2026-05-09",
+     "title": "爱科赛博:西安爱科赛博电气股份有限公司关于对陕西证监局行政监管措施决定书的整改报告",
+     "url": "https://data.eastmoney.com/notices/detail/688719/AN202605081822071451.html",
+     "level": "L2",
+     "kind": "监管措施",
+     "active": true
+    },
+    {
+     "date": "2026-04-11",
+     "title": "爱科赛博:西安爱科赛博电气股份有限公司关于公司及相关人员收到陕西证监局行政监管措施决定书的公告",
+     "url": "https://data.eastmoney.com/notices/detail/688719/AN202604101821117087.html",
+     "level": "L2",
+     "kind": "监管措施",
+     "active": true
+    }
+   ],
+   "flags": [
+    "L2-监管措施@2026-05-09",
+    "L2-监管措施@2026-04-11"
+   ]
+  },
+  "920593": {
+   "name": "鼎智科技",
+   "level": "L1",
+   "n": 2,
+   "all": 2,
+   "events": [
+    {
+     "date": "2026-11-25",
+     "title": "鼎智科技:关于公司收到中国证券监督管理委员会立案告知书的公告",
+     "url": "https://data.eastmoney.com/notices/detail/920593/AN202611251832041386.html",
+     "level": "L1",
+     "kind": "公司立案",
+     "active": true
+    },
+    {
+     "date": "2026-11-04",
+     "title": "鼎智科技:关于公司实际控制人、董事收到中国证券监督管理委员会立案告知书的公告",
+     "url": "https://data.eastmoney.com/notices/detail/920593/AN202611041831416404.html",
+     "level": "L2",
+     "kind": "个人立案",
+     "active": true
+    }
+   ],
+   "flags": [
+    "L1-公司立案@2026-11-25",
+    "L2-个人立案@2026-11-04"
+   ]
+  }
+ }
+}

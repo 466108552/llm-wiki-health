@@ -1,0 +1,33 @@
+{
+ "code": "300024",
+ "name": "机器人",
+ "secid": "sz300024",
+ "fetch_time": null,
+ "snapshot": {
+  "name": "机器人",
+  "last": 13.07,
+  "high": 13.38,
+  "low": 13.05,
+  "open": 13.3,
+  "prev_close": 13.54,
+  "pct": -3.47,
+  "volume_lots": 264489,
+  "amount_cny": 348690000.0,
+  "mkt_cap_cny": 20463000000.0,
+  "float_cap_cny": 20457000000.0,
+  "pe_ttm": -36.75,
+  "pb": 5.16
+ },
+ "fund_flow_recent": null,
+ "indexes": null,
+ "sector_rank": null,
+ "units": "价格元；成交量为手；金额为元；市值为元",
+ "data_point": "2026-12-01",
+ "date_fixes": [],
+ "source": "sina_day+sina_min+tencent_qt（东财push2被沙盒代理挡，降级通道）",
+ "stale_fields": [
+  "fund_flow_recent",
+  "indexes",
+  "sector_rank"
+ ]
+}

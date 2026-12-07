@@ -1,14 +1,14 @@
 {
  "code": "300045",
  "name": "华力创通",
- "built_at": "2026-11-29T18:59:48+08:00",
- "pool_size": 85,
- "composite": 50.79167783436077,
+ "built_at": "2026-12-02T22:50:05+08:00",
+ "pool_size": 131,
+ "composite": 50.210493254137205,
  "n_dims": 10,
  "dims": {
   "m1": {
    "name": "生意结构",
-   "score": 85.71428571428571,
+   "score": 87.6923076923077,
    "confidence": "low",
    "raw": {
     "seg_hhi_inv": 0.7177391
@@ -16,7 +16,7 @@
   },
   "m2": {
    "name": "成长性",
-   "score": 43.452380952380956,
+   "score": 45.0,
    "confidence": "low",
    "raw": {
     "rev_cagr3": 26.610140829456785,
@@ -25,7 +25,7 @@
   },
   "m3": {
    "name": "盈利能力",
-   "score": 29.761904761904763,
+   "score": 28.205128205128204,
    "confidence": "high",
    "raw": {
     "gm_avg3": 31.109133333333332,
@@ -35,7 +35,7 @@
   },
   "m4": {
    "name": "盈利质量",
-   "score": 15.476190476190474,
+   "score": 15.641025641025642,
    "confidence": "high",
    "raw": {
     "ocf_np_avg3": 0.11999999999999995,
@@ -45,7 +45,7 @@
   },
   "m5": {
    "name": "资产效率",
-   "score": 25.0,
+   "score": 20.0,
    "confidence": "low",
    "raw": {
     "capex_ocf_inv": -104.47
@@ -53,7 +53,7 @@
   },
   "m6": {
    "name": "财务安全",
-   "score": 60.11904761904762,
+   "score": 57.30769230769231,
    "confidence": "high",
    "raw": {
     "debt_ratio_inv": -37.97,
@@ -62,24 +62,24 @@
   },
   "m7": {
    "name": "相对竞争",
-   "score": 74.40476190476191,
+   "score": 75.38461538461539,
    "confidence": "high",
    "raw": {
-    "gm_premium": 5.744166666666661,
-    "growth_premium": 19.23368503823182
+    "gm_premium": 5.167633333333331,
+    "growth_premium": 19.239073839861966
    }
   },
   "m8": {
    "name": "估值位置",
-   "score": 85.71428571428571,
+   "score": 84.61538461538461,
    "confidence": "low",
    "raw": {
-    "pb_cheap": 97.1
+    "pb_cheap": 93.3
    }
   },
   "m9": {
    "name": "资本行为",
-   "score": 53.65853658536586,
+   "score": 52.336448598130836,
    "confidence": "low",
    "raw": {
     "dividend_n": 3
@@ -87,7 +87,7 @@
   },
   "m10": {
    "name": "证伪强度",
-   "score": 34.61538461538461,
+   "score": 35.92233009708738,
    "confidence": "high",
    "raw": {
     "anchor_n": 2,

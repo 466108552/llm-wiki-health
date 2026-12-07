@@ -1,0 +1,72 @@
+{
+ "symbol": "300502",
+ "name": "新易盛",
+ "chosen": {
+  "key": "tight|只做①|near6|009",
+  "near": 6,
+  "exit": "009",
+  "entry": "只做①",
+  "n": 8,
+  "win": 25.0,
+  "ret": 0.86,
+  "mdd": 64.04,
+  "calmar": 0.01,
+  "expo": 9.3,
+  "hold": 30.4,
+  "conc_ex_top1_year": -65.9,
+  "max_year_share": 1.553,
+  "nyears": 4,
+  "neighbor_spread_pp": 8.4,
+  "J1_platform": true,
+  "J2_concentration": false,
+  "J3_not_boundary": true,
+  "pass": false
+ },
+ "reason": "只做① 稳健最优（状态型可用）",
+ "only1_best": {
+  "key": "tight|只做①|near6|009",
+  "n": 8,
+  "win": 25.0,
+  "ret": 0.86,
+  "mdd": 64.04,
+  "calmar": 0.01,
+  "pass": false
+ },
+ "or3_best": {
+  "key": "tight|三条OR|near6|009",
+  "n": 29,
+  "win": 34.5,
+  "ret": 908.76,
+  "mdd": 64.04,
+  "calmar": 14.19,
+  "pass": false
+ },
+ "ret_champion": {
+  "key": "tight|三条OR|near5|006",
+  "n": 8,
+  "win": 62.5,
+  "ret": 4119.95,
+  "mdd": 56.02,
+  "calmar": 73.54,
+  "conc_ex_top1_year": 373.7,
+  "neighbor_spread_pp": 1468.1,
+  "pass": false
+ },
+ "main_cfg": {
+  "near": 6,
+  "exit": "009",
+  "pair": [
+   1,
+   4
+  ],
+  "entry": "only1",
+  "label": "只做① · near6 · 009",
+  "expect": [
+   8,
+   0.86
+  ],
+  "expect_mdd": 64.04,
+  "expect_calmar": 0.01
+ },
+ "disclosure": "机器定档（非用户指定）：只做① 稳健最优（状态型可用）；收益冠军 tight|三条OR|near5|006 +4119.95% 因 邻域极差 1468.1pp>50 悬崖；剔最大年 373.7pp 集中度 未选。"
+}

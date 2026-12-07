@@ -196,8 +196,12 @@ def judge(y: dict[str, dict]) -> dict:
     ocf3 = sum(num(y[k].get("ocf_yi")) for k in YEARS
                if k in y and num(y[k].get("ocf_yi")) is not None) \
         if all(k in y and num(y[k].get("ocf_yi")) is not None for k in YEARS) else None
-    prior = [num(y[k].get("ocf_yi")) for k in ("2021", "2022")]
-    ocf5 = (ocf3 + sum(prior)) if (ocf3 is not None and all(v is not None for v in prior)) else None
+    # 次新股/新上市公司可能没有 2021（甚至 2022）年报，如宇树科技 688836 仅 2022–2025。
+    # 五年累计必须两年齐全才算 —— 缺一年时口径不全，宁可留 None 也不拿三年冒充五年。
+    prior_keys = ("2021", "2022")
+    prior = [num(y[k].get("ocf_yi")) for k in prior_keys if k in y]
+    ocf5 = (ocf3 + sum(prior)) if (ocf3 is not None and len(prior) == len(prior_keys)
+                                   and all(v is not None for v in prior)) else None
     np3sum = sum(v for v in np3 if v is not None) if all(v is not None for v in np3) else None
 
     # 绝对额门槛 0.5 亿：长光华芯三年累计 −0.2 亿属噪声级，不配叫"失血"

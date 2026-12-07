@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>万华化学 汇率→收益→股价传导链</title>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+<style>
+:root{--bg:#f7f8fa;--card:#fff;--ink:#1a2233;--sub:#5a6478;--line:#e3e7ee;--up:#d93a3a;--down:#1a9c5b;--accent:#2b5cff;--warn:#e8901a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.65}
+.wrap{max-width:1200px;margin:0 auto;padding:28px 22px 60px}
+h1{font-size:26px;margin:0 0 6px}h2{font-size:19px;margin:34px 0 14px;padding-left:11px;border-left:4px solid var(--accent)}
+.sub{color:var(--sub);font-size:13px;margin-bottom:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin-bottom:16px;box-shadow:0 1px 3px rgba(20,30,50,.04)}
+.tldr{background:linear-gradient(135deg,#eef3ff,#f8faff);border:1px solid #cddcff}
+.tldr h3{margin:0 0 10px;color:var(--accent)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:14px 0}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.kpi .v{font-size:23px;font-weight:700}.kpi .l{font-size:12px;color:var(--sub);margin-top:2px}
+.red{color:var(--up)}.green{color:var(--down)}.blue{color:var(--accent)}.warn{color:var(--warn)}
+table{width:100%;border-collapse:collapse;font-size:12.5px}th,td{padding:8px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:#f0f3f8;color:var(--sub);font-weight:600}td.num{text-align:right;font-variant-numeric:tabular-nums}
+.chart{width:100%;height:360px}
+.note{font-size:12px;color:var(--sub);margin-top:8px}
+.tag{display:inline-block;font-size:11px;padding:2px 8px;border-radius:10px;background:#eef3ff;color:var(--accent);margin-right:4px}
+.tag.warn{background:#fff2e0;color:#b26a00}.tag.g{background:#e6f7ee;color:#117a46}.tag.r{background:#fdeaea;color:#b52d2d}
+.path{display:flex;gap:12px;align-items:flex-start;margin:12px 0;padding:12px 14px;border-radius:9px;border:1px solid var(--line)}
+.path .n{flex:0 0 30px;height:30px;border-radius:50%;background:var(--accent);color:#fff;text-align:center;line-height:30px;font-weight:700}
+.path .n.w{background:var(--warn)}.path .n.g{background:var(--down)}
+.disc{background:#fff8f0;border:1px solid #ffd9a8;border-radius:10px;padding:14px 18px;font-size:12px;color:#8a5a12;margin-top:26px}
+.alert{background:#fdeaea;border:1px solid #f5c2c2;border-radius:10px;padding:14px 18px;font-size:13px;color:#a52d2d;margin-bottom:16px}
+.chain{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:12px 0}
+.chain .node{background:#eef3ff;border:1px solid #cddcff;border-radius:8px;padding:8px 12px;font-size:12px}
+.chain .node b{display:block;color:var(--accent);font-size:13px}
+.chain .arrow{color:var(--sub);font-size:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>万华化学（600309）汇率 → 收益 → 股价传导链</h1>
+<div class="sub">海外收入占比 47.4%（2025）下的汇率影响：账面汇兑 / 收入折算 / 成本折算 / 衍生对冲 四路径 | 季度频率 | 生成 <span id="gen"></span></div>
+
+<div class="alert" id="spuriousAlert"></div>
+
+<div class="card tldr">
+<h3>一句话结论</h3>
+<div id="tldr"></div>
+</div>
+
+<div class="kpis" id="kpis"></div>
+
+<h2>1. 四条传导路径</h2>
+<div id="paths"></div>
+<div class="chain" id="chain"></div>
+<div class="note">方向定义：人民币升值 = USD/CNY 下行。P1 账面汇兑代理为正=损失方向（费用端）；P2 收入折算与 P3 成本折算方向相反；P4 衍生对冲抵消账面损益。</div>
+
+<h2>2. ECB 汇率走势（USD/CNY 日度）</h2>
+<div class="card"><div id="fxChart" class="chart"></div>
+<div class="note">ECB 每日参考汇率（frankfurter.app），非在岸收盘价；用于方向/季度变动分析。2023 年初约 6.9 → 2026-12 约 6.66，区间 6.65~7.35。</div></div>
+
+<h2>3. 账面汇兑 vs 衍生对冲（关键断点 2025Q2）</h2>
+<div class="card"><div id="hedgeChart" class="chart"></div>
+<div class="note">柱=单季汇兑代理（正=汇兑损失方向）；线=公允价值变动（外汇互换等）。2025Q2 起两者同号、比值 0.74~0.96，说明系统性对冲。</div></div>
+
+<h2>4. 时滞互相关（汇率 → 汇兑 / 净利 / 股价）</h2>
+<div class="card"><div id="lagChart" class="chart"></div>
+<div class="note">横轴 k：k&gt;0 表示汇率领先 k 季。样本 12~17 季，|r|&lt;0.3 为弱相关。</div></div>
+
+<h2>5. 逐项核验表</h2>
+<div class="card"><table id="detailTable"></table></div>
+
+<h2>6. 守界与证伪</h2>
+<div class="card" id="boundary"></div>
+
+<div class="disc" id="disc"></div>
+<div class="note" style="margin-top:14px">关联：<a href="600309-transmission-chain.html">量-价-利润-股价传导链</a> · <a href="600309-material-price-linkage.html">原料价格联动</a> · <a href="600309-trading-event-calendar.md">做T事件规则（E18 汇率）</a></div>
+</div>
+
+<script>
+const D = {"meta": {"generated": "2026-12-03", "boundary": "样本约12-16季、汇兑为代理口径、海外收入为核实常量不臆造季度序列；所有相关为方向性观察，非预测、非投资建议。", "sources": {"fx": "ECB 参考汇率 via frankfurter.app（/2023-01-01..{today}?from=USD&to=CNY,EUR）；日度，无 key，公开可复现", "finance": "东方财富 F10 利润表 RPT_F10_FINANCE_GINCOME（SECUCODE=600309.SH）；FINANCE_EXPENSE / FE_INTEREST_EXPENSE / FE_INTEREST_INCOME，累计口径", "overseas": "2025年报海外收入 963.21 亿 / 占比 47.4%（上海证券报可视化年报、腾讯新闻 2026-04-27）；2026H1 境外 570.00 亿 / 47.77%（2026中报主营构成）", "anchor": "E18 锚点：2026H1 汇兑损益较上年同期减少约 8 亿税前收益（已核实财务费用 14.25 亿/+138.3%，由 -5.71 亿收益转 +2.23 亿损失）"}}, "fx_daily": {"dates": ["2022-12-30", "2023-01-06", "2023-01-13", "2023-01-20", "2023-01-27", "2023-02-03", "2023-02-10", "2023-02-17", "2023-02-24", "2023-03-03", "2023-03-10", "2023-03-17", "2023-03-24", "2023-03-31", "2023-04-11", "2023-04-18", "2023-04-25", "2023-05-03", "2023-05-10", "2023-05-17", "2023-05-24", "2023-05-31", "2023-06-07", "2023-06-14", "2023-06-21", "2023-06-28", "2023-07-05", "2023-07-12", "2023-07-19", "2023-07-26", "2023-08-02", "2023-08-09", "2023-08-16", "2023-08-23", "2023-08-30", "2023-09-06", "2023-09-13", "2023-09-20", "2023-09-27", "2023-10-04", "2023-10-11", "2023-10-18", "2023-10-25", "2023-11-01", "2023-11-08", "2023-11-15", "2023-11-22", "2023-11-29", "2023-12-06", "2023-12-13", "2023-12-20", "2023-12-29", "2024-01-08", "2024-01-15", "2024-01-22", "2024-01-29", "2024-02-05", "2024-02-12", "2024-02-19", "2024-02-26", "2024-03-04", "2024-03-11", "2024-03-18", "2024-03-25", "2024-04-03", "2024-04-10", "2024-04-17", "2024-04-24", "2024-05-02", "2024-05-09", "2024-05-16", "2024-05-23", "2024-05-30", "2024-06-06", "2024-06-13", "2024-06-20", "2024-06-27", "2024-07-04", "2024-07-11", "2024-07-18", "2024-07-25", "2024-08-01", "2024-08-08", "2024-08-15", "2024-08-22", "2024-08-29", "2024-09-05", "2024-09-12", "2024-09-19", "2024-09-26", "2024-10-03", "2024-10-10", "2024-10-17", "2024-10-24", "2024-10-31", "2024-11-07", "2024-11-14", "2024-11-21", "2024-11-28", "2024-12-05", "2024-12-12", "2024-12-19", "2024-12-30", "2025-01-07", "2025-01-14", "2025-01-21", "2025-01-28", "2025-02-04", "2025-02-11", "2025-02-18", "2025-02-25", "2025-03-04", "2025-03-11", "2025-03-18", "2025-03-25", "2025-04-01", "2025-04-08", "2025-04-15", "2025-04-24", "2025-05-02", "2025-05-09", "2025-05-16", "2025-05-23", "2025-05-30", "2025-06-06", "2025-06-13", "2025-06-20", "2025-06-27", "2025-07-04", "2025-07-11", "2025-07-18", "2025-07-25", "2025-08-01", "2025-08-08", "2025-08-15", "2025-08-22", "2025-08-29", "2025-09-05", "2025-09-12", "2025-09-19", "2025-09-26", "2025-10-03", "2025-10-10", "2025-10-17", "2025-10-24", "2025-10-31", "2025-11-07", "2025-11-14", "2025-11-21", "2025-11-28", "2025-12-05", "2025-12-12", "2025-12-19", "2025-12-30", "2026-01-07", "2026-01-14", "2026-01-21", "2026-01-28", "2026-02-04", "2026-02-11", "2026-02-18", "2026-02-25", "2026-03-04", "2026-03-11", "2026-03-18", "2026-03-25", "2026-04-01", "2026-04-10", "2026-04-17", "2026-04-24", "2026-05-04", "2026-05-11", "2026-05-18", "2026-05-25", "2026-06-01", "2026-06-08", "2026-06-15", "2026-06-22", "2026-06-29", "2026-07-06", "2026-07-13", "2026-07-20", "2026-07-27", "2026-08-03", "2026-08-10", "2026-08-17", "2026-08-24", "2026-08-31", "2026-09-07", "2026-09-14", "2026-09-21", "2026-09-28", "2026-10-05", "2026-10-12", "2026-10-19", "2026-10-26", "2026-11-02", "2026-11-09", "2026-11-16", "2026-11-23", "2026-11-30", "2026-12-02"], "usd_cny": [6.8987, 6.8614, 6.7254, 6.7823, 6.7823, 6.7376, 6.8136, 6.8782, 6.944, 6.9078, 6.952, 6.8829, 6.8707, 6.8748, 6.8849, 6.8753, 6.9215, 6.9121, 6.924, 6.9962, 7.0473, 7.1072, 7.1135, 7.1573, 7.1884, 7.2465, 7.2431, 7.1923, 7.2192, 7.1534, 7.1761, 7.2055, 7.2973, 7.2925, 7.2889, 7.3035, 7.2807, 7.2939, 7.3112, 7.3015, 7.3022, 7.3145, 7.3167, 7.319, 7.2813, 7.2416, 7.1501, 7.1275, 7.1579, 7.1777, 7.1382, 7.1049, 7.1622, 7.1749, 7.1946, 7.1793, 7.198, 7.1936, 7.1984, 7.1968, 7.1993, 7.182, 7.1981, 7.2113, 7.2357, 7.2328, 7.2388, 7.246, 7.2411, 7.2264, 7.2179, 7.2395, 7.2363, 7.2448, 7.2525, 7.2605, 7.2686, 7.2699, 7.265, 7.2577, 7.2188, 7.2484, 7.1723, 7.1579, 7.1388, 7.0935, 7.0955, 7.1206, 7.0659, 7.0115, 7.0185, 7.0779, 7.1218, 7.1149, 7.116, 7.1543, 7.2408, 7.2396, 7.2475, 7.2654, 7.2702, 7.2975, 7.2993, 7.3263, 7.3312, 7.2843, 7.2466, 7.2514, 7.3072, 7.2802, 7.261, 7.2572, 7.2332, 7.2272, 7.2583, 7.2702, 7.3387, 7.315, 7.2895, 7.2714, 7.2405, 7.2056, 7.1849, 7.1943, 7.1821, 7.1822, 7.177, 7.1718, 7.1628, 7.1678, 7.1779, 7.1687, 7.2118, 7.1838, 7.1791, 7.1789, 7.1329, 7.1376, 7.1225, 7.1157, 7.1374, 7.1196, 7.1228, 7.1223, 7.1225, 7.1162, 7.1208, 7.0961, 7.1098, 7.0756, 7.0702, 7.0547, 7.0411, 6.9929, 6.9912, 6.9734, 6.9639, 6.9464, 6.9417, 6.9113, 6.9087, 6.8695, 6.8973, 6.8662, 6.8882, 6.8995, 6.8738, 6.8284, 6.8223, 6.8363, 6.8303, 6.7965, 6.8002, 6.7843, 6.7651, 6.7819, 6.757, 6.7748, 6.794, 6.7957, 6.7776, 6.7669, 6.7661, 6.7526, 6.7444, 6.7394, 6.7227, 6.7197, 6.711, 6.7084, 6.6954, 6.7105, 6.7046, 6.6928, 6.6807, 6.6681, 6.6483, 6.6728, 6.6665, 6.6647, 6.6525, 6.6605]}, "q": {"usd_cny_chg_pct": {"2022Q4": 0.0, "2023Q1": -0.345, "2023Q2": 5.585, "2023Q3": 0.724, "2023Q4": -2.693, "2024Q1": 1.186, "2024Q2": 0.372, "2024Q3": -3.519, "2024Q4": 4.002, "2025Q1": -0.636, "2025Q2": -1.451, "2025Q3": -0.593, "2025Q4": -1.666, "2026Q1": -1.334, "2026Q2": -1.285, "2026Q3": -1.325, "2026Q4": -0.656}, "usd_cny_mean": {"2022Q4": 6.8987, "2023Q1": 6.8429, "2023Q2": 7.022, "2023Q3": 7.2457, "2023Q4": 7.2295, "2024Q1": 7.1882, "2024Q2": 7.2419, "2024Q3": 7.1663, "2024Q4": 7.1875, "2025Q1": 7.2748, "2025Q2": 7.23, "2025Q3": 7.157, "2025Q4": 7.0912, "2026Q1": 6.9242, "2026Q2": 6.8018, "2026Q3": 6.7411, "2026Q4": 6.6755}, "fx_proxy_yi": {"2017Q3": 0.8422, "2017Q4": 0.2054, "2018Q1": 0.5314, "2018Q2": -0.8209, "2018Q3": -0.2406, "2018Q4": -0.1902, "2019Q1": 0.0495, "2019Q2": 0.2392, "2019Q3": -0.4813, "2019Q4": 0.6086, "2020Q1": 0.6962, "2020Q2": 0.0166, "2020Q3": 0.4639, "2020Q4": 0.7703, "2021Q1": 1.3805, "2021Q2": -0.7933, "2021Q3": 0.6957, "2021Q4": 1.1966, "2022Q1": 1.2543, "2022Q2": -0.9809, "2022Q3": -0.2824, "2022Q4": 0.9807, "2023Q1": 0.9992, "2023Q2": -1.5885, "2023Q3": 0.6312, "2023Q4": 1.2143, "2024Q1": 0.3078, "2024Q2": 0.1995, "2024Q3": 0.4306, "2024Q4": 1.2905, "2025Q1": -1.3276, "2025Q2": -3.8127, "2025Q3": 4.173, "2025Q4": 2.831, "2026Q1": -0.0605, "2026Q2": 2.9093, "2026Q3": 0.0702}, "fairvalue_yi": {"2017Q3": 0.0, "2017Q4": 0.0, "2018Q1": 0.0, "2018Q2": -0.0818, "2018Q3": 0.0672, "2018Q4": -0.0172, "2019Q1": 0.3397, "2019Q2": -0.3312, "2019Q3": 0.1321, "2019Q4": -0.0627, "2020Q1": 0.3213, "2020Q2": -0.3781, "2020Q3": -0.0157, "2020Q4": 0.0091, "2021Q1": -0.0041, "2021Q2": 0.0253, "2021Q3": 0.0259, "2021Q4": 0.019, "2022Q1": 0.046, "2022Q2": -0.0684, "2022Q3": -0.0765, "2022Q4": 1.8285, "2023Q1": 0.0619, "2023Q2": 0.0135, "2023Q3": 0.0473, "2023Q4": 0.693, "2024Q1": -0.5017, "2024Q2": 0.257, "2024Q3": 0.274, "2024Q4": -0.7932, "2025Q1": 0.1855, "2025Q2": -3.1161, "2025Q3": 3.09, "2025Q4": 2.5022, "2026Q1": 0.5933, "2026Q2": 2.8056, "2026Q3": -1.8364}, "np_yi": {"2021Q1": 66.21, "2021Q2": 69.09, "2021Q3": 60.11, "2021Q4": 51.07, "2022Q1": 53.74, "2022Q2": 50.09, "2022Q3": 32.25, "2022Q4": 26.25, "2023Q1": 40.53, "2023Q2": 45.15, "2023Q3": 41.35, "2023Q4": 41.13, "2024Q1": 41.57, "2024Q2": 40.17, "2024Q3": 29.19, "2024Q4": 19.4, "2025Q1": 30.82, "2025Q2": 30.41, "2025Q3": 30.35, "2025Q4": 33.7, "2026Q1": 37.18, "2026Q2": 63.45, "2026Q3": 55.95}, "gross_margin_pct": {"2021Q1": 29.93, "2021Q2": 27.89, "2021Q3": 24.73, "2021Q4": 23.3, "2022Q1": 20.55, "2022Q2": 16.59, "2022Q3": 12.99, "2022Q4": 16.01, "2023Q1": 17.53, "2023Q2": 15.4, "2023Q3": 17.43, "2023Q4": 16.86, "2024Q1": 17.63, "2024Q2": 15.31, "2024Q3": 13.4, "2024Q4": 19.51, "2025Q1": 15.7, "2025Q2": 12.16, "2025Q3": 12.77, "2025Q4": 14.03, "2026Q1": 14.73, "2026Q2": 19.04, "2026Q3": 15.4}, "price_qend": {"2023Q1": 95.88, "2023Q2": 87.84, "2023Q3": 88.32, "2023Q4": 76.82, "2024Q1": 82.8, "2024Q2": 80.86, "2024Q3": 91.32, "2024Q4": 72.99, "2025Q1": 67.71, "2025Q2": 53.39, "2025Q3": 66.58, "2025Q4": 76.68, "2026Q1": 79.98, "2026Q2": 71.79, "2026Q3": 68.9, "2026Q4": 68.72}}, "p1": {"rates": {"-2": {"r": 0.107, "n": 17}, "-1": {"r": -0.066, "n": 17}, "0": {"r": -0.166, "n": 16}, "1": {"r": -0.212, "n": 15}, "2": {"r": -0.233, "n": 14}}, "summary": {"available": true, "best_k": 2, "best_r": -0.233, "n": 14, "all": {"-2": {"r": 0.107, "n": 17}, "-1": {"r": -0.066, "n": 17}, "0": {"r": -0.166, "n": 16}, "1": {"r": -0.212, "n": 15}, "2": {"r": -0.233, "n": 14}}}, "level_summary": {"available": true, "best_k": -2, "best_r": -0.307, "n": 17, "all": {"-2": {"r": -0.307, "n": 17}, "-1": {"r": -0.267, "n": 17}, "0": {"r": -0.212, "n": 16}, "1": {"r": -0.017, "n": 15}, "2": {"r": 0.222, "n": 14}}}, "expected_sign": "负（人民币贬值→汇兑收益→代理下降）"}, "p2": {"overseas_pct": 47.39, "overseas_revenue_yi": 963.21, "elasticity_note": "人民币每升值1%，海外收入折算人民币约减少 9.63 亿（占2025营收 0.474）；实际幅度取决于外币收入占比、结算币种与价格转嫁，不等于利润同比例变化。", "annual_impact_per_1pct_yi": 9.63}, "p3": {"note": "美元计价原料（丙烷CP/石脑油MOPJ/乙烷MB）随人民币升值而人民币成本下降，与P1/P2方向相反，部分对冲；库内经营数据公告有原料美元均价，但未披露美元计价采购额占比，只做方向说明不臆造弹性。", "usd_denominated_materials": ["丙烷CP", "丁烷CP", "乙烷MB", "石脑油MOPJ"]}, "p4": {"r_same_quarter": 0.762, "n": 37, "ratio_fairvalue_over_fxproxy": [["2017Q3", 0.0], ["2018Q1", 0.0], ["2018Q2", 0.1], ["2019Q3", -0.27], ["2019Q4", -0.1], ["2020Q1", 0.46], ["2020Q3", -0.03], ["2020Q4", 0.01], ["2021Q1", -0.0], ["2021Q2", -0.03], ["2021Q3", 0.04], ["2021Q4", 0.02], ["2022Q1", 0.04], ["2022Q2", 0.07], ["2022Q4", 1.86], ["2023Q1", 0.06], ["2023Q2", -0.01], ["2023Q3", 0.07], ["2023Q4", 0.57], ["2024Q1", -1.63], ["2024Q3", 0.64], ["2024Q4", -0.61], ["2025Q1", -0.14], ["2025Q2", 0.82], ["2025Q3", 0.74], ["2025Q4", 0.88], ["2026Q2", 0.96]], "structural_break": "2025Q2", "ratio_before_2025Q2_mean": 0.294, "ratio_recent_mean": 0.85, "ratio_recent_detail": [["2025Q2", 0.82], ["2025Q3", 0.74], ["2025Q4", 0.88], ["2026Q2", 0.96]], "reading": "2025Q2 起结构性对冲：公允价值变动与汇兑代理同号、近4季比值0.74~0.96，衍生工具对冲掉大部分账面汇兑损益，净敞口显著小于账面数字；此前（2025Q1及以前）几乎无对冲。"}, "toNp": {"fx_to_np": {"available": true, "best_k": 2, "best_r": -0.179, "n": 14, "all": {"-3": {"r": 0.055, "n": 17}, "-2": {"r": -0.091, "n": 17}, "-1": {"r": -0.063, "n": 17}, "0": {"r": -0.089, "n": 16}, "1": {"r": 0.025, "n": 15}, "2": {"r": -0.179, "n": 14}, "3": {"r": -0.074, "n": 13}}}, "proxy_to_np": {"available": true, "best_k": 2, "best_r": 0.259, "n": 23, "all": {"-2": {"r": 0.201, "n": 21}, "-1": {"r": -0.095, "n": 22}, "0": {"r": 0.051, "n": 23}, "1": {"r": 0.201, "n": 23}, "2": {"r": 0.259, "n": 23}}}}, "toPx": {"fx_to_px": {"available": true, "best_k": -1, "best_r": 0.503, "n": 15, "all": {"-3": {"r": 0.167, "n": 13}, "-2": {"r": 0.216, "n": 14}, "-1": {"r": 0.503, "n": 15}, "0": {"r": 0.185, "n": 16}, "1": {"r": 0.223, "n": 16}, "2": {"r": -0.073, "n": 15}, "3": {"r": 0.17, "n": 14}}, "robustness": {"best_k": -1, "r_full": 0.503, "r_trimmed_2_extremes": -0.028, "extremes": [{"quarter": "2023Q2", "fx_chg_pct": 5.585}, {"quarter": "2024Q4", "fx_chg_pct": 4.002}], "is_spurious": true, "reading": "最佳阶相关由极端汇率季度驱动，剔除后坍塌→判为伪相关，不作为规律"}}, "proxy_to_px": {"available": true, "best_k": -2, "best_r": -0.314, "n": 13, "all": {"-2": {"r": -0.314, "n": 13}, "-1": {"r": -0.254, "n": 14}, "0": {"r": 0.167, "n": 15}, "1": {"r": 0.206, "n": 16}, "2": {"r": -0.051, "n": 16}}}, "robustness": {"best_k": -1, "r_full": 0.503, "r_trimmed_2_extremes": -0.028, "extremes": [{"quarter": "2023Q2", "fx_chg_pct": 5.585}, {"quarter": "2024Q4", "fx_chg_pct": 4.002}], "is_spurious": true, "reading": "最佳阶相关由极端汇率季度驱动，剔除后坍塌→判为伪相关，不作为规律"}}, "current": {"usd_cny_recent": [["2025Q3", 7.157], ["2025Q4", 7.0912], ["2026Q1", 6.9242], ["2026Q2", 6.8018], ["2026Q3", 6.7411], ["2026Q4", 6.6755]], "trend": "人民币升值", "reading": "人民币升值：P1 账面汇兑与 P2 收入折算承压，P3 美元原料成本受益；净影响取决于对冲后净敞口与海外收入币种结构。"}, "anchor": {"fx_proxy_2025H1_yi": -5.1403, "fx_proxy_2026H1_yi": 2.8488, "yoy_change_yi": 7.9891, "e18_anchor_yi": 8.0, "match": true, "note": "代理=财务费用−利息费用+利息收入，含手续费/其他；锚点为 E18 已核实的 2026H1 汇兑损益同比减少约 8 亿税前收益。代理与锚点吻合仅说明方向/量级可用，不等于财报附注原值。"}, "overseas": {"2025": {"revenue_yi": 2032.35, "overseas_yi": 963.21, "overseas_pct": 47.39, "period": "2025年报"}, "2026H1": {"revenue_yi": 1193.16, "overseas_yi": 570.0, "overseas_pct": 47.77, "period": "2026中报"}}};
+const C = {accent:'#2b5cff',up:'#d93a3a',down:'#1a9c5b',warn:'#e8901a',sub:'#5a6478',line:'#e3e7ee'};
+const f2 = x => (x===null||x===undefined)?'—':(Math.round(x*100)/100).toFixed(2);
+
+document.getElementById('gen').textContent = D.meta.generated;
+
+// 伪相关警示
+const rb = D.toPx.robustness || {};
+const alertBox = document.getElementById('spuriousAlert');
+if (rb.is_spurious) {
+  alertBox.innerHTML = '<b>⚠️ 伪相关警示</b>：汇率→股价最佳阶 k=' + rb.best_k +
+    ' 的 r=' + f2(rb.r_full) + '，主要由极端汇率季度（' +
+    (rb.extremes||[]).map(e=>e.quarter+' '+(e.fx_chg_pct>0?'+':'')+e.fx_chg_pct+'%').join('、') +
+    '）驱动；剔除这 2 个季度后 r 坍塌至 ' + f2(rb.r_trimmed_2_extremes) +
+    '。<b>因此"汇率直接决定股价"不成立，不作为规律使用。</b>';
+} else { alertBox.style.display='none'; }
+
+// 一句话结论
+const cur = D.current, p4 = D.p4, p1 = D.p1.summary;
+document.getElementById('tldr').innerHTML =
+  '<p>当前 <b>' + cur.trend + '</b>（USD/CNY 近6季 '+ f2(cur.usd_cny_recent[0][1]) +' → '+ f2(cur.usd_cny_recent.slice(-1)[0][1]) +'）。' +
+  '海外收入占比 <b>' + D.p2.overseas_pct + '%</b>，汇率对收益的影响是<b>实质性的</b>，但通过四条路径相互抵消，净影响远小于账面汇兑损益。</p>' +
+  '<p>实证核心：<b>2025Q2 起出现结构性对冲</b>——公允价值变动与汇兑代理同号、近4季比值 ' +
+  f2(p4.ratio_before_2025Q2_mean) +'（此前）→ <b>'+ f2(p4.ratio_recent_mean) +'</b>（近期），' +
+  '账面汇兑损益大部分被衍生工具对冲，<b>不能把"汇兑损失"标题数字当基本面恶化</b>。</p>' +
+  '<p>时滞上，汇率→汇兑代理最优 k='+p1.best_k+'（r='+f2(p1.best_r)+'，弱负相关，方向符合"贬值→汇兑收益"）；'+
+  '汇率→净利/股价均不稳健（见警示），<b>汇率是利润表扰动与折算项，不是股价定价主轴</b>。</p>';
+
+// KPI
+const kpis = [
+  ['海外收入占比', D.p2.overseas_pct+'%', '2025年报（2026H1 47.77%）'],
+  ['每升值1%收入折算', '-'+f2(D.p2.annual_impact_per_1pct_yi)+'亿', '静态量级，非利润影响'],
+  ['汇兑代理同比恶化', '+'+f2(D.anchor.yoy_change_yi)+'亿', '2025H1→2026H1，锚点约8亿 ✓'],
+  ['近期对冲比值', f2(p4.ratio_recent_mean), '2025Q2起，|公允价值/汇兑代理|'],
+  ['汇率→汇兑代理 r', f2(p1.best_r), 'k='+p1.best_k+'，弱相关'],
+];
+document.getElementById('kpis').innerHTML = kpis.map(k=>
+  '<div class="kpi"><div class="v blue">'+k[1]+'</div><div class="l">'+k[0]+'<br>'+k[2]+'</div></div>').join('');
+
+// 四条路径
+const paths = [
+  ['1','P1 账面汇兑损益','人民币升值 → 外币货币资金/应收账款折算损失 → 财务费用↑ → 税前收益↓','代理口径：财务费用−利息费用+利息收入。汇率→代理最优 k='+p1.best_k+' r='+f2(p1.best_r)+'（弱）。','w'],
+  ['2','P2 收入折算','海外收入 963 亿（47.4%）→ 人民币升值 → 外币收入折算人民币减少','每升值1%约 -'+f2(D.p2.annual_impact_per_1pct_yi)+'亿收入量级；实际取决于结算币种与转嫁，非利润同比例。','w'],
+  ['3','P3 成本折算','美元计价原料（丙烷CP/石脑油MOPJ/乙烷MB）→ 人民币升值 → 进口成本下降','与 P1/P2 方向相反、部分对冲；库内无美元采购额占比，只做方向说明不臆造弹性。','g'],
+  ['4','P4 衍生对冲','外汇互换等衍生工具 → 公允价值变动抵消账面汇兑','2025Q2 起同号对冲，近4季比值 '+f2(p4.ratio_recent_mean)+'；净敞口远小于账面数字。','g'],
+];
+document.getElementById('paths').innerHTML = paths.map(p=>
+  '<div class="path"><div class="n '+p[4]+'">'+p[0]+'</div><div><b>'+p[1]+'</b><div>'+p[2]+'</div><div class="note">'+p[3]+'</div></div></div>').join('');
+
+document.getElementById('chain').innerHTML =
+  ['汇率变动','账面汇兑(P1)','收入折算(P2)','成本折算(P3)','衍生对冲(P4)','净敞口','税前收益','归母净利','股价']
+   .map((n,i)=>'<div class="node"><b>'+n+'</b>'+(i<8?'→':'')+'</div>').join('');
+
+// 图1 汇率走势
+echarts.init(document.getElementById('fxChart')).setOption({
+  tooltip:{trigger:'axis'},grid:{left:55,right:20,top:30,bottom:45},
+  xAxis:{type:'category',data:D.fx_daily.dates},
+  yAxis:{type:'value',name:'USD/CNY',scale:true},
+  series:[{name:'USD/CNY',type:'line',data:D.fx_daily.usd_cny,showSymbol:false,
+    lineStyle:{color:C.accent,width:2},areaStyle:{color:'rgba(43,92,255,.08)'},
+    markLine:{symbol:'none',data:[{yAxis:7.0,label:{formatter:'7.0'},lineStyle:{color:C.sub,type:'dashed'}}]}}]
+});
+
+// 图2 汇兑代理 vs 公允价值
+const qs = Object.keys(D.q.fx_proxy_yi).sort();
+const fxv = qs.map(q=>D.q.fx_proxy_yi[q]);
+const fvv = qs.map(q=>D.q.fairvalue_yi[q]===undefined?null:D.q.fairvalue_yi[q]);
+echarts.init(document.getElementById('hedgeChart')).setOption({
+  tooltip:{trigger:'axis'},legend:{data:['汇兑代理(正=损失)','公允价值变动'],top:0},
+  grid:{left:55,right:20,top:40,bottom:55},
+  xAxis:{type:'category',data:qs,axisLabel:{rotate:45,fontSize:10}},
+  yAxis:{type:'value',name:'亿元'},
+  series:[
+    {name:'汇兑代理(正=损失)',type:'bar',data:fxv,itemStyle:{color:p=>p.value>=0?C.up:C.down}},
+    {name:'公允价值变动',type:'line',data:fvv,showSymbol:true,symbolSize:5,lineStyle:{color:C.accent,width:2},itemStyle:{color:C.accent}}
+  ]
+});
+
+// 图3 时滞互相关
+const lagSeries = [
+  {name:'汇率→汇兑代理',all:D.p1.rates,color:C.accent},
+  {name:'汇率→净利',all:D.toNp.fx_to_np.all,color:C.warn},
+  {name:'汇兑代理→净利',all:D.toNp.proxy_to_np.all,color:C.down},
+  {name:'汇率→股价(含伪相关)',all:D.toPx.fx_to_px.all,color:C.up},
+];
+const ks = [-3,-2,-1,0,1,2,3];
+echarts.init(document.getElementById('lagChart')).setOption({
+  tooltip:{trigger:'axis'},legend:{data:lagSeries.map(s=>s.name),top:0},
+  grid:{left:55,right:20,top:40,bottom:45},
+  xAxis:{type:'category',data:ks.map(k=>'k='+k)},
+  yAxis:{type:'value',name:'相关系数 r'},
+  series:lagSeries.map(s=>({name:s.name,type:'line',data:ks.map(k=>s.all[k]?s.all[k].r:null),
+    connectNulls:true,lineStyle:{color:s.color,width:2},itemStyle:{color:s.color},symbolSize:6}))
+});
+
+// 明细表
+const rows = [];
+const push=(n,v,s)=>rows.push('<tr><td>'+n+'</td><td>'+v+'</td><td>'+s+'</td></tr>');
+push('锚点交叉校验','2025H1 '+f2(D.anchor.fx_proxy_2025H1_yi)+'亿 → 2026H1 '+f2(D.anchor.fx_proxy_2026H1_yi)+'亿',
+  '同比恶化 '+f2(D.anchor.yoy_change_yi)+'亿，与 E18 已核实"约8亿"吻合 ✓');
+push('汇兑代理定义','财务费用 − 利息费用 + 利息收入','东财 F10 利润表，正=净支出(损失方向)；非财报附注原值');
+push('对冲断点','2025Q2','此前比值均值 '+f2(D.p4.ratio_before_2025Q2_mean)+' → 近期 '+f2(D.p4.ratio_recent_mean));
+push('汇率→汇兑代理','k='+D.p1.summary.best_k+' r='+f2(D.p1.summary.best_r),'弱负相关，方向符合"贬值→汇兑收益"，但 |r|<0.3');
+push('汇率→净利','k='+D.toNp.fx_to_np.best_k+' r='+f2(D.toNp.fx_to_np.best_r),'弱相关，汇率非净利主轴');
+push('汇率→股价','原始 r='+f2(D.toPx.fx_to_px.best_r)+' → 剔除极端后 '+f2(D.toPx.robustness.r_trimmed_2_extremes),
+  '<span class="tag r">伪相关</span> 不作为定价规律');
+push('海外收入','2025年 '+f2(D.overseas['2025'].overseas_yi)+'亿 / '+D.overseas['2025'].overseas_pct+'%','2026H1 '+f2(D.overseas['2026H1'].overseas_yi)+'亿 / '+D.overseas['2026H1'].overseas_pct+'%（核实常量）');
+push('当前趋势',D.current.trend,D.current.reading);
+document.getElementById('detailTable').innerHTML = '<tr><th>核验项</th><th>数值</th><th>说明</th></tr>'+rows.join('');
+
+// 守界
+document.getElementById('boundary').innerHTML = D.meta.boundary +
+  '<div class="note" style="margin-top:10px"><b>关键区分</b>：账面汇兑损益 ≠ 净敞口。2025Q2 起衍生工具对冲掉大部分账面损益，'+
+  '看财报要看"汇兑损益 + 公允价值变动"合计，而非单看汇兑损失标题。<br>'+
+  '<b>为何汇率不是股价主轴</b>：股价由 MDI 价差、供需、估值与情绪主导（见原料联动/传导链报告）；'+
+  '汇率主要通过财务费用与折算影响利润表，且四路径相互抵消。<br>'+
+  '<b>证伪条件</b>：若某季公允价值变动与汇兑代理不再同号（对冲失效），或海外收入占比大幅下降，'+
+  '则"汇率影响被对冲吸收"的结论失效，需重新评估汇率敞口。</div>';
+
+document.getElementById('disc').innerHTML =
+  '<b>数据来源与免责声明</b>：汇率=ECB 参考汇率（frankfurter.app，公开可复现）；'+
+  '财务费用拆解=东方财富 F10 利润表（代理口径）；海外收入占比=2025年报/2026中报公开披露。'+
+  '样本约 12~17 季，相关性为方向性统计观察，不构成投资建议或目标价。市场有风险，投资需谨慎；过往表现不预示未来收益。';
+</script>
+</body>
+</html>

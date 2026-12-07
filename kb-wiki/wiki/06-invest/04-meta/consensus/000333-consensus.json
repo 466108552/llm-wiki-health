@@ -1,0 +1,276 @@
+{
+  "code": "000333",
+  "name": "美的集团",
+  "as_of": "2026-12-06T16:56:58+08:00",
+  "close_used": 91.78,
+  "years": [
+    {
+      "year": 2023,
+      "mark": "A",
+      "eps": 4.4192,
+      "bvps": 23.1831,
+      "roe_pct": 22.23,
+      "net_profit_yi": 337.2,
+      "implied_pe": 20.77,
+      "implied_pb": 3.96,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2024,
+      "mark": "A",
+      "eps": 5.0505,
+      "bvps": 28.3113,
+      "roe_pct": 21.29,
+      "net_profit_yi": 385.37,
+      "implied_pe": 18.17,
+      "implied_pb": 3.24,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2025,
+      "mark": "A",
+      "eps": 5.7593,
+      "bvps": 29.3823,
+      "roe_pct": 19.7,
+      "net_profit_yi": 439.45,
+      "implied_pe": 15.94,
+      "implied_pb": 3.12,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2026,
+      "mark": "E",
+      "eps": 6.277,
+      "bvps": 31.0662,
+      "roe_pct": 20.15,
+      "net_profit_yi": 478.58,
+      "implied_pe": 14.62,
+      "implied_pb": 2.95,
+      "revision": {
+        "tag": "下修",
+        "delta_pct": -1.109,
+        "prev_eps": 6.3474
+      }
+    },
+    {
+      "year": 2027,
+      "mark": "E",
+      "eps": 6.4458,
+      "bvps": 33.2941,
+      "roe_pct": 19.21,
+      "net_profit_yi": 491.45,
+      "implied_pe": 14.24,
+      "implied_pb": 2.76,
+      "revision": {
+        "tag": "下修",
+        "delta_pct": -0.88,
+        "prev_eps": 6.50304
+      }
+    },
+    {
+      "year": 2028,
+      "mark": "E",
+      "eps": 6.8968,
+      "bvps": 35.6984,
+      "roe_pct": 19.11,
+      "net_profit_yi": 525.76,
+      "implied_pe": 13.31,
+      "implied_pb": 2.57,
+      "revision": {
+        "tag": "下修",
+        "delta_pct": -1.249,
+        "prev_eps": 6.98396
+      }
+    }
+  ],
+  "rating": [
+    {
+      "window": "1月内",
+      "org_count": 5,
+      "rating": "买入"
+    },
+    {
+      "window": "2月内",
+      "org_count": 4.83,
+      "rating": "买入"
+    },
+    {
+      "window": "3月内",
+      "org_count": 4.83,
+      "rating": "买入"
+    },
+    {
+      "window": "6月内",
+      "org_count": 4.81,
+      "rating": "买入"
+    },
+    {
+      "window": "1年内",
+      "org_count": 4.81,
+      "rating": "买入"
+    }
+  ],
+  "progress": {
+    "year": 2026,
+    "as_of_report": "2026-09-30",
+    "realized_cum_yi": 413.93,
+    "full_year_forecast_yi": 478.58,
+    "completion_pct": 86.5,
+    "note": "已实现为年初至今累计，与全年预测同口径比较；季度间不均衡时完成度不代表线性进度"
+  },
+  "revision_summary": {
+    "count": 3,
+    "detail": [
+      {
+        "year": 2026,
+        "tag": "下修",
+        "delta_pct": -1.109,
+        "prev_eps": 6.3474
+      },
+      {
+        "year": 2027,
+        "tag": "下修",
+        "delta_pct": -0.88,
+        "prev_eps": 6.50304
+      },
+      {
+        "year": 2028,
+        "tag": "下修",
+        "delta_pct": -1.249,
+        "prev_eps": 6.98396
+      }
+    ],
+    "rule": "|修正幅度| ≤ 0.5% 记持平（避免四舍五入被读成上修）"
+  },
+  "forecast_inst_count": 17,
+  "warnings": [
+    {
+      "notice_date": "2019-01-15",
+      "report_date": "2018-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 198.0,
+      "amount_upper_yi": 208.0,
+      "yoy_lower_pct": 15,
+      "yoy_upper_pct": 20,
+      "content": "预计2018年1-12月归属于上市公司股东的净利润盈利:1,980,000万元–2,080,000万元,比上年同期增长:15%-20%。"
+    },
+    {
+      "notice_date": "2014-10-24",
+      "report_date": "2014-12-31",
+      "metric": "每股收益",
+      "amount_lower_yi": 0.0,
+      "amount_upper_yi": 0.0,
+      "yoy_lower_pct": 37,
+      "yoy_upper_pct": 51,
+      "content": "预计2014年1-12月每股收益盈利: 约2.37元-2.61元,比上年同期增长: 37%-51%"
+    },
+    {
+      "notice_date": "2014-10-24",
+      "report_date": "2014-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 100.0,
+      "amount_upper_yi": 110.0,
+      "yoy_lower_pct": 37,
+      "yoy_upper_pct": 51,
+      "content": "预计2014年1-12月归属于上市公司股东的净利润盈利:1,000,000万元-1,100,000万元,比上年同期增长:37%-51%"
+    },
+    {
+      "notice_date": "2014-08-19",
+      "report_date": "2014-09-30",
+      "metric": "每股收益",
+      "amount_lower_yi": 0.0,
+      "amount_upper_yi": 0.0,
+      "yoy_lower_pct": 45,
+      "yoy_upper_pct": 60,
+      "content": "预计2014年1-9月每股收益盈利: 2.06元-2.28元,比上年同期增长:45%-60%"
+    },
+    {
+      "notice_date": "2014-08-19",
+      "report_date": "2014-09-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 87.0,
+      "amount_upper_yi": 96.0,
+      "yoy_lower_pct": 45,
+      "yoy_upper_pct": 60,
+      "content": "预计2014年1-9月归属于上市公司股东的净利润盈利:870,000万元-960,000万元,比上年同期增长:45%-60%"
+    },
+    {
+      "notice_date": "2014-07-15",
+      "report_date": "2014-06-30",
+      "metric": "每股收益",
+      "amount_lower_yi": 0.0,
+      "amount_upper_yi": 0.0,
+      "yoy_lower_pct": null,
+      "yoy_upper_pct": null,
+      "content": "预计2014年1-6月每股收益:1.44元/股至1.59元/股。"
+    },
+    {
+      "notice_date": "2014-07-15",
+      "report_date": "2014-06-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 60.59,
+      "amount_upper_yi": 66.86,
+      "yoy_lower_pct": 129,
+      "yoy_upper_pct": 153,
+      "content": "预计2014年1-6月归属于上市公司股东的净利润盈利:605,900万元至668,600万元,比上年同期增长:129%至153%。"
+    },
+    {
+      "notice_date": "2014-03-29",
+      "report_date": "2014-03-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 23.51,
+      "amount_upper_yi": 26.57,
+      "yoy_lower_pct": 42,
+      "yoy_upper_pct": 61,
+      "content": "预计2014年1-3月归属于上市公司股东的净利润盈利:235,100-265,700万元,同比上年增长:42%--61%"
+    },
+    {
+      "notice_date": "2014-03-29",
+      "report_date": "2014-03-31",
+      "metric": "每股收益",
+      "amount_lower_yi": 0.0,
+      "amount_upper_yi": 0.0,
+      "yoy_lower_pct": 42,
+      "yoy_upper_pct": 61,
+      "content": "预计2014年1-3月每股收益:1.39-1.58元,同比上年增长:42%-61%"
+    },
+    {
+      "notice_date": "2014-01-30",
+      "report_date": "2013-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 69.5,
+      "amount_upper_yi": 74.8,
+      "yoy_lower_pct": 31,
+      "yoy_upper_pct": 41,
+      "content": "预计2013年1-12月归属于上市公司股东的净利润盈利:695,000-748,000万元,同比上年增长:31%-41%"
+    },
+    {
+      "notice_date": "2014-01-30",
+      "report_date": "2013-12-31",
+      "metric": "每股收益",
+      "amount_lower_yi": 0.0,
+      "amount_upper_yi": 0.0,
+      "yoy_lower_pct": null,
+      "yoy_upper_pct": null,
+      "content": "预计2013年1-12月每股收益:约4.12元—4.44元"
+    }
+  ],
+  "gates": {
+    "no_target_price": "R1：隐含 PE/PB 为现价÷预期值的客观换算，不是目标估值",
+    "no_direction": "R5：一致预期是市场看法的记录，不是本库判断"
+  },
+  "caveats": [
+    "一致预期为卖方覆盖机构均值，覆盖家数少的年份代表性弱（见 forecast_inst_count）",
+    "隐含 PE 用当前收盘价，价格变动后需重跑",
+    "业绩预告区间为公告原文，正式财报可能落在区间外（预告修正/审计调整）"
+  ]
+}

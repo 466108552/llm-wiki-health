@@ -1,0 +1,150 @@
+{
+  "name": "信邦智能",
+  "as_of": "2026-12-02",
+  "built_at": "2026-12-02T19:18:34+08:00",
+  "current_week": {
+    "week": "2026W49",
+    "close": 27.03,
+    "open": 27.8,
+    "body_pct": -2.77,
+    "note": "进行中（未收盘）"
+  },
+  "anchor": {
+    "week": "2026W38",
+    "date": "2026-09-18",
+    "low": 28.89,
+    "kind": "swing_low",
+    "weeks_back": 11
+  },
+  "window": {
+    "start": "2026W38",
+    "end": "2026W49",
+    "closed_weeks": 11,
+    "red": 5,
+    "green": 6,
+    "doji": 0,
+    "red_share": 0.455,
+    "green_share": 0.545,
+    "share_diff_pct": -9.1
+  },
+  "volume": {
+    "red_avg": 63636.6,
+    "green_avg": 35380.17,
+    "ratio": 1.799,
+    "vol_unit": "手(lots)或接口原单位，同标的内部可比",
+    "zero_volume_red": 0,
+    "zero_volume_green": 0,
+    "ignore_zero_volume": false
+  },
+  "score": {
+    "quantity": 0,
+    "volume": 1,
+    "total": 1,
+    "label": "偏多",
+    "thresholds": {
+      "share_diff": 0.1,
+      "vol_ratio_up": 1.2,
+      "vol_ratio_dn": 0.83
+    }
+  },
+  "compliance": "R1 不荐股：仅为方向参考指标，不进九法/价值闸门，不输出买卖指令",
+  "weekly_rows": [
+    {
+      "week": "2026W38",
+      "date": "2026-09-18",
+      "color": "红",
+      "body_pct": 1.98,
+      "close": 29.85,
+      "volume": 34414.0
+    },
+    {
+      "week": "2026W39",
+      "date": "2026-09-24",
+      "color": "红",
+      "body_pct": 0.97,
+      "close": 30.3,
+      "volume": 29278.0
+    },
+    {
+      "week": "2026W40",
+      "date": "2026-09-30",
+      "color": "绿",
+      "body_pct": -3.5,
+      "close": 29.24,
+      "volume": 19243.0
+    },
+    {
+      "week": "2026W41",
+      "date": "2026-10-09",
+      "color": "绿",
+      "body_pct": -3.17,
+      "close": 28.38,
+      "volume": 19844.0
+    },
+    {
+      "week": "2026W42",
+      "date": "2026-10-16",
+      "color": "绿",
+      "body_pct": -1.88,
+      "close": 28.25,
+      "volume": 48260.0
+    },
+    {
+      "week": "2026W43",
+      "date": "2026-10-23",
+      "color": "红",
+      "body_pct": 6.98,
+      "close": 29.89,
+      "volume": 50429.0
+    },
+    {
+      "week": "2026W44",
+      "date": "2026-10-30",
+      "color": "绿",
+      "body_pct": -15.23,
+      "close": 25.26,
+      "volume": 51473.0
+    },
+    {
+      "week": "2026W45",
+      "date": "2026-11-06",
+      "color": "红",
+      "body_pct": 3.91,
+      "close": 26.56,
+      "volume": 48142.0
+    },
+    {
+      "week": "2026W46",
+      "date": "2026-11-13",
+      "color": "绿",
+      "body_pct": -0.19,
+      "close": 26.77,
+      "volume": 33520.0
+    },
+    {
+      "week": "2026W47",
+      "date": "2026-11-20",
+      "color": "绿",
+      "body_pct": -14.1,
+      "close": 22.85,
+      "volume": 39941.0
+    },
+    {
+      "week": "2026W48",
+      "date": "2026-11-27",
+      "color": "红",
+      "body_pct": 28.5,
+      "close": 28.9,
+      "volume": 155920.0
+    },
+    {
+      "week": "2026W49",
+      "date": "2026-12-02",
+      "color": "绿",
+      "body_pct": -2.77,
+      "close": 27.03,
+      "volume": 101564.0
+    }
+  ],
+  "kind": "stock"
+}

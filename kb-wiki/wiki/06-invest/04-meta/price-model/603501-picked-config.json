@@ -1,0 +1,72 @@
+{
+ "symbol": "603501",
+ "name": "豪威集团",
+ "chosen": {
+  "key": "tight|只做①|near12|008",
+  "near": 12,
+  "exit": "008",
+  "entry": "只做①",
+  "n": 49,
+  "win": 38.8,
+  "ret": 23.57,
+  "mdd": 43.16,
+  "calmar": 0.55,
+  "expo": 54.5,
+  "hold": 24.0,
+  "conc_ex_top1_year": 2.5,
+  "max_year_share": 0.957,
+  "nyears": 7,
+  "neighbor_spread_pp": 4.6,
+  "J1_platform": true,
+  "J2_concentration": false,
+  "J3_not_boundary": true,
+  "pass": false
+ },
+ "reason": "只做① 稳健最优（状态型可用）",
+ "only1_best": {
+  "key": "tight|只做①|near12|008",
+  "n": 49,
+  "win": 38.8,
+  "ret": 23.57,
+  "mdd": 43.16,
+  "calmar": 0.55,
+  "pass": false
+ },
+ "or3_best": {
+  "key": "tight|三条OR|near12|009a",
+  "n": 26,
+  "win": 38.5,
+  "ret": 100.91,
+  "mdd": 42.95,
+  "calmar": 2.35,
+  "pass": false
+ },
+ "ret_champion": {
+  "key": "tight|三条OR|near15|006",
+  "n": 45,
+  "win": 44.4,
+  "ret": 502.54,
+  "mdd": 61.61,
+  "calmar": 8.16,
+  "conc_ex_top1_year": 45.3,
+  "neighbor_spread_pp": null,
+  "pass": false
+ },
+ "main_cfg": {
+  "near": 12,
+  "exit": "008",
+  "pair": [
+   1,
+   4
+  ],
+  "entry": "only1",
+  "label": "只做① · near12 · 008",
+  "expect": [
+   49,
+   23.57
+  ],
+  "expect_mdd": 43.16,
+  "expect_calmar": 0.55
+ },
+ "disclosure": "机器定档（非用户指定）：只做① 稳健最优（状态型可用）；收益冠军 tight|三条OR|near15|006 +502.54% 因 邻域极差 Nonepp>50 悬崖；剔最大年 45.3pp 集中度 未选。"
+}

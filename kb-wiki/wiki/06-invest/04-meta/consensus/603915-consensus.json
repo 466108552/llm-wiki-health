@@ -1,0 +1,177 @@
+{
+  "code": "603915",
+  "name": "国茂股份",
+  "as_of": "2026-12-06T16:57:00+08:00",
+  "close_used": 13.89,
+  "years": [
+    {
+      "year": 2023,
+      "mark": "A",
+      "eps": 0.5922,
+      "bvps": 5.425,
+      "roe_pct": 11.51,
+      "net_profit_yi": 3.96,
+      "implied_pe": 23.46,
+      "implied_pb": 2.56,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2024,
+      "mark": "A",
+      "eps": 0.4395,
+      "bvps": 5.5528,
+      "roe_pct": 8.04,
+      "net_profit_yi": 2.94,
+      "implied_pe": 31.61,
+      "implied_pb": 2.5,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2025,
+      "mark": "A",
+      "eps": 0.3519,
+      "bvps": 5.6918,
+      "roe_pct": 6.31,
+      "net_profit_yi": 2.35,
+      "implied_pe": 39.47,
+      "implied_pb": 2.44,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2026,
+      "mark": "E",
+      "eps": 0.47,
+      "bvps": 6.075,
+      "roe_pct": 7.8,
+      "net_profit_yi": 3.15,
+      "implied_pe": 29.55,
+      "implied_pb": 2.29,
+      "revision": {
+        "tag": "持平",
+        "delta_pct": 0.0,
+        "prev_eps": 0.47
+      }
+    },
+    {
+      "year": 2027,
+      "mark": "E",
+      "eps": 0.535,
+      "bvps": 6.55,
+      "roe_pct": 8.22,
+      "net_profit_yi": 3.56,
+      "implied_pe": 25.96,
+      "implied_pb": 2.12,
+      "revision": {
+        "tag": "持平",
+        "delta_pct": 0.0,
+        "prev_eps": 0.535
+      }
+    },
+    {
+      "year": 2028,
+      "mark": "E",
+      "eps": 0.61,
+      "bvps": 7.085,
+      "roe_pct": 8.66,
+      "net_profit_yi": 4.05,
+      "implied_pe": 22.77,
+      "implied_pb": 1.96,
+      "revision": {
+        "tag": "持平",
+        "delta_pct": 0.0,
+        "prev_eps": 0.61
+      }
+    }
+  ],
+  "rating": [
+    {
+      "window": "1月内",
+      "org_count": null,
+      "rating": null
+    },
+    {
+      "window": "2月内",
+      "org_count": 4,
+      "rating": "增持"
+    },
+    {
+      "window": "3月内",
+      "org_count": 4,
+      "rating": "增持"
+    },
+    {
+      "window": "6月内",
+      "org_count": 4.5,
+      "rating": "增持"
+    },
+    {
+      "window": "1年内",
+      "org_count": 4.5,
+      "rating": "增持"
+    }
+  ],
+  "progress": {
+    "year": 2026,
+    "as_of_report": "2026-09-30",
+    "realized_cum_yi": 2.24,
+    "full_year_forecast_yi": 3.15,
+    "completion_pct": 71.1,
+    "note": "已实现为年初至今累计，与全年预测同口径比较；季度间不均衡时完成度不代表线性进度"
+  },
+  "revision_summary": {
+    "count": 0,
+    "detail": [],
+    "rule": "|修正幅度| ≤ 0.5% 记持平（避免四舍五入被读成上修）"
+  },
+  "forecast_inst_count": 2,
+  "warnings": [
+    {
+      "notice_date": "2019-05-27",
+      "report_date": "2019-06-30",
+      "metric": "扣除非经常性损益后的净利润",
+      "amount_lower_yi": 1.1,
+      "amount_upper_yi": 1.26,
+      "yoy_lower_pct": 21.67,
+      "yoy_upper_pct": 39.25,
+      "content": "预计2019年1-6月扣除非经常性损益后的净利润10,983.02万元-12,569.50万元,较上年同期变动幅度为21.67%-39.25%"
+    },
+    {
+      "notice_date": "2019-05-27",
+      "report_date": "2019-06-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 1.12,
+      "amount_upper_yi": 1.28,
+      "yoy_lower_pct": 16.7,
+      "yoy_upper_pct": 33.18,
+      "content": "预计2019年1-6月归属于上市公司股东的净利润11,233.19万元-12,819.68万元,较上年同期变动幅度为16.70%-33.18%"
+    },
+    {
+      "notice_date": "2019-05-27",
+      "report_date": "2019-06-30",
+      "metric": "营业收入",
+      "amount_lower_yi": 9.56,
+      "amount_upper_yi": 10.43,
+      "yoy_lower_pct": 10.02,
+      "yoy_upper_pct": 20.02,
+      "content": "预计2019年1-6月营业收入95,630.32万元-104,322.40万元,较上年同期变动幅度为10.02%-20.02%"
+    }
+  ],
+  "gates": {
+    "no_target_price": "R1：隐含 PE/PB 为现价÷预期值的客观换算，不是目标估值",
+    "no_direction": "R5：一致预期是市场看法的记录，不是本库判断"
+  },
+  "caveats": [
+    "一致预期为卖方覆盖机构均值，覆盖家数少的年份代表性弱（见 forecast_inst_count）",
+    "隐含 PE 用当前收盘价，价格变动后需重跑",
+    "业绩预告区间为公告原文，正式财报可能落在区间外（预告修正/审计调整）"
+  ]
+}

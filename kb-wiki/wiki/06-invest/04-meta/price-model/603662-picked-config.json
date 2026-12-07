@@ -1,0 +1,72 @@
+{
+ "symbol": "603662",
+ "name": "柯力传感",
+ "chosen": {
+  "key": "tight|只做①|near12|008",
+  "near": 12,
+  "exit": "008",
+  "entry": "只做①",
+  "n": 8,
+  "win": 62.5,
+  "ret": 98.94,
+  "mdd": 22.1,
+  "calmar": 4.48,
+  "expo": 16.3,
+  "hold": 36.2,
+  "conc_ex_top1_year": 14.3,
+  "max_year_share": 0.846,
+  "nyears": 2,
+  "neighbor_spread_pp": 89.6,
+  "J1_platform": false,
+  "J2_concentration": false,
+  "J3_not_boundary": true,
+  "pass": false
+ },
+ "reason": "只做① 稳健最优（状态型可用）",
+ "only1_best": {
+  "key": "tight|只做①|near12|008",
+  "n": 8,
+  "win": 62.5,
+  "ret": 98.94,
+  "mdd": 22.1,
+  "calmar": 4.48,
+  "pass": false
+ },
+ "or3_best": {
+  "key": "tight|三条OR|near5|009a",
+  "n": 13,
+  "win": 38.5,
+  "ret": 84.03,
+  "mdd": 23.48,
+  "calmar": 3.58,
+  "pass": false
+ },
+ "ret_champion": {
+  "key": "tight|只做①|near15|006",
+  "n": 7,
+  "win": 85.7,
+  "ret": 196.81,
+  "mdd": 28.87,
+  "calmar": 6.82,
+  "conc_ex_top1_year": 75.9,
+  "neighbor_spread_pp": null,
+  "pass": false
+ },
+ "main_cfg": {
+  "near": 12,
+  "exit": "008",
+  "pair": [
+   1,
+   4
+  ],
+  "entry": "only1",
+  "label": "只做① · near12 · 008",
+  "expect": [
+   8,
+   98.94
+  ],
+  "expect_mdd": 22.1,
+  "expect_calmar": 4.48
+ },
+ "disclosure": "机器定档（非用户指定）：只做① 稳健最优（状态型可用）；收益冠军 tight|只做①|near15|006 +196.81% 因 邻域极差 Nonepp>50 悬崖 未选。"
+}

@@ -1,0 +1,33 @@
+{
+ "code": "688255",
+ "name": "凯尔达",
+ "secid": "sh688255",
+ "fetch_time": null,
+ "snapshot": {
+  "name": "凯尔达",
+  "last": 20.64,
+  "high": 21.35,
+  "low": 20.31,
+  "open": 20.9,
+  "prev_close": 21.15,
+  "pct": -2.41,
+  "volume_lots": 3184351,
+  "amount_cny": 66020000.0,
+  "mkt_cap_cny": 2267000000.0,
+  "float_cap_cny": 2267000000.0,
+  "pe_ttm": 45.44,
+  "pb": 2.07
+ },
+ "fund_flow_recent": null,
+ "indexes": null,
+ "sector_rank": null,
+ "units": "价格元；成交量为手；金额为元；市值为元",
+ "data_point": "2026-12-01",
+ "date_fixes": [],
+ "source": "sina_day+sina_min+tencent_qt（东财push2被沙盒代理挡，降级通道）",
+ "stale_fields": [
+  "fund_flow_recent",
+  "indexes",
+  "sector_rank"
+ ]
+}

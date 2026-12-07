@@ -1,0 +1,247 @@
+{
+  "script": "fetch_premarket_factors.py",
+  "version": 2,
+  "last_fetch_at": "2026-12-07T11:27:56+08:00",
+  "last_as_of": "2026-12-07",
+  "last_item_count": 0,
+  "keyword_groups": [
+    {
+      "rule_id": "E01",
+      "search": "MDI装置检修",
+      "synonyms": [
+        "检修",
+        "停产检修",
+        "计划检修",
+        "例行检修",
+        "停车检修"
+      ]
+    },
+    {
+      "rule_id": "E02",
+      "search": "MDI装置复产",
+      "synonyms": [
+        "复产",
+        "重启",
+        "开车成功",
+        "恢复生产",
+        "复工",
+        "开车"
+      ]
+    },
+    {
+      "rule_id": "E16",
+      "search": "MDI不可抗力",
+      "synonyms": [
+        "不可抗力",
+        "计划外停车",
+        "临时停车",
+        "故障停车",
+        "断供",
+        "爆炸"
+      ]
+    },
+    {
+      "rule_id": "E03",
+      "search": "纯苯价格",
+      "synonyms": [
+        "纯苯",
+        "原油",
+        "动力煤",
+        "石脑油",
+        "丙烷"
+      ]
+    },
+    {
+      "rule_id": "E04",
+      "search": "MDI经营数据",
+      "synonyms": [
+        "经营数据",
+        "市场均价",
+        "产品均价"
+      ]
+    },
+    {
+      "rule_id": "E05",
+      "search": "万华化学财报",
+      "synonyms": [
+        "季报",
+        "半年报",
+        "年报",
+        "业绩预告",
+        "业绩快报",
+        "净利润"
+      ]
+    },
+    {
+      "rule_id": "E06",
+      "search": "万华化学回购",
+      "synonyms": [
+        "回购"
+      ]
+    },
+    {
+      "rule_id": "E07",
+      "search": "万华化学分红",
+      "synonyms": [
+        "分红",
+        "利润分配",
+        "权益分派"
+      ]
+    },
+    {
+      "rule_id": "E08",
+      "search": "万华化学质押",
+      "synonyms": [
+        "质押",
+        "解质押"
+      ]
+    },
+    {
+      "rule_id": "E09",
+      "search": "万华化学业绩说明会",
+      "synonyms": [
+        "说明会",
+        "机构调研"
+      ]
+    },
+    {
+      "rule_id": "E10",
+      "search": "聚合MDI需求",
+      "synonyms": [
+        "冰箱",
+        "冷柜",
+        "家电排产",
+        "地产竣工",
+        "建筑保温",
+        "出口需求"
+      ]
+    },
+    {
+      "rule_id": "E11",
+      "search": "纯苯价差",
+      "synonyms": [
+        "价差",
+        "苯胺",
+        "剪刀差",
+        "纯苯"
+      ]
+    },
+    {
+      "rule_id": "E12",
+      "search": "科思创MDI",
+      "synonyms": [
+        "科思创",
+        "巴斯夫",
+        "亨斯迈",
+        "陶氏",
+        "东曹"
+      ]
+    },
+    {
+      "rule_id": "E13",
+      "search": "聚合MDI价格",
+      "synonyms": [
+        "聚合MDI",
+        "纯MDI",
+        "TDI",
+        "挂牌价",
+        "结算价",
+        "参考价"
+      ]
+    },
+    {
+      "rule_id": "E14",
+      "search": "MDI新装置投产",
+      "synonyms": [
+        "投产",
+        "扩能",
+        "产能落地"
+      ]
+    },
+    {
+      "rule_id": "E15",
+      "search": "万华化学技改",
+      "synonyms": [
+        "技改",
+        "扩建",
+        "在建工程",
+        "资本开支"
+      ]
+    },
+    {
+      "rule_id": "E17",
+      "search": "MDI反倾销",
+      "synonyms": [
+        "反倾销",
+        "关税",
+        "配额",
+        "出口管制",
+        "立案"
+      ]
+    },
+    {
+      "rule_id": "E18",
+      "search": "人民币汇率",
+      "synonyms": [
+        "汇率",
+        "人民币升值",
+        "人民币贬值",
+        "汇兑"
+      ]
+    },
+    {
+      "rule_id": "E19",
+      "search": "MDI库存",
+      "synonyms": [
+        "库存",
+        "开工率",
+        "低库存",
+        "备货"
+      ]
+    },
+    {
+      "rule_id": "E20",
+      "search": "万华新材料",
+      "synonyms": [
+        "POE",
+        "尼龙12",
+        "XLPE",
+        "磷酸铁锂",
+        "新材料",
+        "客户认证"
+      ]
+    },
+    {
+      "rule_id": "E21",
+      "search": "乙烷",
+      "synonyms": [
+        "乙烷",
+        "液化乙烷",
+        "乙烷船",
+        "乙烷运输",
+        "乙烷出口",
+        "乙烷进口",
+        "净吨"
+      ]
+    },
+    {
+      "rule_id": "E21",
+      "search": "VLEC",
+      "synonyms": [
+        "VLEC",
+        "超大型乙烷运输船",
+        "乙烷运输船"
+      ]
+    }
+  ],
+  "endpoints": [
+    "https://search-api-web.eastmoney.com/search/jsonp",
+    "https://np-anotice-stock.eastmoney.com/api/security/ann"
+  ],
+  "known_limits": [
+    "生意社 100ppi 有反爬（返回 noindex 壳页），未纳入自动抓取，价格需外部核实",
+    "关键词命中≠事件成立；冲突时以公司公告/经营数据公告为准",
+    "v2：搜索组只作召回，规则归属=标题同义词匹配；避免『按主体宽松召回』伪造方向分",
+    "v2：增资/股权/人事等非价差公司行为标 needs_verify，不进方向加权"
+  ]
+}

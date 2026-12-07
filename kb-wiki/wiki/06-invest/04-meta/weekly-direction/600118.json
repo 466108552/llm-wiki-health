@@ -1,0 +1,110 @@
+{
+  "name": "中国卫星",
+  "as_of": "2026-12-02",
+  "built_at": "2026-12-02T19:18:33+08:00",
+  "current_week": {
+    "week": "2026W49",
+    "close": 53.8,
+    "open": 49.7,
+    "body_pct": 8.25,
+    "note": "进行中（未收盘）"
+  },
+  "anchor": {
+    "week": "2026W43",
+    "date": "2026-10-23",
+    "low": 48.1,
+    "kind": "swing_low",
+    "weeks_back": 6
+  },
+  "window": {
+    "start": "2026W43",
+    "end": "2026W49",
+    "closed_weeks": 6,
+    "red": 3,
+    "green": 3,
+    "doji": 0,
+    "red_share": 0.5,
+    "green_share": 0.5,
+    "share_diff_pct": 0.0
+  },
+  "volume": {
+    "red_avg": 1507439.67,
+    "green_avg": 2079188.33,
+    "ratio": 0.725,
+    "vol_unit": "手(lots)或接口原单位，同标的内部可比",
+    "zero_volume_red": 0,
+    "zero_volume_green": 0,
+    "ignore_zero_volume": false
+  },
+  "score": {
+    "quantity": 0,
+    "volume": -1,
+    "total": -1,
+    "label": "偏空",
+    "thresholds": {
+      "share_diff": 0.1,
+      "vol_ratio_up": 1.2,
+      "vol_ratio_dn": 0.83
+    }
+  },
+  "compliance": "R1 不荐股：仅为方向参考指标，不进九法/价值闸门，不输出买卖指令",
+  "weekly_rows": [
+    {
+      "week": "2026W43",
+      "date": "2026-10-23",
+      "color": "红",
+      "body_pct": 1.9,
+      "close": 51.44,
+      "volume": 812574.0
+    },
+    {
+      "week": "2026W44",
+      "date": "2026-10-30",
+      "color": "红",
+      "body_pct": 9.63,
+      "close": 55.91,
+      "volume": 1949352.0
+    },
+    {
+      "week": "2026W45",
+      "date": "2026-11-06",
+      "color": "绿",
+      "body_pct": -0.65,
+      "close": 55.0,
+      "volume": 2460658.0
+    },
+    {
+      "week": "2026W46",
+      "date": "2026-11-13",
+      "color": "绿",
+      "body_pct": -1.88,
+      "close": 55.83,
+      "volume": 2500639.0
+    },
+    {
+      "week": "2026W47",
+      "date": "2026-11-20",
+      "color": "绿",
+      "body_pct": -18.09,
+      "close": 46.1,
+      "volume": 1276268.0
+    },
+    {
+      "week": "2026W48",
+      "date": "2026-11-27",
+      "color": "红",
+      "body_pct": 9.35,
+      "close": 49.69,
+      "volume": 1760393.0
+    },
+    {
+      "week": "2026W49",
+      "date": "2026-12-02",
+      "color": "红",
+      "body_pct": 8.25,
+      "close": 53.8,
+      "volume": 1445066.0
+    }
+  ],
+  "kind": "stock"
+}

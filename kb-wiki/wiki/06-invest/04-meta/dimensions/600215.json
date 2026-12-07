@@ -1,0 +1,99 @@
+{
+ "code": "600215",
+ "name": "派斯林",
+ "built_at": "2026-12-02T22:50:05+08:00",
+ "pool_size": 131,
+ "composite": 50.72351170020799,
+ "n_dims": 10,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 50.76923076923077,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.50290634
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 50.76923076923077,
+   "confidence": "low",
+   "raw": {
+    "rev_cagr3": -7.600594737460131,
+    "rev_yoy_latest": 53.3831
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 7.948717948717949,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 4.958033333333334,
+    "nm_avg3": -10.0956,
+    "roe_avg3": -2.8533333333333335
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 44.10256410256411,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": -1.1633333333333333,
+    "deduct_avg3": 105.18666666666667,
+    "ar_gap_inv": -3.046900000000001
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 84.61538461538461,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -6.37
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 62.69230769230769,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -29.01,
+    "net_debt_ratio_inv": 2.841077241787511
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 6.153846153846154,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": -20.98346666666667,
+    "growth_premium": -14.971661727054952
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 91.53846153846153,
+   "confidence": "low",
+   "raw": {
+    "pb_cheap": 97.5
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 58.15993651913243,
+   "confidence": "high",
+   "raw": {
+    "dividend_n": 3,
+    "buyback_incentive_n": 21
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": 50.48543689320388,
+   "confidence": "high",
+   "raw": {
+    "anchor_n": 2,
+    "anchor_confirmed_ratio": 0.0
+   }
+  }
+ }
+}

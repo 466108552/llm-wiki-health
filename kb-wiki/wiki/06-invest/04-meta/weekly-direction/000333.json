@@ -1,0 +1,126 @@
+{
+  "name": "美的集团",
+  "as_of": "2026-12-02",
+  "built_at": "2026-12-02T19:18:34+08:00",
+  "current_week": {
+    "week": "2026W49",
+    "close": 91.78,
+    "open": 92.0,
+    "body_pct": -0.24,
+    "note": "进行中（未收盘）"
+  },
+  "anchor": {
+    "week": "2026W41",
+    "date": "2026-10-09",
+    "low": 78.3,
+    "kind": "swing_low",
+    "weeks_back": 8
+  },
+  "window": {
+    "start": "2026W41",
+    "end": "2026W49",
+    "closed_weeks": 8,
+    "red": 7,
+    "green": 1,
+    "doji": 0,
+    "red_share": 0.875,
+    "green_share": 0.125,
+    "share_diff_pct": 75.0
+  },
+  "volume": {
+    "red_avg": 1422009.86,
+    "green_avg": 1691124.0,
+    "ratio": 0.841,
+    "vol_unit": "手(lots)或接口原单位，同标的内部可比",
+    "zero_volume_red": 0,
+    "zero_volume_green": 0,
+    "ignore_zero_volume": false
+  },
+  "score": {
+    "quantity": 1,
+    "volume": 0,
+    "total": 1,
+    "label": "偏多",
+    "thresholds": {
+      "share_diff": 0.1,
+      "vol_ratio_up": 1.2,
+      "vol_ratio_dn": 0.83
+    }
+  },
+  "compliance": "R1 不荐股：仅为方向参考指标，不进九法/价值闸门，不输出买卖指令",
+  "weekly_rows": [
+    {
+      "week": "2026W41",
+      "date": "2026-10-09",
+      "color": "红",
+      "body_pct": 2.22,
+      "close": 82.46,
+      "volume": 744195.0
+    },
+    {
+      "week": "2026W42",
+      "date": "2026-10-16",
+      "color": "红",
+      "body_pct": 2.45,
+      "close": 84.6,
+      "volume": 1370311.0
+    },
+    {
+      "week": "2026W43",
+      "date": "2026-10-23",
+      "color": "红",
+      "body_pct": 1.15,
+      "close": 85.59,
+      "volume": 1620391.0
+    },
+    {
+      "week": "2026W44",
+      "date": "2026-10-30",
+      "color": "红",
+      "body_pct": 4.19,
+      "close": 89.18,
+      "volume": 1534233.0
+    },
+    {
+      "week": "2026W45",
+      "date": "2026-11-06",
+      "color": "红",
+      "body_pct": 0.96,
+      "close": 89.6,
+      "volume": 1711735.0
+    },
+    {
+      "week": "2026W46",
+      "date": "2026-11-13",
+      "color": "红",
+      "body_pct": 1.74,
+      "close": 90.55,
+      "volume": 1213791.0
+    },
+    {
+      "week": "2026W47",
+      "date": "2026-11-20",
+      "color": "红",
+      "body_pct": 4.79,
+      "close": 94.82,
+      "volume": 1759413.0
+    },
+    {
+      "week": "2026W48",
+      "date": "2026-11-27",
+      "color": "绿",
+      "body_pct": -1.37,
+      "close": 92.99,
+      "volume": 1691124.0
+    },
+    {
+      "week": "2026W49",
+      "date": "2026-12-02",
+      "color": "绿",
+      "body_pct": -0.24,
+      "close": 91.78,
+      "volume": 973069.0
+    }
+  ],
+  "kind": "stock"
+}

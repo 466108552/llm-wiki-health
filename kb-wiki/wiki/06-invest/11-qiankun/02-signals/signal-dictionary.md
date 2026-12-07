@@ -124,5 +124,8 @@ Excel 工作表2 给出更粗粒度的合并规则，便于快速查表：
 - 佐证：图谱 006/008/010（`SRC-20261129-QK-004/011/009`）、Word（`SRC-20261129-QK-001`）。
 - 原文样本仅"近五个交易日"，正确率数字不作统计结论；有效性靠本域 `04-reviews` 长期验证。
 
+- [[wiki/06-invest/11-qiankun/01-concepts/opening-behavior-signal|开盘行为信号]]（三要素的行为信号升级：定名/定级/定边界，非方向预测）
 ## 关联
 - [[wiki/06-invest/11-qiankun/01-concepts/nine-patterns|九种格局]] · [[wiki/06-invest/11-qiankun/01-concepts/three-factors|三要素]] · [[wiki/06-invest/11-qiankun/03-entry/_index|入场判定]]
+
+- 🚨 **规则权威入口**：[[wiki/06-invest/11-qiankun/01-concepts/jiufa-rulebook|乾坤九法规则手册（PL-RULEBOOK-003）]]——本页口径已固化为对应 QK-JF 规则卡，冲突以手册为准。

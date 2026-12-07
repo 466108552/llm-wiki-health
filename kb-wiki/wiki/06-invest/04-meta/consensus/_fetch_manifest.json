@@ -1,36 +1,798 @@
 {
-  "fetch_time": "2026-11-29T18:53:09+08:00",
+  "fetch_time": "2026-12-06T16:56:04+08:00",
   "apis": {
     "一致预期": "https://emweb.securities.eastmoney.com/PC_HSF10/ProfitForecast/PageAjax",
     "业绩预告": "https://datacenter-web.eastmoney.com/api/data/v1/get RPT_PUBLIC_OP_NEWPREDICT"
   },
   "files": {
-    "002281": {
-      "name": "002281",
+    "002594": {
+      "name": "比亚迪",
+      "years": 6,
+      "warnings": 20,
+      "inst": 25
+    },
+    "300750": {
+      "name": "宁德时代",
+      "years": 6,
+      "warnings": 20,
+      "inst": 28
+    },
+    "300014": {
+      "name": "亿纬锂能",
+      "years": 6,
+      "warnings": 20,
+      "inst": 16
+    },
+    "300207": {
+      "name": "欣旺达",
+      "years": 6,
+      "warnings": 20,
+      "inst": 6
+    },
+    "603659": {
+      "name": "璞泰来",
+      "years": 6,
+      "warnings": 13,
+      "inst": 8
+    },
+    "002920": {
+      "name": "德赛西威",
+      "years": 6,
+      "warnings": 20,
+      "inst": 15
+    },
+    "600699": {
+      "name": "均胜电子",
+      "years": 6,
+      "warnings": 20,
+      "inst": 7
+    },
+    "601965": {
+      "name": "中国汽研",
+      "years": 6,
+      "warnings": 5,
+      "inst": 13
+    },
+    "603596": {
+      "name": "伯特利",
+      "years": 6,
+      "warnings": 10,
+      "inst": 16
+    },
+    "688326": {
+      "name": "经纬恒润-W",
+      "years": 6,
+      "warnings": 18,
+      "inst": 2
+    },
+    "000625": {
+      "name": "长安汽车",
+      "years": 6,
+      "warnings": 20,
+      "inst": 9
+    },
+    "002036": {
+      "name": "联创电子",
+      "years": 3,
+      "warnings": 20,
+      "inst": 0
+    },
+    "002373": {
+      "name": "千方科技",
+      "years": 3,
+      "warnings": 20,
+      "inst": 0
+    },
+    "002405": {
+      "name": "四维图新",
+      "years": 6,
+      "warnings": 20,
+      "inst": 3
+    },
+    "002703": {
+      "name": "浙江世宝",
+      "years": 3,
+      "warnings": 20,
+      "inst": 0
+    },
+    "300552": {
+      "name": "万集科技",
+      "years": 3,
+      "warnings": 20,
+      "inst": 0
+    },
+    "301215": {
+      "name": "中汽股份",
+      "years": 6,
+      "warnings": 9,
+      "inst": 3
+    },
+    "301488": {
+      "name": "豪恩汽电",
+      "years": 6,
+      "warnings": 12,
+      "inst": 2
+    },
+    "601127": {
+      "name": "赛力斯",
+      "years": 6,
+      "warnings": 20,
+      "inst": 12
+    },
+    "601689": {
+      "name": "拓普集团",
+      "years": 6,
+      "warnings": 20,
+      "inst": 15
+    },
+    "603501": {
+      "name": "豪威集团",
       "years": 6,
       "warnings": 20,
       "inst": 10
     },
-    "688027": {
-      "name": "688027",
+    "002371": {
+      "name": "北方华创",
       "years": 6,
-      "warnings": 19,
-      "inst": 3
+      "warnings": 20,
+      "inst": 21
     },
-    "688048": {
-      "name": "688048",
+    "688012": {
+      "name": "中微公司",
       "years": 6,
-      "warnings": 12,
+      "warnings": 20,
+      "inst": 14
+    },
+    "688256": {
+      "name": "寒武纪",
+      "years": 6,
+      "warnings": 20,
+      "inst": 11
+    },
+    "688019": {
+      "name": "安集科技",
+      "years": 6,
+      "warnings": 17,
+      "inst": 7
+    },
+    "688126": {
+      "name": "沪硅产业",
+      "years": 6,
+      "warnings": 20,
       "inst": 5
     },
+    "688981": {
+      "name": "中芯国际",
+      "years": 6,
+      "warnings": 1,
+      "inst": 10
+    },
+    "000063": {
+      "name": "中兴通讯",
+      "years": 6,
+      "warnings": 20,
+      "inst": 8
+    },
+    "688375": {
+      "name": "国博电子",
+      "years": 6,
+      "warnings": 12,
+      "inst": 8
+    },
+    "688387": {
+      "name": "信科移动-U",
+      "years": 6,
+      "warnings": 16,
+      "inst": 4
+    },
+    "002194": {
+      "name": "武汉凡谷",
+      "years": 3,
+      "warnings": 20,
+      "inst": 0
+    },
+    "002281": {
+      "name": "光迅科技",
+      "years": 6,
+      "warnings": 20,
+      "inst": 10
+    },
+    "002446": {
+      "name": "盛路通信",
+      "years": 3,
+      "warnings": 20,
+      "inst": 0
+    },
+    "002465": {
+      "name": "海格通信",
+      "years": 6,
+      "warnings": 20,
+      "inst": 3
+    },
+    "002792": {
+      "name": "通宇通讯",
+      "years": 6,
+      "warnings": 20,
+      "inst": 2
+    },
+    "002796": {
+      "name": "世嘉科技",
+      "years": 3,
+      "warnings": 20,
+      "inst": 0
+    },
+    "300045": {
+      "name": "华力创通",
+      "years": 3,
+      "warnings": 20,
+      "inst": 0
+    },
+    "300136": {
+      "name": "信维通信",
+      "years": 6,
+      "warnings": 20,
+      "inst": 6
+    },
+    "300322": {
+      "name": "硕贝德",
+      "years": 3,
+      "warnings": 20,
+      "inst": 0
+    },
     "300516": {
-      "name": "300516",
+      "name": "久之洋",
       "years": 3,
       "warnings": 20,
       "inst": 0
     },
     "300620": {
-      "name": "300620",
+      "name": "光库科技",
+      "years": 6,
+      "warnings": 20,
+      "inst": 4
+    },
+    "600118": {
+      "name": "中国卫星",
+      "years": 6,
+      "warnings": 16,
+      "inst": 1
+    },
+    "601698": {
+      "name": "中国卫通",
+      "years": 3,
+      "warnings": 14,
+      "inst": 0
+    },
+    "688027": {
+      "name": "国盾量子",
+      "years": 6,
+      "warnings": 19,
+      "inst": 3
+    },
+    "688048": {
+      "name": "长光华芯",
+      "years": 6,
+      "warnings": 12,
+      "inst": 5
+    },
+    "688418": {
+      "name": "震有科技",
+      "years": 3,
+      "warnings": 14,
+      "inst": 0
+    },
+    "300760": {
+      "name": "迈瑞医疗",
+      "years": 6,
+      "warnings": 20,
+      "inst": 23
+    },
+    "002065": {
+      "name": "东华软件",
+      "years": 3,
+      "warnings": 20,
+      "inst": 0
+    },
+    "002223": {
+      "name": "鱼跃医疗",
+      "years": 6,
+      "warnings": 20,
+      "inst": 17
+    },
+    "002415": {
+      "name": "海康威视",
+      "years": 6,
+      "warnings": 20,
+      "inst": 12
+    },
+    "002432": {
+      "name": "九安医疗",
+      "years": 6,
+      "warnings": 20,
+      "inst": 3
+    },
+    "002777": {
+      "name": "久远银海",
+      "years": 3,
+      "warnings": 20,
+      "inst": 0
+    },
+    "300168": {
+      "name": "万达信息",
+      "years": 3,
+      "warnings": 20,
+      "inst": 0
+    },
+    "300451": {
+      "name": "创业慧康",
+      "years": 3,
+      "warnings": 20,
+      "inst": 0
+    },
+    "603610": {
+      "name": "麒盛科技",
+      "years": 6,
+      "warnings": 10,
+      "inst": 2
+    },
+    "300308": {
+      "name": "中际旭创",
+      "years": 6,
+      "warnings": 20,
+      "inst": 21
+    },
+    "603019": {
+      "name": "中科曙光",
+      "years": 6,
+      "warnings": 7,
+      "inst": 12
+    },
+    "688041": {
+      "name": "海光信息",
+      "years": 6,
+      "warnings": 20,
+      "inst": 15
+    },
+    "000977": {
+      "name": "浪潮信息",
+      "years": 6,
+      "warnings": 20,
+      "inst": 12
+    },
+    "300383": {
+      "name": "光环新网",
+      "years": 6,
+      "warnings": 20,
+      "inst": 3
+    },
+    "300502": {
+      "name": "新易盛",
+      "years": 6,
+      "warnings": 20,
+      "inst": 12
+    },
+    "600312": {
+      "name": "平高电气",
+      "years": 6,
+      "warnings": 20,
+      "inst": 13
+    },
+    "600406": {
+      "name": "国电南瑞",
+      "years": 6,
+      "warnings": 20,
+      "inst": 10
+    },
+    "000400": {
+      "name": "许继电气",
+      "years": 6,
+      "warnings": 20,
+      "inst": 9
+    },
+    "600089": {
+      "name": "特变电工",
+      "years": 6,
+      "warnings": 20,
+      "inst": 4
+    },
+    "600487": {
+      "name": "亨通光电",
+      "years": 6,
+      "warnings": 20,
+      "inst": 9
+    },
+    "600522": {
+      "name": "中天科技",
+      "years": 6,
+      "warnings": 20,
+      "inst": 6
+    },
+    "601179": {
+      "name": "中国西电",
+      "years": 6,
+      "warnings": 20,
+      "inst": 8
+    },
+    "000969": {
+      "name": "安泰科技",
+      "years": 6,
+      "warnings": 20,
+      "inst": 4
+    },
+    "688122": {
+      "name": "西部超导",
+      "years": 6,
+      "warnings": 11,
+      "inst": 5
+    },
+    "600105": {
+      "name": "永鼎股份",
+      "years": 6,
+      "warnings": 20,
+      "inst": 5
+    },
+    "600353": {
+      "name": "旭光电子",
+      "years": 6,
+      "warnings": 20,
+      "inst": 3
+    },
+    "600363": {
+      "name": "ST联光",
+      "years": 3,
+      "warnings": 10,
+      "inst": 0
+    },
+    "603011": {
+      "name": "合锻智能",
+      "years": 6,
+      "warnings": 20,
+      "inst": 3
+    },
+    "688719": {
+      "name": "爱科赛博",
+      "years": 6,
+      "warnings": 15,
+      "inst": 4
+    },
+    "688776": {
+      "name": "国光电气",
+      "years": 3,
+      "warnings": 10,
+      "inst": 0
+    },
+    "000738": {
+      "name": "航发控制",
+      "years": 6,
+      "warnings": 20,
+      "inst": 5
+    },
+    "000768": {
+      "name": "中航西飞",
+      "years": 6,
+      "warnings": 20,
+      "inst": 14
+    },
+    "600893": {
+      "name": "航发动力",
+      "years": 6,
+      "warnings": 20,
+      "inst": 8
+    },
+    "300855": {
+      "name": "图南股份",
+      "years": 6,
+      "warnings": 10,
+      "inst": 10
+    },
+    "600862": {
+      "name": "中航高科",
+      "years": 6,
+      "warnings": 20,
+      "inst": 6
+    },
+    "688239": {
+      "name": "航宇科技",
+      "years": 6,
+      "warnings": 12,
+      "inst": 12
+    },
+    "688510": {
+      "name": "航亚科技",
+      "years": 6,
+      "warnings": 19,
+      "inst": 7
+    },
+    "002241": {
+      "name": "歌尔股份",
+      "years": 6,
+      "warnings": 20,
+      "inst": 12
+    },
+    "002273": {
+      "name": "水晶光电",
+      "years": 6,
+      "warnings": 20,
+      "inst": 14
+    },
+    "600309": {
+      "name": "万华化学",
+      "years": 6,
+      "warnings": 20,
+      "inst": 18
+    },
+    "301606": {
+      "name": "绿联科技",
+      "years": 6,
+      "warnings": 12,
+      "inst": 14
+    },
+    "920579": {
+      "name": "机科股份",
+      "years": 3,
+      "warnings": 2,
+      "inst": 0
+    },
+    "002979": {
+      "name": "雷赛智能",
+      "years": 6,
+      "warnings": 20,
+      "inst": 8
+    },
+    "002698": {
+      "name": "博实股份",
+      "years": 5,
+      "warnings": 20,
+      "inst": 2
+    },
+    "301112": {
+      "name": "信邦智能",
+      "years": 3,
+      "warnings": 13,
+      "inst": 0
+    },
+    "920593": {
+      "name": "鼎智科技",
+      "years": 6,
+      "warnings": 1,
+      "inst": 5
+    },
+    "688090": {
+      "name": "瑞松科技",
+      "years": 6,
+      "warnings": 16,
+      "inst": 2
+    },
+    "688165": {
+      "name": "埃夫特-U",
+      "years": 3,
+      "warnings": 20,
+      "inst": 0
+    },
+    "600215": {
+      "name": "派斯林",
+      "years": 3,
+      "warnings": 20,
+      "inst": 0
+    },
+    "301199": {
+      "name": "迈赫股份",
+      "years": 3,
+      "warnings": 14,
+      "inst": 0
+    },
+    "002747": {
+      "name": "埃斯顿",
+      "years": 6,
+      "warnings": 20,
+      "inst": 5
+    },
+    "688218": {
+      "name": "江苏北人",
+      "years": 6,
+      "warnings": 15,
+      "inst": 2
+    },
+    "603416": {
+      "name": "信捷电气",
+      "years": 6,
+      "warnings": 5,
+      "inst": 7
+    },
+    "920578": {
+      "name": "巨能股份",
+      "years": 3,
+      "warnings": 7,
+      "inst": 0
+    },
+    "688836": {
+      "name": "宇树科技-W",
+      "years": 6,
+      "warnings": 3,
+      "inst": 7
+    },
+    "603666": {
+      "name": "亿嘉和",
+      "years": 3,
+      "warnings": 19,
+      "inst": 0
+    },
+    "688290": {
+      "name": "景业智能",
+      "years": 6,
+      "warnings": 20,
+      "inst": 2
+    },
+    "300276": {
+      "name": "三丰智能",
+      "years": 3,
+      "warnings": 20,
+      "inst": 0
+    },
+    "300607": {
+      "name": "拓斯达",
+      "years": 6,
+      "warnings": 20,
+      "inst": 6
+    },
+    "300024": {
+      "name": "机器人",
+      "years": 3,
+      "warnings": 20,
+      "inst": 0
+    },
+    "688017": {
+      "name": "绿的谐波",
+      "years": 6,
+      "warnings": 10,
+      "inst": 8
+    },
+    "688255": {
+      "name": "凯尔达",
+      "years": 3,
+      "warnings": 20,
+      "inst": 0
+    },
+    "603986": {
+      "name": "兆易创新",
+      "years": 6,
+      "warnings": 20,
+      "inst": 13
+    },
+    "000967": {
+      "name": "盈峰环境",
+      "years": 6,
+      "warnings": 20,
+      "inst": 4
+    },
+    "603686": {
+      "name": "福龙马",
+      "years": 6,
+      "warnings": 11,
+      "inst": 2
+    },
+    "600817": {
+      "name": "宇通重工",
+      "years": 6,
+      "warnings": 20,
+      "inst": 4
+    },
+    "001230": {
+      "name": "劲旅环境",
+      "years": 3,
+      "warnings": 3,
+      "inst": 0
+    },
+    "300124": {
+      "name": "汇川技术",
+      "years": 6,
+      "warnings": 20,
+      "inst": 12
+    },
+    "000333": {
+      "name": "美的集团",
+      "years": 6,
+      "warnings": 11,
+      "inst": 18
+    },
+    "002050": {
+      "name": "三花智控",
+      "years": 6,
+      "warnings": 20,
+      "inst": 14
+    },
+    "300433": {
+      "name": "蓝思科技",
+      "years": 6,
+      "warnings": 20,
+      "inst": 11
+    },
+    "002472": {
+      "name": "双环传动",
+      "years": 6,
+      "warnings": 20,
+      "inst": 11
+    },
+    "002896": {
+      "name": "中大力德",
+      "years": 6,
+      "warnings": 20,
+      "inst": 4
+    },
+    "603915": {
+      "name": "国茂股份",
+      "years": 6,
+      "warnings": 3,
+      "inst": 3
+    },
+    "601100": {
+      "name": "恒立液压",
+      "years": 6,
+      "warnings": 13,
+      "inst": 16
+    },
+    "603667": {
+      "name": "五洲新春",
+      "years": 6,
+      "warnings": 13,
+      "inst": 3
+    },
+    "603009": {
+      "name": "北特科技",
+      "years": 6,
+      "warnings": 14,
+      "inst": 6
+    },
+    "603119": {
+      "name": "浙江荣泰",
+      "years": 6,
+      "warnings": 7,
+      "inst": 9
+    },
+    "603728": {
+      "name": "鸣志电器",
+      "years": 6,
+      "warnings": 2,
+      "inst": 5
+    },
+    "600580": {
+      "name": "卧龙电驱",
+      "years": 6,
+      "warnings": 17,
+      "inst": 3
+    },
+    "688160": {
+      "name": "步科股份",
+      "years": 6,
+      "warnings": 7,
+      "inst": 4
+    },
+    "688322": {
+      "name": "奥比中光-W",
+      "years": 6,
+      "warnings": 20,
+      "inst": 5
+    },
+    "603662": {
+      "name": "柯力传感",
+      "years": 6,
+      "warnings": 7,
+      "inst": 2
+    },
+    "300007": {
+      "name": "汉威科技",
+      "years": 6,
+      "warnings": 20,
+      "inst": 2
+    },
+    "300718": {
+      "name": "长盛轴承",
+      "years": 6,
+      "warnings": 20,
+      "inst": 3
+    },
+    "300115": {
+      "name": "长盈精密",
       "years": 6,
       "warnings": 20,
       "inst": 4

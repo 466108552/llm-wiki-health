@@ -1,0 +1,118 @@
+{
+  "name": "宇树科技-W",
+  "as_of": "2026-12-02",
+  "built_at": "2026-12-02T19:18:34+08:00",
+  "current_week": {
+    "week": "2026W49",
+    "close": 761.38,
+    "open": 755.0,
+    "body_pct": 0.85,
+    "note": "进行中（未收盘）"
+  },
+  "anchor": {
+    "week": "2026W42",
+    "date": "2026-10-16",
+    "low": 404.03,
+    "kind": "swing_low",
+    "weeks_back": 7
+  },
+  "window": {
+    "start": "2026W42",
+    "end": "2026W49",
+    "closed_weeks": 7,
+    "red": 5,
+    "green": 2,
+    "doji": 0,
+    "red_share": 0.714,
+    "green_share": 0.286,
+    "share_diff_pct": 42.9
+  },
+  "volume": {
+    "red_avg": 335156.2,
+    "green_avg": 166963.0,
+    "ratio": 2.007,
+    "vol_unit": "手(lots)或接口原单位，同标的内部可比",
+    "zero_volume_red": 0,
+    "zero_volume_green": 0,
+    "ignore_zero_volume": false
+  },
+  "score": {
+    "quantity": 1,
+    "volume": 1,
+    "total": 2,
+    "label": "多方强势",
+    "thresholds": {
+      "share_diff": 0.1,
+      "vol_ratio_up": 1.2,
+      "vol_ratio_dn": 0.83
+    }
+  },
+  "compliance": "R1 不荐股：仅为方向参考指标，不进九法/价值闸门，不输出买卖指令",
+  "weekly_rows": [
+    {
+      "week": "2026W42",
+      "date": "2026-10-16",
+      "color": "绿",
+      "body_pct": -0.47,
+      "close": 426.98,
+      "volume": 102950.0
+    },
+    {
+      "week": "2026W43",
+      "date": "2026-10-23",
+      "color": "红",
+      "body_pct": 46.14,
+      "close": 624.0,
+      "volume": 337399.0
+    },
+    {
+      "week": "2026W44",
+      "date": "2026-10-30",
+      "color": "红",
+      "body_pct": 3.69,
+      "close": 647.05,
+      "volume": 388738.0
+    },
+    {
+      "week": "2026W45",
+      "date": "2026-11-06",
+      "color": "红",
+      "body_pct": 2.76,
+      "close": 656.62,
+      "volume": 307251.0
+    },
+    {
+      "week": "2026W46",
+      "date": "2026-11-13",
+      "color": "红",
+      "body_pct": 2.5,
+      "close": 696.0,
+      "volume": 323701.0
+    },
+    {
+      "week": "2026W47",
+      "date": "2026-11-20",
+      "color": "绿",
+      "body_pct": -13.49,
+      "close": 590.0,
+      "volume": 230976.0
+    },
+    {
+      "week": "2026W48",
+      "date": "2026-11-27",
+      "color": "红",
+      "body_pct": 37.23,
+      "close": 798.7,
+      "volume": 318692.0
+    },
+    {
+      "week": "2026W49",
+      "date": "2026-12-02",
+      "color": "红",
+      "body_pct": 0.85,
+      "close": 761.38,
+      "volume": 10946046.0
+    }
+  ],
+  "kind": "stock"
+}

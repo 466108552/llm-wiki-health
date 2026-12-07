@@ -1,0 +1,167 @@
+{
+  "code": "603119",
+  "name": "浙江荣泰",
+  "date": "2026-06-30",
+  "confidence": "medium",
+  "confidence_note": "东财 F10 转述年报/半年报「分部报告」，非一手 PDF；分部划分口径可能逐年调整，跨年比较须核年报原文",
+  "by_product": [
+    {
+      "code": "603119",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "云母复合材料及相关产品",
+      "revenue_yi": 7.99,
+      "revenue_ratio_pct": 88.94,
+      "cost_yi": 5.16,
+      "gross_margin_pct": 35.38,
+      "note": ""
+    },
+    {
+      "code": "603119",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "精密结构件及相关产品",
+      "revenue_yi": 0.96,
+      "revenue_ratio_pct": 10.69,
+      "cost_yi": 0.51,
+      "gross_margin_pct": 46.9,
+      "note": ""
+    },
+    {
+      "code": "603119",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "其他",
+      "revenue_yi": 0.03,
+      "revenue_ratio_pct": 0.32,
+      "cost_yi": 0.03,
+      "gross_margin_pct": 11.81,
+      "note": ""
+    },
+    {
+      "code": "603119",
+      "date": "2026-06-30",
+      "dim": "按产品",
+      "item": "其他(补充)",
+      "revenue_yi": 0.0,
+      "revenue_ratio_pct": 0.05,
+      "cost_yi": 0.0,
+      "gross_margin_pct": null,
+      "note": ""
+    }
+  ],
+  "by_region": [
+    {
+      "code": "603119",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "内销",
+      "revenue_yi": 4.74,
+      "revenue_ratio_pct": 52.71,
+      "cost_yi": 3.02,
+      "gross_margin_pct": 36.3,
+      "note": ""
+    },
+    {
+      "code": "603119",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "外销",
+      "revenue_yi": 4.24,
+      "revenue_ratio_pct": 47.24,
+      "cost_yi": 2.68,
+      "gross_margin_pct": 36.8,
+      "note": ""
+    },
+    {
+      "code": "603119",
+      "date": "2026-06-30",
+      "dim": "按地区",
+      "item": "其他(补充)",
+      "revenue_yi": 0.0,
+      "revenue_ratio_pct": 0.05,
+      "cost_yi": 0.0,
+      "gross_margin_pct": null,
+      "note": ""
+    }
+  ],
+  "by_industry": [
+    {
+      "code": "603119",
+      "date": "2026-06-30",
+      "dim": "按行业",
+      "item": "新能源",
+      "revenue_yi": 6.98,
+      "revenue_ratio_pct": 77.67,
+      "cost_yi": 4.34,
+      "gross_margin_pct": 37.82,
+      "note": ""
+    },
+    {
+      "code": "603119",
+      "date": "2026-06-30",
+      "dim": "按行业",
+      "item": "非新能源",
+      "revenue_yi": 2.0,
+      "revenue_ratio_pct": 22.29,
+      "cost_yi": 1.36,
+      "gross_margin_pct": 32.08,
+      "note": ""
+    },
+    {
+      "code": "603119",
+      "date": "2026-06-30",
+      "dim": "按行业",
+      "item": "其他(补充)",
+      "revenue_yi": 0.0,
+      "revenue_ratio_pct": 0.05,
+      "cost_yi": 0.0,
+      "gross_margin_pct": null,
+      "note": ""
+    }
+  ],
+  "overseas_revenue_ratio_pct": null,
+  "domestic_revenue_ratio_pct": null,
+  "blended_gross_margin_pct": 36.52,
+  "industry_gross_margin_pct": 36.52,
+  "margin_gap_pct": 0.0,
+  "margin_gap_ok": true,
+  "checks": [
+    {
+      "dim": "按产品",
+      "ratio_sum_pct": 100.0,
+      "ok": true
+    },
+    {
+      "dim": "按地区",
+      "ratio_sum_pct": 100.0,
+      "ok": true
+    },
+    {
+      "dim": "按行业",
+      "ratio_sum_pct": 100.01,
+      "ok": true
+    }
+  ],
+  "history_dates": [
+    "2026-06-30",
+    "2025-12-31",
+    "2025-06-30",
+    "2024-12-31",
+    "2024-06-30",
+    "2023-12-31",
+    "2023-06-30",
+    "2023-03-31",
+    "2022-12-31",
+    "2022-06-30",
+    "2022-03-31",
+    "2021-12-31",
+    "2020-12-31",
+    "2019-12-31"
+  ],
+  "caveats": [
+    "分部毛利率为公司披露口径，含分摊假设；不可与同业分部直接横比",
+    "「智能硬件」等合并口径可能跨年调整（如 AI 眼镜并入口径变化），趋势判断须回年报原文",
+    "占比合计与加权毛利率两项校验见 checks / margin_gap_pct，不通过则本摘要不可用于结论"
+  ]
+}

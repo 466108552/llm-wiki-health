@@ -1,0 +1,174 @@
+{
+  "name": "合锻智能",
+  "as_of": "2026-12-02",
+  "built_at": "2026-12-02T19:18:34+08:00",
+  "current_week": {
+    "week": "2026W49",
+    "close": 17.15,
+    "open": 15.3,
+    "body_pct": 12.09,
+    "note": "进行中（未收盘）"
+  },
+  "anchor": {
+    "week": "2026W35",
+    "date": "2026-08-28",
+    "low": 21.62,
+    "kind": "swing_low",
+    "weeks_back": 14
+  },
+  "window": {
+    "start": "2026W35",
+    "end": "2026W49",
+    "closed_weeks": 14,
+    "red": 4,
+    "green": 10,
+    "doji": 0,
+    "red_share": 0.286,
+    "green_share": 0.714,
+    "share_diff_pct": -42.9
+  },
+  "volume": {
+    "red_avg": 2271300.25,
+    "green_avg": 1418784.9,
+    "ratio": 1.601,
+    "vol_unit": "手(lots)或接口原单位，同标的内部可比",
+    "zero_volume_red": 0,
+    "zero_volume_green": 0,
+    "ignore_zero_volume": false
+  },
+  "score": {
+    "quantity": -1,
+    "volume": 1,
+    "total": 0,
+    "label": "中性",
+    "thresholds": {
+      "share_diff": 0.1,
+      "vol_ratio_up": 1.2,
+      "vol_ratio_dn": 0.83
+    }
+  },
+  "compliance": "R1 不荐股：仅为方向参考指标，不进九法/价值闸门，不输出买卖指令",
+  "weekly_rows": [
+    {
+      "week": "2026W35",
+      "date": "2026-08-28",
+      "color": "红",
+      "body_pct": 16.86,
+      "close": 27.65,
+      "volume": 2448683.0
+    },
+    {
+      "week": "2026W36",
+      "date": "2026-09-04",
+      "color": "绿",
+      "body_pct": -10.37,
+      "close": 24.2,
+      "volume": 2701592.0
+    },
+    {
+      "week": "2026W37",
+      "date": "2026-09-11",
+      "color": "红",
+      "body_pct": 5.82,
+      "close": 25.81,
+      "volume": 2912563.0
+    },
+    {
+      "week": "2026W38",
+      "date": "2026-09-18",
+      "color": "红",
+      "body_pct": 8.52,
+      "close": 27.38,
+      "volume": 2413390.0
+    },
+    {
+      "week": "2026W39",
+      "date": "2026-09-24",
+      "color": "绿",
+      "body_pct": -5.25,
+      "close": 25.99,
+      "volume": 1382734.0
+    },
+    {
+      "week": "2026W40",
+      "date": "2026-09-30",
+      "color": "绿",
+      "body_pct": -7.27,
+      "close": 23.98,
+      "volume": 790609.0
+    },
+    {
+      "week": "2026W41",
+      "date": "2026-10-09",
+      "color": "绿",
+      "body_pct": -10.31,
+      "close": 21.84,
+      "volume": 487227.0
+    },
+    {
+      "week": "2026W42",
+      "date": "2026-10-16",
+      "color": "绿",
+      "body_pct": -11.79,
+      "close": 19.22,
+      "volume": 1164687.0
+    },
+    {
+      "week": "2026W43",
+      "date": "2026-10-23",
+      "color": "绿",
+      "body_pct": -2.6,
+      "close": 18.75,
+      "volume": 1109168.0
+    },
+    {
+      "week": "2026W44",
+      "date": "2026-10-30",
+      "color": "绿",
+      "body_pct": -7.97,
+      "close": 17.1,
+      "volume": 1614538.0
+    },
+    {
+      "week": "2026W45",
+      "date": "2026-11-06",
+      "color": "绿",
+      "body_pct": -1.69,
+      "close": 16.91,
+      "volume": 1707364.0
+    },
+    {
+      "week": "2026W46",
+      "date": "2026-11-13",
+      "color": "绿",
+      "body_pct": -1.86,
+      "close": 16.93,
+      "volume": 2006518.0
+    },
+    {
+      "week": "2026W47",
+      "date": "2026-11-20",
+      "color": "绿",
+      "body_pct": -19.73,
+      "close": 13.59,
+      "volume": 1223412.0
+    },
+    {
+      "week": "2026W48",
+      "date": "2026-11-27",
+      "color": "红",
+      "body_pct": 12.13,
+      "close": 14.98,
+      "volume": 1310565.0
+    },
+    {
+      "week": "2026W49",
+      "date": "2026-12-02",
+      "color": "红",
+      "body_pct": 12.09,
+      "close": 17.15,
+      "volume": 1116425.0
+    }
+  ],
+  "kind": "stock"
+}

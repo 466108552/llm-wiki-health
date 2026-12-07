@@ -1,0 +1,110 @@
+{
+  "name": "中芯国际",
+  "as_of": "2026-12-02",
+  "built_at": "2026-12-02T19:18:33+08:00",
+  "current_week": {
+    "week": "2026W49",
+    "close": 132.09,
+    "open": 133.08,
+    "body_pct": -0.74,
+    "note": "进行中（未收盘）"
+  },
+  "anchor": {
+    "week": "2026W43",
+    "date": "2026-10-23",
+    "low": 94.8,
+    "kind": "swing_low",
+    "weeks_back": 6
+  },
+  "window": {
+    "start": "2026W43",
+    "end": "2026W49",
+    "closed_weeks": 6,
+    "red": 4,
+    "green": 2,
+    "doji": 0,
+    "red_share": 0.667,
+    "green_share": 0.333,
+    "share_diff_pct": 33.3
+  },
+  "volume": {
+    "red_avg": 2668186.25,
+    "green_avg": 1638409.5,
+    "ratio": 1.629,
+    "vol_unit": "手(lots)或接口原单位，同标的内部可比",
+    "zero_volume_red": 0,
+    "zero_volume_green": 0,
+    "ignore_zero_volume": false
+  },
+  "score": {
+    "quantity": 1,
+    "volume": 1,
+    "total": 2,
+    "label": "多方强势",
+    "thresholds": {
+      "share_diff": 0.1,
+      "vol_ratio_up": 1.2,
+      "vol_ratio_dn": 0.83
+    }
+  },
+  "compliance": "R1 不荐股：仅为方向参考指标，不进九法/价值闸门，不输出买卖指令",
+  "weekly_rows": [
+    {
+      "week": "2026W43",
+      "date": "2026-10-23",
+      "color": "红",
+      "body_pct": 3.2,
+      "close": 104.1,
+      "volume": 1739157.0
+    },
+    {
+      "week": "2026W44",
+      "date": "2026-10-30",
+      "color": "绿",
+      "body_pct": -6.15,
+      "close": 96.79,
+      "volume": 1426140.0
+    },
+    {
+      "week": "2026W45",
+      "date": "2026-11-06",
+      "color": "红",
+      "body_pct": 11.59,
+      "close": 110.9,
+      "volume": 2348420.0
+    },
+    {
+      "week": "2026W46",
+      "date": "2026-11-13",
+      "color": "绿",
+      "body_pct": -0.63,
+      "close": 110.5,
+      "volume": 1850679.0
+    },
+    {
+      "week": "2026W47",
+      "date": "2026-11-20",
+      "color": "红",
+      "body_pct": 17.25,
+      "close": 125.46,
+      "volume": 3242200.0
+    },
+    {
+      "week": "2026W48",
+      "date": "2026-11-27",
+      "color": "红",
+      "body_pct": 8.7,
+      "close": 134.42,
+      "volume": 3342968.0
+    },
+    {
+      "week": "2026W49",
+      "date": "2026-12-02",
+      "color": "绿",
+      "body_pct": -0.74,
+      "close": 132.09,
+      "volume": 189476018.0
+    }
+  ],
+  "kind": "stock"
+}

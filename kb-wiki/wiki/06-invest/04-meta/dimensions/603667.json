@@ -1,0 +1,97 @@
+{
+ "code": "603667",
+ "name": "五洲新春",
+ "built_at": "2026-12-02T22:50:05+08:00",
+ "pool_size": 131,
+ "composite": 40.26059286888055,
+ "n_dims": 9,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 70.0,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.61037043
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 21.74145299145299,
+   "confidence": "high",
+   "raw": {
+    "rev_cagr3": 1.4672701904885344,
+    "np_cagr3": -14.800417228290696,
+    "rev_yoy_latest": -15.4455
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 29.487179487179485,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 17.366933333333332,
+    "nm_avg3": 3.4768000000000003,
+    "roe_avg3": 3.8699999999999997
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 46.92307692307693,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 2.26,
+    "deduct_avg3": 86.61666666666667,
+    "ar_gap_inv": -16.3355
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 33.07692307692307,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -85.67
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 64.61538461538461,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -28.18,
+    "net_debt_ratio_inv": 3.215061549601738
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 24.230769230769234,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": -8.57456666666667,
+    "growth_premium": -5.903796799106287
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 63.77998345740281,
+   "confidence": "high",
+   "raw": {
+    "pe_cheap": 96.3,
+    "pb_cheap": 52.8
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 8.49056603773585,
+   "confidence": "low",
+   "raw": {
+    "buyback_incentive_n": 5
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": null,
+   "confidence": "none",
+   "raw": {}
+  }
+ }
+}

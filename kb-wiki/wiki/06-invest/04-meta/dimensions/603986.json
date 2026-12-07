@@ -1,0 +1,101 @@
+{
+ "code": "603986",
+ "name": "兆易创新",
+ "built_at": "2026-12-02T22:50:06+08:00",
+ "pool_size": 131,
+ "composite": 66.44282966757967,
+ "n_dims": 10,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 26.923076923076923,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.26238275999999994
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 57.77777777777777,
+   "confidence": "high",
+   "raw": {
+    "rev_cagr3": 4.220632835590976,
+    "np_cagr3": -7.060648438614525,
+    "rev_yoy_latest": 197.1086
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 66.66666666666667,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 37.54656666666667,
+    "nm_avg3": 11.996033333333335,
+    "roe_avg3": 5.766666666666667
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 67.6923076923077,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 2.7099999999999995,
+    "deduct_avg3": 66.53666666666668,
+    "ar_gap_inv": 43.18860000000001
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 56.15384615384615,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -49.26
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 92.30769230769232,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -12.02,
+    "net_debt_ratio_inv": 21.45684786948834
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 60.76923076923077,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": 11.60506666666667,
+    "growth_premium": -3.150434154003845
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 90.08684863523573,
+   "confidence": "high",
+   "raw": {
+    "pe_cheap": 97.6,
+    "pb_cheap": 97.7
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 70.32269441015694,
+   "confidence": "high",
+   "raw": {
+    "dividend_n": 3,
+    "buyback_incentive_n": 22
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": 75.72815533980582,
+   "confidence": "high",
+   "raw": {
+    "anchor_n": 4,
+    "anchor_confirmed_ratio": 0.0
+   }
+  }
+ }
+}

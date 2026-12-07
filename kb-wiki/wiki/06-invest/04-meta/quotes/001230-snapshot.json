@@ -1,0 +1,33 @@
+{
+ "code": "001230",
+ "name": "劲旅环境",
+ "secid": "sz001230",
+ "fetch_time": null,
+ "snapshot": {
+  "name": "劲旅环境",
+  "last": 13.58,
+  "high": 13.95,
+  "low": 13.46,
+  "open": 13.69,
+  "prev_close": 13.73,
+  "pct": -1.09,
+  "volume_lots": 30470,
+  "amount_cny": 41620000.0,
+  "mkt_cap_cny": 2550000000.0,
+  "float_cap_cny": 1505000000.0,
+  "pe_ttm": 14.61,
+  "pb": 1.25
+ },
+ "fund_flow_recent": null,
+ "indexes": null,
+ "sector_rank": null,
+ "units": "价格元；成交量为手；金额为元；市值为元",
+ "data_point": "2026-12-01",
+ "date_fixes": [],
+ "source": "sina_day+sina_min+tencent_qt（东财push2被沙盒代理挡，降级通道）",
+ "stale_fields": [
+  "fund_flow_recent",
+  "indexes",
+  "sector_rank"
+ ]
+}

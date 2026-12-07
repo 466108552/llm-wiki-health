@@ -1,0 +1,33 @@
+{
+ "code": "600817",
+ "name": "宇通重工",
+ "secid": "sh600817",
+ "fetch_time": null,
+ "snapshot": {
+  "name": "宇通重工",
+  "last": 8.16,
+  "high": 8.22,
+  "low": 8.09,
+  "open": 8.17,
+  "prev_close": 8.15,
+  "pct": 0.12,
+  "volume_lots": 13007,
+  "amount_cny": 10620000.0,
+  "mkt_cap_cny": 4361000000.0,
+  "float_cap_cny": 4323000000.0,
+  "pe_ttm": 16.39,
+  "pb": 1.78
+ },
+ "fund_flow_recent": null,
+ "indexes": null,
+ "sector_rank": null,
+ "units": "价格元；成交量为手；金额为元；市值为元",
+ "data_point": "2026-12-01",
+ "date_fixes": [],
+ "source": "sina_day+sina_min+tencent_qt（东财push2被沙盒代理挡，降级通道）",
+ "stale_fields": [
+  "fund_flow_recent",
+  "indexes",
+  "sector_rank"
+ ]
+}

@@ -159,6 +159,14 @@ def render_market(stats: dict[str, int]) -> str:
     """市场水位窗口：大盘环境 + 宏观指标 + 周期位置。全部只读聚合，标存疑。"""
     regime_text = MARKET_REGIME.read_text(encoding="utf-8", errors="ignore") if MARKET_REGIME.exists() else ""
     fw_text = (FOUNDATION / "stock-analysis-framework.md").read_text(encoding="utf-8", errors="ignore")
+    wd_note = ""
+    if (VIEWS / 'sector-weekly-direction.md').exists():
+        wd_note = (f"> 周线方向全量排名 → {link('13-market-views/sector-weekly-direction', '申万414板块周线方向排名')}"
+                   "（低点周→当前周，方向参考，不荐股）\n")
+    gidx_note = ""
+    if (VIEWS / 'global-index-weekly-direction.md').exists():
+        gidx_note = (f"> 全球大盘周线方向 → {link('13-market-views/global-index-weekly-direction', '全球主要大盘指数周线方向排名')}"
+                     "（12 码可算 + 8 码缺口登记，不荐股）\n")
 
     # 大盘格局表（原表存疑，照录并警示）
     regime_rows = [r for r in extract_rows(strip_fm(regime_text), "一、原表照录")
@@ -239,7 +247,7 @@ generated_by: scripts/build_market_views.py
 
 > 比价关系衡量同类标的的相对位次与资金流向。本库按 R5 只登记参考位次，**不构成买卖结论**。
 > 方法论：{link('10-chan/00-three-systems', '三面框架 §比价关系')}。各板块具体位次见对应赛道窗口 §3。
-
+{wd_note}{gidx_note}
 ## 关联
 - 窗口索引 → {link('13-market-views/_index', '市场窗口索引')} · 单股窗口 → {link('12-stock-views/_index', '单股档案')}
 - 总览 → {link('00-dashboard', '仪表盘')} · 契约 → {link('AGENTS', '投资域 R1–R6')}
@@ -407,8 +415,14 @@ def render_index(slugs: list[str], theme_titles: dict[str, str],
         f"- {link('13-market-views/market', '市场水位窗口')}（大盘环境 + 宏观指标 + 周期位置）",
         *([f"- {link('13-market-views/index-qiankun', '大盘指数 × 乾坤九法')}"
            "（上证 / 深证 × 价·向·量 + 势，脚本日更）"]
-          if (VIEWS / 'index-qiankun.md').exists() else []), "",
+          if (VIEWS / 'index-qiankun.md').exists() else []),
+        *( [f"- {link('13-market-views/global-index-weekly-direction', '全球主要大盘指数周线方向排名')}"
+            "（12 码可算 + 8 码缺口登记）"]
+           if (VIEWS / 'global-index-weekly-direction.md').exists() else [] ), "",
         "## 2. 行业 / 板块窗口",
+        *( [f"- {link('13-market-views/sector-weekly-direction', '申万414板块周线方向排名')}"
+            "（低点周→当前周 红绿+量能，方向参考）"]
+           if (VIEWS / 'sector-weekly-direction.md').exists() else [] ),
         "| 赛道 | 行业窗口 | 景气锚点 | 板块标的 | 赛道权威页 |",
         "|------|---------|---------|---------|-----------|",
     ]

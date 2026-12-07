@@ -1,0 +1,485 @@
+{
+  "meta": {
+    "rulebook": "PL-RULEBOOK-001（QK-TR-29）",
+    "src": "SRC-20261205-RELAY-001",
+    "generated_by": "scripts/probe_relay_accumulation.py",
+    "note": "判读层；hfq 空间；中继区间纯机械定义+事件去重；置换检验直接证伪「重心上移→继续涨」预测力；不产买卖指令（R1/R5/R6.3）。"
+  },
+  "symbols": {
+    "600406": {
+      "code": "600406",
+      "data": {
+        "hfq_bars": 3960,
+        "range": [
+          "2010-01-04",
+          "2026-12-04"
+        ]
+      },
+      "QK-TR-29": {
+        "price_space": "hfq（volume 与 quotes volume_lots 逐值一致）",
+        "relay_def": "up20>=p75 (6.72%) + box15振幅<=p25 (8.48%) + 事件去重",
+        "count": 21,
+        "axis_methods": [
+          "mid=(boxHigh+boxLow)/2",
+          "vwap=Σ(close×volume)/Σvolume"
+        ],
+        "indicators": [
+          "above_ratio",
+          "vwap_vs_mid_pct",
+          "space_up_gt_dn"
+        ],
+        "groups": {
+          "above": {
+            "up_group_n": 10,
+            "down_group_n": 11,
+            "up_group_mean_fwd_pct": 2.16,
+            "down_group_mean_fwd_pct": -0.14,
+            "diff_pp": 2.302,
+            "perm_p": 0.5802,
+            "significant": false,
+            "verdict": "不显著——直觉未被数据支持"
+          },
+          "vwap": {
+            "up_group_n": 13,
+            "down_group_n": 8,
+            "up_group_mean_fwd_pct": 0.4,
+            "down_group_mean_fwd_pct": 1.85,
+            "diff_pp": -1.446,
+            "perm_p": 0.7398,
+            "significant": false,
+            "verdict": "不显著——直觉未被数据支持"
+          },
+          "space": {
+            "up_group_n": 2,
+            "down_group_n": 19,
+            "up_group_mean_fwd_pct": -4.2,
+            "down_group_mean_fwd_pct": 1.49,
+            "diff_pp": -5.689,
+            "perm_p": 0.3102,
+            "significant": false,
+            "verdict": "不显著——直觉未被数据支持"
+          }
+        },
+        "recent": [
+          {
+            "box_start": "2024-03-13",
+            "box_end": "2024-04-02",
+            "fwd_end": "2024-05-07",
+            "box_high": 1083.03,
+            "box_low": 1036.54,
+            "mid": 1059.785,
+            "vwap": 1061.206,
+            "amp_pct": 4.39,
+            "above_ratio": 0.533,
+            "vwap_vs_mid_pct": 0.134,
+            "space_up_gt_dn": true,
+            "space_up_pct": 2.193,
+            "space_dn_pct": 2.193,
+            "fwd20_pct": -3.91
+          },
+          {
+            "box_start": "2024-06-18",
+            "box_end": "2024-07-08",
+            "fwd_end": "2024-08-05",
+            "box_high": 1115.84,
+            "box_low": 1067.75,
+            "mid": 1091.795,
+            "vwap": 1092.59,
+            "amp_pct": 4.4,
+            "above_ratio": 0.467,
+            "vwap_vs_mid_pct": 0.073,
+            "space_up_gt_dn": false,
+            "space_up_pct": 2.202,
+            "space_dn_pct": 2.202,
+            "fwd20_pct": -3.9
+          },
+          {
+            "box_start": "2024-07-09",
+            "box_end": "2024-07-29",
+            "fwd_end": "2024-08-26",
+            "box_high": 1125.86,
+            "box_low": 1051.31,
+            "mid": 1088.585,
+            "vwap": 1086.232,
+            "amp_pct": 6.85,
+            "above_ratio": 0.333,
+            "vwap_vs_mid_pct": -0.216,
+            "space_up_gt_dn": false,
+            "space_up_pct": 3.424,
+            "space_dn_pct": 3.424,
+            "fwd20_pct": -3.07
+          },
+          {
+            "box_start": "2026-01-22",
+            "box_end": "2026-02-11",
+            "fwd_end": "2026-03-19",
+            "box_high": 1190.55,
+            "box_low": 1118.41,
+            "mid": 1154.48,
+            "vwap": 1156.478,
+            "amp_pct": 6.25,
+            "above_ratio": 0.533,
+            "vwap_vs_mid_pct": 0.173,
+            "space_up_gt_dn": false,
+            "space_up_pct": 3.124,
+            "space_dn_pct": 3.124,
+            "fwd20_pct": 6.97
+          },
+          {
+            "box_start": "2026-08-12",
+            "box_end": "2026-09-01",
+            "fwd_end": "2026-09-30",
+            "box_high": 1119.29,
+            "box_low": 1062.38,
+            "mid": 1090.835,
+            "vwap": 1088.572,
+            "amp_pct": 5.22,
+            "above_ratio": 0.4,
+            "vwap_vs_mid_pct": -0.207,
+            "space_up_gt_dn": false,
+            "space_up_pct": 2.609,
+            "space_dn_pct": 2.609,
+            "fwd20_pct": -0.93
+          }
+        ]
+      },
+      "plateau": {
+        "main_space_diff_pp": -5.69,
+        "grid": [
+          {
+            "upq": 0.7,
+            "ampq": 0.2,
+            "n": 24,
+            "space_diff_pp": -6.7
+          },
+          {
+            "upq": 0.7,
+            "ampq": 0.25,
+            "n": 28,
+            "space_diff_pp": -6.15
+          },
+          {
+            "upq": 0.7,
+            "ampq": 0.3,
+            "n": 36,
+            "space_diff_pp": -6.98
+          },
+          {
+            "upq": 0.75,
+            "ampq": 0.2,
+            "n": 18,
+            "space_diff_pp": -5.59
+          },
+          {
+            "upq": 0.75,
+            "ampq": 0.25,
+            "n": 21,
+            "space_diff_pp": -5.69
+          },
+          {
+            "upq": 0.75,
+            "ampq": 0.3,
+            "n": 32,
+            "space_diff_pp": -5.06
+          },
+          {
+            "upq": 0.8,
+            "ampq": 0.2,
+            "n": 13,
+            "space_diff_pp": -6.31
+          },
+          {
+            "upq": 0.8,
+            "ampq": 0.25,
+            "n": 17,
+            "space_diff_pp": -6.19
+          },
+          {
+            "upq": 0.8,
+            "ampq": 0.3,
+            "n": 24,
+            "space_diff_pp": -4.98
+          }
+        ],
+        "every_cell_min_events": true,
+        "space_diff_sign_consistent": true
+      },
+      "assertions": [
+        {
+          "id": "R1",
+          "ok": true,
+          "detail": "hfq 升序=True、无重复=True、volume 全正"
+        },
+        {
+          "id": "R2",
+          "ok": true,
+          "detail": "前视违例 0/21（fwd 窗 [i+BOX,i+BOX+FWD) 不与箱体重叠、末日不超界）"
+        },
+        {
+          "id": "R3",
+          "ok": true,
+          "detail": "事件去重违例 0（相邻起点间隔 < BOX=15）"
+        },
+        {
+          "id": "R4",
+          "ok": true,
+          "detail": "中轴口径违例 0/21（mid/vwap 须落箱体区间附近）"
+        },
+        {
+          "id": "R5",
+          "ok": true,
+          "detail": "3×3 邻域每格≥3事件=True、space_diff 符号一致=True（非单点）"
+        },
+        {
+          "id": "R6",
+          "ok": true,
+          "detail": "置换检验 p=[0.5802, 0.7398, 0.3102]（5000 次），至少一指标不显著 ⇒ 预测力证伪成立（描述器非预测器）"
+        },
+        {
+          "id": "R7",
+          "ok": true,
+          "detail": "仅登记中继结构/中轴/上下空间事实，无买卖指令字段，不进 gate（R1/R5/R6.3）"
+        }
+      ],
+      "all_ok": true
+    },
+    "600309": {
+      "code": "600309",
+      "data": {
+        "hfq_bars": 3970,
+        "range": [
+          "2010-01-04",
+          "2026-12-04"
+        ]
+      },
+      "QK-TR-29": {
+        "price_space": "hfq（volume 与 quotes volume_lots 逐值一致）",
+        "relay_def": "up20>=p75 (7.1%) + box15振幅<=p25 (8.34%) + 事件去重",
+        "count": 33,
+        "axis_methods": [
+          "mid=(boxHigh+boxLow)/2",
+          "vwap=Σ(close×volume)/Σvolume"
+        ],
+        "indicators": [
+          "above_ratio",
+          "vwap_vs_mid_pct",
+          "space_up_gt_dn"
+        ],
+        "groups": {
+          "above": {
+            "up_group_n": 14,
+            "down_group_n": 19,
+            "up_group_mean_fwd_pct": 0.82,
+            "down_group_mean_fwd_pct": 0.34,
+            "diff_pp": 0.475,
+            "perm_p": 0.8966,
+            "significant": false,
+            "verdict": "不显著——直觉未被数据支持"
+          },
+          "vwap": {
+            "up_group_n": 15,
+            "down_group_n": 18,
+            "up_group_mean_fwd_pct": -0.58,
+            "down_group_mean_fwd_pct": 1.48,
+            "diff_pp": -2.064,
+            "perm_p": 0.5606,
+            "significant": false,
+            "verdict": "不显著——直觉未被数据支持"
+          },
+          "space": {
+            "up_group_n": 6,
+            "down_group_n": 27,
+            "up_group_mean_fwd_pct": -3.49,
+            "down_group_mean_fwd_pct": 1.44,
+            "diff_pp": -4.93,
+            "perm_p": 0.2528,
+            "significant": false,
+            "verdict": "不显著——直觉未被数据支持"
+          }
+        },
+        "recent": [
+          {
+            "box_start": "2024-10-16",
+            "box_end": "2024-11-05",
+            "fwd_end": "2024-12-03",
+            "box_high": 2422.52,
+            "box_low": 2273.53,
+            "mid": 2348.025,
+            "vwap": 2354.018,
+            "amp_pct": 6.35,
+            "above_ratio": 0.533,
+            "vwap_vs_mid_pct": 0.255,
+            "space_up_gt_dn": false,
+            "space_up_pct": 3.173,
+            "space_dn_pct": 3.173,
+            "fwd20_pct": -4.02
+          },
+          {
+            "box_start": "2025-07-31",
+            "box_end": "2025-08-20",
+            "fwd_end": "2025-09-17",
+            "box_high": 2039.25,
+            "box_low": 1924.62,
+            "mid": 1981.935,
+            "vwap": 1978.185,
+            "amp_pct": 5.78,
+            "above_ratio": 0.467,
+            "vwap_vs_mid_pct": -0.189,
+            "space_up_gt_dn": false,
+            "space_up_pct": 2.892,
+            "space_dn_pct": 2.892,
+            "fwd20_pct": 4.97
+          },
+          {
+            "box_start": "2025-08-28",
+            "box_end": "2025-09-17",
+            "fwd_end": "2025-10-23",
+            "box_high": 2182.47,
+            "box_low": 2021.44,
+            "mid": 2101.955,
+            "vwap": 2119.102,
+            "amp_pct": 7.66,
+            "above_ratio": 0.733,
+            "vwap_vs_mid_pct": 0.816,
+            "space_up_gt_dn": false,
+            "space_up_pct": 3.83,
+            "space_dn_pct": 3.83,
+            "fwd20_pct": -5.11
+          },
+          {
+            "box_start": "2026-04-15",
+            "box_end": "2026-05-08",
+            "fwd_end": "2026-06-05",
+            "box_high": 2713.23,
+            "box_low": 2504.54,
+            "mid": 2608.885,
+            "vwap": 2627.079,
+            "amp_pct": 8.0,
+            "above_ratio": 0.867,
+            "vwap_vs_mid_pct": 0.697,
+            "space_up_gt_dn": false,
+            "space_up_pct": 4.0,
+            "space_dn_pct": 4.0,
+            "fwd20_pct": -9.85
+          },
+          {
+            "box_start": "2026-07-29",
+            "box_end": "2026-08-18",
+            "fwd_end": "2026-09-15",
+            "box_high": 2437.07,
+            "box_low": 2271.02,
+            "mid": 2354.045,
+            "vwap": 2331.875,
+            "amp_pct": 7.05,
+            "above_ratio": 0.133,
+            "vwap_vs_mid_pct": -0.942,
+            "space_up_gt_dn": false,
+            "space_up_pct": 3.527,
+            "space_dn_pct": 3.527,
+            "fwd20_pct": 0.58
+          }
+        ]
+      },
+      "plateau": {
+        "main_space_diff_pp": -4.93,
+        "grid": [
+          {
+            "upq": 0.7,
+            "ampq": 0.2,
+            "n": 35,
+            "space_diff_pp": -3.67
+          },
+          {
+            "upq": 0.7,
+            "ampq": 0.25,
+            "n": 44,
+            "space_diff_pp": -3.9
+          },
+          {
+            "upq": 0.7,
+            "ampq": 0.3,
+            "n": 48,
+            "space_diff_pp": -3.27
+          },
+          {
+            "upq": 0.75,
+            "ampq": 0.2,
+            "n": 29,
+            "space_diff_pp": -4.07
+          },
+          {
+            "upq": 0.75,
+            "ampq": 0.25,
+            "n": 33,
+            "space_diff_pp": -4.93
+          },
+          {
+            "upq": 0.75,
+            "ampq": 0.3,
+            "n": 37,
+            "space_diff_pp": -3.08
+          },
+          {
+            "upq": 0.8,
+            "ampq": 0.2,
+            "n": 28,
+            "space_diff_pp": -7.61
+          },
+          {
+            "upq": 0.8,
+            "ampq": 0.25,
+            "n": 30,
+            "space_diff_pp": -7.41
+          },
+          {
+            "upq": 0.8,
+            "ampq": 0.3,
+            "n": 34,
+            "space_diff_pp": -7.47
+          }
+        ],
+        "every_cell_min_events": true,
+        "space_diff_sign_consistent": true
+      },
+      "assertions": [
+        {
+          "id": "R1",
+          "ok": true,
+          "detail": "hfq 升序=True、无重复=True、volume 全正"
+        },
+        {
+          "id": "R2",
+          "ok": true,
+          "detail": "前视违例 0/33（fwd 窗 [i+BOX,i+BOX+FWD) 不与箱体重叠、末日不超界）"
+        },
+        {
+          "id": "R3",
+          "ok": true,
+          "detail": "事件去重违例 0（相邻起点间隔 < BOX=15）"
+        },
+        {
+          "id": "R4",
+          "ok": true,
+          "detail": "中轴口径违例 0/33（mid/vwap 须落箱体区间附近）"
+        },
+        {
+          "id": "R5",
+          "ok": true,
+          "detail": "3×3 邻域每格≥3事件=True、space_diff 符号一致=True（非单点）"
+        },
+        {
+          "id": "R6",
+          "ok": true,
+          "detail": "置换检验 p=[0.8966, 0.5606, 0.2528]（5000 次），至少一指标不显著 ⇒ 预测力证伪成立（描述器非预测器）"
+        },
+        {
+          "id": "R7",
+          "ok": true,
+          "detail": "仅登记中继结构/中轴/上下空间事实，无买卖指令字段，不进 gate（R1/R5/R6.3）"
+        }
+      ],
+      "all_ok": true
+    }
+  },
+  "all_ok": true
+}

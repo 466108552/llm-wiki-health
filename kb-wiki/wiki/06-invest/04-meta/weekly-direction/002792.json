@@ -1,0 +1,118 @@
+{
+  "name": "通宇通讯",
+  "as_of": "2026-12-02",
+  "built_at": "2026-12-02T19:18:33+08:00",
+  "current_week": {
+    "week": "2026W49",
+    "close": 25.85,
+    "open": 22.6,
+    "body_pct": 14.38,
+    "note": "进行中（未收盘）"
+  },
+  "anchor": {
+    "week": "2026W42",
+    "date": "2026-10-16",
+    "low": 24.88,
+    "kind": "swing_low",
+    "weeks_back": 7
+  },
+  "window": {
+    "start": "2026W42",
+    "end": "2026W49",
+    "closed_weeks": 7,
+    "red": 3,
+    "green": 4,
+    "doji": 0,
+    "red_share": 0.429,
+    "green_share": 0.571,
+    "share_diff_pct": -14.3
+  },
+  "volume": {
+    "red_avg": 1635853.67,
+    "green_avg": 1277951.75,
+    "ratio": 1.28,
+    "vol_unit": "手(lots)或接口原单位，同标的内部可比",
+    "zero_volume_red": 0,
+    "zero_volume_green": 0,
+    "ignore_zero_volume": false
+  },
+  "score": {
+    "quantity": -1,
+    "volume": 1,
+    "total": 0,
+    "label": "中性",
+    "thresholds": {
+      "share_diff": 0.1,
+      "vol_ratio_up": 1.2,
+      "vol_ratio_dn": 0.83
+    }
+  },
+  "compliance": "R1 不荐股：仅为方向参考指标，不进九法/价值闸门，不输出买卖指令",
+  "weekly_rows": [
+    {
+      "week": "2026W42",
+      "date": "2026-10-16",
+      "color": "绿",
+      "body_pct": -3.24,
+      "close": 26.28,
+      "volume": 797190.0
+    },
+    {
+      "week": "2026W43",
+      "date": "2026-10-23",
+      "color": "红",
+      "body_pct": 14.03,
+      "close": 29.66,
+      "volume": 2147051.0
+    },
+    {
+      "week": "2026W44",
+      "date": "2026-10-30",
+      "color": "绿",
+      "body_pct": -10.69,
+      "close": 25.91,
+      "volume": 1774487.0
+    },
+    {
+      "week": "2026W45",
+      "date": "2026-11-06",
+      "color": "红",
+      "body_pct": 4.79,
+      "close": 26.93,
+      "volume": 1442454.0
+    },
+    {
+      "week": "2026W46",
+      "date": "2026-11-13",
+      "color": "绿",
+      "body_pct": -7.48,
+      "close": 25.99,
+      "volume": 1529630.0
+    },
+    {
+      "week": "2026W47",
+      "date": "2026-11-20",
+      "color": "绿",
+      "body_pct": -21.85,
+      "close": 20.32,
+      "volume": 1010500.0
+    },
+    {
+      "week": "2026W48",
+      "date": "2026-11-27",
+      "color": "红",
+      "body_pct": 12.19,
+      "close": 22.55,
+      "volume": 1318056.0
+    },
+    {
+      "week": "2026W49",
+      "date": "2026-12-02",
+      "color": "红",
+      "body_pct": 14.38,
+      "close": 25.85,
+      "volume": 1070202.0
+    }
+  ],
+  "kind": "stock"
+}

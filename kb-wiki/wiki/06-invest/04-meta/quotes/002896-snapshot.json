@@ -1,0 +1,33 @@
+{
+ "code": "002896",
+ "name": "中大力德",
+ "secid": "sz002896",
+ "fetch_time": null,
+ "snapshot": {
+  "name": "中大力德",
+  "last": 56.95,
+  "high": 58.88,
+  "low": 56.3,
+  "open": 58.0,
+  "prev_close": 59.56,
+  "pct": -4.38,
+  "volume_lots": 83988,
+  "amount_cny": 484270000.0,
+  "mkt_cap_cny": 11192000000.0,
+  "float_cap_cny": 11192000000.0,
+  "pe_ttm": 194.97,
+  "pb": 9.21
+ },
+ "fund_flow_recent": null,
+ "indexes": null,
+ "sector_rank": null,
+ "units": "价格元；成交量为手；金额为元；市值为元",
+ "data_point": "2026-12-01",
+ "date_fixes": [],
+ "source": "sina_day+sina_min+tencent_qt（东财push2被沙盒代理挡，降级通道）",
+ "stale_fields": [
+  "fund_flow_recent",
+  "indexes",
+  "sector_rank"
+ ]
+}

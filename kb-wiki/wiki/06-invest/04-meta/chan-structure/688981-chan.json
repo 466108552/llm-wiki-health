@@ -1,13 +1,13 @@
 {
   "code": "688981",
   "freq": "daily",
-  "built_at": "2026-11-29T18:35:57+08:00",
-  "data_point": "2026-11-27",
-  "raw_bars": 500,
-  "merged_bars": 379,
+  "built_at": "2026-12-02T19:24:19+08:00",
+  "data_point": "2026-12-02",
+  "raw_bars": 503,
+  "merged_bars": 382,
   "range": {
     "start": "2024-10-30",
-    "end": "2026-11-27"
+    "end": "2026-12-02"
   },
   "method": {
     "笔": "严格老笔：顶底交替 + 分型中心索引差 >= 4（≥3 根分型K线之间至少 1 根独立K线）",
@@ -1113,6 +1113,18 @@
       "idx": 377,
       "date": "2026-11-26",
       "price": 115.76
+    },
+    {
+      "kind": "top",
+      "idx": 379,
+      "date": "2026-11-30",
+      "price": 139.98
+    },
+    {
+      "kind": "bottom",
+      "idx": 380,
+      "date": "2026-12-01",
+      "price": 129.69
     }
   ],
   "strokes": [
@@ -1604,12 +1616,12 @@
       "from_date": "2026-10-23",
       "from_price": 94.8,
       "from_idx": 358,
-      "to_date": "2026-11-24",
-      "to_price": 127.85,
-      "to_idx": 375,
+      "to_date": "2026-11-30",
+      "to_price": 139.98,
+      "to_idx": 379,
       "direction": "up",
-      "amplitude_pct": 34.86,
-      "bars": 17
+      "amplitude_pct": 47.66,
+      "bars": 21
     }
   ],
   "segments": [
@@ -1691,8 +1703,8 @@
     {
       "start_date": "2026-07-10",
       "start_price": 176.34,
-      "end_date": "2026-11-24",
-      "end_price": 127.85,
+      "end_date": "2026-11-30",
+      "end_price": 139.98,
       "direction": "down",
       "stroke_count": 8,
       "status": "未完成（未见特征序列分型，延伸至末）",
@@ -1713,10 +1725,10 @@
     },
     {
       "start_date": "2025-10-09",
-      "end_date": "2026-11-24",
-      "zd": 127.85,
+      "end_date": "2026-11-30",
+      "zd": 139.98,
       "zg": 153.0,
-      "width_pct": 19.67,
+      "width_pct": 9.3,
       "segment_count": 3,
       "note": "线段中枢（未做级别递归）"
     }
@@ -1834,7 +1846,7 @@
     },
     {
       "start_date": "2026-05-07",
-      "end_date": "2026-11-24",
+      "end_date": "2026-11-30",
       "zd": 120.0,
       "zg": 128.12,
       "width_pct": 6.77,
@@ -1944,8 +1956,8 @@
       },
       "curr": {
         "start_date": "2026-07-10",
-        "end_date": "2026-11-24",
-        "end_price": 127.85,
+        "end_date": "2026-11-30",
+        "end_price": 139.98,
         "macd_area": 117.9806,
         "dif_ext": -6.4695
       },
@@ -2749,13 +2761,13 @@
       },
       "curr": {
         "start_date": "2026-10-23",
-        "end_date": "2026-11-24",
-        "end_price": 127.85,
-        "macd_area": 54.614,
-        "dif_ext": 3.8311
+        "end_date": "2026-11-30",
+        "end_price": 139.98,
+        "macd_area": 69.3061,
+        "dif_ext": 5.5962
       },
       "price_new_extreme": true,
-      "area_shrink_pct": -1551.32,
+      "area_shrink_pct": -1995.55,
       "dif_weaker": false,
       "verdict": "无背驰",
       "note": "候选，需人工看图确认（不做级别递归/区间套）"

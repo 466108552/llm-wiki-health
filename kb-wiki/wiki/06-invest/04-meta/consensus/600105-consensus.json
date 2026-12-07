@@ -1,8 +1,8 @@
 {
   "code": "600105",
   "name": "永鼎股份",
-  "as_of": "2026-11-29T18:31:08+08:00",
-  "close_used": 20.98,
+  "as_of": "2026-12-06T16:56:37+08:00",
+  "close_used": 24.01,
   "years": [
     {
       "year": 2023,
@@ -11,8 +11,8 @@
       "bvps": 1.9689,
       "roe_pct": 1.53,
       "net_profit_yi": 0.43,
-      "implied_pe": 709.19,
-      "implied_pb": 10.66,
+      "implied_pe": 811.61,
+      "implied_pb": 12.19,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -25,8 +25,8 @@
       "bvps": 2.1189,
       "roe_pct": 2.16,
       "net_profit_yi": 0.61,
-      "implied_pe": 499.44,
-      "implied_pb": 9.9,
+      "implied_pe": 571.57,
+      "implied_pb": 11.33,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -39,8 +39,8 @@
       "bvps": 2.1732,
       "roe_pct": 7.48,
       "net_profit_yi": 2.34,
-      "implied_pe": 131.28,
-      "implied_pb": 9.65,
+      "implied_pe": 150.24,
+      "implied_pb": 11.05,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -53,12 +53,12 @@
       "bvps": 2.6675,
       "roe_pct": 29.0,
       "net_profit_yi": 11.21,
-      "implied_pe": 27.39,
-      "implied_pb": 7.87,
+      "implied_pe": 31.34,
+      "implied_pb": 9.0,
       "revision": {
-        "tag": "持平",
-        "delta_pct": 0.262,
-        "prev_eps": 0.764
+        "tag": "下修",
+        "delta_pct": -2.42,
+        "prev_eps": 0.785
       }
     },
     {
@@ -68,12 +68,12 @@
       "bvps": 3.7475,
       "roe_pct": 46.69,
       "net_profit_yi": 24.98,
-      "implied_pe": 12.28,
-      "implied_pb": 5.6,
+      "implied_pe": 14.06,
+      "implied_pb": 6.41,
       "revision": {
         "tag": "下修",
-        "delta_pct": -10.294,
-        "prev_eps": 1.904
+        "delta_pct": -4.448,
+        "prev_eps": 1.7875
       }
     },
     {
@@ -83,12 +83,12 @@
       "bvps": 5.3525,
       "roe_pct": 43.69,
       "net_profit_yi": 33.22,
-      "implied_pe": 9.23,
-      "implied_pb": 3.92,
+      "implied_pe": 10.56,
+      "implied_pb": 4.49,
       "revision": {
         "tag": "下修",
-        "delta_pct": -6.111,
-        "prev_eps": 2.422
+        "delta_pct": -2.194,
+        "prev_eps": 2.325
       }
     }
   ],
@@ -119,21 +119,34 @@
       "rating": "买入"
     }
   ],
-  "progress": null,
+  "progress": {
+    "year": 2026,
+    "as_of_report": "2026-09-30",
+    "realized_cum_yi": 7.43,
+    "full_year_forecast_yi": 11.21,
+    "completion_pct": 66.3,
+    "note": "已实现为年初至今累计，与全年预测同口径比较；季度间不均衡时完成度不代表线性进度"
+  },
   "revision_summary": {
-    "count": 2,
+    "count": 3,
     "detail": [
+      {
+        "year": 2026,
+        "tag": "下修",
+        "delta_pct": -2.42,
+        "prev_eps": 0.785
+      },
       {
         "year": 2027,
         "tag": "下修",
-        "delta_pct": -10.294,
-        "prev_eps": 1.904
+        "delta_pct": -4.448,
+        "prev_eps": 1.7875
       },
       {
         "year": 2028,
         "tag": "下修",
-        "delta_pct": -6.111,
-        "prev_eps": 2.422
+        "delta_pct": -2.194,
+        "prev_eps": 2.325
       }
     ],
     "rule": "|修正幅度| ≤ 0.5% 记持平（避免四舍五入被读成上修）"

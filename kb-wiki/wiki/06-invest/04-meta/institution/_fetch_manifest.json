@@ -1,15 +1,309 @@
 {
-  "fetch_time": "2026-11-29T18:53:23+08:00",
+  "fetch_time": "2026-12-06T16:57:19+08:00",
   "apis": {
     "机构汇总/基金/十大流通": "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/PageAjax",
     "十大流通股东(多期)": "RPT_F10_EH_FREEHOLDERS",
     "北向": "RPT_MUTUAL_HOLD_DET"
   },
   "files": {
+    "002594": {
+      "name": "比亚迪",
+      "inst_rows": 16,
+      "funds": 50,
+      "top10": 20,
+      "north": 60
+    },
+    "300750": {
+      "name": "宁德时代",
+      "inst_rows": 14,
+      "funds": 50,
+      "top10": 20,
+      "north": 60
+    },
+    "300014": {
+      "name": "亿纬锂能",
+      "inst_rows": 14,
+      "funds": 50,
+      "top10": 20,
+      "north": 60
+    },
+    "300207": {
+      "name": "欣旺达",
+      "inst_rows": 13,
+      "funds": 50,
+      "top10": 20,
+      "north": 60
+    },
+    "603659": {
+      "name": "璞泰来",
+      "inst_rows": 13,
+      "funds": 31,
+      "top10": 20,
+      "north": 60
+    },
+    "002920": {
+      "name": "德赛西威",
+      "inst_rows": 10,
+      "funds": 16,
+      "top10": 20,
+      "north": 60
+    },
+    "600699": {
+      "name": "均胜电子",
+      "inst_rows": 12,
+      "funds": 17,
+      "top10": 20,
+      "north": 60
+    },
+    "601965": {
+      "name": "中国汽研",
+      "inst_rows": 14,
+      "funds": 16,
+      "top10": 20,
+      "north": 60
+    },
+    "603596": {
+      "name": "伯特利",
+      "inst_rows": 19,
+      "funds": 31,
+      "top10": 20,
+      "north": 60
+    },
+    "688326": {
+      "name": "经纬恒润-W",
+      "inst_rows": 8,
+      "funds": 4,
+      "top10": 20,
+      "north": 0
+    },
+    "000625": {
+      "name": "长安汽车",
+      "inst_rows": 8,
+      "funds": 17,
+      "top10": 20,
+      "north": 60
+    },
+    "002036": {
+      "name": "联创电子",
+      "inst_rows": 7,
+      "funds": 39,
+      "top10": 20,
+      "north": 60
+    },
+    "002373": {
+      "name": "千方科技",
+      "inst_rows": 9,
+      "funds": 1,
+      "top10": 20,
+      "north": 60
+    },
+    "002405": {
+      "name": "四维图新",
+      "inst_rows": 8,
+      "funds": 5,
+      "top10": 20,
+      "north": 60
+    },
+    "002703": {
+      "name": "浙江世宝",
+      "inst_rows": 11,
+      "funds": 1,
+      "top10": 20,
+      "north": 60
+    },
+    "300552": {
+      "name": "万集科技",
+      "inst_rows": 11,
+      "funds": 42,
+      "top10": 20,
+      "north": 60
+    },
+    "301215": {
+      "name": "中汽股份",
+      "inst_rows": 11,
+      "funds": 7,
+      "top10": 20,
+      "north": 60
+    },
+    "301488": {
+      "name": "豪恩汽电",
+      "inst_rows": 9,
+      "funds": 1,
+      "top10": 20,
+      "north": 60
+    },
+    "601127": {
+      "name": "赛力斯",
+      "inst_rows": 9,
+      "funds": 16,
+      "top10": 20,
+      "north": 60
+    },
+    "601689": {
+      "name": "拓普集团",
+      "inst_rows": 15,
+      "funds": 50,
+      "top10": 20,
+      "north": 60
+    },
+    "603501": {
+      "name": "豪威集团",
+      "inst_rows": 12,
+      "funds": 22,
+      "top10": 20,
+      "north": 60
+    },
+    "002371": {
+      "name": "北方华创",
+      "inst_rows": 13,
+      "funds": 50,
+      "top10": 20,
+      "north": 60
+    },
+    "688012": {
+      "name": "中微公司",
+      "inst_rows": 12,
+      "funds": 50,
+      "top10": 20,
+      "north": 60
+    },
+    "688256": {
+      "name": "寒武纪",
+      "inst_rows": 12,
+      "funds": 50,
+      "top10": 20,
+      "north": 60
+    },
+    "688019": {
+      "name": "安集科技",
+      "inst_rows": 17,
+      "funds": 50,
+      "top10": 20,
+      "north": 60
+    },
+    "688126": {
+      "name": "沪硅产业",
+      "inst_rows": 9,
+      "funds": 26,
+      "top10": 20,
+      "north": 60
+    },
+    "688981": {
+      "name": "中芯国际",
+      "inst_rows": 12,
+      "funds": 50,
+      "top10": 20,
+      "north": 60
+    },
+    "000063": {
+      "name": "中兴通讯",
+      "inst_rows": 14,
+      "funds": 45,
+      "top10": 20,
+      "north": 60
+    },
+    "688375": {
+      "name": "国博电子",
+      "inst_rows": 8,
+      "funds": 20,
+      "top10": 20,
+      "north": 60
+    },
+    "688387": {
+      "name": "信科移动-U",
+      "inst_rows": 9,
+      "funds": 28,
+      "top10": 20,
+      "north": 60
+    },
+    "002194": {
+      "name": "武汉凡谷",
+      "inst_rows": 9,
+      "funds": 25,
+      "top10": 20,
+      "north": 60
+    },
     "002281": {
       "name": "光迅科技",
       "inst_rows": 15,
       "funds": 50,
+      "top10": 20,
+      "north": 60
+    },
+    "002446": {
+      "name": "盛路通信",
+      "inst_rows": 11,
+      "funds": 1,
+      "top10": 20,
+      "north": 60
+    },
+    "002465": {
+      "name": "海格通信",
+      "inst_rows": 8,
+      "funds": 17,
+      "top10": 20,
+      "north": 60
+    },
+    "002792": {
+      "name": "通宇通讯",
+      "inst_rows": 12,
+      "funds": 3,
+      "top10": 20,
+      "north": 60
+    },
+    "002796": {
+      "name": "世嘉科技",
+      "inst_rows": 9,
+      "funds": 50,
+      "top10": 20,
+      "north": 60
+    },
+    "300045": {
+      "name": "华力创通",
+      "inst_rows": 8,
+      "funds": 6,
+      "top10": 20,
+      "north": 60
+    },
+    "300136": {
+      "name": "信维通信",
+      "inst_rows": 20,
+      "funds": 35,
+      "top10": 20,
+      "north": 60
+    },
+    "300322": {
+      "name": "硕贝德",
+      "inst_rows": 10,
+      "funds": 2,
+      "top10": 20,
+      "north": 60
+    },
+    "300516": {
+      "name": "久之洋",
+      "inst_rows": 12,
+      "funds": 5,
+      "top10": 20,
+      "north": 60
+    },
+    "300620": {
+      "name": "光库科技",
+      "inst_rows": 9,
+      "funds": 48,
+      "top10": 20,
+      "north": 60
+    },
+    "600118": {
+      "name": "中国卫星",
+      "inst_rows": 11,
+      "funds": 44,
+      "top10": 20,
+      "north": 60
+    },
+    "601698": {
+      "name": "中国卫通",
+      "inst_rows": 9,
+      "funds": 25,
       "top10": 20,
       "north": 60
     },
@@ -27,17 +321,612 @@
       "top10": 20,
       "north": 60
     },
-    "300516": {
-      "name": "久之洋",
+    "688418": {
+      "name": "震有科技",
+      "inst_rows": 9,
+      "funds": 2,
+      "top10": 20,
+      "north": 0
+    },
+    "300760": {
+      "name": "迈瑞医疗",
+      "inst_rows": 15,
+      "funds": 50,
+      "top10": 20,
+      "north": 60
+    },
+    "002065": {
+      "name": "东华软件",
+      "inst_rows": 8,
+      "funds": 15,
+      "top10": 20,
+      "north": 60
+    },
+    "002223": {
+      "name": "鱼跃医疗",
       "inst_rows": 12,
+      "funds": 33,
+      "top10": 20,
+      "north": 60
+    },
+    "002415": {
+      "name": "海康威视",
+      "inst_rows": 16,
+      "funds": 50,
+      "top10": 20,
+      "north": 60
+    },
+    "002432": {
+      "name": "九安医疗",
+      "inst_rows": 11,
+      "funds": 34,
+      "top10": 20,
+      "north": 60
+    },
+    "002777": {
+      "name": "久远银海",
+      "inst_rows": 10,
+      "funds": 1,
+      "top10": 20,
+      "north": 60
+    },
+    "300168": {
+      "name": "万达信息",
+      "inst_rows": 11,
       "funds": 5,
       "top10": 20,
       "north": 60
     },
-    "300620": {
-      "name": "光库科技",
+    "300451": {
+      "name": "创业慧康",
+      "inst_rows": 6,
+      "funds": 50,
+      "top10": 20,
+      "north": 60
+    },
+    "603610": {
+      "name": "麒盛科技",
       "inst_rows": 9,
-      "funds": 48,
+      "funds": 1,
+      "top10": 20,
+      "north": 60
+    },
+    "300308": {
+      "name": "中际旭创",
+      "inst_rows": 14,
+      "funds": 50,
+      "top10": 20,
+      "north": 60
+    },
+    "603019": {
+      "name": "中科曙光",
+      "inst_rows": 12,
+      "funds": 50,
+      "top10": 20,
+      "north": 60
+    },
+    "688041": {
+      "name": "海光信息",
+      "inst_rows": 10,
+      "funds": 50,
+      "top10": 20,
+      "north": 60
+    },
+    "000977": {
+      "name": "浪潮信息",
+      "inst_rows": 12,
+      "funds": 50,
+      "top10": 20,
+      "north": 60
+    },
+    "300383": {
+      "name": "光环新网",
+      "inst_rows": 10,
+      "funds": 4,
+      "top10": 20,
+      "north": 60
+    },
+    "300502": {
+      "name": "新易盛",
+      "inst_rows": 13,
+      "funds": 50,
+      "top10": 20,
+      "north": 60
+    },
+    "600312": {
+      "name": "平高电气",
+      "inst_rows": 16,
+      "funds": 22,
+      "top10": 20,
+      "north": 60
+    },
+    "600406": {
+      "name": "国电南瑞",
+      "inst_rows": 11,
+      "funds": 50,
+      "top10": 20,
+      "north": 60
+    },
+    "000400": {
+      "name": "许继电气",
+      "inst_rows": 14,
+      "funds": 17,
+      "top10": 20,
+      "north": 60
+    },
+    "600089": {
+      "name": "特变电工",
+      "inst_rows": 10,
+      "funds": 50,
+      "top10": 20,
+      "north": 60
+    },
+    "600487": {
+      "name": "亨通光电",
+      "inst_rows": 16,
+      "funds": 50,
+      "top10": 20,
+      "north": 60
+    },
+    "600522": {
+      "name": "中天科技",
+      "inst_rows": 11,
+      "funds": 50,
+      "top10": 20,
+      "north": 60
+    },
+    "601179": {
+      "name": "中国西电",
+      "inst_rows": 13,
+      "funds": 8,
+      "top10": 20,
+      "north": 60
+    },
+    "000969": {
+      "name": "安泰科技",
+      "inst_rows": 9,
+      "funds": 11,
+      "top10": 20,
+      "north": 60
+    },
+    "688122": {
+      "name": "西部超导",
+      "inst_rows": 12,
+      "funds": 26,
+      "top10": 20,
+      "north": 60
+    },
+    "600105": {
+      "name": "永鼎股份",
+      "inst_rows": 12,
+      "funds": 47,
+      "top10": 20,
+      "north": 60
+    },
+    "600353": {
+      "name": "旭光电子",
+      "inst_rows": 14,
+      "funds": 12,
+      "top10": 20,
+      "north": 60
+    },
+    "600363": {
+      "name": "ST联光",
+      "inst_rows": 13,
+      "funds": 3,
+      "top10": 20,
+      "north": 60
+    },
+    "603011": {
+      "name": "合锻智能",
+      "inst_rows": 12,
+      "funds": 16,
+      "top10": 20,
+      "north": 0
+    },
+    "688719": {
+      "name": "爱科赛博",
+      "inst_rows": 9,
+      "funds": 11,
+      "top10": 20,
+      "north": 0
+    },
+    "688776": {
+      "name": "国光电气",
+      "inst_rows": 9,
+      "funds": 7,
+      "top10": 20,
+      "north": 60
+    },
+    "000738": {
+      "name": "航发控制",
+      "inst_rows": 8,
+      "funds": 10,
+      "top10": 20,
+      "north": 60
+    },
+    "000768": {
+      "name": "中航西飞",
+      "inst_rows": 14,
+      "funds": 50,
+      "top10": 20,
+      "north": 60
+    },
+    "600893": {
+      "name": "航发动力",
+      "inst_rows": 14,
+      "funds": 50,
+      "top10": 20,
+      "north": 60
+    },
+    "300855": {
+      "name": "图南股份",
+      "inst_rows": 8,
+      "funds": 43,
+      "top10": 20,
+      "north": 60
+    },
+    "600862": {
+      "name": "中航高科",
+      "inst_rows": 14,
+      "funds": 16,
+      "top10": 20,
+      "north": 60
+    },
+    "688239": {
+      "name": "航宇科技",
+      "inst_rows": 8,
+      "funds": 23,
+      "top10": 20,
+      "north": 60
+    },
+    "688510": {
+      "name": "航亚科技",
+      "inst_rows": 13,
+      "funds": 23,
+      "top10": 20,
+      "north": 0
+    },
+    "002241": {
+      "name": "歌尔股份",
+      "inst_rows": 10,
+      "funds": 31,
+      "top10": 20,
+      "north": 60
+    },
+    "002273": {
+      "name": "水晶光电",
+      "inst_rows": 13,
+      "funds": 45,
+      "top10": 20,
+      "north": 60
+    },
+    "600309": {
+      "name": "万华化学",
+      "inst_rows": 20,
+      "funds": 50,
+      "top10": 20,
+      "north": 60
+    },
+    "301606": {
+      "name": "绿联科技",
+      "inst_rows": 14,
+      "funds": 9,
+      "top10": 20,
+      "north": 8
+    },
+    "920579": {
+      "name": "机科股份",
+      "inst_rows": 7,
+      "funds": 6,
+      "top10": 20,
+      "north": 0
+    },
+    "002979": {
+      "name": "雷赛智能",
+      "inst_rows": 8,
+      "funds": 26,
+      "top10": 20,
+      "north": 60
+    },
+    "002698": {
+      "name": "博实股份",
+      "inst_rows": 7,
+      "funds": 39,
+      "top10": 20,
+      "north": 60
+    },
+    "301112": {
+      "name": "信邦智能",
+      "inst_rows": 12,
+      "funds": 1,
+      "top10": 20,
+      "north": 0
+    },
+    "920593": {
+      "name": "鼎智科技",
+      "inst_rows": 8,
+      "funds": 6,
+      "top10": 20,
+      "north": 0
+    },
+    "688090": {
+      "name": "瑞松科技",
+      "inst_rows": 13,
+      "funds": 31,
+      "top10": 20,
+      "north": 0
+    },
+    "688165": {
+      "name": "埃夫特-U",
+      "inst_rows": 9,
+      "funds": 2,
+      "top10": 20,
+      "north": 60
+    },
+    "600215": {
+      "name": "派斯林",
+      "inst_rows": 10,
+      "funds": 17,
+      "top10": 20,
+      "north": 0
+    },
+    "301199": {
+      "name": "迈赫股份",
+      "inst_rows": 9,
+      "funds": 21,
+      "top10": 20,
+      "north": 0
+    },
+    "002747": {
+      "name": "埃斯顿",
+      "inst_rows": 9,
+      "funds": 11,
+      "top10": 20,
+      "north": 60
+    },
+    "688218": {
+      "name": "江苏北人",
+      "inst_rows": 14,
+      "funds": 2,
+      "top10": 20,
+      "north": 0
+    },
+    "603416": {
+      "name": "信捷电气",
+      "inst_rows": 9,
+      "funds": 2,
+      "top10": 20,
+      "north": 60
+    },
+    "920578": {
+      "name": "巨能股份",
+      "inst_rows": 7,
+      "funds": 1,
+      "top10": 20,
+      "north": 0
+    },
+    "688836": {
+      "name": "宇树科技-W",
+      "inst_rows": 3,
+      "funds": 50,
+      "top10": 10,
+      "north": 0
+    },
+    "603666": {
+      "name": "亿嘉和",
+      "inst_rows": 8,
+      "funds": 2,
+      "top10": 20,
+      "north": 60
+    },
+    "688290": {
+      "name": "景业智能",
+      "inst_rows": 8,
+      "funds": 8,
+      "top10": 20,
+      "north": 0
+    },
+    "300276": {
+      "name": "三丰智能",
+      "inst_rows": 8,
+      "funds": 4,
+      "top10": 20,
+      "north": 60
+    },
+    "300607": {
+      "name": "拓斯达",
+      "inst_rows": 8,
+      "funds": 3,
+      "top10": 20,
+      "north": 60
+    },
+    "300024": {
+      "name": "机器人",
+      "inst_rows": 9,
+      "funds": 12,
+      "top10": 20,
+      "north": 60
+    },
+    "688017": {
+      "name": "绿的谐波",
+      "inst_rows": 9,
+      "funds": 50,
+      "top10": 20,
+      "north": 60
+    },
+    "688255": {
+      "name": "凯尔达",
+      "inst_rows": 9,
+      "funds": 6,
+      "top10": 20,
+      "north": 0
+    },
+    "603986": {
+      "name": "兆易创新",
+      "inst_rows": 12,
+      "funds": 50,
+      "top10": 20,
+      "north": 60
+    },
+    "000967": {
+      "name": "盈峰环境",
+      "inst_rows": 11,
+      "funds": 4,
+      "top10": 20,
+      "north": 60
+    },
+    "603686": {
+      "name": "福龙马",
+      "inst_rows": 9,
+      "funds": 50,
+      "top10": 20,
+      "north": 60
+    },
+    "600817": {
+      "name": "宇通重工",
+      "inst_rows": 7,
+      "funds": 1,
+      "top10": 20,
+      "north": 60
+    },
+    "001230": {
+      "name": "劲旅环境",
+      "inst_rows": 10,
+      "funds": 1,
+      "top10": 20,
+      "north": 0
+    },
+    "300124": {
+      "name": "汇川技术",
+      "inst_rows": 11,
+      "funds": 50,
+      "top10": 20,
+      "north": 60
+    },
+    "000333": {
+      "name": "美的集团",
+      "inst_rows": 15,
+      "funds": 50,
+      "top10": 20,
+      "north": 60
+    },
+    "002050": {
+      "name": "三花智控",
+      "inst_rows": 17,
+      "funds": 50,
+      "top10": 20,
+      "north": 60
+    },
+    "300433": {
+      "name": "蓝思科技",
+      "inst_rows": 12,
+      "funds": 36,
+      "top10": 20,
+      "north": 60
+    },
+    "002472": {
+      "name": "双环传动",
+      "inst_rows": 17,
+      "funds": 50,
+      "top10": 20,
+      "north": 60
+    },
+    "002896": {
+      "name": "中大力德",
+      "inst_rows": 8,
+      "funds": 4,
+      "top10": 20,
+      "north": 60
+    },
+    "603915": {
+      "name": "国茂股份",
+      "inst_rows": 9,
+      "funds": 3,
+      "top10": 20,
+      "north": 60
+    },
+    "601100": {
+      "name": "恒立液压",
+      "inst_rows": 23,
+      "funds": 50,
+      "top10": 20,
+      "north": 60
+    },
+    "603667": {
+      "name": "五洲新春",
+      "inst_rows": 10,
+      "funds": 17,
+      "top10": 20,
+      "north": 60
+    },
+    "603009": {
+      "name": "北特科技",
+      "inst_rows": 8,
+      "funds": 37,
+      "top10": 20,
+      "north": 60
+    },
+    "603119": {
+      "name": "浙江荣泰",
+      "inst_rows": 13,
+      "funds": 50,
+      "top10": 20,
+      "north": 8
+    },
+    "603728": {
+      "name": "鸣志电器",
+      "inst_rows": 13,
+      "funds": 5,
+      "top10": 20,
+      "north": 60
+    },
+    "600580": {
+      "name": "卧龙电驱",
+      "inst_rows": 10,
+      "funds": 4,
+      "top10": 20,
+      "north": 60
+    },
+    "688160": {
+      "name": "步科股份",
+      "inst_rows": 10,
+      "funds": 8,
+      "top10": 20,
+      "north": 60
+    },
+    "688322": {
+      "name": "奥比中光-W",
+      "inst_rows": 9,
+      "funds": 35,
+      "top10": 20,
+      "north": 0
+    },
+    "603662": {
+      "name": "柯力传感",
+      "inst_rows": 12,
+      "funds": 2,
+      "top10": 20,
+      "north": 60
+    },
+    "300007": {
+      "name": "汉威科技",
+      "inst_rows": 11,
+      "funds": 6,
+      "top10": 20,
+      "north": 60
+    },
+    "300718": {
+      "name": "长盛轴承",
+      "inst_rows": 11,
+      "funds": 1,
+      "top10": 20,
+      "north": 60
+    },
+    "300115": {
+      "name": "长盈精密",
+      "inst_rows": 14,
+      "funds": 10,
       "top10": 20,
       "north": 60
     }

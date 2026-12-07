@@ -1,0 +1,72 @@
+{
+ "symbol": "300007",
+ "name": "汉威科技",
+ "chosen": {
+  "key": "tight|只做①|near12|008",
+  "near": 12,
+  "exit": "008",
+  "entry": "只做①",
+  "n": 80,
+  "win": 41.2,
+  "ret": 305.29,
+  "mdd": 50.52,
+  "calmar": 6.04,
+  "expo": 50.2,
+  "hold": 22.0,
+  "conc_ex_top1_year": 94.5,
+  "max_year_share": 0.569,
+  "nyears": 13,
+  "neighbor_spread_pp": 33.5,
+  "J1_platform": true,
+  "J2_concentration": false,
+  "J3_not_boundary": true,
+  "pass": false
+ },
+ "reason": "只做① 稳健最优（状态型可用）",
+ "only1_best": {
+  "key": "tight|只做①|near12|008",
+  "n": 80,
+  "win": 41.2,
+  "ret": 305.29,
+  "mdd": 50.52,
+  "calmar": 6.04,
+  "pass": false
+ },
+ "or3_best": {
+  "key": "tight|三条OR|near12|009",
+  "n": 66,
+  "win": 33.3,
+  "ret": 290.06,
+  "mdd": 73.65,
+  "calmar": 3.94,
+  "pass": false
+ },
+ "ret_champion": {
+  "key": "tight|三条OR|near4|006",
+  "n": 41,
+  "win": 56.1,
+  "ret": 3803.99,
+  "mdd": 47.58,
+  "calmar": 79.95,
+  "conc_ex_top1_year": 370.4,
+  "neighbor_spread_pp": 2429.1,
+  "pass": false
+ },
+ "main_cfg": {
+  "near": 12,
+  "exit": "008",
+  "pair": [
+   1,
+   4
+  ],
+  "entry": "only1",
+  "label": "只做① · near12 · 008",
+  "expect": [
+   80,
+   305.29
+  ],
+  "expect_mdd": 50.52,
+  "expect_calmar": 6.04
+ },
+ "disclosure": "机器定档（非用户指定）：只做① 稳健最优（状态型可用）；收益冠军 tight|三条OR|near4|006 +3803.99% 因 邻域极差 2429.1pp>50 悬崖 未选。"
+}

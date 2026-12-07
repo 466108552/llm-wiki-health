@@ -1,0 +1,150 @@
+{
+  "name": "远望谷",
+  "as_of": "2026-12-02",
+  "built_at": "2026-12-02T19:18:34+08:00",
+  "current_week": {
+    "week": "2026W49",
+    "close": 4.79,
+    "open": 4.7,
+    "body_pct": 1.91,
+    "note": "进行中（未收盘）"
+  },
+  "anchor": {
+    "week": "2026W38",
+    "date": "2026-09-18",
+    "low": 5.87,
+    "kind": "swing_low",
+    "weeks_back": 11
+  },
+  "window": {
+    "start": "2026W38",
+    "end": "2026W49",
+    "closed_weeks": 11,
+    "red": 2,
+    "green": 9,
+    "doji": 0,
+    "red_share": 0.182,
+    "green_share": 0.818,
+    "share_diff_pct": -63.6
+  },
+  "volume": {
+    "red_avg": 1336777.0,
+    "green_avg": 1331593.22,
+    "ratio": 1.004,
+    "vol_unit": "手(lots)或接口原单位，同标的内部可比",
+    "zero_volume_red": 0,
+    "zero_volume_green": 0,
+    "ignore_zero_volume": false
+  },
+  "score": {
+    "quantity": -1,
+    "volume": 0,
+    "total": -1,
+    "label": "偏空",
+    "thresholds": {
+      "share_diff": 0.1,
+      "vol_ratio_up": 1.2,
+      "vol_ratio_dn": 0.83
+    }
+  },
+  "compliance": "R1 不荐股：仅为方向参考指标，不进九法/价值闸门，不输出买卖指令",
+  "weekly_rows": [
+    {
+      "week": "2026W38",
+      "date": "2026-09-18",
+      "color": "绿",
+      "body_pct": -14.4,
+      "close": 7.25,
+      "volume": 3756949.0
+    },
+    {
+      "week": "2026W39",
+      "date": "2026-09-24",
+      "color": "绿",
+      "body_pct": -9.79,
+      "close": 6.54,
+      "volume": 2143341.0
+    },
+    {
+      "week": "2026W40",
+      "date": "2026-09-30",
+      "color": "绿",
+      "body_pct": -2.75,
+      "close": 6.36,
+      "volume": 793875.0
+    },
+    {
+      "week": "2026W41",
+      "date": "2026-10-09",
+      "color": "绿",
+      "body_pct": -4.37,
+      "close": 6.13,
+      "volume": 491441.0
+    },
+    {
+      "week": "2026W42",
+      "date": "2026-10-16",
+      "color": "绿",
+      "body_pct": -5.24,
+      "close": 5.79,
+      "volume": 934724.0
+    },
+    {
+      "week": "2026W43",
+      "date": "2026-10-23",
+      "color": "绿",
+      "body_pct": -6.03,
+      "close": 5.45,
+      "volume": 955679.0
+    },
+    {
+      "week": "2026W44",
+      "date": "2026-10-30",
+      "color": "绿",
+      "body_pct": -10.19,
+      "close": 4.85,
+      "volume": 868684.0
+    },
+    {
+      "week": "2026W45",
+      "date": "2026-11-06",
+      "color": "绿",
+      "body_pct": -0.4,
+      "close": 4.92,
+      "volume": 1006009.0
+    },
+    {
+      "week": "2026W46",
+      "date": "2026-11-13",
+      "color": "红",
+      "body_pct": 2.6,
+      "close": 5.13,
+      "volume": 1209902.0
+    },
+    {
+      "week": "2026W47",
+      "date": "2026-11-20",
+      "color": "绿",
+      "body_pct": -16.96,
+      "close": 4.26,
+      "volume": 1033637.0
+    },
+    {
+      "week": "2026W48",
+      "date": "2026-11-27",
+      "color": "红",
+      "body_pct": 10.69,
+      "close": 4.66,
+      "volume": 1463652.0
+    },
+    {
+      "week": "2026W49",
+      "date": "2026-12-02",
+      "color": "红",
+      "body_pct": 1.91,
+      "close": 4.79,
+      "volume": 669777.0
+    }
+  ],
+  "kind": "stock"
+}

@@ -1,0 +1,158 @@
+{
+  "name": "博实股份",
+  "as_of": "2026-12-02",
+  "built_at": "2026-12-02T19:18:34+08:00",
+  "current_week": {
+    "week": "2026W49",
+    "close": 10.01,
+    "open": 9.95,
+    "body_pct": 0.6,
+    "note": "进行中（未收盘）"
+  },
+  "anchor": {
+    "week": "2026W37",
+    "date": "2026-09-11",
+    "low": 11.1,
+    "kind": "swing_low",
+    "weeks_back": 12
+  },
+  "window": {
+    "start": "2026W37",
+    "end": "2026W49",
+    "closed_weeks": 12,
+    "red": 5,
+    "green": 7,
+    "doji": 0,
+    "red_share": 0.417,
+    "green_share": 0.583,
+    "share_diff_pct": -16.7
+  },
+  "volume": {
+    "red_avg": 360338.8,
+    "green_avg": 382340.71,
+    "ratio": 0.942,
+    "vol_unit": "手(lots)或接口原单位，同标的内部可比",
+    "zero_volume_red": 0,
+    "zero_volume_green": 0,
+    "ignore_zero_volume": false
+  },
+  "score": {
+    "quantity": -1,
+    "volume": 0,
+    "total": -1,
+    "label": "偏空",
+    "thresholds": {
+      "share_diff": 0.1,
+      "vol_ratio_up": 1.2,
+      "vol_ratio_dn": 0.83
+    }
+  },
+  "compliance": "R1 不荐股：仅为方向参考指标，不进九法/价值闸门，不输出买卖指令",
+  "weekly_rows": [
+    {
+      "week": "2026W37",
+      "date": "2026-09-11",
+      "color": "绿",
+      "body_pct": -6.19,
+      "close": 11.22,
+      "volume": 452719.0
+    },
+    {
+      "week": "2026W38",
+      "date": "2026-09-18",
+      "color": "红",
+      "body_pct": 1.78,
+      "close": 11.41,
+      "volume": 295317.0
+    },
+    {
+      "week": "2026W39",
+      "date": "2026-09-24",
+      "color": "绿",
+      "body_pct": -0.96,
+      "close": 11.32,
+      "volume": 222056.0
+    },
+    {
+      "week": "2026W40",
+      "date": "2026-09-30",
+      "color": "绿",
+      "body_pct": -2.2,
+      "close": 11.1,
+      "volume": 149083.0
+    },
+    {
+      "week": "2026W41",
+      "date": "2026-10-09",
+      "color": "红",
+      "body_pct": 1.17,
+      "close": 11.23,
+      "volume": 133672.0
+    },
+    {
+      "week": "2026W42",
+      "date": "2026-10-16",
+      "color": "绿",
+      "body_pct": -5.71,
+      "close": 10.56,
+      "volume": 304469.0
+    },
+    {
+      "week": "2026W43",
+      "date": "2026-10-23",
+      "color": "红",
+      "body_pct": 7.98,
+      "close": 11.36,
+      "volume": 384974.0
+    },
+    {
+      "week": "2026W44",
+      "date": "2026-10-30",
+      "color": "绿",
+      "body_pct": -6.9,
+      "close": 10.52,
+      "volume": 694908.0
+    },
+    {
+      "week": "2026W45",
+      "date": "2026-11-06",
+      "color": "红",
+      "body_pct": 2.86,
+      "close": 10.8,
+      "volume": 495143.0
+    },
+    {
+      "week": "2026W46",
+      "date": "2026-11-13",
+      "color": "绿",
+      "body_pct": -2.57,
+      "close": 10.6,
+      "volume": 433238.0
+    },
+    {
+      "week": "2026W47",
+      "date": "2026-11-20",
+      "color": "绿",
+      "body_pct": -11.08,
+      "close": 9.39,
+      "volume": 419912.0
+    },
+    {
+      "week": "2026W48",
+      "date": "2026-11-27",
+      "color": "红",
+      "body_pct": 6.48,
+      "close": 9.86,
+      "volume": 492588.0
+    },
+    {
+      "week": "2026W49",
+      "date": "2026-12-02",
+      "color": "红",
+      "body_pct": 0.6,
+      "close": 10.01,
+      "volume": 281760.0
+    }
+  ],
+  "kind": "stock"
+}

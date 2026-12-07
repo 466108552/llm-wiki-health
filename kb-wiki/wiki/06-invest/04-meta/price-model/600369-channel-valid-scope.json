@@ -1,0 +1,109 @@
+{
+ "meta": {
+  "sym": "600369",
+  "asOf": "2026-12-03",
+  "poolMaxSkip": 4,
+  "pick": "widthgap(tau=0.15,shape_force=True)",
+  "entry": "M1×M3 near=4 仅做①",
+  "exit": "009/008",
+  "basis": "hfq",
+  "rule": "包络校验 = 压线在中间每个同类顶处线价 >= 顶价、撑线在中间每个同类底处线价 <= 底价；pen<0 记穿破、判无效。定价复用 B.pool_px（交易日索引 + slope），非插值近似。"
+ },
+ "pool": {
+  "total": 165,
+  "valid": 81,
+  "invalid": 84
+ },
+ "base": {
+  "n": 77,
+  "win": 32.5,
+  "ret": -1.93,
+  "excess": -14.02,
+  "mdd": 66.39,
+  "calmar": -0.03,
+  "expo": 60.2,
+  "avg_hold": 27.9,
+  "nCand": 165
+ },
+ "validOnly": {
+  "n": 53,
+  "win": 34.0,
+  "ret": -46.3,
+  "excess": -58.39,
+  "mdd": 64.23,
+  "calmar": -0.72,
+  "expo": 44.7,
+  "avg_hold": 30.1,
+  "nCand": 81
+ },
+ "invalidOnly": {
+  "n": 61,
+  "win": 29.5,
+  "ret": 40.61,
+  "excess": 28.53,
+  "mdd": 49.9,
+  "calmar": 0.81,
+  "expo": 46.7,
+  "avg_hold": 27.3,
+  "nCand": 84
+ },
+ "worst": [
+  {
+   "tag": "T6-T10",
+   "kind": "top",
+   "skip": 3,
+   "pen": -18.81,
+   "penAt": "2015-06-09"
+  },
+  {
+   "tag": "T6-T9",
+   "kind": "top",
+   "skip": 2,
+   "pen": -18.39,
+   "penAt": "2015-06-09"
+  },
+  {
+   "tag": "T6-T11",
+   "kind": "top",
+   "skip": 4,
+   "pen": -18.36,
+   "penAt": "2015-06-09"
+  },
+  {
+   "tag": "T4-T9",
+   "kind": "top",
+   "skip": 4,
+   "pen": -18.34,
+   "penAt": "2015-06-09"
+  },
+  {
+   "tag": "T5-T10",
+   "kind": "top",
+   "skip": 4,
+   "pen": -18.28,
+   "penAt": "2015-06-09"
+  },
+  {
+   "tag": "T6-T8",
+   "kind": "top",
+   "skip": 1,
+   "pen": -18.0,
+   "penAt": "2015-06-09"
+  },
+  {
+   "tag": "T5-T9",
+   "kind": "top",
+   "skip": 3,
+   "pen": -17.92,
+   "penAt": "2015-06-09"
+  },
+  {
+   "tag": "T4-T8",
+   "kind": "top",
+   "skip": 3,
+   "pen": -17.89,
+   "penAt": "2015-06-09"
+  }
+ ],
+ "verdict": "valid 只作图面可读性过滤，不进回测决策（② 收益 −130.70pp、回撤 +6.83pp、Calmar 25.39→11.17）"
+}

@@ -2,128 +2,125 @@
   "code": "300750",
   "name": "宁德时代",
   "secid": "0.300750",
-  "fetch_time": "2026-11-29T15:46:48+08:00",
+  "fetch_time": "2026-11-30T16:35:24+08:00",
   "snapshot": {
     "name": "宁德时代",
-    "last": 215.89,
-    "high": 217.87,
-    "low": 200.16,
-    "open": 206.0,
-    "prev_close": 204.22,
-    "pct": 5.71,
-    "volume_lots": 725108.0,
-    "amount_cny": 15229986729.57,
-    "mkt_cap_cny": 998976934710.5399,
-    "float_cap_cny": 919824622048.87,
-    "pe_ttm": 11.61,
-    "pb": 2.58
+    "last": 218.8,
+    "high": 220.47,
+    "low": 209.1,
+    "open": 214.29,
+    "prev_close": 215.89,
+    "pct": 1.35,
+    "volume_lots": 750765.0,
+    "amount_cny": 16094872852.91,
+    "mkt_cap_cny": 1012442231296.8,
+    "float_cap_cny": 932223017760.4,
+    "pe_ttm": 11.77,
+    "pb": 2.62
   },
   "fund_flow_recent": [
     {
-      "date": "2026-11-27",
-      "main_net_cny": 618873440.0,
-      "small_net_cny": -240412512.0,
-      "mid_net_cny": -378460928.0,
-      "big_net_cny": 63961344.0,
-      "xlarge_net_cny": 554912096.0
+      "date": "2026-11-30",
+      "main_net_cny": 71189664.0,
+      "small_net_cny": 339128496.0,
+      "mid_net_cny": -410318080.0,
+      "big_net_cny": 287343360.0,
+      "xlarge_net_cny": -216153696.0
     }
   ],
   "indexes": {
     "沪深300": {
-      "close": 4063.06,
-      "pct": 4.17
+      "error": "ConnectionError"
     },
     "上证指数": {
-      "close": 3606.49,
-      "pct": 3.73
+      "error": "ConnectionError"
     },
     "创业板指": {
-      "close": 2443.96,
-      "pct": 11.61
+      "error": "ConnectionError"
     }
   },
   "sector_rank": {
     "total": 496,
     "top": [
       {
+        "code": "BK1295",
+        "name": "其他数字媒体",
+        "pct": 13.31
+      },
+      {
         "code": "BK1326",
         "name": "半导体设备",
-        "pct": 17.6
+        "pct": 10.42
       },
       {
-        "code": "BK1325",
-        "name": "半导体材料",
-        "pct": 16.57
+        "code": "BK1408",
+        "name": "机器人",
+        "pct": 9.89
       },
       {
-        "code": "BK1329",
-        "name": "集成电路制造",
-        "pct": 16.49
-      },
-      {
-        "code": "BK1036",
-        "name": "半导体",
-        "pct": 15.0
-      },
-      {
-        "code": "BK1332",
-        "name": "电子化学品Ⅲ",
-        "pct": 14.74
-      },
-      {
-        "code": "BK1039",
-        "name": "电子化学品Ⅱ",
-        "pct": 14.74
+        "code": "BK1395",
+        "name": "机床工具",
+        "pct": 9.89
       },
       {
         "code": "BK1328",
         "name": "集成电路封测",
-        "pct": 14.55
+        "pct": 8.68
       },
       {
-        "code": "BK1331",
-        "name": "数字芯片设计",
-        "pct": 14.32
+        "code": "BK1325",
+        "name": "半导体材料",
+        "pct": 8.59
       },
       {
-        "code": "BK1334",
-        "name": "光学元件",
-        "pct": 14.13
+        "code": "BK1296",
+        "name": "视频媒体",
+        "pct": 8.06
+      },
+      {
+        "code": "BK1036",
+        "name": "半导体",
+        "pct": 7.6
       },
       {
         "code": "BK1327",
         "name": "分立器件",
-        "pct": 13.72
+        "pct": 7.57
       },
       {
-        "code": "BK1591",
-        "name": "通信网络设备及器件",
-        "pct": 13.48
+        "code": "BK1592",
+        "name": "通信线缆及配套",
+        "pct": 7.51
       },
       {
-        "code": "BK1330",
-        "name": "模拟芯片设计",
-        "pct": 13.34
+        "code": "BK1334",
+        "name": "光学元件",
+        "pct": 7.45
       },
       {
-        "code": "BK1409",
-        "name": "激光设备",
-        "pct": 12.88
-      },
-      {
-        "code": "BK1201",
-        "name": "电子",
-        "pct": 12.48
+        "code": "BK1237",
+        "name": "自动化设备",
+        "pct": 7.37
       },
       {
         "code": "BK1410",
         "name": "其他自动化设备",
-        "pct": 12.09
+        "pct": 7.18
+      },
+      {
+        "code": "BK1332",
+        "name": "电子化学品Ⅲ",
+        "pct": 7.05
+      },
+      {
+        "code": "BK1039",
+        "name": "电子化学品Ⅱ",
+        "pct": 7.05
       }
     ],
     "note": "东财行业板块口径（≈496 个），与申万 124 行业排名不可直接比较"
   },
   "units": "价格 元CNY / 量 手 / 额 元 / 涨幅 %",
-  "data_point": "2026-11-27",
+  "data_point": "2026-11-30",
   "date_fixes": []
 }

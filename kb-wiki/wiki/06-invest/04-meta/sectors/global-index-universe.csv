@@ -1,0 +1,61 @@
+﻿code,name,country,region,currency,status,fetch_mode,volume_status,source,note,as_of
+sh000001,上证指数,中国,内地,CNY,ready,mcp_day_agg,ok,westock data_kline day,本地/接口日K聚合周K,2026-12-02
+sz399001,深证成指,中国,内地,CNY,ready,mcp_day_agg,ok,westock data_kline day,日K聚合周K,2026-12-02
+sz399006,创业板指,中国,内地,CNY,ready,mcp_day_agg,ok,westock data_kline day,日K聚合周K,2026-12-02
+sh000688,科创50,中国,内地,CNY,ready,mcp_day_agg,ok,westock data_kline day,日K聚合周K,2026-12-02
+sh000300,沪深300,中国,内地,CNY,ready,mcp_day_agg,ok,westock data_kline day,日K聚合周K,2026-12-02
+hkHSI,恒生指数,中国香港,香港,HKD,ready,mcp_week,ok,westock data_kline week,周K直取,2026-12-02
+hkHSCEI,恒生中国企业指数,中国香港,香港,HKD,ready,mcp_week,ok,westock data_kline week,周K直取,2026-12-02
+hkHSCCI,恒生红筹指数,中国香港,香港,HKD,ready,mcp_week,ok,westock data_kline week,周K直取,2026-12-02
+usDJI,道琼斯工业平均指数,美国,北美,USD,ready,mcp_day_agg,ok,westock data_kline day,美股指数仅日K支持;日K聚合周K,2026-12-01
+usIXIC,纳斯达克综合指数,美国,北美,USD,ready,mcp_day_agg,ok,westock data_kline day,美股指数仅日K支持;日K聚合周K,2026-12-01
+usINX,标普500指数,美国,北美,USD,ready,mcp_day_agg,ok,westock data_kline day,代码 usINX(usSPX/us.SPX 空数据);日K聚合周K,2026-12-01
+usNDX,纳斯达克100指数,美国,北美,USD,ready,mcp_day_agg,ok,westock data_kline day,美股指数仅日K支持;日K聚合周K,2026-12-01
+deDAX,德国DAX30,德国,欧洲,EUR,ready,eastmoney_week,unavailable,"eastmoney push2his secid=100.GDAXI klt=102 (周K 560根, 抓取 2026-12-02)",560根周K；东财接口 volume=0，量能项不可用,2026-12-02
+gbFTSE,英国富时100,英国,欧洲,GBP,ready,eastmoney_week,ok,"eastmoney push2his secid=100.FTSE klt=102 (周K 560根, 抓取 2026-12-02)",560根周K，成交量完整,2026-12-02
+frCAC40,法国CAC40,法国,欧洲,EUR,ready,eastmoney_week,unavailable,"eastmoney push2his secid=100.FCHI klt=102 (周K 560根, 抓取 2026-12-02)",560根周K；东财接口 volume=0，量能项不可用,2026-12-02
+jpN225,日经225,日本,亚太,JPY,ready,eastmoney_week,unavailable,"eastmoney push2his secid=100.N225 klt=102 (周K 560根, 抓取 2026-12-02)",560根周K；东财接口 volume=0，量能项不可用,2026-12-02
+krKOSPI,韩国综合指数,韩国,亚太,KRW,ready,eastmoney_week,ok,"eastmoney push2his secid=100.KS11 klt=102 (周K 560根, 抓取 2026-12-02)",560根周K，成交量完整,2026-12-02
+inSENSEX,印度SENSEX30,印度,亚太,INR,ready,eastmoney_week,unavailable,"eastmoney push2his secid=100.SENSEX klt=102 (周K 560根, 抓取 2026-12-02)",560根周K；东财接口 volume=0，量能项不可用,2026-12-02
+auAS200,澳大利亚标普200,澳大利亚,亚太,AUD,ready,eastmoney_week,partial,"eastmoney push2his secid=100.AS51 klt=102 (周K 560根, 抓取 2026-12-02)",560根周K；2016-11-04 起有成交量,2026-12-02
+nzNZ50,新西兰标普50,新西兰,亚太,NZD,watch,domain_search,unavailable,domain_search web,仅当日点位可得;不进方向排名,2026-12-02
+em.100.BVSP,巴西BOVESPA,巴西,南美,BRL,watch,eastmoney_secid_pending,unavailable,eastmoney push2his secid=100.BVSP (探测 2026-12-02 可得指数名与前3根日K),海外指数深历史拉取受限(反爬/IP封禁)，待拉取1000根后升ready;不臆造数据,2026-12-02
+em.100.STI,富时新加坡海峡时报,新加坡,亚太,SGD,ready,eastmoney_week,partial,"eastmoney push2his secid=100.STI klt=102 (周K 560根, 抓取 2026-12-02)",560根周K；2017-02-17 起有成交量,2026-12-02
+em.100.IBEX,西班牙IBEX35,西班牙,欧洲,EUR,watch,eastmoney_secid_pending,unavailable,eastmoney push2his secid=100.IBEX (探测 2026-12-02 可得指数名与前3根日K),海外指数深历史拉取受限(反爬/IP封禁)，待拉取1000根后升ready;不臆造数据,2026-12-02
+em.100.MXX,墨西哥BOLSA,墨西哥,北美,MXN,watch,eastmoney_secid_pending,ok,eastmoney push2his secid=100.MXX (探测 2026-12-02 可得指数名与前3根日K),海外指数深历史拉取受限(反爬/IP封禁)，待拉取1000根后升ready;不臆造数据,2026-12-02
+em.100.SSMI,瑞士SMI,瑞士,欧洲,CHF,watch,eastmoney_secid_pending,unavailable,eastmoney push2his secid=100.SSMI (探测 2026-12-02 可得指数名与前3根日K),海外指数深历史拉取受限(反爬/IP封禁)，待拉取1000根后升ready;不臆造数据,2026-12-02
+em.100.AEX,荷兰AEX,荷兰,欧洲,EUR,watch,eastmoney_secid_pending,unavailable,eastmoney push2his secid=100.AEX (探测 2026-12-02 可得指数名与前3根日K),海外指数深历史拉取受限(反爬/IP封禁)，待拉取1000根后升ready;不臆造数据,2026-12-02
+em.100.RTS,俄罗斯RTS,俄罗斯,欧洲,RUB,watch,eastmoney_secid_pending,unavailable,eastmoney push2his secid=100.RTS (探测 2026-12-02 可得指数名与前3根日K),海外指数深历史拉取受限(反爬/IP封禁)，待拉取1000根后升ready;不臆造数据,2026-12-02
+em.100.VNINDEX,越南胡志明,越南,亚太,VND,watch,eastmoney_secid_pending,ok,eastmoney push2his secid=100.VNINDEX (探测 2026-12-02 可得指数名与前3根日K),海外指数深历史拉取受限(反爬/IP封禁)，待拉取1000根后升ready;不臆造数据,2026-12-02
+em.100.SET,泰国SET,泰国,亚太,THB,watch,eastmoney_secid_pending,ok,eastmoney push2his secid=100.SET (探测 2026-12-02 可得指数名与前3根日K),海外指数深历史拉取受限(反爬/IP封禁)，待拉取1000根后升ready;不臆造数据,2026-12-02
+em.100.NZ50,新西兰50,新西兰,亚太,NZD,watch,eastmoney_secid_pending,unavailable,eastmoney push2his secid=100.NZ50 (探测 2026-12-02 可得指数名与前3根日K),海外指数深历史拉取受限(反爬/IP封禁)，待拉取1000根后升ready;不臆造数据,2026-12-02
+em.100.ATX,奥地利ATX,奥地利,欧洲,EUR,watch,eastmoney_secid_pending,unavailable,eastmoney push2his secid=100.ATX (探测 2026-12-02 可得指数名与前3根日K),海外指数深历史拉取受限(反爬/IP封禁)，待拉取1000根后升ready;不臆造数据,2026-12-02
+em.100.MIB,富时意大利MIB,意大利,欧洲,EUR,watch,eastmoney_secid_pending,unavailable,eastmoney push2his secid=100.MIB (探测 2026-12-02 可得指数名与前3根日K),海外指数深历史拉取受限(反爬/IP封禁)，待拉取1000根后升ready;不臆造数据,2026-12-02
+caTSX,S&P/TSX加拿大,加拿大,北美,CAD,ready,eastmoney_week,ok,"eastmoney push2his secid=100.TSX klt=102 (周K 560根, 抓取 2026-12-02)",560根周K，成交量完整；secid 100.TSX（原 GSPTSE 无效）,2026-12-01
+trXU100,BIST100土耳其,土耳其,欧洲,TRY,watch,domain_search_snapshot,unavailable,domain_search 2026-12-02 权威来源（Goodreturns/BizStats/TMX/ Investing等）确认指数存在与点位,仅登记指数存在与当日点位;未取得1000根周K;不臆造历史/量能;待数据源恢复后拉取,2026-12-02
+grASE,雅典ASE,希腊,欧洲,EUR,watch,domain_search_snapshot,unavailable,domain_search 2026-12-02 权威来源（Goodreturns/BizStats/TMX/ Investing等）确认指数存在与点位,仅登记指数存在与当日点位;未取得1000根周K;不臆造历史/量能;待数据源恢复后拉取,2026-12-02
+huBUX,布达佩斯BUX,匈牙利,欧洲,HUF,watch,domain_search_snapshot,unavailable,domain_search 2026-12-02 权威来源（Goodreturns/BizStats/TMX/ Investing等）确认指数存在与点位,仅登记指数存在与当日点位;未取得1000根周K;不臆造历史/量能;待数据源恢复后拉取,2026-12-02
+plWIG20,华沙WIG20,波兰,欧洲,PLN,watch,domain_search_snapshot,unavailable,domain_search 2026-12-02 权威来源（Goodreturns/BizStats/TMX/ Investing等）确认指数存在与点位,仅登记指数存在与当日点位;未取得1000根周K;不臆造历史/量能;待数据源恢复后拉取,2026-12-02
+dkOMXC25,丹麦OMXC25,丹麦,欧洲,DKK,watch,domain_search_snapshot,unavailable,domain_search 2026-12-02 权威来源（Goodreturns/BizStats/TMX/ Investing等）确认指数存在与点位,仅登记指数存在与当日点位;未取得1000根周K;不臆造历史/量能;待数据源恢复后拉取,2026-12-02
+seOMXS30,瑞典OMXS30,瑞典,欧洲,SEK,watch,domain_search_snapshot,unavailable,domain_search 2026-12-02 权威来源（Goodreturns/BizStats/TMX/ Investing等）确认指数存在与点位,仅登记指数存在与当日点位;未取得1000根周K;不臆造历史/量能;待数据源恢复后拉取,2026-12-02
+fiHEX,芬兰HEX,芬兰,欧洲,EUR,watch,domain_search_snapshot,unavailable,domain_search 2026-12-02 权威来源（Goodreturns/BizStats/TMX/ Investing等）确认指数存在与点位,仅登记指数存在与当日点位;未取得1000根周K;不臆造历史/量能;待数据源恢复后拉取,2026-12-02
+noOSE,挪威OSE,挪威,欧洲,NOK,watch,domain_search_snapshot,unavailable,domain_search 2026-12-02 权威来源（Goodreturns/BizStats/TMX/ Investing等）确认指数存在与点位,仅登记指数存在与当日点位;未取得1000根周K;不臆造历史/量能;待数据源恢复后拉取,2026-12-02
+ptPSI,葡萄牙PSI,葡萄牙,欧洲,EUR,watch,domain_search_snapshot,unavailable,domain_search 2026-12-02 权威来源（Goodreturns/BizStats/TMX/ Investing等）确认指数存在与点位,仅登记指数存在与当日点位;未取得1000根周K;不臆造历史/量能;待数据源恢复后拉取,2026-12-02
+beBEL20,比利时BEL20,比利时,欧洲,EUR,watch,domain_search_snapshot,unavailable,domain_search 2026-12-02 权威来源（Goodreturns/BizStats/TMX/ Investing等）确认指数存在与点位,仅登记指数存在与当日点位;未取得1000根周K;不臆造历史/量能;待数据源恢复后拉取,2026-12-02
+ieISEQ,爱尔兰ISEQ,爱尔兰,欧洲,EUR,watch,domain_search_snapshot,unavailable,domain_search 2026-12-02 权威来源（Goodreturns/BizStats/TMX/ Investing等）确认指数存在与点位,仅登记指数存在与当日点位;未取得1000根周K;不臆造历史/量能;待数据源恢复后拉取,2026-12-02
+isICEX,冰岛ICEX,冰岛,欧洲,ISK,watch,domain_search_snapshot,unavailable,domain_search 2026-12-02 权威来源（Goodreturns/BizStats/TMX/ Investing等）确认指数存在与点位,仅登记指数存在与当日点位;未取得1000根周K;不臆造历史/量能;待数据源恢复后拉取,2026-12-02
+czPX,布拉格PX,捷克,欧洲,CZK,watch,domain_search_snapshot,unavailable,domain_search 2026-12-02 权威来源（Goodreturns/BizStats/TMX/ Investing等）确认指数存在与点位,仅登记指数存在与当日点位;未取得1000根周K;不臆造历史/量能;待数据源恢复后拉取,2026-12-02
+roBET,布加勒斯特BET,罗马尼亚,欧洲,RON,watch,domain_search_snapshot,unavailable,domain_search 2026-12-02 权威来源（Goodreturns/BizStats/TMX/ Investing等）确认指数存在与点位,仅登记指数存在与当日点位;未取得1000根周K;不臆造历史/量能;待数据源恢复后拉取,2026-12-02
+ilTA35,特拉维夫TA35,以色列,中东,ILS,watch,domain_search_snapshot,unavailable,domain_search 2026-12-02 权威来源（Goodreturns/BizStats/TMX/ Investing等）确认指数存在与点位,仅登记指数存在与当日点位;未取得1000根周K;不臆造历史/量能;待数据源恢复后拉取,2026-12-02
+saTASI,沙特TASI,沙特,中东,SAR,watch,domain_search_snapshot,unavailable,domain_search 2026-12-02 权威来源（Goodreturns/BizStats/TMX/ Investing等）确认指数存在与点位,仅登记指数存在与当日点位;未取得1000根周K;不臆造历史/量能;待数据源恢复后拉取,2026-12-02
+pkKSE100,卡拉奇KSE100,巴基斯坦,亚太,PKR,watch,domain_search_snapshot,unavailable,domain_search 2026-12-02 权威来源（Goodreturns/BizStats/TMX/ Investing等）确认指数存在与点位,仅登记指数存在与当日点位;未取得1000根周K;不臆造历史/量能;待数据源恢复后拉取,2026-12-02
+lkCSE,科伦坡CSE,斯里兰卡,亚太,LKR,watch,domain_search_snapshot,unavailable,domain_search 2026-12-02 权威来源（Goodreturns/BizStats/TMX/ Investing等）确认指数存在与点位,仅登记指数存在与当日点位;未取得1000根周K;不臆造历史/量能;待数据源恢复后拉取,2026-12-02
+idIDX,印尼IDX综合,印尼,亚太,IDR,watch,domain_search_snapshot,unavailable,domain_search 2026-12-02 权威来源（Goodreturns/BizStats/TMX/ Investing等）确认指数存在与点位,仅登记指数存在与当日点位;未取得1000根周K;不臆造历史/量能;待数据源恢复后拉取,2026-12-02
+phPSEI,菲律宾PSEi,菲律宾,亚太,PHP,watch,domain_search_snapshot,unavailable,domain_search 2026-12-02 权威来源（Goodreturns/BizStats/TMX/ Investing等）确认指数存在与点位,仅登记指数存在与当日点位;未取得1000根周K;不臆造历史/量能;待数据源恢复后拉取,2026-12-02
+myKLCI,马来西亚KLCI,马来西亚,亚太,MYR,watch,domain_search_snapshot,unavailable,domain_search 2026-12-02 权威来源（Goodreturns/BizStats/TMX/ Investing等）确认指数存在与点位,仅登记指数存在与当日点位;未取得1000根周K;不臆造历史/量能;待数据源恢复后拉取,2026-12-02
+zaJ203,南非JSE All Share,南非,非洲,ZAR,watch,domain_search_snapshot,unavailable,domain_search 2026-12-02 权威来源（Goodreturns/BizStats/TMX/ Investing等）确认指数存在与点位,仅登记指数存在与当日点位;未取得1000根周K;不臆造历史/量能;待数据源恢复后拉取,2026-12-02
+egEGX,埃及EGX,埃及,非洲,EGP,watch,domain_search_snapshot,unavailable,domain_search 2026-12-02 权威来源（Goodreturns/BizStats/TMX/ Investing等）确认指数存在与点位,仅登记指数存在与当日点位;未取得1000根周K;不臆造历史/量能;待数据源恢复后拉取,2026-12-02
+ngNGX,尼日利亚NGX,尼日利亚,非洲,NGN,watch,domain_search_snapshot,unavailable,domain_search 2026-12-02 权威来源（Goodreturns/BizStats/TMX/ Investing等）确认指数存在与点位,仅登记指数存在与当日点位;未取得1000根周K;不臆造历史/量能;待数据源恢复后拉取,2026-12-02
+arMERV,阿根廷MERV,阿根廷,南美,ARS,watch,domain_search_snapshot,unavailable,domain_search 2026-12-02 权威来源（Goodreturns/BizStats/TMX/ Investing等）确认指数存在与点位,仅登记指数存在与当日点位;未取得1000根周K;不臆造历史/量能;待数据源恢复后拉取,2026-12-02
+clIPSA,智利IPSA,智利,南美,CLP,watch,domain_search_snapshot,unavailable,domain_search 2026-12-02 权威来源（Goodreturns/BizStats/TMX/ Investing等）确认指数存在与点位,仅登记指数存在与当日点位;未取得1000根周K;不臆造历史/量能;待数据源恢复后拉取,2026-12-02
+coCOMEX,哥伦比亚COMEX,哥伦比亚,南美,COP,watch,domain_search_snapshot,unavailable,domain_search 2026-12-02 权威来源（Goodreturns/BizStats/TMX/ Investing等）确认指数存在与点位,仅登记指数存在与当日点位;未取得1000根周K;不臆造历史/量能;待数据源恢复后拉取,2026-12-02

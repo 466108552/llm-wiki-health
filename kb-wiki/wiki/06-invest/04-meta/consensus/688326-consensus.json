@@ -1,8 +1,8 @@
 {
   "code": "688326",
   "name": "经纬恒润-W",
-  "as_of": "2026-11-29T16:04:27+08:00",
-  "close_used": 48.22,
+  "as_of": "2026-12-06T16:56:09+08:00",
+  "close_used": 56.62,
   "years": [
     {
       "year": 2023,
@@ -12,7 +12,7 @@
       "roe_pct": -4.21,
       "net_profit_yi": -2.17,
       "implied_pe": null,
-      "implied_pb": 1.17,
+      "implied_pb": 1.37,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -26,7 +26,7 @@
       "roe_pct": -12.33,
       "net_profit_yi": -5.5,
       "implied_pe": null,
-      "implied_pb": 1.38,
+      "implied_pb": 1.62,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -39,8 +39,8 @@
       "bvps": 34.4344,
       "roe_pct": 2.44,
       "net_profit_yi": 1.0,
-      "implied_pe": 57.69,
-      "implied_pb": 1.4,
+      "implied_pe": 67.74,
+      "implied_pb": 1.64,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -54,11 +54,11 @@
       "roe_pct": -6.63,
       "net_profit_yi": -2.65,
       "implied_pe": null,
-      "implied_pb": 1.5,
+      "implied_pb": 1.77,
       "revision": {
         "tag": "下修",
-        "delta_pct": -279.133,
-        "prev_eps": 1.23
+        "delta_pct": -166.532,
+        "prev_eps": -0.826666666667
       }
     },
     {
@@ -68,12 +68,12 @@
       "bvps": 32.87,
       "roe_pct": 2.78,
       "net_profit_yi": 1.06,
-      "implied_pe": 54.8,
-      "implied_pb": 1.47,
+      "implied_pe": 64.34,
+      "implied_pb": 1.72,
       "revision": {
         "tag": "下修",
-        "delta_pct": -71.759,
-        "prev_eps": 3.116
+        "delta_pct": -54.872,
+        "prev_eps": 1.95
       }
     },
     {
@@ -83,12 +83,12 @@
       "bvps": 36.4467,
       "roe_pct": 10.3,
       "net_profit_yi": 4.39,
-      "implied_pe": 13.17,
-      "implied_pb": 1.32,
+      "implied_pe": 15.47,
+      "implied_pb": 1.55,
       "revision": {
         "tag": "下修",
-        "delta_pct": -26.829,
-        "prev_eps": 5.002
+        "delta_pct": -18.606,
+        "prev_eps": 4.496666666667
       }
     }
   ],
@@ -133,20 +133,20 @@
       {
         "year": 2026,
         "tag": "下修",
-        "delta_pct": -279.133,
-        "prev_eps": 1.23
+        "delta_pct": -166.532,
+        "prev_eps": -0.826666666667
       },
       {
         "year": 2027,
         "tag": "下修",
-        "delta_pct": -71.759,
-        "prev_eps": 3.116
+        "delta_pct": -54.872,
+        "prev_eps": 1.95
       },
       {
         "year": 2028,
         "tag": "下修",
-        "delta_pct": -26.829,
-        "prev_eps": 5.002
+        "delta_pct": -18.606,
+        "prev_eps": 4.496666666667
       }
     ],
     "rule": "|修正幅度| ≤ 0.5% 记持平（避免四舍五入被读成上修）"

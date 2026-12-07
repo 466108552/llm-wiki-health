@@ -1,0 +1,236 @@
+{
+  "code": "603119",
+  "name": "浙江荣泰",
+  "as_of": "2026-12-06T16:57:02+08:00",
+  "close_used": 58.72,
+  "years": [
+    {
+      "year": 2023,
+      "mark": "A",
+      "eps": 0.3633,
+      "bvps": 5.9337,
+      "roe_pct": 16.86,
+      "net_profit_yi": 1.72,
+      "implied_pe": 161.62,
+      "implied_pb": 9.9,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2024,
+      "mark": "A",
+      "eps": 0.4869,
+      "bvps": 5.0335,
+      "roe_pct": 13.22,
+      "net_profit_yi": 2.3,
+      "implied_pe": 120.59,
+      "implied_pb": 11.67,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2025,
+      "mark": "A",
+      "eps": 0.5887,
+      "bvps": 5.599,
+      "roe_pct": 14.41,
+      "net_profit_yi": 2.78,
+      "implied_pe": 99.74,
+      "implied_pb": 10.49,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2026,
+      "mark": "E",
+      "eps": 0.787,
+      "bvps": 5.4483,
+      "roe_pct": 15.6,
+      "net_profit_yi": 3.63,
+      "implied_pe": 74.61,
+      "implied_pb": 10.78,
+      "revision": {
+        "tag": "上修",
+        "delta_pct": 1.059,
+        "prev_eps": 0.77875
+      }
+    },
+    {
+      "year": 2027,
+      "mark": "E",
+      "eps": 1.143,
+      "bvps": 6.4167,
+      "roe_pct": 19.43,
+      "net_profit_yi": 5.26,
+      "implied_pe": 51.37,
+      "implied_pb": 9.15,
+      "revision": {
+        "tag": "上修",
+        "delta_pct": 1.15,
+        "prev_eps": 1.13
+      }
+    },
+    {
+      "year": 2028,
+      "mark": "E",
+      "eps": 1.581,
+      "bvps": 7.8133,
+      "roe_pct": 22.37,
+      "net_profit_yi": 7.29,
+      "implied_pe": 37.14,
+      "implied_pb": 7.52,
+      "revision": {
+        "tag": "上修",
+        "delta_pct": 1.427,
+        "prev_eps": 1.55875
+      }
+    }
+  ],
+  "rating": [
+    {
+      "window": "1月内",
+      "org_count": 5,
+      "rating": "买入"
+    },
+    {
+      "window": "2月内",
+      "org_count": 4.83,
+      "rating": "买入"
+    },
+    {
+      "window": "3月内",
+      "org_count": 4.83,
+      "rating": "买入"
+    },
+    {
+      "window": "6月内",
+      "org_count": 4.7,
+      "rating": "买入"
+    },
+    {
+      "window": "1年内",
+      "org_count": 4.64,
+      "rating": "买入"
+    }
+  ],
+  "progress": {
+    "year": 2026,
+    "as_of_report": "2026-09-30",
+    "realized_cum_yi": 2.45,
+    "full_year_forecast_yi": 3.63,
+    "completion_pct": 67.5,
+    "note": "已实现为年初至今累计，与全年预测同口径比较；季度间不均衡时完成度不代表线性进度"
+  },
+  "revision_summary": {
+    "count": 3,
+    "detail": [
+      {
+        "year": 2026,
+        "tag": "上修",
+        "delta_pct": 1.059,
+        "prev_eps": 0.77875
+      },
+      {
+        "year": 2027,
+        "tag": "上修",
+        "delta_pct": 1.15,
+        "prev_eps": 1.13
+      },
+      {
+        "year": 2028,
+        "tag": "上修",
+        "delta_pct": 1.427,
+        "prev_eps": 1.55875
+      }
+    ],
+    "rule": "|修正幅度| ≤ 0.5% 记持平（避免四舍五入被读成上修）"
+  },
+  "forecast_inst_count": 8,
+  "warnings": [
+    {
+      "notice_date": "2024-07-10",
+      "report_date": "2024-06-30",
+      "metric": "扣除非经常性损益后的净利润",
+      "amount_lower_yi": 0.9,
+      "amount_upper_yi": 0.97,
+      "yoy_lower_pct": 49,
+      "yoy_upper_pct": 60,
+      "content": "预计2024年1-6月扣除非经常性损益后的净利润盈利:9,030万元至9,730万元,同比上年增长:49%至60%,同比上年增长2,966万元至3,666万元。"
+    },
+    {
+      "notice_date": "2024-07-10",
+      "report_date": "2024-06-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 0.97,
+      "amount_upper_yi": 1.04,
+      "yoy_lower_pct": 40,
+      "yoy_upper_pct": 50,
+      "content": "预计2024年1-6月归属于上市公司股东的净利润盈利:9,750万元至10,450万元,同比上年增长:40%至50%,同比上年增长2,803万元至3,503万元。"
+    },
+    {
+      "notice_date": "2023-09-28",
+      "report_date": "2023-09-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": null,
+      "amount_upper_yi": null,
+      "yoy_lower_pct": null,
+      "yoy_upper_pct": null,
+      "content": "预计2023年1-9月归属于上市公司股东的净利润将实现增长。"
+    },
+    {
+      "notice_date": "2023-09-28",
+      "report_date": "2023-09-30",
+      "metric": "营业收入",
+      "amount_lower_yi": 5.7,
+      "amount_upper_yi": 6.0,
+      "yoy_lower_pct": 23,
+      "yoy_upper_pct": 27,
+      "content": "预计2023年1-9月营业收入:57,000万元至60,000万元,同比上年增长:23%至27%。"
+    },
+    {
+      "notice_date": "2023-07-31",
+      "report_date": "2023-06-30",
+      "metric": "营业收入",
+      "amount_lower_yi": 3.2,
+      "amount_upper_yi": 3.5,
+      "yoy_lower_pct": 14,
+      "yoy_upper_pct": 25,
+      "content": "预计2023年1-6月营业收入:32,000万元至35,000万元,同比上年增长:14%至25%。"
+    },
+    {
+      "notice_date": "2023-07-31",
+      "report_date": "2023-06-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 0.6,
+      "amount_upper_yi": 0.65,
+      "yoy_lower_pct": 10,
+      "yoy_upper_pct": 18,
+      "content": "预计2023年1-6月归属于上市公司股东的净利润盈利:6,000万元至6,500万元,同比上年增长:10%至18%。"
+    },
+    {
+      "notice_date": "2023-07-31",
+      "report_date": "2023-06-30",
+      "metric": "扣除非经常性损益后的净利润",
+      "amount_lower_yi": 0.52,
+      "amount_upper_yi": 0.57,
+      "yoy_lower_pct": 15,
+      "yoy_upper_pct": 26,
+      "content": "预计2023年1-6月扣除非经常性损益后的净利润盈利:5,200万元至5,700万元,同比上年增长:15%至26%。"
+    }
+  ],
+  "gates": {
+    "no_target_price": "R1：隐含 PE/PB 为现价÷预期值的客观换算，不是目标估值",
+    "no_direction": "R5：一致预期是市场看法的记录，不是本库判断"
+  },
+  "caveats": [
+    "一致预期为卖方覆盖机构均值，覆盖家数少的年份代表性弱（见 forecast_inst_count）",
+    "隐含 PE 用当前收盘价，价格变动后需重跑",
+    "业绩预告区间为公告原文，正式财报可能落在区间外（预告修正/审计调整）"
+  ]
+}

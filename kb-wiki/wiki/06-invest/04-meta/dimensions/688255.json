@@ -1,0 +1,101 @@
+{
+ "code": "688255",
+ "name": "凯尔达",
+ "built_at": "2026-12-02T22:50:06+08:00",
+ "pool_size": 131,
+ "composite": 62.131331454432356,
+ "n_dims": 10,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 40.0,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.44037146000000005
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 53.97435897435898,
+   "confidence": "high",
+   "raw": {
+    "rev_cagr3": 18.159149610415337,
+    "np_cagr3": -10.990248322086583,
+    "rev_yoy_latest": 17.5991
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 30.512820512820515,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 18.766133333333332,
+    "nm_avg3": 4.7994666666666665,
+    "roe_avg3": 2.58
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 47.43589743589744,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 1.8366666666666667,
+    "deduct_avg3": 55.800000000000004,
+    "ar_gap_inv": 4.969099999999999
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 67.6923076923077,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -30.2
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 91.53846153846153,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -17.5,
+    "net_debt_ratio_inv": 25.0
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 49.23076923076924,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": -7.175366666666669,
+    "growth_premium": 10.788082620820516
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 82.62200165425972,
+   "confidence": "high",
+   "raw": {
+    "pe_cheap": 98.4,
+    "pb_cheap": 85.3
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": 82.09310527243872,
+   "confidence": "high",
+   "raw": {
+    "dividend_n": 3,
+    "buyback_incentive_n": 29
+   }
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": 76.2135922330097,
+   "confidence": "high",
+   "raw": {
+    "anchor_n": 3,
+    "anchor_confirmed_ratio": 0.0
+   }
+  }
+ }
+}

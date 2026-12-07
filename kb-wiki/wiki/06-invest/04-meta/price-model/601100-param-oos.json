@@ -1,0 +1,443 @@
+{
+ "symbol": "601100",
+ "split": "2020-01-01",
+ "range": [
+  "2012-01-01",
+  "2099-01-01"
+ ],
+ "base": {
+  "n": 37,
+  "ret": 589.6,
+  "mdd": 33.31,
+  "S1": {
+   "n": 17,
+   "ret": 267.25,
+   "mdd": 25.42
+  },
+  "S2": {
+   "n": 20,
+   "ret": 87.78,
+   "mdd": 33.31
+  }
+ },
+ "page": {
+  "n": 37,
+  "gate": null,
+  "exit1": null,
+  "near": 10,
+  "exit_mode": "009a"
+ },
+ "params": [
+  {
+   "label": "near=8",
+   "kw": {
+    "near": 8
+   },
+   "n": 37,
+   "ret": 551.34,
+   "mdd": 33.31,
+   "S1": {
+    "n": 17,
+    "ret": 246.87,
+    "mdd": 25.42,
+    "d_ret": -20.38,
+    "d_mdd": 0.0
+   },
+   "S2": {
+    "n": 20,
+    "ret": 87.78,
+    "mdd": 33.31,
+    "d_ret": 0.0,
+    "d_mdd": 0.0
+   },
+   "verdict": "ROBUST"
+  },
+  {
+   "label": "near=9",
+   "kw": {
+    "near": 9
+   },
+   "n": 37,
+   "ret": 551.34,
+   "mdd": 33.31,
+   "S1": {
+    "n": 17,
+    "ret": 246.87,
+    "mdd": 25.42,
+    "d_ret": -20.38,
+    "d_mdd": 0.0
+   },
+   "S2": {
+    "n": 20,
+    "ret": 87.78,
+    "mdd": 33.31,
+    "d_ret": 0.0,
+    "d_mdd": 0.0
+   },
+   "verdict": "ROBUST"
+  },
+  {
+   "label": "near=11",
+   "kw": {
+    "near": 11
+   },
+   "n": 37,
+   "ret": 644.0,
+   "mdd": 33.31,
+   "S1": {
+    "n": 17,
+    "ret": 296.22,
+    "mdd": 25.42,
+    "d_ret": 28.97,
+    "d_mdd": 0.0
+   },
+   "S2": {
+    "n": 20,
+    "ret": 87.78,
+    "mdd": 33.31,
+    "d_ret": 0.0,
+    "d_mdd": 0.0
+   },
+   "verdict": "ROBUST"
+  },
+  {
+   "label": "near=12",
+   "kw": {
+    "near": 12
+   },
+   "n": 41,
+   "ret": 561.79,
+   "mdd": 33.31,
+   "S1": {
+    "n": 21,
+    "ret": 289.36,
+    "mdd": 25.42,
+    "d_ret": 22.11,
+    "d_mdd": 0.0
+   },
+   "S2": {
+    "n": 20,
+    "ret": 69.96,
+    "mdd": 33.31,
+    "d_ret": -17.82,
+    "d_mdd": 0.0
+   },
+   "verdict": "IN-SAMPLE"
+  },
+  {
+   "label": "exit=006",
+   "kw": {
+    "exit_mode": "006"
+   },
+   "n": 68,
+   "ret": 346.97,
+   "mdd": 38.39,
+   "S1": {
+    "n": 25,
+    "ret": 233.05,
+    "mdd": 15.45,
+    "d_ret": -34.2,
+    "d_mdd": -9.97
+   },
+   "S2": {
+    "n": 43,
+    "ret": 34.18,
+    "mdd": 38.39,
+    "d_ret": -53.6,
+    "d_mdd": 5.08
+   },
+   "verdict": "ROBUST"
+  },
+  {
+   "label": "exit=008",
+   "kw": {
+    "exit_mode": "008"
+   },
+   "n": 85,
+   "ret": 196.97,
+   "mdd": 38.9,
+   "S1": {
+    "n": 40,
+    "ret": 127.07,
+    "mdd": 26.7,
+    "d_ret": -140.18,
+    "d_mdd": 1.28
+   },
+   "S2": {
+    "n": 45,
+    "ret": 30.78,
+    "mdd": 38.39,
+    "d_ret": -57.0,
+    "d_mdd": 5.08
+   },
+   "verdict": "ROBUST"
+  },
+  {
+   "label": "exit=009",
+   "kw": {
+    "exit_mode": "009"
+   },
+   "n": 63,
+   "ret": 315.43,
+   "mdd": 42.69,
+   "S1": {
+    "n": 33,
+    "ret": 113.73,
+    "mdd": 42.69,
+    "d_ret": -153.52,
+    "d_mdd": 17.27
+   },
+   "S2": {
+    "n": 30,
+    "ret": 94.38,
+    "mdd": 32.53,
+    "d_ret": 6.6,
+    "d_mdd": -0.78
+   },
+   "verdict": "IN-SAMPLE"
+  },
+  {
+   "label": "page（= 裸档）",
+   "kw": {
+    "gate": null,
+    "exit1": null,
+    "near": 10,
+    "exit_mode": "009a"
+   },
+   "n": 37,
+   "ret": 589.6,
+   "mdd": 33.31,
+   "S1": {
+    "n": 17,
+    "ret": 267.25,
+    "mdd": 25.42,
+    "d_ret": 0.0,
+    "d_mdd": 0.0
+   },
+   "S2": {
+    "n": 20,
+    "ret": 87.78,
+    "mdd": 33.31,
+    "d_ret": 0.0,
+    "d_mdd": 0.0
+   },
+   "verdict": "SCOPE"
+  }
+ ],
+ "marginal": {
+  "ref": "page",
+  "S1": {
+   "n": 17,
+   "ret": 267.25,
+   "mdd": 25.42
+  },
+  "S2": {
+   "n": 20,
+   "ret": 87.78,
+   "mdd": 33.31
+  },
+  "params": [
+   {
+    "label": "＋near=8",
+    "kw": {
+     "gate": null,
+     "exit1": null,
+     "near": 8,
+     "exit_mode": "009a"
+    },
+    "n": 37,
+    "ret": 551.34,
+    "mdd": 33.31,
+    "S1": {
+     "n": 17,
+     "ret": 246.87,
+     "mdd": 25.42,
+     "d_ret": -20.38,
+     "d_mdd": 0.0
+    },
+    "S2": {
+     "n": 20,
+     "ret": 87.78,
+     "mdd": 33.31,
+     "d_ret": 0.0,
+     "d_mdd": 0.0
+    },
+    "verdict": "ROBUST"
+   },
+   {
+    "label": "＋near=9",
+    "kw": {
+     "gate": null,
+     "exit1": null,
+     "near": 9,
+     "exit_mode": "009a"
+    },
+    "n": 37,
+    "ret": 551.34,
+    "mdd": 33.31,
+    "S1": {
+     "n": 17,
+     "ret": 246.87,
+     "mdd": 25.42,
+     "d_ret": -20.38,
+     "d_mdd": 0.0
+    },
+    "S2": {
+     "n": 20,
+     "ret": 87.78,
+     "mdd": 33.31,
+     "d_ret": 0.0,
+     "d_mdd": 0.0
+    },
+    "verdict": "ROBUST"
+   },
+   {
+    "label": "＋near=11",
+    "kw": {
+     "gate": null,
+     "exit1": null,
+     "near": 11,
+     "exit_mode": "009a"
+    },
+    "n": 37,
+    "ret": 644.0,
+    "mdd": 33.31,
+    "S1": {
+     "n": 17,
+     "ret": 296.22,
+     "mdd": 25.42,
+     "d_ret": 28.97,
+     "d_mdd": 0.0
+    },
+    "S2": {
+     "n": 20,
+     "ret": 87.78,
+     "mdd": 33.31,
+     "d_ret": 0.0,
+     "d_mdd": 0.0
+    },
+    "verdict": "ROBUST"
+   },
+   {
+    "label": "＋near=12",
+    "kw": {
+     "gate": null,
+     "exit1": null,
+     "near": 12,
+     "exit_mode": "009a"
+    },
+    "n": 41,
+    "ret": 561.79,
+    "mdd": 33.31,
+    "S1": {
+     "n": 21,
+     "ret": 289.36,
+     "mdd": 25.42,
+     "d_ret": 22.11,
+     "d_mdd": 0.0
+    },
+    "S2": {
+     "n": 20,
+     "ret": 69.96,
+     "mdd": 33.31,
+     "d_ret": -17.82,
+     "d_mdd": 0.0
+    },
+    "verdict": "IN-SAMPLE"
+   },
+   {
+    "label": "＋exit=006",
+    "kw": {
+     "gate": null,
+     "exit1": null,
+     "near": 10,
+     "exit_mode": "006"
+    },
+    "n": 68,
+    "ret": 346.97,
+    "mdd": 38.39,
+    "S1": {
+     "n": 25,
+     "ret": 233.05,
+     "mdd": 15.45,
+     "d_ret": -34.2,
+     "d_mdd": -9.97
+    },
+    "S2": {
+     "n": 43,
+     "ret": 34.18,
+     "mdd": 38.39,
+     "d_ret": -53.6,
+     "d_mdd": 5.08
+    },
+    "verdict": "ROBUST"
+   },
+   {
+    "label": "＋exit=008",
+    "kw": {
+     "gate": null,
+     "exit1": null,
+     "near": 10,
+     "exit_mode": "008"
+    },
+    "n": 85,
+    "ret": 196.97,
+    "mdd": 38.9,
+    "S1": {
+     "n": 40,
+     "ret": 127.07,
+     "mdd": 26.7,
+     "d_ret": -140.18,
+     "d_mdd": 1.28
+    },
+    "S2": {
+     "n": 45,
+     "ret": 30.78,
+     "mdd": 38.39,
+     "d_ret": -57.0,
+     "d_mdd": 5.08
+    },
+    "verdict": "ROBUST"
+   },
+   {
+    "label": "＋exit=009",
+    "kw": {
+     "gate": null,
+     "exit1": null,
+     "near": 10,
+     "exit_mode": "009"
+    },
+    "n": 63,
+    "ret": 315.43,
+    "mdd": 42.69,
+    "S1": {
+     "n": 33,
+     "ret": 113.73,
+     "mdd": 42.69,
+     "d_ret": -153.52,
+     "d_mdd": 17.27
+    },
+    "S2": {
+     "n": 30,
+     "ret": 94.38,
+     "mdd": 32.53,
+     "d_ret": 6.6,
+     "d_mdd": -0.78
+    },
+    "verdict": "IN-SAMPLE"
+   }
+  ]
+ },
+ "in_sample": [
+  "near=12",
+  "exit=009"
+ ],
+ "in_sample_marginal": [
+  "＋near=12",
+  "＋exit=009"
+ ],
+ "scope": [
+  "page（= 裸档）"
+ ],
+ "verdict": "存在样本内参数，near=12、exit=009"
+}

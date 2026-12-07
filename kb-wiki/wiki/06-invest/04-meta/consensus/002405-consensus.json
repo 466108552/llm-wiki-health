@@ -1,8 +1,8 @@
 {
   "code": "002405",
   "name": "四维图新",
-  "as_of": "2026-11-29T17:38:54+08:00",
-  "close_used": 5.64,
+  "as_of": "2026-12-06T16:56:11+08:00",
+  "close_used": 5.61,
   "years": [
     {
       "year": 2023,
@@ -12,7 +12,7 @@
       "roe_pct": -11.82,
       "net_profit_yi": -13.14,
       "implied_pe": null,
-      "implied_pb": 1.34,
+      "implied_pb": 1.33,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -26,7 +26,7 @@
       "roe_pct": -11.44,
       "net_profit_yi": -10.95,
       "implied_pe": null,
-      "implied_pb": 1.53,
+      "implied_pb": 1.52,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -39,7 +39,7 @@
       "bvps": 3.7773,
       "roe_pct": 1.17,
       "net_profit_yi": 1.04,
-      "implied_pe": 129.11,
+      "implied_pe": 128.42,
       "implied_pb": 1.49,
       "revision": {
         "tag": "实际值",
@@ -54,7 +54,7 @@
       "roe_pct": -9.56,
       "net_profit_yi": -7.99,
       "implied_pe": null,
-      "implied_pb": 1.68,
+      "implied_pb": 1.67,
       "revision": {
         "tag": "持平",
         "delta_pct": 0.0,
@@ -69,7 +69,7 @@
       "roe_pct": -8.62,
       "net_profit_yi": -6.49,
       "implied_pe": null,
-      "implied_pb": 1.92,
+      "implied_pb": 1.91,
       "revision": {
         "tag": "持平",
         "delta_pct": 0.0,
@@ -83,7 +83,7 @@
       "bvps": null,
       "roe_pct": 1.02,
       "net_profit_yi": 0.81,
-      "implied_pe": 188.0,
+      "implied_pe": 187.0,
       "implied_pb": null,
       "revision": {
         "tag": "持平",
@@ -105,8 +105,8 @@
     },
     {
       "window": "3月内",
-      "org_count": 5,
-      "rating": "买入"
+      "org_count": null,
+      "rating": null
     },
     {
       "window": "6月内",
@@ -119,7 +119,14 @@
       "rating": "买入"
     }
   ],
-  "progress": null,
+  "progress": {
+    "year": 2026,
+    "as_of_report": "2026-09-30",
+    "realized_cum_yi": -8.16,
+    "full_year_forecast_yi": -7.99,
+    "completion_pct": 102.1,
+    "note": "已实现为年初至今累计，与全年预测同口径比较；季度间不均衡时完成度不代表线性进度"
+  },
   "revision_summary": {
     "count": 0,
     "detail": [],

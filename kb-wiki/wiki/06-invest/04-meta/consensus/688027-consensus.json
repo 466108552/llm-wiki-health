@@ -1,8 +1,8 @@
 {
   "code": "688027",
-  "name": "688027",
-  "as_of": "2026-11-29T18:53:10+08:00",
-  "close_used": 291,
+  "name": "国盾量子",
+  "as_of": "2026-12-06T16:56:25+08:00",
+  "close_used": 344.22,
   "years": [
     {
       "year": 2023,
@@ -12,7 +12,7 @@
       "roe_pct": -8.23,
       "net_profit_yi": -1.24,
       "implied_pe": null,
-      "implied_pb": 15.52,
+      "implied_pb": 18.35,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -26,7 +26,7 @@
       "roe_pct": -2.12,
       "net_profit_yi": -0.32,
       "implied_pe": null,
-      "implied_pb": 9.24,
+      "implied_pb": 10.93,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -39,8 +39,8 @@
       "bvps": 31.5487,
       "roe_pct": 0.17,
       "net_profit_yi": 0.05,
-      "implied_pe": 5551.38,
-      "implied_pb": 9.22,
+      "implied_pe": 6566.66,
+      "implied_pb": 10.91,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -53,8 +53,8 @@
       "bvps": 31.595,
       "roe_pct": 0.17,
       "net_profit_yi": 0.05,
-      "implied_pe": 6466.67,
-      "implied_pb": 9.21,
+      "implied_pe": 7649.33,
+      "implied_pb": 10.89,
       "revision": {
         "tag": "持平",
         "delta_pct": 0.0,
@@ -68,8 +68,8 @@
       "bvps": 31.74,
       "roe_pct": 0.49,
       "net_profit_yi": 0.15,
-      "implied_pe": 1940.0,
-      "implied_pb": 9.17,
+      "implied_pe": 2294.8,
+      "implied_pb": 10.84,
       "revision": {
         "tag": "持平",
         "delta_pct": 0.0,
@@ -83,8 +83,8 @@
       "bvps": 32.11,
       "roe_pct": 1.19,
       "net_profit_yi": 0.4,
-      "implied_pe": 755.84,
-      "implied_pb": 9.06,
+      "implied_pe": 894.08,
+      "implied_pb": 10.72,
       "revision": {
         "tag": "持平",
         "delta_pct": 0.0,
@@ -119,7 +119,14 @@
       "rating": "买入"
     }
   ],
-  "progress": null,
+  "progress": {
+    "year": 2026,
+    "as_of_report": "2026-09-30",
+    "realized_cum_yi": -0.47,
+    "full_year_forecast_yi": 0.05,
+    "completion_pct": -940.0,
+    "note": "已实现为年初至今累计，与全年预测同口径比较；季度间不均衡时完成度不代表线性进度"
+  },
   "revision_summary": {
     "count": 0,
     "detail": [],

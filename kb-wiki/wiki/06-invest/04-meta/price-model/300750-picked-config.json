@@ -1,0 +1,72 @@
+{
+ "symbol": "300750",
+ "name": "宁德时代",
+ "chosen": {
+  "key": "tight|三条OR|near12|009",
+  "near": 12,
+  "exit": "009",
+  "entry": "三条OR",
+  "n": 33,
+  "win": 45.5,
+  "ret": 397.58,
+  "mdd": 30.55,
+  "calmar": 13.01,
+  "expo": 55.0,
+  "hold": 34.3,
+  "conc_ex_top1_year": 140.5,
+  "max_year_share": 0.359,
+  "nyears": 8,
+  "neighbor_spread_pp": 4.1,
+  "J1_platform": true,
+  "J2_concentration": true,
+  "J3_not_boundary": true,
+  "pass": true
+ },
+ "reason": "三条OR Calmar 13.01 显著高于只做① 4.19（>1.2×）且过三判据",
+ "only1_best": {
+  "key": "tight|只做①|near12|009",
+  "n": 22,
+  "win": 40.9,
+  "ret": 138.41,
+  "mdd": 33.04,
+  "calmar": 4.19,
+  "pass": true
+ },
+ "or3_best": {
+  "key": "tight|三条OR|near12|009",
+  "n": 33,
+  "win": 45.5,
+  "ret": 397.58,
+  "mdd": 30.55,
+  "calmar": 13.01,
+  "pass": true
+ },
+ "ret_champion": {
+  "key": "tight|三条OR|near10|009a",
+  "n": 19,
+  "win": 52.6,
+  "ret": 561.13,
+  "mdd": 31.03,
+  "calmar": 18.08,
+  "conc_ex_top1_year": 129.7,
+  "neighbor_spread_pp": 18.5,
+  "pass": false
+ },
+ "main_cfg": {
+  "near": 12,
+  "exit": "009",
+  "pair": [
+   1,
+   4
+  ],
+  "entry": "or3",
+  "label": "三条OR · near12 · 009",
+  "expect": [
+   33,
+   397.58
+  ],
+  "expect_mdd": 30.55,
+  "expect_calmar": 13.01
+ },
+ "disclosure": "机器定档（非用户指定）：三条OR Calmar 13.01 显著高于只做① 4.19（>1.2×）且过三判据；收益冠军 tight|三条OR|near10|009a +561.13% 因 剔最大年 129.7pp 集中度 未选。"
+}

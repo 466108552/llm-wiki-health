@@ -1,8 +1,8 @@
 {
   "code": "601179",
   "name": "中国西电",
-  "as_of": "2026-11-29T18:31:04+08:00",
-  "close_used": 10.21,
+  "as_of": "2026-12-06T16:56:36+08:00",
+  "close_used": 10.59,
   "years": [
     {
       "year": 2023,
@@ -11,8 +11,8 @@
       "bvps": 4.2261,
       "roe_pct": 4.2,
       "net_profit_yi": 8.97,
-      "implied_pe": 58.33,
-      "implied_pb": 2.42,
+      "implied_pe": 60.5,
+      "implied_pb": 2.51,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -25,8 +25,8 @@
       "bvps": 4.2967,
       "roe_pct": 4.83,
       "net_profit_yi": 10.54,
-      "implied_pe": 49.65,
-      "implied_pb": 2.38,
+      "implied_pe": 51.49,
+      "implied_pb": 2.46,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -39,8 +39,8 @@
       "bvps": 4.4833,
       "roe_pct": 5.64,
       "net_profit_yi": 12.7,
-      "implied_pe": 41.22,
-      "implied_pb": 2.28,
+      "implied_pe": 42.75,
+      "implied_pb": 2.36,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -53,8 +53,8 @@
       "bvps": 4.706,
       "roe_pct": 6.42,
       "net_profit_yi": 15.55,
-      "implied_pe": 33.6,
-      "implied_pb": 2.17,
+      "implied_pe": 34.85,
+      "implied_pb": 2.25,
       "revision": {
         "tag": "下修",
         "delta_pct": -0.978,
@@ -68,8 +68,8 @@
       "bvps": 5.0164,
       "roe_pct": 7.45,
       "net_profit_yi": 19.14,
-      "implied_pe": 27.39,
-      "implied_pb": 2.04,
+      "implied_pe": 28.41,
+      "implied_pb": 2.11,
       "revision": {
         "tag": "下修",
         "delta_pct": -1.062,
@@ -83,8 +83,8 @@
       "bvps": 5.4277,
       "roe_pct": 8.31,
       "net_profit_yi": 23.12,
-      "implied_pe": 22.59,
-      "implied_pb": 1.88,
+      "implied_pe": 23.44,
+      "implied_pb": 1.95,
       "revision": {
         "tag": "下修",
         "delta_pct": -1.633,
@@ -105,7 +105,7 @@
     },
     {
       "window": "3月内",
-      "org_count": 4.8,
+      "org_count": 4.78,
       "rating": "买入"
     },
     {
@@ -119,7 +119,14 @@
       "rating": "买入"
     }
   ],
-  "progress": null,
+  "progress": {
+    "year": 2026,
+    "as_of_report": "2026-09-30",
+    "realized_cum_yi": 11.54,
+    "full_year_forecast_yi": 15.55,
+    "completion_pct": 74.2,
+    "note": "已实现为年初至今累计，与全年预测同口径比较；季度间不均衡时完成度不代表线性进度"
+  },
   "revision_summary": {
     "count": 3,
     "detail": [

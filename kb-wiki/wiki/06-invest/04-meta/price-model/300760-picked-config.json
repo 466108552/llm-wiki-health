@@ -1,0 +1,72 @@
+{
+ "symbol": "300760",
+ "name": "迈瑞医疗",
+ "chosen": {
+  "key": "tight|只做①|near4|009",
+  "near": 4,
+  "exit": "009",
+  "entry": "只做①",
+  "n": 13,
+  "win": 38.5,
+  "ret": 7.24,
+  "mdd": 24.58,
+  "calmar": 0.29,
+  "expo": 14.0,
+  "hold": 21.3,
+  "conc_ex_top1_year": -4.0,
+  "max_year_share": 1.385,
+  "nyears": 3,
+  "neighbor_spread_pp": 13.2,
+  "J1_platform": true,
+  "J2_concentration": false,
+  "J3_not_boundary": true,
+  "pass": false
+ },
+ "reason": "只做① 稳健最优（状态型可用）",
+ "only1_best": {
+  "key": "tight|只做①|near4|009",
+  "n": 13,
+  "win": 38.5,
+  "ret": 7.24,
+  "mdd": 24.58,
+  "calmar": 0.29,
+  "pass": false
+ },
+ "or3_best": {
+  "key": "tight|三条OR|near8|006",
+  "n": 12,
+  "win": 41.7,
+  "ret": 129.14,
+  "mdd": 27.8,
+  "calmar": 4.65,
+  "pass": false
+ },
+ "ret_champion": {
+  "key": "tight|三条OR|near10|006",
+  "n": 17,
+  "win": 47.1,
+  "ret": 133.95,
+  "mdd": 33.93,
+  "calmar": 3.95,
+  "conc_ex_top1_year": -14.2,
+  "neighbor_spread_pp": 19.4,
+  "pass": false
+ },
+ "main_cfg": {
+  "near": 4,
+  "exit": "009",
+  "pair": [
+   1,
+   4
+  ],
+  "entry": "only1",
+  "label": "只做① · near4 · 009",
+  "expect": [
+   13,
+   7.24
+  ],
+  "expect_mdd": 24.58,
+  "expect_calmar": 0.29
+ },
+ "disclosure": "机器定档（非用户指定）：只做① 稳健最优（状态型可用）；收益冠军 tight|三条OR|near10|006 +133.95% 因 剔最大年 -14.2pp 集中度 未选。"
+}

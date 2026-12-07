@@ -1,22 +1,22 @@
 {
  "code": "600363",
  "name": "联创光电",
- "built_at": "2026-11-29T18:59:48+08:00",
- "pool_size": 85,
- "composite": 49.84919642236715,
+ "built_at": "2026-12-02T22:50:05+08:00",
+ "pool_size": 131,
+ "composite": 48.4734447146769,
  "n_dims": 10,
  "dims": {
   "m1": {
    "name": "生意结构",
-   "score": 64.28571428571429,
+   "score": 64.61538461538461,
    "confidence": "low",
    "raw": {
-    "seg_hhi_inv": 0.5874811300000001
+    "seg_hhi_inv": 0.58748113
    }
   },
   "m2": {
    "name": "成长性",
-   "score": 34.65608465608465,
+   "score": 36.5224358974359,
    "confidence": "high",
    "raw": {
     "rev_cagr3": 0.2862698133572872,
@@ -26,17 +26,17 @@
   },
   "m3": {
    "name": "盈利能力",
-   "score": 50.79365079365079,
+   "score": 52.82051282051282,
    "confidence": "high",
    "raw": {
-    "gm_avg3": 19.061833333333333,
+    "gm_avg3": 19.061833333333336,
     "nm_avg3": 12.732233333333333,
     "roe_avg3": 8.536666666666667
    }
   },
   "m4": {
    "name": "盈利质量",
-   "score": 40.87301587301587,
+   "score": 41.02564102564103,
    "confidence": "high",
    "raw": {
     "ocf_np_avg3": 0.59,
@@ -46,7 +46,7 @@
   },
   "m5": {
    "name": "资产效率",
-   "score": 27.380952380952383,
+   "score": 21.53846153846154,
    "confidence": "low",
    "raw": {
     "capex_ocf_inv": -103.8
@@ -54,7 +54,7 @@
   },
   "m6": {
    "name": "财务安全",
-   "score": 35.714285714285715,
+   "score": 31.923076923076923,
    "confidence": "high",
    "raw": {
     "debt_ratio_inv": -41.02,
@@ -63,25 +63,25 @@
   },
   "m7": {
    "name": "相对竞争",
-   "score": 23.809523809523807,
+   "score": 25.0,
    "confidence": "high",
    "raw": {
-    "gm_premium": -6.303133333333339,
-    "growth_premium": -7.09018597786768
+    "gm_premium": -6.879666666666665,
+    "growth_premium": -7.084797176237534
    }
   },
   "m8": {
    "name": "估值位置",
-   "score": 100.0,
+   "score": 92.70057899090158,
    "confidence": "high",
    "raw": {
-    "pe_cheap": 99.7,
-    "pb_cheap": 99.7
+    "pe_cheap": 98.3,
+    "pb_cheap": 98.6
    }
   },
   "m9": {
    "name": "资本行为",
-   "score": 68.41463414634146,
+   "score": 66.16117086933521,
    "confidence": "high",
    "raw": {
     "dividend_n": 3,
@@ -90,7 +90,7 @@
   },
   "m10": {
    "name": "证伪强度",
-   "score": 52.56410256410256,
+   "score": 52.42718446601941,
    "confidence": "high",
    "raw": {
     "anchor_n": 2,

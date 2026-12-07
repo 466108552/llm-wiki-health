@@ -1,18 +1,18 @@
 {
   "code": "300620",
-  "name": "300620",
-  "as_of": "2026-11-29T18:53:13+08:00",
-  "close_used": 201.05,
+  "name": "光库科技",
+  "as_of": "2026-12-06T16:56:24+08:00",
+  "close_used": 211.69,
   "years": [
     {
       "year": 2023,
       "mark": "A",
-      "eps": 0.2393,
+      "eps": 0.2235,
       "bvps": 6.9436,
       "roe_pct": 3.57,
       "net_profit_yi": 0.6,
-      "implied_pe": 840.06,
-      "implied_pb": 28.95,
+      "implied_pe": 947.01,
+      "implied_pb": 30.49,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -21,12 +21,12 @@
     {
       "year": 2024,
       "mark": "A",
-      "eps": 0.2688,
+      "eps": 0.2511,
       "bvps": 7.7261,
       "roe_pct": 3.61,
       "net_profit_yi": 0.67,
-      "implied_pe": 747.92,
-      "implied_pb": 26.02,
+      "implied_pe": 843.14,
+      "implied_pb": 27.4,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -35,12 +35,12 @@
     {
       "year": 2025,
       "mark": "A",
-      "eps": 0.709,
+      "eps": 0.6622,
       "bvps": 8.71,
       "roe_pct": 8.69,
       "net_profit_yi": 1.77,
-      "implied_pe": 283.56,
-      "implied_pb": 23.08,
+      "implied_pe": 319.66,
+      "implied_pb": 24.3,
       "revision": {
         "tag": "实际值",
         "delta_pct": null
@@ -53,8 +53,8 @@
       "bvps": 9.49,
       "roe_pct": 14.16,
       "net_profit_yi": 3.43,
-      "implied_pe": 145.9,
-      "implied_pb": 21.19,
+      "implied_pe": 153.62,
+      "implied_pb": 22.31,
       "revision": {
         "tag": "持平",
         "delta_pct": 0.0,
@@ -68,8 +68,8 @@
       "bvps": 11.07,
       "roe_pct": 23.39,
       "net_profit_yi": 7.32,
-      "implied_pe": 68.48,
-      "implied_pb": 18.16,
+      "implied_pe": 72.1,
+      "implied_pb": 19.12,
       "revision": {
         "tag": "持平",
         "delta_pct": 0.0,
@@ -83,8 +83,8 @@
       "bvps": 13.17,
       "roe_pct": 26.77,
       "net_profit_yi": 11.12,
-      "implied_pe": 45.06,
-      "implied_pb": 15.27,
+      "implied_pe": 47.44,
+      "implied_pb": 16.07,
       "revision": {
         "tag": "持平",
         "delta_pct": 0.0,
@@ -119,7 +119,14 @@
       "rating": "买入"
     }
   ],
-  "progress": null,
+  "progress": {
+    "year": 2026,
+    "as_of_report": "2026-09-30",
+    "realized_cum_yi": 2.91,
+    "full_year_forecast_yi": 3.43,
+    "completion_pct": 84.8,
+    "note": "已实现为年初至今累计，与全年预测同口径比较；季度间不均衡时完成度不代表线性进度"
+  },
   "revision_summary": {
     "count": 0,
     "detail": [],

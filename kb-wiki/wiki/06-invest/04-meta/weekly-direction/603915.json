@@ -1,0 +1,118 @@
+{
+  "name": "国茂股份",
+  "as_of": "2026-12-02",
+  "built_at": "2026-12-02T19:18:34+08:00",
+  "current_week": {
+    "week": "2026W49",
+    "close": 13.89,
+    "open": 13.53,
+    "body_pct": 2.66,
+    "note": "进行中（未收盘）"
+  },
+  "anchor": {
+    "week": "2026W42",
+    "date": "2026-10-16",
+    "low": 11.76,
+    "kind": "swing_low",
+    "weeks_back": 7
+  },
+  "window": {
+    "start": "2026W42",
+    "end": "2026W49",
+    "closed_weeks": 7,
+    "red": 3,
+    "green": 4,
+    "doji": 0,
+    "red_share": 0.429,
+    "green_share": 0.571,
+    "share_diff_pct": -14.3
+  },
+  "volume": {
+    "red_avg": 474671.0,
+    "green_avg": 360079.75,
+    "ratio": 1.318,
+    "vol_unit": "手(lots)或接口原单位，同标的内部可比",
+    "zero_volume_red": 0,
+    "zero_volume_green": 0,
+    "ignore_zero_volume": false
+  },
+  "score": {
+    "quantity": -1,
+    "volume": 1,
+    "total": 0,
+    "label": "中性",
+    "thresholds": {
+      "share_diff": 0.1,
+      "vol_ratio_up": 1.2,
+      "vol_ratio_dn": 0.83
+    }
+  },
+  "compliance": "R1 不荐股：仅为方向参考指标，不进九法/价值闸门，不输出买卖指令",
+  "weekly_rows": [
+    {
+      "week": "2026W42",
+      "date": "2026-10-16",
+      "color": "绿",
+      "body_pct": -5.3,
+      "close": 12.14,
+      "volume": 221702.0
+    },
+    {
+      "week": "2026W43",
+      "date": "2026-10-23",
+      "color": "红",
+      "body_pct": 15.37,
+      "close": 13.89,
+      "volume": 453545.0
+    },
+    {
+      "week": "2026W44",
+      "date": "2026-10-30",
+      "color": "绿",
+      "body_pct": -2.26,
+      "close": 13.43,
+      "volume": 509063.0
+    },
+    {
+      "week": "2026W45",
+      "date": "2026-11-06",
+      "color": "红",
+      "body_pct": 3.5,
+      "close": 13.91,
+      "volume": 518219.0
+    },
+    {
+      "week": "2026W46",
+      "date": "2026-11-13",
+      "color": "绿",
+      "body_pct": -0.64,
+      "close": 13.97,
+      "volume": 370622.0
+    },
+    {
+      "week": "2026W47",
+      "date": "2026-11-20",
+      "color": "绿",
+      "body_pct": -12.4,
+      "close": 12.29,
+      "volume": 338932.0
+    },
+    {
+      "week": "2026W48",
+      "date": "2026-11-27",
+      "color": "红",
+      "body_pct": 10.62,
+      "close": 13.44,
+      "volume": 452249.0
+    },
+    {
+      "week": "2026W49",
+      "date": "2026-12-02",
+      "color": "红",
+      "body_pct": 2.66,
+      "close": 13.89,
+      "volume": 252938.0
+    }
+  ],
+  "kind": "stock"
+}

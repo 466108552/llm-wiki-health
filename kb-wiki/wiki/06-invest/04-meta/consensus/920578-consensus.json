@@ -1,0 +1,139 @@
+{
+  "code": "920578",
+  "name": "巨能股份",
+  "as_of": "2026-12-06T16:56:50+08:00",
+  "close_used": 15.8,
+  "years": [
+    {
+      "year": 2023,
+      "mark": "A",
+      "eps": 0.3224,
+      "bvps": 3.49,
+      "roe_pct": 11.5,
+      "net_profit_yi": 0.25,
+      "implied_pe": 49.0,
+      "implied_pb": 4.53,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2024,
+      "mark": "A",
+      "eps": -0.015,
+      "bvps": 3.47,
+      "roe_pct": -0.43,
+      "net_profit_yi": -0.01,
+      "implied_pe": null,
+      "implied_pb": 4.55,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2025,
+      "mark": "A",
+      "eps": -0.0281,
+      "bvps": 3.4655,
+      "roe_pct": -0.81,
+      "net_profit_yi": -0.02,
+      "implied_pe": null,
+      "implied_pb": 4.56,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    }
+  ],
+  "rating": [],
+  "progress": null,
+  "revision_summary": {
+    "count": 0,
+    "detail": [],
+    "rule": "|修正幅度| ≤ 0.5% 记持平（避免四舍五入被读成上修）"
+  },
+  "forecast_inst_count": 0,
+  "warnings": [
+    {
+      "notice_date": "2026-01-29",
+      "report_date": "2025-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": -0.03,
+      "amount_upper_yi": -0.02,
+      "yoy_lower_pct": -126.01,
+      "yoy_upper_pct": -47.77,
+      "content": "预计2025年1-12月归属于上市公司股东的净利润亏损:170万元至260万元。"
+    },
+    {
+      "notice_date": "2025-01-20",
+      "report_date": "2024-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": -0.02,
+      "amount_upper_yi": -0.01,
+      "yoy_lower_pct": -108.11,
+      "yoy_upper_pct": -104.06,
+      "content": "预计2024年1-12月归属于上市公司股东的净利润亏损:100万元至200万元,同比上年下降:104.06%至108.11%。"
+    },
+    {
+      "notice_date": "2024-02-28",
+      "report_date": "2023-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 0.25,
+      "amount_upper_yi": 0.25,
+      "yoy_lower_pct": -29.39,
+      "yoy_upper_pct": -29.39,
+      "content": "预计2023年1-12月归属于上市公司股东的净利润盈利:2,468.28万元,同比上年下降:29.39%。"
+    },
+    {
+      "notice_date": "2024-02-28",
+      "report_date": "2023-12-31",
+      "metric": "扣除非经常性损益后的净利润",
+      "amount_lower_yi": 0.04,
+      "amount_upper_yi": 0.04,
+      "yoy_lower_pct": -83.35,
+      "yoy_upper_pct": -83.35,
+      "content": "预计2023年1-12月扣除非经常性损益后的净利润盈利:439.79万元,同比上年下降:83.35%。"
+    },
+    {
+      "notice_date": "2023-02-14",
+      "report_date": "2022-12-31",
+      "metric": "扣除非经常性损益后的净利润",
+      "amount_lower_yi": 0.29,
+      "amount_upper_yi": 0.29,
+      "yoy_lower_pct": 35.76,
+      "yoy_upper_pct": 35.76,
+      "content": "预计2022年1-12月扣除非经常性损益后的净利润盈利:2,851.21万元,同比上年增长:35.76%。"
+    },
+    {
+      "notice_date": "2023-02-14",
+      "report_date": "2022-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 0.39,
+      "amount_upper_yi": 0.39,
+      "yoy_lower_pct": 27.72,
+      "yoy_upper_pct": 27.72,
+      "content": "预计2022年1-12月归属于上市公司股东的净利润盈利:3,851.54万元,同比上年增长:27.72%。"
+    },
+    {
+      "notice_date": "2023-02-14",
+      "report_date": "2022-12-31",
+      "metric": "营业收入",
+      "amount_lower_yi": 2.83,
+      "amount_upper_yi": 2.83,
+      "yoy_lower_pct": 35.24,
+      "yoy_upper_pct": 35.24,
+      "content": "预计2022年1-12月营业收入:28,300.59万元,同比上年增长:35.24%。"
+    }
+  ],
+  "gates": {
+    "no_target_price": "R1：隐含 PE/PB 为现价÷预期值的客观换算，不是目标估值",
+    "no_direction": "R5：一致预期是市场看法的记录，不是本库判断"
+  },
+  "caveats": [
+    "一致预期为卖方覆盖机构均值，覆盖家数少的年份代表性弱（见 forecast_inst_count）",
+    "隐含 PE 用当前收盘价，价格变动后需重跑",
+    "业绩预告区间为公告原文，正式财报可能落在区间外（预告修正/审计调整）"
+  ]
+}

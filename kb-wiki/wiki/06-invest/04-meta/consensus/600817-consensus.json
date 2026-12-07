@@ -1,0 +1,347 @@
+{
+  "code": "600817",
+  "name": "宇通重工",
+  "as_of": "2026-12-06T16:56:56+08:00",
+  "close_used": 8.15,
+  "years": [
+    {
+      "year": 2023,
+      "mark": "A",
+      "eps": 0.4086,
+      "bvps": 4.5321,
+      "roe_pct": 9.96,
+      "net_profit_yi": 2.18,
+      "implied_pe": 19.94,
+      "implied_pb": 1.8,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2024,
+      "mark": "A",
+      "eps": 0.4249,
+      "bvps": 4.5387,
+      "roe_pct": 9.26,
+      "net_profit_yi": 2.27,
+      "implied_pe": 19.18,
+      "implied_pb": 1.8,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2025,
+      "mark": "A",
+      "eps": 0.5789,
+      "bvps": 4.7963,
+      "roe_pct": 12.18,
+      "net_profit_yi": 3.09,
+      "implied_pe": 14.08,
+      "implied_pb": 1.7,
+      "revision": {
+        "tag": "实际值",
+        "delta_pct": null
+      }
+    },
+    {
+      "year": 2026,
+      "mark": "E",
+      "eps": 0.5475,
+      "bvps": 4.9833,
+      "roe_pct": 10.88,
+      "net_profit_yi": 2.92,
+      "implied_pe": 14.89,
+      "implied_pb": 1.64,
+      "revision": {
+        "tag": "持平",
+        "delta_pct": 0.0,
+        "prev_eps": 0.5475
+      }
+    },
+    {
+      "year": 2027,
+      "mark": "E",
+      "eps": 0.615,
+      "bvps": 5.2667,
+      "roe_pct": 11.43,
+      "net_profit_yi": 3.28,
+      "implied_pe": 13.25,
+      "implied_pb": 1.55,
+      "revision": {
+        "tag": "持平",
+        "delta_pct": 0.0,
+        "prev_eps": 0.615
+      }
+    },
+    {
+      "year": 2028,
+      "mark": "E",
+      "eps": 0.68,
+      "bvps": 5.5767,
+      "roe_pct": 11.9,
+      "net_profit_yi": 3.64,
+      "implied_pe": 11.99,
+      "implied_pb": 1.46,
+      "revision": {
+        "tag": "持平",
+        "delta_pct": 0.0,
+        "prev_eps": 0.68
+      }
+    }
+  ],
+  "rating": [
+    {
+      "window": "1月内",
+      "org_count": null,
+      "rating": null
+    },
+    {
+      "window": "2月内",
+      "org_count": 4,
+      "rating": "增持"
+    },
+    {
+      "window": "3月内",
+      "org_count": 4,
+      "rating": "增持"
+    },
+    {
+      "window": "6月内",
+      "org_count": 4.25,
+      "rating": "增持"
+    },
+    {
+      "window": "1年内",
+      "org_count": 4.25,
+      "rating": "增持"
+    }
+  ],
+  "progress": {
+    "year": 2026,
+    "as_of_report": "2026-09-30",
+    "realized_cum_yi": 1.44,
+    "full_year_forecast_yi": 2.92,
+    "completion_pct": 49.3,
+    "note": "已实现为年初至今累计，与全年预测同口径比较；季度间不均衡时完成度不代表线性进度"
+  },
+  "revision_summary": {
+    "count": 0,
+    "detail": [],
+    "rule": "|修正幅度| ≤ 0.5% 记持平（避免四舍五入被读成上修）"
+  },
+  "forecast_inst_count": 3,
+  "warnings": [
+    {
+      "notice_date": "2021-04-27",
+      "report_date": "2021-06-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": null,
+      "amount_upper_yi": null,
+      "yoy_lower_pct": null,
+      "yoy_upper_pct": null,
+      "content": "预计2021年1-6月归属于上市公司股东的净利润与2020年半年度报告披露的2020年半年度净利润相比预计将发生重大变动。"
+    },
+    {
+      "notice_date": "2021-01-29",
+      "report_date": "2020-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 2.8,
+      "amount_upper_yi": 3.1,
+      "yoy_lower_pct": -9.69,
+      "yoy_upper_pct": 0,
+      "content": "预计2020年1-12月归属于上市公司股东的净利润盈利:27,950.72万元至30,950.72万元。同比上年降低0万元至3,000万元。"
+    },
+    {
+      "notice_date": "2020-08-26",
+      "report_date": "2020-09-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": null,
+      "amount_upper_yi": null,
+      "yoy_lower_pct": null,
+      "yoy_upper_pct": null,
+      "content": "预计2020年1-9月归属于上市公司股东的净利润可能为亏损,影响程度暂时无法预测。"
+    },
+    {
+      "notice_date": "2020-04-30",
+      "report_date": "2020-06-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": null,
+      "amount_upper_yi": null,
+      "yoy_lower_pct": null,
+      "yoy_upper_pct": null,
+      "content": "预计2020年1-6月归属于上市公司股东的净利润可能为亏损。"
+    },
+    {
+      "notice_date": "2019-01-26",
+      "report_date": "2018-12-31",
+      "metric": "扣除非经常性损益后的净利润",
+      "amount_lower_yi": 0.04,
+      "amount_upper_yi": 0.05,
+      "yoy_lower_pct": 305.6,
+      "yoy_upper_pct": 357,
+      "content": "预计2018年1-12月扣除非经常性损益后的净利润盈利400万元-500万元"
+    },
+    {
+      "notice_date": "2019-01-26",
+      "report_date": "2018-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 0.04,
+      "amount_upper_yi": 0.06,
+      "yoy_lower_pct": 396.66,
+      "yoy_upper_pct": 462.58,
+      "content": "预计2018年1-12月归属于上市公司股东的净利润盈利450万元-550万元"
+    },
+    {
+      "notice_date": "2018-01-31",
+      "report_date": "2017-12-31",
+      "metric": "扣除非经常性损益后的净利润",
+      "amount_lower_yi": -0.02,
+      "amount_upper_yi": -0.02,
+      "yoy_lower_pct": 70.68,
+      "yoy_upper_pct": 77.35,
+      "content": "预计2017年1-12月扣除非经常性损益后的净利润亏损170万元-220万元。"
+    },
+    {
+      "notice_date": "2018-01-31",
+      "report_date": "2017-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": -0.02,
+      "amount_upper_yi": -0.01,
+      "yoy_lower_pct": -151.35,
+      "yoy_upper_pct": -136.25,
+      "content": "预计2017年1-12月归属于上市公司股东的净利润亏损120万元-170万元。"
+    },
+    {
+      "notice_date": "2018-01-31",
+      "report_date": "2017-12-31",
+      "metric": "营业收入",
+      "amount_lower_yi": 0.11,
+      "amount_upper_yi": 0.11,
+      "yoy_lower_pct": 104.1,
+      "yoy_upper_pct": 104.1,
+      "content": "预计2017年1-12月营业收入1,100万元。"
+    },
+    {
+      "notice_date": "2017-08-31",
+      "report_date": "2017-09-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": null,
+      "amount_upper_yi": null,
+      "yoy_lower_pct": null,
+      "yoy_upper_pct": null,
+      "content": "预计2017年1-9月归属于上市公司股东的净利仍可能为亏损。"
+    },
+    {
+      "notice_date": "2017-02-17",
+      "report_date": "2016-12-31",
+      "metric": "主营业务收入",
+      "amount_lower_yi": 0.06,
+      "amount_upper_yi": 0.06,
+      "yoy_lower_pct": -54.33,
+      "yoy_upper_pct": -54.33,
+      "content": "预计2016年1-12月主营业务收入:550万元左右"
+    },
+    {
+      "notice_date": "2017-01-24",
+      "report_date": "2016-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 0.02,
+      "amount_upper_yi": 0.05,
+      "yoy_lower_pct": 114.91,
+      "yoy_upper_pct": 137.26,
+      "content": "预计2016年1-12月归属于上市公司股东的净利润盈利:200万元-500万元"
+    },
+    {
+      "notice_date": "2016-01-30",
+      "report_date": "2015-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": -0.15,
+      "amount_upper_yi": -0.07,
+      "yoy_lower_pct": 8.38,
+      "yoy_upper_pct": 57.24,
+      "content": "预计2015年1-12月归属于上市公司股东的净利润亏损约为700万元-1,500万元"
+    },
+    {
+      "notice_date": "2015-04-29",
+      "report_date": "2014-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": -0.16,
+      "amount_upper_yi": -0.16,
+      "yoy_lower_pct": -745.91,
+      "yoy_upper_pct": -745.91,
+      "content": "预计2014年1-12月归属于上市公司股东的净利润为-1,600万元左右"
+    },
+    {
+      "notice_date": "2014-01-30",
+      "report_date": "2013-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": null,
+      "amount_upper_yi": null,
+      "yoy_lower_pct": null,
+      "yoy_upper_pct": -95,
+      "content": "预计2013年1-12月归属于上市公司股东的净利润同比上年下降:95%以上"
+    },
+    {
+      "notice_date": "2013-01-31",
+      "report_date": "2012-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": null,
+      "amount_upper_yi": null,
+      "yoy_lower_pct": 15000,
+      "yoy_upper_pct": 15000,
+      "content": "公司预计2012年归属于上市公司所有者的净利润较上年将大幅上升(因去年公司为微利,所以本期净利润较上年增长约150倍)"
+    },
+    {
+      "notice_date": "2012-01-31",
+      "report_date": "2011-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 0.0,
+      "amount_upper_yi": 0.0,
+      "yoy_lower_pct": -50,
+      "yoy_upper_pct": 0,
+      "content": "预计公司2011年1月1日至2011年12月31日归属于母公司所有者的净利润较上年将下降50%以上。\r\n业绩预告情况：\r\n经公司财务部门初步测算，公司预计2011 年盈利较上年将下降50%以上，具体数据将在2011 年度报告中披露。"
+    },
+    {
+      "notice_date": "2011-07-27",
+      "report_date": "2011-06-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 0.0,
+      "amount_upper_yi": 0.0,
+      "yoy_lower_pct": 0,
+      "yoy_upper_pct": 0,
+      "content": "预计2011年1月1日至2011年6月30日业绩亏损。\r\n业绩预亏原因说明：\r\n2011 年上半年，公司运营未有实质性的改观，仅依靠房屋租金收入及物业管理收入维持生存，无法满足公司的所有成本费用支出，所以造成公司上半年业绩出现亏损。"
+    },
+    {
+      "notice_date": "2011-01-31",
+      "report_date": "2010-12-31",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 0.0,
+      "amount_upper_yi": 0.0,
+      "yoy_lower_pct": 0,
+      "yoy_upper_pct": 0,
+      "content": "公司预计2010 年归属于上市公司股东的净利润将实现扭亏为盈。\r\n变动原因：\r\n由于2010 年汇率变动较大，致使本报告期产生较大的汇兑损益,同时根据中国国际经济贸易仲裁委员会裁决书的有关裁决，对本公司与中信保的仲裁事项涉及的以前年度年报中已预计的部分利息支出不予支持，本期对裁决涉及的部分利息予以冲回，据此预计公司20"
+    },
+    {
+      "notice_date": "2010-04-30",
+      "report_date": "2010-06-30",
+      "metric": "归属于上市公司股东的净利润",
+      "amount_lower_yi": 0.0,
+      "amount_upper_yi": 0.0,
+      "yoy_lower_pct": 0,
+      "yoy_upper_pct": 0,
+      "content": "预计公司年初至下一报告期期末净利润亏损。\r\n其主要原因是：\r\n1、原有的主营业务完全停滞，没有主营收入来源；2、公司可变现的房屋资产均被司法查封，无法通过转让、拍卖等手段变现来开拓其他新的经营业务，无法获取新的业务收入；3、公司房屋租赁经营的收入仅够维持公司的日常\r\n运转费用；4、报告期内支付了大量的诉讼、代理等费用。"
+    }
+  ],
+  "gates": {
+    "no_target_price": "R1：隐含 PE/PB 为现价÷预期值的客观换算，不是目标估值",
+    "no_direction": "R5：一致预期是市场看法的记录，不是本库判断"
+  },
+  "caveats": [
+    "一致预期为卖方覆盖机构均值，覆盖家数少的年份代表性弱（见 forecast_inst_count）",
+    "隐含 PE 用当前收盘价，价格变动后需重跑",
+    "业绩预告区间为公告原文，正式财报可能落在区间外（预告修正/审计调整）"
+  ]
+}

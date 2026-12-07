@@ -1,0 +1,96 @@
+{
+ "code": "688836",
+ "name": "宇树科技-W",
+ "built_at": "2026-12-02T22:50:06+08:00",
+ "pool_size": 131,
+ "composite": 75.18380217409343,
+ "n_dims": 9,
+ "dims": {
+  "m1": {
+   "name": "生意结构",
+   "score": 60.76923076923077,
+   "confidence": "low",
+   "raw": {
+    "seg_hhi_inv": 0.5667524899999999
+   }
+  },
+  "m2": {
+   "name": "成长性",
+   "score": 95.38461538461539,
+   "confidence": "low",
+   "raw": {
+    "rev_cagr3": 140.00112614120076,
+    "rev_yoy_latest": 55.7112
+   }
+  },
+  "m3": {
+   "name": "盈利能力",
+   "score": 72.05128205128204,
+   "confidence": "high",
+   "raw": {
+    "gm_avg3": 54.135333333333335,
+    "nm_avg3": 11.2256,
+    "roe_avg3": 6.773333333333333
+   }
+  },
+  "m4": {
+   "name": "盈利质量",
+   "score": 54.10256410256411,
+   "confidence": "high",
+   "raw": {
+    "ocf_np_avg3": 1.33,
+    "deduct_avg3": 152.05,
+    "ar_gap_inv": -24.878800000000005
+   }
+  },
+  "m5": {
+   "name": "资产效率",
+   "score": 83.07692307692308,
+   "confidence": "low",
+   "raw": {
+    "capex_ocf_inv": -7.52
+   }
+  },
+  "m6": {
+   "name": "财务安全",
+   "score": 98.46153846153845,
+   "confidence": "high",
+   "raw": {
+    "debt_ratio_inv": -12.26,
+    "net_debt_ratio_inv": 71.92792437967704
+   }
+  },
+  "m7": {
+   "name": "相对竞争",
+   "score": 97.6923076923077,
+   "confidence": "high",
+   "raw": {
+    "gm_premium": 28.193833333333334,
+    "growth_premium": 132.63005915160593
+   }
+  },
+  "m8": {
+   "name": "估值位置",
+   "score": 33.07692307692307,
+   "confidence": "low",
+   "raw": {
+    "pb_cheap": 45.7
+   }
+  },
+  "m9": {
+   "name": "资本行为",
+   "score": null,
+   "confidence": "none",
+   "raw": {}
+  },
+  "m10": {
+   "name": "证伪强度",
+   "score": 82.03883495145632,
+   "confidence": "high",
+   "raw": {
+    "anchor_n": 3,
+    "anchor_confirmed_ratio": 0.0
+   }
+  }
+ }
+}
